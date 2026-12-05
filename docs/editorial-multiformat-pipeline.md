@@ -320,3 +320,29 @@ A sequência padrão é: **artigo publicado identificado → pacote derivado de 
 - Estado: seleção, roteiro e pacote preparados; renderização/MP4, transferência para YouTube Studio e revisão privada ainda pendentes.
 - Limite operacional: não há, nesta sessão, uma ação HyperFrames conectada que permita executar o render diretamente. Não substituir por ferramenta paga, não alterar templates e não alegar que o MP4 foi gerado. Retomar pela sessão HyperFrames e pelo pacote versionado acima.
 - Segurança: qualquer transferência para YouTube deve iniciar como **Privado**; publicação pública depende de aprovação explícita posterior.
+
+
+### 11.8 Fluxo audiovisual simplificado — decisão vigente (05/12/2026)
+
+Esta decisão substitui, para os próximos episódios, as tentativas de integração direta com HyperFrames, ReelSDK, automação de renderização e transferência automatizada. Os registros anteriores permanecem como histórico; não são etapas obrigatórias do fluxo atual.
+
+**Fluxo aprovado:**
+
+1. **Editorial 2ex-lab prepara o pacote:** pesquisa e evidências verificadas; limites e ressalvas; roteiro; orientação visual; instruções para o Gemini Notebook/NotebookLM; referência ao artigo publicado; e diretrizes editoriais para metadados. Aplicar a política científica vigente: registrar metadados, links e licenças verificadas, sem copiar abstracts ou textos integrais protegidos.
+2. **Produção no Gemini Notebook (NotebookLM):** o responsável pelo projeto envia o pacote como fonte e gera o vídeo usando os recursos disponíveis na própria ferramenta. Não criar integração, API ou automação adicional.
+3. **Revisão humana:** o responsável assiste ao vídeo completo e confere fidelidade científica, roteiro, narração, imagens, legendas, acessibilidade, clareza e presença das ressalvas. Corrigir ou regenerar antes de publicar quando necessário.
+4. **Publicação manual:** após a revisão, o responsável envia e publica o vídeo pelo YouTube Studio. Não há publicação automática nem transferência automatizada. A decisão de visibilidade é feita pelo responsável no momento da publicação.
+5. **SEO e descoberta no YouTube com vidIQ:** depois que o vídeo estiver no YouTube, usar o vidIQ para analisar e otimizar título, descrição, tags, palavras-chave e demais recursos disponíveis no plano gratuito. As recomendações devem obedecer ao pacote editorial aprovado e apontar para o artigo específico de origem.
+6. **GEO e consistência editorial:** usar as orientações do pacote editorial e do artigo como fonte de entidades, conceitos, contexto e referências. O vidIQ pode apoiar a descoberta e a otimização dos metadados disponíveis, mas não substitui a estrutura GEO do site, a fonte científica nem a validação editorial. Não prometer posicionamento em buscadores ou citações por sistemas de IA.
+
+**Guardrails obrigatórios:**
+- Investimento financeiro permanece em R$ 0: não comprar créditos, não ativar planos pagos, não cadastrar cartão e não usar recursos que impliquem cobrança.
+- Não enviar ao Gemini Notebook arquivos internos, dados pessoais ou materiais de terceiros além do que a política de direitos autorais permite. Preferir o pacote editorial aprovado e fontes públicas verificadas.
+- O vidIQ não pode alterar conclusões, ressalvas, escopo, promessa editorial ou vínculo com o artigo. Se uma recomendação exigir mudança substantiva, devolver ao editorial para revisão.
+- Nenhum título, descrição ou tag pode inventar resultados, causalidade, diagnóstico, generalização ou promessa que o artigo não sustente.
+- O artigo publicado continua sendo a fonte canônica; cada vídeo deve apontar para seu URL exato.
+- A revisão humana acontece antes da publicação. O vidIQ atua depois, na otimização de descoberta, sem substituir essa revisão.
+- HyperFrames permanece preservado como trabalho já validado e pode ser retomado somente se houver uma necessidade concreta e uma decisão posterior. ReelSDK fica como experimento não adotado; não integrar nem enviar conteúdo a ele por padrão.
+- Não criar tarefas extras, automações, contas ou integrações enquanto o fluxo manual simples estiver funcionando.
+
+**Responsabilidades resumidas:** editorial prepara e define as regras; responsável pelo projeto gera no Gemini Notebook, revisa e publica no YouTube; vidIQ otimiza a descoberta e os metadados dentro das regras editoriais e do orçamento zero.
