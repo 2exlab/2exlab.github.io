@@ -155,6 +155,7 @@
 - vidIQ atua somente depois do envio privado e da avaliação inicial; não é ferramenta de geração nem método de upload. Título, descrição, tags, palavras-chave e metadados devem respeitar o pacote editorial e as fontes.
 - Links de afiliados somente quando pertinentes e úteis, com identificação clara da relação comercial; nunca podem influenciar conclusões ou pauta.
 - Alinhados os pacotes existentes de Lesecq e EP01 ao procedimento manual: inclusão pela interface do Gemini Notebook, fontes de terceiros apenas para leitura humana (D-014), upload privado pelo YouTube Studio e vidIQ somente após avaliação humana inicial.
+- Alinhado também o gerador de novos pacotes editoriais para produzir instruções compatíveis com D-014 e D-021, evitando reintroduzir ingestão de fontes externas por URL ou API.
 - OAuth, sincronização por API e upload automatizado ficam fora do fluxo atual. Investimento financeiro zero e D-014 permanecem vigentes.
 - A seção 11.8 do fluxo multiplataforma foi preservada como histórico e marcada como substituída; a seção 11.9 registra o procedimento atual.
 - Alteração documental proposta em branch isolada; nenhuma publicação pública, upload de vídeo ou mudança no site foi realizada.
