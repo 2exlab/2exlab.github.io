@@ -157,6 +157,7 @@
 - Alinhados os pacotes existentes de Lesecq e EP01 ao procedimento manual: inclusão pela interface do Gemini Notebook, fontes de terceiros apenas para leitura humana (D-014), upload privado pelo YouTube Studio e vidIQ somente após avaliação humana inicial.
 - Alinhado também o gerador de novos pacotes editoriais para produzir instruções compatíveis com D-014 e D-021, evitando reintroduzir ingestão de fontes externas por URL ou API.
 - Atualizados `MASTER_PROMPT.md` e `AGENTS.md` para que as instruções globais aos agentes não reativem OAuth/API nem conflitem com a sequência manual aprovada.
+- Esclarecida em `DECISIONS.md` a precedência da D-021 sobre a permissão geral de integração descrita historicamente na D-011; `PROJECT_CONTEXT.md` distingue a esteira científica do procedimento audiovisual.
 - OAuth, sincronização por API e upload automatizado ficam fora do fluxo atual. Investimento financeiro zero e D-014 permanecem vigentes.
 - A seção 11.8 do fluxo multiplataforma foi preservada como histórico e marcada como substituída; a seção 11.9 registra o procedimento atual.
 - Alteração documental proposta em branch isolada; nenhuma publicação pública, upload de vídeo ou mudança no site foi realizada.
