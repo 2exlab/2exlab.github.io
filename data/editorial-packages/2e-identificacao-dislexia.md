@@ -90,7 +90,7 @@ Estrutura:
 - **Arco:** questão humana → definição da população estudada → desenho do estudo → resultados → discrepâncias → limitações → o que falta pesquisar no Brasil.
 - **Roteiro falado:** Pendente de revisão humana e resolução da inconsistência dos limiares.
 - **Plano visual:** representar os três grupos e a diferença entre sensibilidade e especificidade; não usar gráfico de especificidade até resolver os valores divergentes.
-- **NotebookLM:** inserir manualmente o artigo original e este pacote; validar toda saída contra a publicação.
+- **Gemini Notebook:** inserir manualmente este pacote editorial e, quando pertinente, o artigo autoral do 2ex-lab. O artigo científico de terceiros permanece como referência para leitura humana; não importar sua página, abstract/resumo, PDF ou texto integral como fonte do notebook (D-014/D-021). Validar toda saída contra a publicação original lida pelo revisor.
 - **Acessibilidade:** legendas revisadas, contraste, ritmo compreensível e descrição verbal dos gráficos.
 
 ## 6. D-014 e direitos
