@@ -136,7 +136,8 @@ class EditorialPackageTests(unittest.TestCase):
                 "https://pubmed.ncbi.nlm.nih.gov/42878111/",
                 "Não verificada; não presumir permissão de reprodução",
                 "2026-10-15", "2026-11", "Different publication-date conventions", "D-014", "SEO/GEO para YouTube",
-                "Pacote NotebookLM", "Thumbnail e embalagem visual",
+                "Pacote Gemini Notebook", "Thumbnail e embalagem visual",
+                "inclusão manual", "visibilidade Privado", "vidIQ", "D-021",
                 "Autorização de publicação:** Não concedida",
             ):
                 self.assertIn(expected, package)
