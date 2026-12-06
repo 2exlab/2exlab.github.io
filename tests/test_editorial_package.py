@@ -137,7 +137,7 @@ class EditorialPackageTests(unittest.TestCase):
                 "Não verificada; não presumir permissão de reprodução",
                 "2026-10-15", "2026-11", "Different publication-date conventions", "D-014", "SEO/GEO para YouTube",
                 "Pacote Gemini Notebook", "Thumbnail e embalagem visual",
-                "inclusão manual", "visibilidade Privado", "vidIQ", "D-021",
+                "Adicionar manualmente pela interface", "visibilidade Privado", "vidIQ", "D-021",
                 "Autorização de publicação:** Não concedida",
             ):
                 self.assertIn(expected, package)
