@@ -4,6 +4,17 @@
 
 ## Próximas ações
 
+### P0 — Fluxo audiovisual Gemini Notebook → YouTube privado → vidIQ (D-021)
+- [x] Registrar a sequência operacional aprovada: pacote da esteira editorial → geração no Gemini Notebook → envio manual pelo YouTube Studio como Privado → avaliação humana inicial → otimização vidIQ → conferência final → autorização explícita para publicação/agendamento.
+- [ ] Gerar o vídeo principal a partir do pacote editorial no Gemini Notebook; permitir documentários e vídeos longos quando a pauta exigir, sem duração artificial.
+- [ ] Preservar e conferir a direção de arte aprovada do 2ex-lab no vídeo gerado.
+- [ ] Enviar o vídeo manualmente pelo YouTube Studio com visibilidade Privado e obter o link para avaliação.
+- [ ] Realizar avaliação humana inicial do vídeo completo.
+- [ ] Após a avaliação inicial, otimizar título, descrição, tags, palavras-chave, metadados e links com vidIQ, respeitando o pacote editorial.
+- [ ] Incluir links de afiliados somente quando pertinentes, úteis e claramente identificados; conferir fontes e artigo de origem.
+- [ ] Revisar novamente metadados, links, disclosures e vídeo; solicitar autorização explícita antes de publicar ou agendar.
+
+
 ### P0 — Esteira científica integrada ao NotebookLM (D-011)
 - [x] Recuperar e confirmar o fluxo previamente acordado: Crossref/OpenAlex/PubMed/Europe PMC → seleção e deduplicação → dossiê científico → roteiro/prompt/fontes/direção visual → pacote único para NotebookLM → revisão humana.
 - [x] Inspecionar e consolidar o estado real da automação de descoberta de literatura já existente, sem duplicar componentes — auditoria de 03/12/2026 consolidada; correções A–C integradas no PR #42 (merge commit `23672f525b5b8891b07a68bf8d9fe57ca753e669`). Limites e lacunas remanescentes registrados no CHANGELOG.
@@ -22,9 +33,9 @@
 - [x] Executar o ponto de entrada real do gerador com os metadados selecionados de Lesecq; validar DOI/PMID/PMCID, proveniência, links, licença não verificada, conflito entre datas, ausência de conteúdo protegido e portões de publicação. Teste de integração aprovado na suíte de 39 testes e build do PR #60: [execução #47259879103](https://github.com/2exlab/2exlab.github.io/actions/runs/47259879103).
 - [x] Corrigir o gerador para preservar conflitos bibliográficos no pacote; o conflito entre publicação online (2026-10-15) e fascículo (2026-11) não pode desaparecer.
 - [x] Implementar o sincronizador local para a API oficial Gemini Notebook: envia apenas o pacote autoral e o artigo próprio do 2ex-lab; dry-run por padrão; sem token em GitHub Actions; D-014 preservada (PR #60).
-- [ ] Configurar OAuth local com uma conta Google pessoal e executar a primeira sincronização até as duas fontes ficarem ACTIVE. Parar se o Google Cloud solicitar cartão ou faturamento.
-- [ ] Gerar Video Overview pela interface do Gemini Notebook (a API ainda não gera artefatos) e revisar conteúdo, áudio, imagens e legendas.
-- [ ] Fazer revisão humana final do vídeo, thumbnail e descrição; obter autorização específica antes de publicar/agendar no YouTube.
+- [x] Não executar a configuração OAuth nem a sincronização por API no fluxo audiovisual atual; substituídas pelo procedimento manual D-021.
+- [x] Registrar que a geração do vídeo ocorre diretamente na interface do Gemini Notebook, conforme D-021; a geração real permanece na tarefa P0 específica acima.
+- [x] Registrar revisão humana e autorização explícita como portões obrigatórios; execução de cada episódio permanece na tarefa P0 D-021.
 - [x] Garantir que o mesmo conjunto de dossiês e fontes alimente artigo e vídeo por meio de um pacote Markdown único, sem duplicar a pesquisa.
 - [x] Manter revisão humana e autorização explícita antes de qualquer publicação; o pacote e o workflow não publicam nem agendam conteúdo.
 
