@@ -6,6 +6,7 @@
 
 ### P0 — Fluxo audiovisual Gemini Notebook → YouTube privado → vidIQ (D-021)
 - [x] Registrar a sequência operacional aprovada: pacote da esteira editorial → geração no Gemini Notebook → envio manual pelo YouTube Studio como Privado → avaliação humana inicial → otimização vidIQ → conferência final → autorização explícita para publicação/agendamento.
+- [x] Alinhar os pacotes existentes de Lesecq e EP01 ao fluxo manual D-021 e à política D-014: fontes externas permanecem para leitura humana, sem ingestão de abstracts/textos integrais por terceiros.
 - [ ] Gerar o vídeo principal a partir do pacote editorial no Gemini Notebook; permitir documentários e vídeos longos quando a pauta exigir, sem duração artificial.
 - [ ] Preservar e conferir a direção de arte aprovada do 2ex-lab no vídeo gerado.
 - [ ] Enviar o vídeo manualmente pelo YouTube Studio com visibilidade Privado e obter o link para avaliação.
