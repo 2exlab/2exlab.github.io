@@ -99,6 +99,7 @@ Não confiar cegamente em legendas automáticas, transcrições ou narração ge
 - Gemini Notebook pode apoiar a produção. A API oficial Gemini Notebook está em Public Preview e permite ingerir fontes por API, mas exige conta Google pessoal, OAuth e projeto Cloud; a API é gratuita durante a prévia. O sincronizador local do 2ex-lab envia apenas o pacote autoral e o artigo próprio, preservando D-014. Não enviar artigos de terceiros como fontes diretas.
 - Video Overview/Audio Overview não é formato obrigatório nem substitui roteiro, verificação das fontes e revisão humana. A API ainda não gera artefatos/Video Overview; essa etapa permanece na interface e deve ser revisada.
 - Não assumir sincronização automática do site nem disponibilidade permanente de funcionalidades de ferramentas externas.
+- **Fluxo operacional vigente (D-021):** gerar vídeos, inclusive documentários e vídeos longos quando a pauta exigir, diretamente no Gemini Notebook; preservar a direção de arte aprovada; enviar manualmente pelo YouTube Studio como Privado para avaliação; somente após a avaliação inicial usar vidIQ para otimizar metadados e links; manter privado até autorização explícita. Não configurar OAuth, sincronização por API ou upload automatizado neste fluxo.
 
 ## 9. Revisão humana e autorização de publicação
 
