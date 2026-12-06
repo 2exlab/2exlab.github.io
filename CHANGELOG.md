@@ -148,3 +148,12 @@
 - Endurecidos formatos de entrada para identificadores, autores e tópicos; registrados conflitos entre licenças verificadas.
 - Suíte ampliada para 14 testes offline. GitHub Actions aprovou todos os 14 testes em Python 3.12 na execução [#47243598657](https://github.com/2exlab/2exlab.github.io/actions/runs/47243598657), commit de código testado `d132c36ddb2edc3f36c76af4b5d8cdba3471c4c0`.
 - PR #45 permanece aberto e baseado na branch documental do PR #44. Nenhuma integração à `main`, alteração no site, deploy, consulta externa ou publicação foi realizada. Próxima etapa: integrar PR #44, atualizar a base do PR #45 para `main` e revisar o diff final antes de integrar a Fase A.
+
+
+## 2026-12-06 — Correção do fluxo audiovisual: Gemini Notebook, YouTube privado e vidIQ (D-021)
+- Registrada a sequência vigente: pacote da esteira editorial → geração no Gemini Notebook (incluindo vídeos longos/documentários quando apropriado) → preservação da direção de arte → upload manual pelo YouTube Studio como Privado → avaliação humana inicial → otimização de metadados com vidIQ → conferência final → autorização explícita para publicação/agendamento.
+- vidIQ atua somente depois do envio privado e da avaliação inicial; não é ferramenta de geração nem método de upload. Título, descrição, tags, palavras-chave e metadados devem respeitar o pacote editorial e as fontes.
+- Links de afiliados somente quando pertinentes e úteis, com identificação clara da relação comercial; nunca podem influenciar conclusões ou pauta.
+- OAuth, sincronização por API e upload automatizado ficam fora do fluxo atual. Investimento financeiro zero e D-014 permanecem vigentes.
+- A seção 11.8 do fluxo multiplataforma foi preservada como histórico e marcada como substituída; a seção 11.9 registra o procedimento atual.
+- Alteração documental proposta em branch isolada; nenhuma publicação pública, upload de vídeo ou mudança no site foi realizada.
