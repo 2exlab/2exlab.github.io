@@ -86,9 +86,11 @@ A esteira de descoberta e normalização (OpenAlex, Crossref, PubMed e Europe PM
 
 O pacote contém somente metadados bibliográficos, identificadores, links, proveniência e informações de acesso/licença quando verificadas. Não inclui abstracts/resumos nem textos integrais de terceiros (D-014). A leitura das publicações originais e a síntese autoral continuam obrigatórias e humanas.
 
-A integração com a API oficial Gemini Notebook foi implementada em `scripts/sync_notebooklm.py` e documentada em `docs/notebooklm-integration.md` (PR #60). O sincronizador é local, usa OAuth, opera em dry-run por padrão e envia somente o pacote autoral do 2ex-lab e o artigo próprio do projeto. Não usa GitHub Actions para autenticação, não armazena tokens no repositório e não ingere URLs de artigos de terceiros. A API está em Public Preview; durante a prévia, exige conta Google pessoal que já tenha acessado o Gemini Notebook, projeto Google Cloud e OAuth. Se houver solicitação de cartão ou faturamento, interromper para preservar investimento zero.
+A documentação e o sincronizador local da API oficial Gemini Notebook (PR #60) permanecem no repositório como histórico técnico, mas **OAuth, sincronização por API e ingestão automatizada não fazem parte do fluxo audiovisual vigente**. Não configurar nem executar essa integração sem nova decisão expressa do fundador.
 
-**Pendências reais:** autenticação OAuth do responsável; primeira sincronização até as duas fontes ficarem `ACTIVE`; geração manual do Video Overview na interface; revisão humana de roteiro/áudio/imagens/legendas e autorização específica antes de qualquer publicação ou agendamento. A API ainda não gera o Video Overview. Nenhum vídeo foi gerado ou publicado nesta etapa.
+**Fluxo operacional vigente — D-021 (2026-12-06):** a esteira editorial prepara o pacote completo; o fundador gera o vídeo diretamente no Gemini Notebook, inclusive vídeos longos/documentários quando a pauta exigir; a direção de arte aprovada pelo 2ex-lab deve ser preservada; o upload é manual pelo YouTube Studio com visibilidade **Privado**, sem agendamento; após a avaliação humana inicial, vidIQ é usado para otimizar título, descrição, tags, palavras-chave e metadados, sempre subordinado ao pacote editorial e às fontes. O vídeo permanece privado até autorização explícita para publicação ou agendamento. vidIQ não gera nem envia o vídeo.
+
+Não há upload automatizado, Vercel ou nova integração neste fluxo. Investimento financeiro permanece zero e D-014 continua proibindo copiar abstracts/resumos e textos integrais de terceiros. Nenhum vídeo é publicado sem revisão humana e autorização explícita.
 
 ## Princípio editorial permanente — paralelo ciência e tecnologia (D-012)
 
