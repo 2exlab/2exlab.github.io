@@ -161,16 +161,16 @@ No 2ex-lab, ciência vem antes da promessa. Acompanhe o artigo e consulte as fon
 - Movimento lento e funcional; sem flashes, cortes frenéticos ou animação ornamental.
 - Distinguir ilustração conceitual de evidência observada.
 
-## 6. NotebookLM — fontes e instrução de produção
+## 6. Gemini Notebook — fontes e instrução de produção
 
-### Fontes a adicionar ao Gemini Notebook
+### Fontes a adicionar manualmente pela interface
 
-1. **Este pacote Markdown** como fonte de texto, usando a API oficial Gemini Notebook.
+1. **Este pacote Markdown** como fonte de orientação editorial.
 2. **Artigo autoral do 2ex-lab** como fonte web: https://2exlab.github.io/pesquisas/altas-habilidades-dificuldades-aprendizagem-2e/
 
-Os links Wiley, PubMed, PubMed Central e da revisão de 2024 abaixo permanecem como referências bibliográficas clicáveis neste pacote. **Não os adicione como fontes independentes no NotebookLM nesta versão.** A ingestão de páginas de terceiros pode armazenar abstracts ou textos integrais, contrariando a leitura conservadora da D-014. Não enviar PDFs, suplementos, figuras, tabelas ou conteúdo de terceiros.
+A inclusão é manual pela interface do Gemini Notebook. Não configurar OAuth, sincronização por API ou automação de ingestão neste fluxo (D-021). Usar somente recursos gratuitos já disponíveis; interromper se houver solicitação de pagamento, cartão ou faturamento.
 
-A API oficial permite criar notebooks e adicionar fontes, mas está em Public Preview e exige conta Google pessoal, projeto Cloud e OAuth. O sincronizador local está em `scripts/sync_notebooklm.py`; não executa em GitHub Actions e não armazena tokens. A API ainda não gera Video Overview; essa etapa é feita na interface, depois da ingestão.
+Os links Wiley, PubMed, PubMed Central e da revisão de 2024 abaixo são referências bibliográficas para leitura e verificação humana. **Não os adicione como fontes independentes no Gemini Notebook.** A ingestão de páginas de terceiros pode armazenar abstracts ou textos integrais, contrariando a D-014. Não enviar PDFs, suplementos, figuras, tabelas ou conteúdo de terceiros.
 
 **Referências para consulta externa (não importar como fontes nesta etapa):**
 - [Publicação original — Wiley, Lesecq et al. (2026)](https://onlinelibrary.wiley.com/doi/10.1002/dys.70050)
@@ -183,7 +183,7 @@ Os registros PubMed/PMC são pontos de verificação bibliográfica e acesso; n�
 
 ### Prompt mestre para NotebookLM
 
-Produza um rascunho de Video Overview em português brasileiro para o canal 2ex-lab, usando exclusivamente este pacote editorial e o artigo autoral do 2ex-lab adicionados ao notebook. Os links de Wiley, PubMed, PMC e Kranz são referências bibliográficas externas, não fontes ingeridas nesta etapa; não alegue ter consultado diretamente seu conteúdo durante a geração. O episódio deve explicar a pergunta científica investigada por Lesecq et al. (2026), o desenho comparativo de três grupos, o uso de avaliações cognitivas/de linguagem e a análise exploratória CART, e então explicitar as divergências internas da publicação e os limites de generalização.
+Produza um rascunho de vídeo principal em português brasileiro para o canal 2ex-lab, usando exclusivamente este pacote editorial e o artigo autoral do 2ex-lab adicionados manualmente ao Gemini Notebook. O formato e a duração devem ser adequados à pergunta e à narrativa, sem limitar o episódio a Shorts nem alongá-lo artificialmente. Os links de Wiley, PubMed, PMC e Kranz são referências bibliográficas externas, não fontes ingeridas nesta etapa; não alegue ter consultado diretamente seu conteúdo durante a geração. O episódio deve explicar a pergunta científica investigada por Lesecq et al. (2026), o desenho comparativo de três grupos, o uso de avaliações cognitivas/de linguagem e a análise exploratória CART, e então explicitar as divergências internas da publicação e os limites de generalização.
 
 Não apresente percentuais de sensibilidade/especificidade nem pontos de corte nesta versão. Não tente resolver a divergência escolhendo valores. Diga que o suplemento ainda não foi analisado e que a questão permanece pendente. Não transforme resultados exploratórios em protocolo diagnóstico, não sugira diagnóstico individual e não generalize o recorte de altas habilidades + SLD para todas as pessoas 2e.
 
@@ -193,7 +193,7 @@ A direção visual deve seguir a imagem-mestra do 2ex-lab e a seção 13 de docs
 
 Narração calma em português brasileiro, com pausas, ritmo compreensível e termos científicos pronunciados corretamente. Não incluir chamada comercial. Encerrar respondendo à pergunta inicial e indicando o artigo e as fontes originais.
 
-O resultado é apenas um rascunho. Não publicar, agendar nem considerar a saída validada sem revisão humana independente.
+O resultado é apenas um rascunho. Após exportar, enviar manualmente pelo YouTube Studio com visibilidade Privado, sem agendamento, para avaliação humana. Somente depois da avaliação inicial usar vidIQ para otimizar metadados, sempre respeitando este pacote e as fontes. O vídeo permanece privado até autorização explícita do fundador para publicação ou agendamento.
 
 ## 7. SEO e GEO para YouTube
 
