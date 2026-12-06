@@ -41,7 +41,7 @@ class EditorialPackageTests(unittest.TestCase):
                          "PMID: 12345", "PMCID: PMC9876", "CC BY 4.0",
                          "https://pubmed.ncbi.nlm.nih.gov/12345/",
                          "SEO/GEO para YouTube", "Thumbnail e embalagem visual",
-                         "Pacote NotebookLM", "D-013",
+                         "Pacote Gemini Notebook", "D-013", "D-021", "visibilidade Privado",
                          "Autorização de publicação:** Não concedida"):
             self.assertIn(expected, package)
 
@@ -136,7 +136,8 @@ class EditorialPackageTests(unittest.TestCase):
                 "https://pubmed.ncbi.nlm.nih.gov/42878111/",
                 "Não verificada; não presumir permissão de reprodução",
                 "2026-10-15", "2026-11", "Different publication-date conventions", "D-014", "SEO/GEO para YouTube",
-                "Pacote NotebookLM", "Thumbnail e embalagem visual",
+                "Pacote Gemini Notebook", "Thumbnail e embalagem visual",
+                "Adicionar manualmente pela interface", "visibilidade Privado", "vidIQ", "D-021",
                 "Autorização de publicação:** Não concedida",
             ):
                 self.assertIn(expected, package)

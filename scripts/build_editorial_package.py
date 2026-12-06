@@ -156,7 +156,7 @@ Pendente de leitura comparativa. Não contar registros duplicados como estudos i
 - **Arco narrativo:** abertura/pergunta → contexto → evidências → limites/divergências → implicações humanas → conclusão proporcional.
 - **Roteiro falado autoral:** Pendente. Não adaptar mecanicamente o artigo nem inventar falas, dados ou exemplos como se fossem evidência.
 - **Plano visual/storyboard:** Pendente de criação com dados e elementos visuais rastreáveis.
-- **NotebookLM ou ferramenta auxiliar:** usar apenas como ferramenta de produção; inserir fontes originais e este pacote manualmente. Saídas geradas devem ser verificadas contra as fontes.
+- **Gemini Notebook:** usar como ferramenta de geração audiovisual. Inserir manualmente este pacote editorial e, quando pertinente, o artigo autoral do 2ex-lab. Não importar páginas, abstracts/resumos, PDFs ou textos integrais de terceiros como fontes do notebook; manter os links científicos deste pacote para leitura e verificação humana, conforme D-014 e D-021. Saídas geradas são rascunhos e devem ser verificadas contra as publicações originais lidas pelo revisor humano.
 - **Acessibilidade:** legendas revisadas, contraste, legibilidade móvel, ritmo compreensível e descrição verbal de informação visual.
 
 ### Pacote SEO/GEO para YouTube — completar após leitura e decisão editorial
@@ -183,12 +183,14 @@ Pendente de leitura comparativa. Não contar registros duplicados como estudos i
 - Preferir diagramas a B-roll genérico; não usar estética infantil, 3D, clichês de neurodivergência ou imagens sem função narrativa.
 - Prever formato 16:9, área segura para legendas, ritmo confortável e descrição verbal de informação visual.
 
-### Pacote NotebookLM
+### Pacote Gemini Notebook — fluxo vigente D-021
 - Incluir neste Markdown um manifesto de fontes com metadados, DOI/PMID/PMCID, URLs originais, proveniência e estado de licença verificada.
-- O NotebookLM deve receber este pacote e as fontes originais por URLs quando a ferramenta permitir; não presumir que adicionar o pacote faça o NotebookLM importar automaticamente todos os links externos.
-- Para notebook pessoal, manter importação manual; somente API oficial, gratuita e autorizada pode automatizar a inclusão direta.
-- Prompt de produção: usar exclusivamente as fontes adicionadas e o brief; distinguir achados, interpretação, lacunas e limites; não inventar dados, citações, imagens ou depoimentos.
-- Saída do NotebookLM é rascunho e deve ser confrontada com as fontes originais.
+- Adicionar manualmente pela interface do Gemini Notebook apenas este pacote editorial e, quando pertinente, o artigo autoral do 2ex-lab. Os links de publicações de terceiros são referências para leitura e verificação humana; não devem ser importados como fontes.
+- Não configurar OAuth, sincronização por API ou automação de ingestão neste fluxo. Não usar ferramentas pagas nem fornecer dados de pagamento; investimento permanece zero.
+- Prompt de produção: usar exclusivamente o pacote e o artigo autoral efetivamente adicionados; distinguir achados verificados, interpretação editorial, lacunas e limites; não inventar dados, citações, imagens ou depoimentos.
+- A duração e o formato do vídeo devem decorrer da pauta; não limitar a Shorts nem alongar artificialmente. Preservar a direção de arte aprovada pelo 2ex-lab.
+- Após gerar e exportar, enviar manualmente pelo YouTube Studio com visibilidade Privado, sem agendamento. Fazer avaliação humana inicial antes de usar vidIQ para SEO/GEO e metadados. Manter privado até autorização explícita do fundador para publicar ou agendar.
+- Saída do Gemini Notebook é rascunho e deve ser confrontada com as publicações originais lidas pelo revisor humano.
 
 ## 6. Integridade científica e direitos — D-014
 

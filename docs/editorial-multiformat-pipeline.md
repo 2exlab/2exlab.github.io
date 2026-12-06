@@ -322,7 +322,9 @@ A sequência padrão é: **artigo publicado identificado → pacote derivado de 
 - Segurança: qualquer transferência para YouTube deve iniciar como **Privado**; publicação pública depende de aprovação explícita posterior.
 
 
-### 11.8 Fluxo audiovisual simplificado — decisão vigente (05/12/2026)
+### 11.8 Fluxo audiovisual simplificado — registro histórico (05/12/2026; substituído pela D-021 em 06/12/2026)
+
+**Estado:** histórico; não usar como sequência operacional para novos episódios. A decisão vigente é a seção 11.9.
 
 Esta decisão substitui, para os próximos episódios, as tentativas de integração direta com HyperFrames, ReelSDK, automação de renderização e transferência automatizada. Os registros anteriores permanecem como histórico; não são etapas obrigatórias do fluxo atual.
 
@@ -346,3 +348,21 @@ Esta decisão substitui, para os próximos episódios, as tentativas de integra�
 - Não criar tarefas extras, automações, contas ou integrações enquanto o fluxo manual simples estiver funcionando.
 
 **Responsabilidades resumidas:** editorial prepara e define as regras; responsável pelo projeto gera no Gemini Notebook, revisa e publica no YouTube; vidIQ otimiza a descoberta e os metadados dentro das regras editoriais e do orçamento zero.
+
+
+### 11.9 Fluxo audiovisual vigente — Gemini Notebook, YouTube privado e vidIQ (D-021, 06/12/2026)
+
+Esta seção substitui a ordem operacional da seção 11.8. Preserva-se o histórico, mas a execução dos próximos episódios deve seguir exclusivamente esta sequência.
+
+1. **Pacote editorial:** a esteira científica prepara o pacote completo: pergunta e público; dossiê e fontes verificadas; afirmações rastreáveis; roteiro falado; estrutura narrativa; direção de arte; storyboard/instruções visuais; acessibilidade; artigo canônico de origem; e orientações para SEO/GEO e metadados. Aplicar D-014: somente metadados, links e licenças verificadas; não copiar abstracts/resumos nem textos integrais de terceiros.
+2. **Geração no Gemini Notebook:** o fundador adiciona o pacote e as fontes permitidas ao Gemini Notebook/NotebookLM e gera o vídeo na própria interface. O formato pode ser um vídeo principal ou documentário mais longo; não limitar a produção a Shorts. A duração deve decorrer da necessidade editorial, sem preenchimento artificial.
+3. **Direção de arte:** preservar integralmente a direção de arte aprovada do 2ex-lab, conforme guias vigentes e pacote específico. Manter identidade, continuidade entre cenas, hierarquia, legibilidade, acessibilidade e tom editorial. Não aceitar uma estética padrão do gerador que descaracterize o projeto.
+4. **Envio privado para avaliação:** após exportar o vídeo, o fundador faz o upload manual pelo YouTube Studio e define a visibilidade como **Privado**, sem agendamento. O vidIQ não é o uploader e não substitui o YouTube Studio. Registrar o link privado para revisão.
+5. **Avaliação humana inicial:** assistir ao vídeo completo e avaliar fidelidade científica, narrativa, narração, imagens, legendas, acessibilidade, direitos, créditos e consistência com o pacote. Se necessário, corrigir ou regenerar o vídeo antes de avançar.
+6. **Otimização posterior com vidIQ:** somente depois do envio privado e da avaliação inicial, usar o vidIQ para pesquisar e ajustar título, descrição, tags, palavras-chave e demais metadados disponíveis no plano gratuito. As sugestões devem permanecer subordinadas ao artigo, às fontes e às orientações editoriais. Não prometer resultados de SEO/GEO nem transformar métricas de ferramenta em evidência científica.
+7. **Links e monetização contextual:** incluir URL exata do artigo de origem e fontes relevantes. Links de afiliados podem ser incluídos na descrição somente quando houver pertinência editorial e utilidade real para a audiência, com identificação clara da relação comercial. Não inserir recomendações artificiais nem permitir que comissão determine pauta, conclusão ou destaque.
+8. **Conferência final e autorização:** revisar novamente título, descrição, tags, metadados, links, disclosures e thumbnail. O vídeo permanece privado até aprovação explícita do fundador para publicação ou agendamento. Avaliação privada, otimização pelo vidIQ e aprovação editorial não equivalem, isoladamente, à autorização de publicação.
+
+**Limites operacionais:** investimento financeiro zero; usar somente recursos gratuitos já disponíveis; não configurar OAuth, sincronização por API, upload automatizado, Vercel ou novas integrações para este fluxo. Não copiar conteúdo científico protegido para o NotebookLM. Se a ferramenta não preservar a direção de arte ou não produzir qualidade suficiente, ajustar o pacote ou regenerar; não alterar a identidade do projeto para acomodar a ferramenta.
+
+**Responsabilidades:** a esteira editorial pesquisa, estrutura e define limites; o fundador gera, envia como privado e avalia; vidIQ otimiza metadados após a avaliação inicial; o fundador confere a versão final e autoriza ou não a publicação.

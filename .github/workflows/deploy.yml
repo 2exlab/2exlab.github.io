@@ -1,8 +1,7 @@
 name: Deploy 2ex-lab to GitHub Pages
 
 on:
-  push:
-    branches: [main]
+  # Publicação automática suspensa temporariamente. Deploy somente por acionamento manual.
   workflow_dispatch:
 
 permissions:

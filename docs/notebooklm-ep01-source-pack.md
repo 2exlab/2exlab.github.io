@@ -21,7 +21,7 @@
 
 ## 2. Dossiê científico — fontes a adicionar ao NotebookLM
 
-Adicione estas quatro fontes pelo URL, de preferência mantendo cada artigo original como fonte separada. Este pacote é o guia editorial, não substitui os artigos.
+Os quatro links abaixo são referências para leitura e verificação humana das publicações originais. **Não os adicione como fontes ao Gemini Notebook/NotebookLM.** A ingestão de páginas de terceiros pode armazenar abstracts/resumos ou textos integrais, contrariando a D-014. Este pacote é o guia editorial e não substitui a leitura humana das fontes originais.
 
 ### Fonte 1 — Maki et al. (2026)
 **Maki, K. E., Dougé, M., DaVia Rubenstein, L., Ridgley, L. M., & DeShon, L.** *Seeing Both Sides: A Systematic Review of Identification Methods for Twice-Exceptional Learners.* Journal for the Education of the Gifted, 49(3), 246–273.  
@@ -124,13 +124,17 @@ Não usar imagens de adoção nem B-roll de famílias sem relação com o argume
 
 Crie um vídeo explicativo em português brasileiro, com tom de documentário científico acessível, rigoroso e humano, sobre “Duas excepcionalidades, uma pessoa: como altas habilidades e dificuldades podem coexistir”.
 
-Use exclusivamente as fontes adicionadas ao notebook e este documento de orientação. Priorize as revisões científicas, apresente a pergunta central logo no início e construa uma narrativa progressiva: definição e diversidade dos perfis; desafios de identificação; mascaramento e seus limites; implicações para ambientes de aprendizagem e tecnologias de apoio quando pertinente.
+Use exclusivamente este pacote editorial como fonte de orientação no Gemini Notebook. Os links de terceiros neste documento são referências para leitura e verificação humana; não devem ser importados como fontes no notebook. Não alegue ter consultado diretamente o conteúdo dessas publicações durante a geração. Priorize as revisões científicas, apresente a pergunta central logo no início e construa uma narrativa progressiva: definição e diversidade dos perfis; desafios de identificação; mascaramento e seus limites; implicações para ambientes de aprendizagem e tecnologias de apoio quando pertinente.
 
 Não invente fatos, dados, citações, estudos, personagens, depoimentos ou cenas documentais. Diferencie resultados de estudos, interpretação editorial e exemplos ilustrativos. Contextualize os percentuais 60% e 7% como proporções de estudos incluídos na revisão de Maki et al. (2026), nunca como prevalência de pessoas. Não generalize a revisão de dislexia para todos os perfis 2e. Não sugira diagnóstico nem tratamento.
 
 Siga uma direção de arte única: ilustração editorial científica minimalista e sofisticada, azul-marinho profundo, azul-petróleo e âmbar, tipografia legível, composição arejada, formas e contornos consistentes com a imagem-mestra do 2ex-lab. Use diagramas conceituais em vez de B-roll genérico. Mantenha continuidade visual entre todas as cenas. Não use estética infantil, 3D, imagens de banco sem função narrativa, metáforas de super-herói, cérebros luminosos ou símbolos clichês de neurodivergência.
 
 A narração deve ser calma, clara, com pausas entre ideias. O vídeo deve preservar contexto e ressalvas, evitando simplificações e ritmo excessivamente acelerado. Encerrar com a ideia de reconhecer simultaneamente capacidades e necessidades de apoio. Não incluir chamada comercial nem pedido de compra.
+
+### Procedimento operacional vigente — D-021
+
+A inclusão do pacote deve ser manual pela interface do Gemini Notebook; não configurar OAuth, sincronização por API ou automação de ingestão neste fluxo. Após gerar e exportar o vídeo, enviar manualmente pelo YouTube Studio como **Privado**, sem agendamento, para avaliação humana. Somente após a avaliação inicial usar vidIQ para otimizar metadados, sempre subordinado ao pacote editorial e às fontes. Manter privado até autorização explícita do fundador para publicar ou agendar.
 
 ## 8. Checklist de revisão após a geração
 
