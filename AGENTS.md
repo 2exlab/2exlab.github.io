@@ -48,19 +48,20 @@ Ao concluir uma sessão, atualize TASKS.md e CHANGELOG.md se houver mudança rel
 
 Se uma instrução do usuário entrar em conflito com uma restrição de segurança, custo, privacidade ou integridade científica, explique o conflito e proponha a alternativa segura de menor fricção.
 
-## Produção audiovisual
+## Produção audiovisual — fluxo vigente D-021
 
-- Siga `docs/audiovisual-editorial.md` e `docs/editorial-multiformat-pipeline.md` para pautas, pesquisa, roteiro, linguagem visual, acessibilidade, ferramentas e distribuição audiovisual.
-- Trate vídeo como formato editorial com pergunta central, público, promessa, narrativa autoral e valor próprio; não como leitura de artigo nem adaptação mecânica de tendências.
-- Pesquise e verifique fontes antes de roteirizar ou gerar mídia. Diferencie evidência, interpretação, hipótese, experiência e tendência.
-- Escolha formato e duração em função da pauta. NotebookLM/Video Overview é ferramenta opcional de apoio, não formato obrigatório nem fonte científica.
-- Revise separadamente roteiro, áudio, vídeo, Shorts, thumbnail, descrição e legendas. A aprovação de um artigo não aprova automaticamente seus derivados.
-- Não publique nem agende conteúdo audiovisual sem autorização explícita do fundador. Preserve custo zero, privacidade, direitos autorais e consentimento.
+- Siga `docs/audiovisual-editorial.md` e `docs/editorial-multiformat-pipeline.md` para pauta, pesquisa, roteiro, direção de arte, acessibilidade e distribuição.
+- Trate vídeo como formato editorial próprio, com pergunta central, público, promessa, narrativa autoral e valor próprio. Formato e duração devem decorrer da pauta; vídeos principais longos/documentários são permitidos, sem alongamento artificial.
+- Pesquise e verifique as publicações originais antes de roteirizar. Diferencie achados, interpretação, hipótese, experiência e tendência.
+- A esteira prepara o pacote completo. A inclusão no Gemini Notebook é manual: adicionar o pacote editorial e, quando pertinente, o artigo autoral do 2ex-lab. Links de terceiros servem à leitura e verificação humana; não importar páginas, abstracts/resumos, PDFs ou textos integrais de terceiros como fontes (D-014).
+- Não configurar OAuth, sincronização por API ou automação de ingestão no fluxo atual. A documentação/sincronizador de API anteriores permanecem como histórico técnico, não como procedimento ativo.
+- O Gemini Notebook gera o vídeo. Enviar manualmente pelo YouTube Studio com visibilidade **Privado**, sem agendamento. Fazer avaliação humana inicial; somente depois usar vidIQ para SEO/GEO e metadados, sempre subordinado ao pacote editorial.
+- Manter o vídeo privado até autorização explícita do fundador para publicar ou agendar. vidIQ não gera nem envia o vídeo. Não usar Vercel ou serviços pagos; investimento financeiro permanece zero.
+- Revisar separadamente roteiro, áudio, vídeo, thumbnail, descrição e legendas. A aprovação de um artigo não aprova automaticamente seus derivados.
 
+## Esteira científica
 
-## Requisito inegociável — esteira científica para NotebookLM
-
-A pesquisa do 2ex-lab deve alimentar uma esteira automatizada de descoberta, deduplicação, verificação e síntese (Crossref, OpenAlex, PubMed e Europe PMC), que produza dossiê científico e pacote audiovisual pronto para inclusão simples no NotebookLM: fontes, referências/DOIs/URLs, limitações, pergunta central, público, promessa, roteiro falado, prompt e direção visual. O pacote deve ser publicado internamente como uma única página/arquivo Markdown ou HTML com link único. A prioridade de implementação é a infraestrutura compartilhada de descoberta científica e geração de dossiês, reutilizável por artigos e vídeos. Não exigir pesquisa/cópia/organização manual de múltiplas fontes pelo fundador. A integração direta ao NotebookLM só pode usar API oficial, gratuita e autorizada; até lá, a importação manual de um único pacote é aceitável. Não usar automação não oficial, extensões, scraping autenticado ou serviços pagos. A ferramenta NotebookLM continua sendo destino de produção, não fonte científica. Revisão humana e autorização de publicação permanecem obrigatórias.
+A esteira automatiza descoberta, deduplicação, metadados, dossiês e preparação de pacotes reutilizáveis por artigo e vídeo. Ela não valida conclusões científicas nem publica conteúdo. Manter checkpoints humanos, links rastreáveis, proveniência e licenças verificadas. Não exigir que o fundador pesquise, copie e organize manualmente múltiplas fontes.
 
 ## Diretriz inegociável — ciência, tecnologia e perspectiva profissional (D-012)
 
