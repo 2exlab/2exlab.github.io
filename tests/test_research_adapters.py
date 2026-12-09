@@ -8,7 +8,7 @@ from urllib.parse import parse_qs, urlparse
 
 from scripts.research_adapters import _RESPONSE_CACHE, _get_json, discover_europe_pmc, discover_pubmed
 from scripts.research_records import contains_protected_content, deduplicate_records
-from scripts.discover_research import additional_providers_enabled
+from scripts.discover_research import additional_providers_enabled, filter_future_publication_records
 
 
 TOPIC = {
@@ -24,6 +24,27 @@ class ProviderActivationGateTests(unittest.TestCase):
         self.assertFalse(additional_providers_enabled({"additional_providers_enabled": "true"}))
         self.assertFalse(additional_providers_enabled({"additional_providers_enabled": 1}))
         self.assertTrue(additional_providers_enabled({"additional_providers_enabled": True}))
+
+
+class PublicationDateFilterTests(unittest.TestCase):
+    def test_future_dates_are_filtered_for_all_provider_records(self):
+        records = [
+            {"title": "future full date", "publication_date": "2027-02-01"},
+            {"title": "future month", "publication_date": "2027-01"},
+            {"title": "future year", "publication_date": "2027"},
+            {"title": "current full date", "publication_date": "2026-12-07"},
+            {"title": "current month", "publication_date": "2026-12"},
+            {"title": "unknown date", "publication_date": None},
+            {"title": "invalid date", "publication_date": "not-a-date"},
+        ]
+
+        eligible, ignored = filter_future_publication_records(records, "2026-12-07")
+
+        self.assertEqual(
+            [record["title"] for record in eligible],
+            ["current full date", "current month", "unknown date", "invalid date"],
+        )
+        self.assertEqual(ignored, 3)
 
 
 class HttpCacheTests(unittest.TestCase):
