@@ -1,7 +1,7 @@
 # Plano técnico — dossiês científicos e pacotes editoriais (D-011)
 
 **Estado:** Fases A–D integradas; descoberta multibase, dossiês e pacote editorial compartilhado implementados. A integração da API oficial Gemini Notebook permanece apenas como histórico técnico. Conforme D-021 (2026-12-06), OAuth, sincronização por API e ingestão automatizada estão fora do fluxo audiovisual vigente; a inclusão do pacote no Gemini Notebook é manual. Nenhuma etapa autoriza publicação de conteúdo científico ou audiovisual.  
-**Baseline verificada:** `main` após PR #65: `7f7903e2971247f34cb4dab1ad289e8ed0fc5449` (integridade de datas futuras e PMCID corrigida).
+**Baseline verificada:** `main` após PR #66: `3bda36f52a78abf8aae35917786ad54a1e2634da` (integridade de metadados corrigida; rotas públicas restritas a artigos publicados).
 
 ## 1. Objetivo
 
