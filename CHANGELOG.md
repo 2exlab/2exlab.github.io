@@ -1,9 +1,16 @@
-## 2026-12-09 — Correções propostas para integridade dos metadados científicos
-- A inspeção do inbox de descoberta gerado em 2026-12-07 encontrou um registro PubMed com data futura (2027-02-01) e 19 PMCID não canônicos com rótulos como `PMC-ID: PMC...`.
-- Preparadas correções para aplicar o filtro de datas futuras a todos os provedores e aos registros previamente persistidos, contabilizando descartes.
-- Preparada normalização de PMCID para extrair apenas identificadores canônicos `PMC[0-9]+` e descartar valores sem PMCID válido.
-- Acrescentados testes offline de regressão para datas futuras e PMCID; descrição do workflow e documentação D-011/D-021 alinhadas.
-- Alterações em branch isolada; aguardam CI e revisão. Nenhum inbox foi sobrescrito, nenhum artigo foi publicado e nenhum deploy foi executado.
+## 2026-12-09 — Integridade dos metadados científicos corrigida (PR #65)
+- Inspeção do inbox de descoberta de 2026-12-07 encontrou uma publicação futura e 19 valores PMCID não canônicos.
+- PR #65 integrado à `main` pelo squash commit `7f7903e2971247f34cb4dab1ad289e8ed0fc5449`.
+- Filtro de datas futuras aplicado a registros existentes, OpenAlex, PubMed, Europe PMC e Crossref; o inbox registra a quantidade descartada.
+- PMCID normalizado para o padrão canônico `PMC[0-9]+`; identificadores NIHMS isolados não são tratados como PMCID.
+- Testes offline de regressão e build do PR aprovados. Build pós-merge da `main` #554 em validação no momento do registro.
+- Nenhum inbox foi sobrescrito, nenhum conteúdo editorial foi publicado e nenhum deploy manual foi solicitado.
+- Próximo passo: executar manualmente a descoberta real e revisar o relatório antes de aceitar o novo inbox.
+
+## 2026-12-09 — Remoção de capacidade residual de preview em preparação
+- A auditoria encontrou lógica condicional em `src/pages/pesquisas/[...slug].astro` que permitia rotas `in-review` quando `BASE_URL` começava por `/pr-preview/`.
+- O workflow de preview já não existe; a condição é resíduo sem uso operacional. Remoção proposta em PR separado, sem alterar conteúdo publicado ou a coleção editorial.
+- Avaliação do MP4/Short 001 adiada pelo fundador; PR #63 permanece draft e intocado nesta rodada.
 
 ## 2026-12-04 — Pacote audiovisual do estudo Lesecq e integração oficial com Gemini Notebook
 - PR #55 integrado (`d7655b6`): pacote interno de pré-produção para o artigo já publicado sobre Lesecq et al. (2026), com roteiro falado, dossiê autoral, storyboard, direção visual D-013, SEO/GEO, descrição, tags, thumbnail e checklist de acessibilidade.

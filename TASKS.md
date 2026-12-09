@@ -5,6 +5,7 @@
 ## Próximas ações
 
 ### P0 — Fluxo audiovisual Gemini Notebook → YouTube privado → vidIQ (D-021)
+**Estado operacional:** a avaliação do MP4/Short 001 foi adiada pelo fundador em 2026-12-09. Manter PR #63 como draft, sem integração, novo render, upload ou avaliação até nova solicitação. Preservar o artefato e os scripts HyperFrames já validados; nenhuma alteração audiovisual faz parte desta rodada.
 - [x] Registrar a sequência operacional aprovada: pacote da esteira editorial → geração no Gemini Notebook → envio manual pelo YouTube Studio como Privado → avaliação humana inicial → otimização vidIQ → conferência final → autorização explícita para publicação/agendamento.
 - [x] Alinhar os pacotes existentes de Lesecq e EP01 ao fluxo manual D-021 e à política D-014: fontes externas permanecem para leitura humana, sem ingestão de abstracts/textos integrais por terceiros.
 - [x] Alinhar o gerador `scripts/build_editorial_package.py` para que novos pacotes também instruam a inclusão manual no Gemini Notebook, sem ingestão de fontes de terceiros, e registrem upload privado, avaliação humana e vidIQ na ordem D-021.
@@ -103,6 +104,7 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 
 
 ### P1 — Segurança e integridade da cadeia de desenvolvimento
+- [ ] Gerar e validar um `package-lock.json` genuíno em ambiente com npm/rede disponíveis; só então avaliar `npm ci`, Dependabot npm e auditoria npm. No estado atual, `package-lock.json` não existe e não deve ser fabricado manualmente.
 - [ ] Confirmar na conta e no repositório o estado de Dependency graph, Dependabot alerts, Dependabot security updates, secret scanning, push protection e CodeQL; a tela global compartilhada não comprova o estado do repositório.
 - [x] Confirmar ausência de SECURITY.md, dependabot.yml e package-lock.json na main.
 - [x] Preparar SECURITY.md com canal privado institucional e escopo proporcional à arquitetura estática.
@@ -151,8 +153,11 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 
 
 ### P0 — Integridade dos metadados da descoberta (2026-12-09)
-- [ ] Corrigir a filtragem de datas futuras em OpenAlex, PubMed, Europe PMC, Crossref e registros já existentes; registrar quantos registros foram descartados.
-- [ ] Normalizar PMCID retornado pelo PubMed quando o campo incluir rótulos adicionais e rejeitar identificadores que sejam apenas NIHMS.
-- [ ] Atualizar a descrição do workflow para refletir os quatro provedores efetivamente utilizados.
-- [ ] Atualizar a documentação técnica para refletir a precedência operacional da D-021 sobre a integração histórica Gemini Notebook API.
-- [ ] Validar a suíte offline e o build em CI; depois executar nova descoberta real e revisar os registros descartados/normalizados antes de atualizar o inbox.
+- [x] Corrigir a filtragem de datas futuras em OpenAlex, PubMed, Europe PMC, Crossref e registros já existentes; registrar quantos registros foram descartados (PR #65, integrado).
+- [x] Normalizar PMCID retornado pelo PubMed quando o campo incluir rótulos adicionais e rejeitar identificadores que sejam apenas NIHMS (PR #65, integrado).
+- [x] Atualizar a descrição do workflow para refletir OpenAlex, PubMed e Europe PMC, com Crossref como enriquecedor (PR #65).
+- [x] Atualizar a documentação técnica para refletir a precedência operacional da D-021 sobre a integração histórica Gemini Notebook API (PR #65).
+- [x] Validar a suíte científica e o build no PR #65; ambos aprovados. Build da main após integração em validação na execução #554.
+- [ ] Executar manualmente nova descoberta real pelo [workflow Discover scientific literature](https://github.com/2exlab/2exlab.github.io/actions/workflows/discover-research.yml) e revisar datas descartadas, PMCID normalizados, warnings, deduplicação e preservação editorial. A integração disponível não oferece disparo de workflow; requer um clique do responsável em **Run workflow**.
+- [ ] Reconciliar o PR #53: preservar dossiê e pacote de Lesecq, mas não incorporar seu inbox histórico de 230 registros sobre a descoberta mais recente; alinhar metadados e validar a geração automatizada.
+- [ ] Analisar o material suplementar do estudo Lesecq e resolver/registrar as divergências numéricas antes de qualquer nova edição do artigo. A versão publicada deve permanecer sem recomendação de ponto de corte.

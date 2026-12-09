@@ -1,7 +1,7 @@
 # Plano técnico — dossiês científicos e pacotes editoriais (D-011)
 
 **Estado:** Fases A–D integradas; descoberta multibase, dossiês e pacote editorial compartilhado implementados. A integração da API oficial Gemini Notebook permanece apenas como histórico técnico. Conforme D-021 (2026-12-06), OAuth, sincronização por API e ingestão automatizada estão fora do fluxo audiovisual vigente; a inclusão do pacote no Gemini Notebook é manual. Nenhuma etapa autoriza publicação de conteúdo científico ou audiovisual.  
-**Baseline verificada:** `main` após PR #60: `264cd019dafdbb97464d9ba6f1638c9140feca27`.
+**Baseline verificada:** `main` após PR #65: `7f7903e2971247f34cb4dab1ad289e8ed0fc5449` (integridade de datas futuras e PMCID corrigida).
 
 ## 1. Objetivo
 
@@ -14,7 +14,8 @@ O fundador deve intervir principalmente na seleção da pauta e na revisão/apro
 ## 2. Estado real que deve ser preservado
 
 - `config/research-topics.json`: 18 tópicos editoriais, janela de 30 dias e limite de 15 registros por tópico.
-- `scripts/discover_research.py`: OpenAlex é a fonte primária de descoberta; Crossref atualmente só enriquece/corroborar registros já encontrados no OpenAlex. Resultados exclusivos do Crossref são ignorados para evitar candidatos pouco pertinentes.
+- `scripts/discover_research.py`: OpenAlex é a fonte primária; PubMed e Europe PMC são provedores complementares habilitados; Crossref enriquece/corroborar registros já encontrados, sem adicionar candidatos isolados. Datas futuras são filtradas nos registros persistidos e nos quatro provedores.
+- PR #65 corrigiu a extração de PMCID rotulado, rejeitando valores sem identificador canônico `PMC[0-9]+`; CI científico e build do PR foram aprovados.
 - `.github/workflows/discover-research.yml`: execução agendada semanal e manual; cria PR para revisão do inbox.
 - `scripts/prepare_synthesis.py` e `.github/workflows/prepare-synthesis.yml`: geram um Markdown por registro selecionado editorialmente, preservam dossiês já editados e aceitam DOIs opcionais no disparo manual.
 - `docs/evidence-dossiers.md`: define o dossiê como documento de trabalho, separado do conteúdo Astro; o gerador não copia abstracts nem texto integral.
