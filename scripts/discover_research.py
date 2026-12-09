@@ -63,6 +63,35 @@ def clean_doi(value: str | None) -> str | None:
             break
     return value.lower() or None
 
+
+def is_future_publication_date(value: object, today: str) -> bool:
+    """Compare full, month-only, or year-only publication dates safely."""
+    raw = str(value or "").strip()
+    try:
+        if len(raw) >= 10 and raw[4] == "-" and raw[7] == "-":
+            published = date.fromisoformat(raw[:10])
+        elif len(raw) >= 7 and raw[4] == "-":
+            published = date.fromisoformat(raw[:7] + "-01")
+        elif len(raw) >= 4 and raw[:4].isdigit():
+            published = date.fromisoformat(raw[:4] + "-01-01")
+        else:
+            return False
+        return published > date.fromisoformat(today)
+    except ValueError:
+        return False
+
+
+def filter_future_publication_records(records: list[dict], today: str) -> tuple[list[dict], int]:
+    """Exclude future-dated metadata consistently across every discovery provider."""
+    eligible = []
+    ignored = 0
+    for record in records:
+        if is_future_publication_date(record.get("publication_date"), today):
+            ignored += 1
+        else:
+            eligible.append(record)
+    return eligible, ignored
+
 def normalize(work: dict, topic: dict) -> dict:
     authors = []
     for authorship in work.get("authorships") or []:
@@ -172,17 +201,15 @@ def main() -> None:
     else:
         existing = []
 
-    by_key = {}
     today = date.today().isoformat()
+    existing, future_dates_ignored = filter_future_publication_records(existing, today)
+    by_key = {}
     for record in existing:
         # Keep only records associated with the current editorial scope.
         record_topics = set(record.get("topic_ids") or [])
         if record.get("topic_id"):
             record_topics.add(record["topic_id"])
         if not record_topics.intersection(allowed_topic_ids):
-            continue
-        # Exclude records with future publication dates; index metadata can be corrected later.
-        if record.get("publication_date") and record["publication_date"] > today:
             continue
         for key in (record.get("doi"), record.get("openalex_id")):
             if key:
@@ -216,7 +243,8 @@ def main() -> None:
         for work in payload.get("results", []):
             record = normalize(work, topic)
             # Defensive validation in addition to the API date filter.
-            if record.get("publication_date") and record["publication_date"] > today:
+            if is_future_publication_date(record.get("publication_date"), today):
+                future_dates_ignored += 1
                 continue
             key = record.get("doi") or record.get("openalex_id")
             if not key or not record["title"]:
@@ -250,6 +278,8 @@ def main() -> None:
             try:
                 found = discover_pubmed(topic, since, today, limit)
                 pubmed_successful_queries += 1
+                found, ignored = filter_future_publication_records(found, today)
+                future_dates_ignored += ignored
                 pubmed_candidates.extend(found)
                 for record in found:
                     for key in (record.get("doi"), record.get("pmid"), record.get("pmcid"), record.get("openalex_id")):
@@ -265,6 +295,8 @@ def main() -> None:
             try:
                 found = discover_europe_pmc(topic, since, today, limit)
                 europe_pmc_successful_queries += 1
+                found, ignored = filter_future_publication_records(found, today)
+                future_dates_ignored += ignored
                 europe_pmc_candidates.extend(found)
                 for record in found:
                     for key in (record.get("doi"), record.get("pmid"), record.get("pmcid"), record.get("openalex_id")):
@@ -299,7 +331,8 @@ def main() -> None:
             print(f"Crossref lookup failed for {topic['id']}: {error}")
             continue
         for record in crossref_records:
-            if record.get("publication_date") and record["publication_date"] > today:
+            if is_future_publication_date(record.get("publication_date"), today):
+                future_dates_ignored += 1
                 continue
             # Crossref's broad bibliographic search can return weak topical matches.
             # Use it to corroborate and enrich OpenAlex candidates, never to add
@@ -347,6 +380,7 @@ def main() -> None:
         "records_added_openalex": added,
         "records_returned_pubmed": len(pubmed_candidates),
         "records_returned_europe_pmc": len(europe_pmc_candidates),
+        "records_ignored_future_publication_date": future_dates_ignored,
         "records_added_crossref": 0,
         "records_enriched_crossref": len(crossref_matched_dois),
         "crossref_unmatched_ignored": crossref_unmatched_ignored,
@@ -355,7 +389,7 @@ def main() -> None:
         "records": records
     }
     INBOX_PATH.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Discovery complete: {added} OpenAlex records; Crossref enriched {len(crossref_matched_dois)} matches and ignored {crossref_unmatched_ignored} unmatched results; {len(records)} total in inbox.")
+    print(f"Discovery complete: {added} OpenAlex records; Crossref enriched {len(crossref_matched_dois)} matches and ignored {crossref_unmatched_ignored} unmatched results; ignored {future_dates_ignored} future-dated records; {len(records)} total in inbox.")
 
 if __name__ == "__main__":
     main()
