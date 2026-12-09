@@ -70,10 +70,11 @@ def normalize_pmid(value: object) -> str | None:
 
 
 def normalize_pmcid(value: object) -> str | None:
+    """Extract a canonical PMCID from provider labels; reject manuscript-only IDs."""
     if value is None or str(value).strip() == "":
         return None
-    value = re.sub(r"^pmcid:\s*", "", str(value).strip(), flags=re.I)
-    return value.upper()
+    match = re.search(r"\bPMC\d+\b", str(value), flags=re.I)
+    return match.group(0).upper() if match else None
 
 
 def normalize_openalex_id(value: object) -> str | None:
@@ -118,7 +119,11 @@ def normalize_record(record: dict) -> dict:
             clean.get("openalex_id") or raw_identifiers.get("openalex_id")
         ),
     }
-    clean.update({key: value for key, value in identifiers.items() if value})
+    for key, value in identifiers.items():
+        if value:
+            clean[key] = value
+        else:
+            clean.pop(key, None)
     clean["identifiers"] = {key: value for key, value in identifiers.items() if value}
     clean["schema_version"] = SCHEMA_VERSION
 
