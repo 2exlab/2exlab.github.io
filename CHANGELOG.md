@@ -7,10 +7,12 @@
 - Nenhum inbox foi sobrescrito, nenhum conteúdo editorial foi publicado e nenhum deploy manual foi solicitado.
 - Próximo passo: executar manualmente a descoberta real e revisar o relatório antes de aceitar o novo inbox.
 
-## 2026-12-09 — Remoção de capacidade residual de preview em preparação
-- A auditoria encontrou lógica condicional em `src/pages/pesquisas/[...slug].astro` que permitia rotas `in-review` quando `BASE_URL` começava por `/pr-preview/`.
-- O workflow de preview já não existe; a condição é resíduo sem uso operacional. Remoção proposta em PR separado, sem alterar conteúdo publicado ou a coleção editorial.
-- Avaliação do MP4/Short 001 adiada pelo fundador; PR #63 permanece draft e intocado nesta rodada.
+## 2026-12-09 — Remoção de capacidade residual de preview concluída (PR #66)
+- Removida de `src/pages/pesquisas/[...slug].astro` a condição `BASE_URL.startsWith('/pr-preview/')`; somente artigos com `editorialStatus: published` geram rotas públicas.
+- PR #66 integrado pelo squash commit `3bda36f52a78abf8aae35917786ad54a1e2634da`; build #557 e build pós-merge #558 aprovados.
+- Nenhum conteúdo publicado foi alterado; nenhum preview público ou deploy manual foi criado.
+- PRs #23 e #24 encerrados como supersedidos por recursos já presentes na `main`; PR #31 convertido em draft para aguardar avaliação de privacidade/consentimento.
+- PR #53 permanece draft; não incorporar seu inbox histórico de 230 registros. PR #63 permanece draft e a avaliação do MP4/Short 001 está adiada por solicitação do fundador.
 
 ## 2026-12-04 — Pacote audiovisual do estudo Lesecq e integração oficial com Gemini Notebook
 - PR #55 integrado (`d7655b6`): pacote interno de pré-produção para o artigo já publicado sobre Lesecq et al. (2026), com roteiro falado, dossiê autoral, storyboard, direção visual D-013, SEO/GEO, descrição, tags, thumbnail e checklist de acessibilidade.
