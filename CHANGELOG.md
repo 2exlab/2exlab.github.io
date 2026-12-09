@@ -1,3 +1,10 @@
+## 2026-12-09 — Correções propostas para integridade dos metadados científicos
+- A inspeção do inbox de descoberta gerado em 2026-12-07 encontrou um registro PubMed com data futura (2027-02-01) e 19 PMCID não canônicos com rótulos como `PMC-ID: PMC...`.
+- Preparadas correções para aplicar o filtro de datas futuras a todos os provedores e aos registros previamente persistidos, contabilizando descartes.
+- Preparada normalização de PMCID para extrair apenas identificadores canônicos `PMC[0-9]+` e descartar valores sem PMCID válido.
+- Acrescentados testes offline de regressão para datas futuras e PMCID; descrição do workflow e documentação D-011/D-021 alinhadas.
+- Alterações em branch isolada; aguardam CI e revisão. Nenhum inbox foi sobrescrito, nenhum artigo foi publicado e nenhum deploy foi executado.
+
 ## 2026-12-04 — Pacote audiovisual do estudo Lesecq e integração oficial com Gemini Notebook
 - PR #55 integrado (`d7655b6`): pacote interno de pré-produção para o artigo já publicado sobre Lesecq et al. (2026), com roteiro falado, dossiê autoral, storyboard, direção visual D-013, SEO/GEO, descrição, tags, thumbnail e checklist de acessibilidade.
 - PR #56 integrado (`d82f4ea`): gerador de pacotes passou a incluir estruturas próprias de YouTube (SEO/GEO, thumbnail, NotebookLM, direção visual e acessibilidade).

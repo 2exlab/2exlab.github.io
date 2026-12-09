@@ -19,7 +19,7 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Run OpenAlex and Crossref discovery
+      - name: Run OpenAlex, PubMed and Europe PMC discovery with Crossref enrichment
         run: python scripts/discover_research.py
       - name: Open review pull request
         uses: peter-evans/create-pull-request@v7
@@ -31,7 +31,8 @@ jobs:
           body: |
             ## Automated discovery report
 
-            This pull request updates the review-only discovery inbox using OpenAlex metadata.
+            This pull request updates the review-only discovery inbox using OpenAlex, PubMed
+            and Europe PMC metadata, with Crossref enrichment.
 
             - Review titles, authors, publication dates, DOI and source links.
             - Check retraction status and publication type before synthesis.

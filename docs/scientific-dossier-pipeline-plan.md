@@ -1,6 +1,6 @@
 # Plano técnico — dossiês científicos e pacotes editoriais (D-011)
 
-**Estado:** Fases A–D integradas; Fase E validada até geração de pacote e implementação da ingestão oficial no Gemini Notebook. Autenticação e primeira sincronização pessoal ainda pendentes. Não autoriza publicação de conteúdo científico ou audiovisual.  
+**Estado:** Fases A–D integradas; descoberta multibase, dossiês e pacote editorial compartilhado implementados. A integração da API oficial Gemini Notebook permanece apenas como histórico técnico. Conforme D-021 (2026-12-06), OAuth, sincronização por API e ingestão automatizada estão fora do fluxo audiovisual vigente; a inclusão do pacote no Gemini Notebook é manual. Nenhuma etapa autoriza publicação de conteúdo científico ou audiovisual.  
 **Baseline verificada:** `main` após PR #60: `264cd019dafdbb97464d9ba6f1638c9140feca27`.
 
 ## 1. Objetivo
@@ -71,7 +71,7 @@ Após seleção editorial, gerar um único Markdown autocontido e versionado, li
 - instruções para NotebookLM ou ferramenta escolhida, sem tratar sua saída como evidência;
 - direção de arte, plano visual, acessibilidade e checklist de revisão humana.
 
-O pacote é material de trabalho, não página pública do site nem artigo pronto. A entrega deve ocorrer por PR/arquivo versionado no GitHub, sem ativar Pages, previews ou serviços externos. A Gemini Notebook API oficial está em Public Preview e é gratuita durante a prévia; o sincronizador local pode enviar o pacote Markdown autoral e o artigo autoral do 2ex-lab. Exige conta Google pessoal, projeto Cloud, OAuth com escopo notebook e cabeçalho x-goog-user-project. Não colocar tokens em GitHub Actions. A API ainda não gera Video Overview (geração de artefatos está no roadmap), portanto a criação do vídeo permanece na interface. Aplicar D-014: não ingerir URLs de artigos de terceiros, abstracts ou textos integrais como fontes no notebook; manter os links bibliográficos no pacote como referências externas. Ver docs/notebooklm-integration.md.
+O pacote é material de trabalho, não página pública do site nem artigo pronto. A entrega ocorre por PR/arquivo versionado no GitHub, sem ativar Pages, previews ou serviços externos. **Fluxo vigente D-021:** adicionar manualmente pela interface do Gemini Notebook somente o pacote editorial e, quando pertinente, o artigo autoral do 2ex-lab. Os links de publicações de terceiros permanecem como referências para leitura e verificação humana; não importar páginas, abstracts/resumos, PDFs ou textos integrais de terceiros como fontes. OAuth, sincronização por API e ingestão automatizada estão fora do fluxo atual, embora o código histórico permaneça no repositório. A geração do vídeo ocorre na interface; upload manual pelo YouTube Studio como Privado, avaliação humana inicial e uso posterior do vidIQ para metadados. A publicação/agendamento exige autorização explícita do fundador.
 
 ## 4. Política de abstracts, textos integrais e licenças — D-014 aprovada
 
@@ -158,6 +158,6 @@ Qualquer revisão dessa política exige nova decisão expressa do fundador e an�
 - OpenAlex — API e autenticação: https://help.openalex.org/api/authentication/
 
 ---
-**Próximo portão:** concluir a autenticação pessoal e a primeira sincronização Gemini Notebook. O inbox completo de descoberta continua em PR #52 (não integrado); a seleção Lesecq foi backfill manual em PR #53. A integração técnica não autoriza ingestão de fontes de terceiros, publicação automática ou publicação de vídeo.
+**Fluxo operacional atualizado (D-021, 2026-12-06):** autenticação e sincronização por API não são pendências do fluxo audiovisual vigente. O pacote e o artigo autoral do 2ex-lab são adicionados manualmente à interface do Gemini Notebook. A seleção editorial, a leitura das fontes originais e a revisão humana continuam obrigatórias. A integração técnica não autoriza ingestão de fontes de terceiros, publicação automática ou publicação de vídeo.
 
 **Controle de revisão:** arquitetura/D-014 no PR #44; Fase A no PR #46; Fase B no PR #49; Fases C/D no PR #50.

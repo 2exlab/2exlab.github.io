@@ -27,6 +27,17 @@ class ScientificRecordTests(unittest.TestCase):
         self.assertEqual(normalize_pmid("PMID: 8"), "8")
         self.assertEqual(normalize_pmcid("pmc9"), "PMC9")
 
+    def test_extracts_canonical_pmcid_from_pubmed_articleids_label(self):
+        record = normalize_record({
+            "pmcid": "PMC-ID: PMC13835561;MANUSCRIPT-ID: NIHMS2219020;"
+        })
+        self.assertEqual(record["pmcid"], "PMC13835561")
+        self.assertEqual(record["identifiers"]["pmcid"], "PMC13835561")
+
+        manuscript_only = normalize_record({"pmcid": "MANUSCRIPT-ID: NIHMS2219020;"})
+        self.assertNotIn("pmcid", manuscript_only)
+        self.assertNotIn("pmcid", manuscript_only["identifiers"])
+
     def test_strips_abstract_and_full_text_recursively(self):
         record = normalize_record({
             "title": "Study",
