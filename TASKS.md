@@ -81,6 +81,12 @@
 - [x] Conferir a lógica de inclusão de artigos publicados e URLs canônicas no sitemap.
 - [ ] Consultar cobertura/indexação no Google Search Console e Bing Webmaster Tools.
 
+### P1 — Higiene de pull requests e governança
+- [x] Encerrar PRs #23 e #24 como supersedidos: as regras de tendências, metadados e revisão humana já estão na `main`.
+- [x] Converter PR #31 (GA4) em draft; não integrar sem avaliação de privacidade/consentimento e autorização do fundador.
+- [ ] Reconciliar PR #53 sem incorporar o inbox histórico de 230 registros; preservar apenas dossiê/pacote editorial depois da nova descoberta.
+- [ ] Manter PR #63 em draft e adiar qualquer avaliação, renderização ou upload do MP4 até nova solicitação do fundador.
+
 ### P2 — Automação e distribuição
 - [ ] Mapear workflows, gatilhos, permissões, limites e riscos de custo.
 - [ ] Verificar descoberta de literatura aberta e limites das fontes utilizadas.
@@ -104,6 +110,7 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 
 
 ### P1 — Segurança e integridade da cadeia de desenvolvimento
+- [x] Remover a lógica residual de preview de PR da rota pública de pesquisas; somente artigos `published` geram rotas. PR #66 integrado e build #557 aprovado.
 - [ ] Gerar e validar um `package-lock.json` genuíno em ambiente com npm/rede disponíveis; só então avaliar `npm ci`, Dependabot npm e auditoria npm. No estado atual, `package-lock.json` não existe e não deve ser fabricado manualmente.
 - [ ] Confirmar na conta e no repositório o estado de Dependency graph, Dependabot alerts, Dependabot security updates, secret scanning, push protection e CodeQL; a tela global compartilhada não comprova o estado do repositório.
 - [x] Confirmar ausência de SECURITY.md, dependabot.yml e package-lock.json na main.
