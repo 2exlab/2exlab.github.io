@@ -148,3 +148,11 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [ ] Fundador importar as quatro fontes científicas e o pacote editorial no notebook 2ex-lab | Produção YouTube.
 - [ ] Gerar Video Overview no NotebookLM e trazer o resultado para revisão de conteúdo, imagens, áudio e legendas.
 - [ ] Corrigir discrepâncias e obter aprovação explícita antes de qualquer publicação.
+
+
+### P0 — Integridade dos metadados da descoberta (2026-12-09)
+- [ ] Corrigir a filtragem de datas futuras em OpenAlex, PubMed, Europe PMC, Crossref e registros já existentes; registrar quantos registros foram descartados.
+- [ ] Normalizar PMCID retornado pelo PubMed quando o campo incluir rótulos adicionais e rejeitar identificadores que sejam apenas NIHMS.
+- [ ] Atualizar a descrição do workflow para refletir os quatro provedores efetivamente utilizados.
+- [ ] Atualizar a documentação técnica para refletir a precedência operacional da D-021 sobre a integração histórica Gemini Notebook API.
+- [ ] Validar a suíte offline e o build em CI; depois executar nova descoberta real e revisar os registros descartados/normalizados antes de atualizar o inbox.
