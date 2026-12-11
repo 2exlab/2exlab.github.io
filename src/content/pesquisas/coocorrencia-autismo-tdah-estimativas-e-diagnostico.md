@@ -32,6 +32,8 @@ Autismo e transtorno do déficit de atenção/hiperatividade (TDAH) podem coexis
 
 Uma revisão narrativa estruturada publicada em dezembro de 2026 examina essa diferença e mostra por que estimativas de triagem não devem ser tratadas como prevalência de diagnóstico confirmado. A distinção é importante para interpretar pesquisas, organizar serviços e evitar que sinais de uma condição sejam automaticamente atribuídos à outra.
 
+Para uma dimensão relacionada, mas diferente, consulte também [Funções executivas no autismo e no TDAH: o que a pesquisa mostra](/pesquisas/funcoes-executivas-autismo-tdah/). A presente pauta trata especificamente da coexistência e da interpretação das estimativas, não de um perfil executivo único.
+
 ## O que a revisão de 2026 investigou?
 
 Marios Adamou publicou em *Brain Sciences* uma revisão narrativa estruturada sobre a coexistência entre autismo e TDAH. O trabalho examinou prevalência, aspectos neurobiológicos, reconhecimento clínico, consequências funcionais e implicações para o cuidado.
