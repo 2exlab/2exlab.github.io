@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
-ROOT="$(cd "$(dirname "\${BASH_SOURCE[0]}")/.." && pwd)"
-OUTPUT="\${1:-$ROOT/artifacts/hyperframes/episode-01}"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+OUTPUT="${1:-$ROOT/artifacts/hyperframes/episode-01}"
 [[ "$OUTPUT" == /* ]] || OUTPUT="$ROOT/$OUTPUT"
 for command in python3 node npx ffmpeg ffprobe; do
   command -v "$command" >/dev/null 2>&1 || { echo "Comando obrigatório ausente: $command" >&2; exit 1; }
@@ -27,8 +27,8 @@ python3 -m venv "$VOICE_ENV"
 "$VOICE_ENV/bin/python" -m pip install --disable-pip-version-check --quiet kokoro-onnx soundfile
 export HYPERFRAMES_PYTHON="$VOICE_ENV/bin/python"
 VOICEOVER="$OUTPUT/assets/voiceover.wav"
-TTS_VOICE="\${HYPERFRAMES_TTS_VOICE:-pf_dora}"
-TTS_SPEED="\${HYPERFRAMES_TTS_SPEED:-0.95}"
+TTS_VOICE="${HYPERFRAMES_TTS_VOICE:-pf_dora}"
+TTS_SPEED="${HYPERFRAMES_TTS_SPEED:-0.95}"
 npx --yes hyperframes@0.10.15 tts --text-file "$OUTPUT/narration.txt" \
   --voice "$TTS_VOICE" --lang pt-br --speed "$TTS_SPEED" --output "$VOICEOVER" --json > "$REPORTS/tts.json"
 python3 - "$REPORTS/tts.json" <<'PY'
