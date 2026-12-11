@@ -151,12 +151,12 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [ ] Reavaliar antispam e verificação de arquivos caso o site passe a aceitar dados ou uploads de visitantes.
 
 
-### P2 — Diretriz e primeiro ciclo audiovisual (D-010)
+### P2 — Diretriz audiovisual (D-010; operacionalizada pela D-024)
 - [x] Registrar diretriz audiovisual integrada à D-008, com pesquisa, narrativa, linguagem visual, acessibilidade, ferramentas e revisão humana.
 - [ ] Escolher a pauta do Episódio 01 após triagem editorial e pesquisa científica atualizada.
 - [ ] Montar dossiê de evidências e definir pergunta central, público, promessa e arco narrativo.
 - [ ] Preparar roteiro autoral e plano visual/storyboard com fontes verificáveis.
-- [ ] Escolher formato e ferramenta após avaliar adequação, custo zero, privacidade e exportação; não presumir renderização audiovisual como padrão.
+- [x] Definir HyperFrames como motor de composição/renderização e documentar o fluxo de revisão (D-024).
 - [ ] Revisar roteiro, peça audiovisual, legendas, thumbnail e descrição; registrar revisão humana.
 - [ ] Obter autorização explícita do fundador antes de publicar ou agendar o episódio no YouTube.
 - [ ] Avaliar esforço, qualidade e dados disponíveis após o primeiro episódio antes de derivar Shorts ou iniciar podcast/Spotify.
@@ -168,21 +168,20 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [ ] Aplicar a diretriz ao próximo ciclo editorial (artigos e audiovisual), com revisão de evidências, limitações, acessibilidade, privacidade, custos e alternativas não digitais.
 - [ ] Revisar páginas institucionais e modelos editoriais para incorporar a perspectiva profissional apenas onde agregue valor, sem alterar conteúdo público sem revisão e autorização.
 
-### P1 — Episódio 01 audiovisual: direção de arte e correção final
+### P1 — Episódio 01: direção de arte e validação visual
 
 - [x] Definir a direção de arte-base: azul-marinho profundo, azul-petróleo, âmbar; estética editorial científica minimalista e sofisticada; continuidade visual baseada na imagem-mestra do fundador.
 - [x] Registrar regras de consistência visual e acessibilidade em docs/audiovisual-editorial.md.
-- [x] Registrar o estado de continuidade conhecido da versão de trabalho (2min19s, 1920×1080, narração em português; registro histórico, artefato não revalidado neste ambiente) em docs/video-ep01-production.md.
-- [ ] Reinspecionar o arquivo MP4 atual e substituir o B-roll inadequado no trecho aproximado 01:01–01:13 por diagrama conceitual fiel ao tema 2e.
-- [x] Confirmar a fonte e o contexto dos percentuais 60% e 7%: Maki et al. (2026), proporção de estudos revisados, não prevalência populacional. Sincronização final de fala/imagem/legenda permanece pendente.
+- [x] Marcar as anotações antigas de produção como históricas; o pacote canônico atual é `docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md`.
+- [ ] Recuperar a imagem-mestra original e conferir códigos cromáticos, traços, geometria, textura e tipografia antes de declarar fidelidade visual exata.
 - [ ] Extrair códigos HEX e características exatas de traço, geometria, textura e tipografia da imagem-mestra quando o arquivo estiver disponível no pacote de produção.
 - [ ] Revisar novamente vídeo completo, áudio, legendas, créditos, descrição e thumbnail; registrar revisão humana.
 - [ ] Obter aprovação explícita do fundador antes de publicar/agendar no YouTube.
 
-### P1 — Pacote audiovisual do Episódio 01
-- [x] Consolidar em um único pacote Markdown a pauta, dossiê de evidências, roteiro falado inicial, direção de arte e storyboard e direção de arte: docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md.
-- [x] Incluir quatro revisões científicas com DOI/URLs e limites de generalização; contextualizar os percentuais 60% e 7% como proporções de estudos da revisão de Maki et al. (2026).
-- [ ] Fundador importar as quatro fontes científicas e o pacote editorial no notebook 2ex-lab | Produção YouTube.
+### P1 — Pacote canônico de produção do Episódio 01
+- [x] Consolidar em um único pacote Markdown a pauta, dossiê de evidências, roteiro falado, direção de arte e storyboard: docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md.
+- [x] Incluir fontes científicas, DOI/URLs, limites de generalização e ressalvas específicas do estudo selecionado.
+- [x] Manter fontes e pacote no repositório versionado; o renderizador consome o roteiro e o storyboard diretamente, sem cópia manual.
 - [ ] Gerar o MP4 do Episódio 01 pelo workflow HyperFrames e revisar conteúdo, imagens, áudio e legendas.
 - [ ] Corrigir discrepâncias e obter aprovação explícita antes de qualquer publicação.
 
@@ -191,7 +190,7 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] Corrigir a filtragem de datas futuras em OpenAlex, PubMed, Europe PMC, Crossref e registros já existentes; registrar quantos registros foram descartados (PR #65, integrado).
 - [x] Normalizar PMCID retornado pelo PubMed quando o campo incluir rótulos adicionais e rejeitar identificadores que sejam apenas NIHMS (PR #65, integrado).
 - [x] Atualizar a descrição do workflow para refletir OpenAlex, PubMed e Europe PMC, com Crossref como enriquecedor (PR #65).
-- [x] Atualizar a documentação técnica para refletir a precedência operacional da D-021 sobre a integração histórica integração externa de ingestão (PR #65).
+- [x] Atualizar a documentação técnica para refletir a precedência operacional da D-024 sobre o fluxo anterior de geração externa (PR #65).
 - [x] Validar a suíte científica e o build no PR #65; ambos aprovados. Build da main após integração em validação na execução #554.
 - [ ] Executar manualmente nova descoberta real pelo [workflow Discover scientific literature](https://github.com/2exlab/2exlab.github.io/actions/workflows/discover-research.yml) e revisar datas descartadas, PMCID normalizados, warnings, deduplicação e preservação editorial. A integração disponível não oferece disparo de workflow; requer um clique do responsável em **Run workflow**.
 - [ ] Reconciliar o PR #53 após nova descoberta: preservar dossiê e pacote de Lesecq, sem incorporar o inbox histórico de 230 registros; alinhar metadados e validar a geração automatizada.
