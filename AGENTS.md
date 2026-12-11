@@ -54,7 +54,7 @@ Se uma instrução do usuário entrar em conflito com uma restrição de seguran
 - O pacote editorial versionado é a fonte única de roteiro, storyboard, ressalvas e referências. Não duplicar pesquisa nem pedir ao fundador que copie falas ou textos de tela.
 - HyperFrames compõe e renderiza o vídeo a partir do pacote. A narração (Kokoro) e a transcrição/alinhamento (Whisper) são processados localmente no runner; o adaptador não pesquisa, não valida ciência e não altera o roteiro.
 - O fluxo inicial do Episódio 01 é 16:9, 1920×1080, 30 fps, sete cenas, conforme `docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md`. Outros formatos devem derivar de decisão editorial explícita.
-- O workflow gera um artifact autenticado de curta duração para revisão; não cria preview público, deploy ou armazenamento permanente.
+- O workflow gera um artifact do GitHub Actions de curta duração para revisão; não cria preview público, deploy ou armazenamento permanente.
 - Revisar separadamente roteiro, áudio, vídeo, legendas, thumbnail, descrição, direitos, acessibilidade e metadados. A aprovação de um artigo não aprova automaticamente seus derivados.
 - Nenhum upload, publicação ou agendamento é executado automaticamente. O vídeo permanece privado durante eventual avaliação no YouTube e só pode se tornar público após autorização explícita do fundador.
 - Preservar investimento financeiro zero, D-014, privacidade e direção de arte aprovada. Não introduzir outras ferramentas de geração ou serviços pagos.
