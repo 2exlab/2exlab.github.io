@@ -1,3 +1,7 @@
+## 2026-12-11 — CI do PR #69
+- Build #588 do commit `8277a3d19bd2cb17cd6252cddccd21a2dfce15c5` aprovado: validação da automação científica, testes offline editoriais/científicos, diagnóstico Astro/TypeScript, build Astro e verificação de páginas/links internos. [Execução #588](https://github.com/2exlab/2exlab.github.io/actions/runs/48806769565).
+- PR #69 permanece draft; o artigo continua `in-review`, sem rota pública. CI não substitui revisão humana nem autoriza publicação.
+
 ## 2026-12-11 — Nova síntese sobre leitura e escrita em adolescentes 2e com dislexia
 - Avaliado o estudo aberto Alonso Benito, Pérez Sánchez & Bueno Villaverde (2026), DOI `10.3390/jintelligence14060108`, com 111 estudantes em três grupos e instrumentos PROESC/PROLEC-SE-R.
 - Preparados artigo interno, dossiê científico e pacote editorial na branch `editorial/reading-writing-profiles-2e-dyslexia-2026-12-11`.
