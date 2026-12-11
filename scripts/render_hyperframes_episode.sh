@@ -52,8 +52,12 @@ for section in ("lint","runtime","layout","motion","contrast","craft","audio"):
     item=report.get(section)
     if isinstance(item,dict):
         print(f"{section}: errors={item.get('errorCount',0)} warnings={item.get('warningCount',0)}")
+for section in ("layout","craft"):
+    item=report.get(section)
+    if isinstance(item,dict):
+        print(f"{section}_detail=" + json.dumps(item, ensure_ascii=False))
 if int(sys.argv[2])!=0 or report.get("ok") is not True or report.get("browserSkipped") is not False:
-    raise SystemExit("HyperFrames check não passou; diagnóstico preservado em reports/check.json.")
+    raise SystemExit("HyperFrames check não passou; detalhes preservados em reports/check.json.")
 PY
 npx --yes hyperframes@0.10.15 snapshot --at 0,3,8
 mkdir -p "$OUTPUT/renders"
