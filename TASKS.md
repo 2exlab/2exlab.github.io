@@ -111,6 +111,7 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 
 ### P1 — Segurança e integridade da cadeia de desenvolvimento
 - [x] Atualizar `actions/checkout` de v4 para v7 nos seis workflows pelo PR #39 (squash `e8ab8053344adae66267b30c3dedea4aa3f61ca3`); CI do PR aprovado na execução [#48360627591](https://github.com/2exlab/2exlab.github.io/actions/runs/48360627591); a validação da `main` já contendo o merge passou no build [#563](https://github.com/2exlab/2exlab.github.io/actions/runs/48802002423).
+- [x] Atualizar `actions/deploy-pages` de v4 para v5 (PR #37, merge `d8ce1048f74c293804eda47b310d23f803b3fb69`) e `peter-evans/create-pull-request` de v7 para v8 (PR #38, merge `e755db4c61189151f24678823f8d52cd1db0f13c`); build pós-merge da `main` #568 aprovado. O uso real das duas Actions permanece a validar em execução de deploy/discovery.
 - [x] Remover a lógica residual de preview de PR da rota pública de pesquisas; somente artigos `published` geram rotas. PR #66 integrado e build #557 aprovado.
 - [ ] Gerar e validar um `package-lock.json` genuíno em ambiente com npm/rede disponíveis; só então avaliar `npm ci`, Dependabot npm e auditoria npm. Tentativa de clone nesta sessão falhou por resolução DNS de `github.com`; não fabricar o lockfile manualmente.
 - [ ] Confirmar na conta e no repositório o estado de Dependency graph, Dependabot alerts, Dependabot security updates, secret scanning, push protection e CodeQL; a tela global compartilhada não comprova o estado do repositório.
