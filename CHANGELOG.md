@@ -1,3 +1,7 @@
+## 2026-12-11 — CI final do PR #68
+- Build #589 do HEAD `807755affc76e37f59c56efcac59ef38d58e72e5` aprovado: validação da automação científica, testes offline editoriais/científicos, diagnóstico Astro/TypeScript, build Astro e verificação de páginas/links internos. [Execução #589](https://github.com/2exlab/2exlab.github.io/actions/runs/48806851841).
+- PR #68 permanece draft e os quatro artigos continuam `in-review`; CI não substitui revisão humana nem autoriza publicação.
+
 ## 2026-12-11 — Complemento de evidência conceitual na pauta de IA × 2e
 - Na revisão científica do PR #68, identificada e lida a contribuição teórica Ronksley-Pavia & Munro (2026), DOI `10.3390/educsci16070990`, publicada em 23/06/2026, antes da busca ERIC (20/08/2026) da revisão de Alsamiri. O artigo não aparece na bibliografia da revisão de escopo.
 - O texto teórico propõe cinco dimensões de possível alinhamento funcional entre GenAI e perfis de altas habilidades/2e, mas explicita que o quadro é exploratório e requer validação empírica; não contém ensaio com estudantes nem resultados de aprendizagem medidos.
