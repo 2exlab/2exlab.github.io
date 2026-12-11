@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL;
+---
+<BaseLayout title="Privacidade | 2ex-lab" description="Informações claras sobre dados, preferências de leitura, métricas e canais de participação no 2ex-lab.">
+  <main id="main-content" class="shell page">
+    <p class="eyebrow">TRANSPARÊNCIA · PRIVACIDADE</p>
+    <h1>Privacidade sem <em>surpresas.</em></h1>
+    <p class="dek">Esta página descreve os recursos atualmente presentes no site. Será atualizada sempre que houver mudança relevante na coleta ou no compartilhamento de dados.</p>
+    <section>
+      <h2>Como o site funciona</h2>
+      <p>O 2ex-lab é publicado como site estático no GitHub Pages. Atualmente, não oferece cadastro, login, comentários, formulários de envio, upload de arquivos ou área de perfil.</p>
+      <p>Não instalamos atualmente Google Analytics, pixels de publicidade, anúncios comportamentais ou ferramentas próprias de rastreamento de visitantes. A propriedade GA4 está configurada no Google, mas a tag não está instalada na versão publicada do site.</p>
+    </section>
+    <section>
+      <h2>Preferências de acessibilidade</h2>
+      <p>Os controles de leitura permitem escolher tema claro, escuro ou sépia, ajustar tamanho do texto e espaçamento. Essas preferências são guardadas no armazenamento local (localStorage) do navegador para serem lembradas no mesmo dispositivo. Não são enviadas ao 2ex-lab pelo código do site.</p>
+      <p>Você pode limpar os dados do site nas configurações do navegador para apagar essas preferências.</p>
+    </section>
+    <section>
+      <h2>Serviços externos</h2>
+      <ul>
+        <li>As fontes tipográficas são carregadas pelo Google Fonts; ao solicitar esses arquivos, o navegador se conecta à infraestrutura do Google.</li>
+        <li>Links para artigos científicos, redes, ferramentas e outros sites levam a serviços de terceiros, sujeitos às respectivas políticas de privacidade.</li>
+        <li>Os links de contato abrem o aplicativo de e-mail escolhido por você. Se decidir enviar uma mensagem, os dados incluídos serão tratados pelo provedor de e-mail e recebidos pela caixa institucional do projeto.</li>
+        <li>Leitores RSS recebem o feed publicado pelo site por meio do aplicativo ou serviço que escolherem.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Recomendações e links comerciais</h2>
+      <p>Se um artigo ou recurso contiver link de afiliado, isso será informado de forma clara. O acesso ao link pode permitir que o comerciante ou a plataforma de afiliados use seus próprios mecanismos de atribuição, cookies ou tecnologias semelhantes, conforme as políticas deles. O 2ex-lab não instala pixels próprios para acompanhar sua navegação nesses serviços.</p>
+    </section>
+    <section>
+      <h2>Contato e mudanças</h2>
+      <p>Para dúvidas ou solicitações relacionadas a privacidade, escreva para <a href="mailto:2exlab.br@gmail.com">2exlab.br@gmail.com</a>. Não envie documentos clínicos ou informações sensíveis desnecessárias.</p>
+      <p>Se no futuro adotarmos analytics, comentários, formulários ou outros serviços que alterem o tratamento de dados, a mudança será avaliada antes da implementação e esta página será atualizada.</p>
+      <p><a href={base + 'participar/'}>Conheça as formas de participação ↗</a></p>
+    </section>
+    <p class="updated">Última atualização: 11 de dezembro de 2026.</p>
+  </main>
+</BaseLayout>
+<style>
+.page{max-width:820px;min-height:70vh;padding-top:clamp(32px,5vw,58px);padding-bottom:80px}.eyebrow{color:var(--accent);font:600 10px/1.6 ui-monospace;letter-spacing:.12em}.page h1{font:800 clamp(38px,6vw,62px)/1.08 Inter;letter-spacing:-.065em;margin:16px 0}.page h1 em{font-style:normal;color:var(--accent)}.dek{color:var(--muted);font-size:16px;line-height:1.8}section{padding:25px 0;border-top:1px solid var(--line)}h2{font:700 21px Inter}p,li{color:var(--muted);font-size:14px;line-height:1.9}ul{padding-left:22px}a{color:var(--link);font-weight:650}.updated{font-size:11px;color:var(--muted);margin-top:30px}
+</style>
