@@ -89,7 +89,7 @@ def align(scenes, transcript: Path, duration: float):
         if hi<lo: raise ValueError("Áudio curto demais para distribuir as cenas.")
         boundaries.append(max(lo,min(point,hi)))
     boundaries.append(duration)
-    return [(boundaries[i],boundaries[i+1]-boundaries[i]) for i in range(7)],cues,coverage
+    return [(boundaries[i],boundaries[i+1]-boundaries[i]) for i in range(len(scenes))],cues,coverage
 
 def estimate(scenes):
     weights=[max(1,len(tokens(s["narration"]))) for s in scenes]
