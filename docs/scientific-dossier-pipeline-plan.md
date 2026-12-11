@@ -69,10 +69,10 @@ Após seleção editorial, gerar um único Markdown autocontido e versionado, li
 - síntese editorial rastreável, com cada afirmação ligada à fonte correspondente;
 - divergências, limitações, lacunas e nível de confiança qualitativo justificado;
 - estrutura narrativa e roteiro autoral em linguagem falada;
-- instruções para NotebookLM ou ferramenta escolhida, sem tratar sua saída como evidência;
+- instruções de renderização HyperFrames, sem tratar o MP4 como evidência ou validação editorial;
 - direção de arte, plano visual, acessibilidade e checklist de revisão humana.
 
-O pacote é material de trabalho, não página pública do site nem artigo pronto. A entrega ocorre por PR/arquivo versionado no GitHub, sem ativar Pages, previews ou serviços externos. **Fluxo vigente D-021:** adicionar manualmente pela interface do Gemini Notebook somente o pacote editorial e, quando pertinente, o artigo autoral do 2ex-lab. Os links de publicações de terceiros permanecem como referências para leitura e verificação humana; não importar páginas, abstracts/resumos, PDFs ou textos integrais de terceiros como fontes. OAuth, sincronização por API e ingestão automatizada estão fora do fluxo atual, embora o código histórico permaneça no repositório. A geração do vídeo ocorre na interface; upload manual pelo YouTube Studio como Privado, avaliação humana inicial e uso posterior do vidIQ para metadados. A publicação/agendamento exige autorização explícita do fundador.
+O pacote é material de trabalho, não página pública do site nem artigo pronto. A entrega ocorre por PR/arquivo versionado no GitHub, sem ativar Pages, previews ou serviços externos. O renderizador HyperFrames consome o pacote versionado e produz MP4, SRT e relatórios em workflow autenticado e temporário. Os links de publicações de terceiros permanecem como referências para leitura e verificação humana; não importar páginas, abstracts/resumos, PDFs ou textos integrais de terceiros como fontes. Narração e transcrição são processadas localmente. A revisão humana e a autorização explícita continuam obrigatórias antes de qualquer transferência, publicação ou agendamento.
 
 ## 4. Política de abstracts, textos integrais e licenças — D-014 aprovada
 
@@ -124,9 +124,9 @@ Qualquer revisão dessa política exige nova decisão expressa do fundador e an�
 - [x] Executar o ponto de entrada real de `scripts/build_editorial_package.py` com os metadados selecionados; verificar DOI/PMID/PMCID, proveniência, links, licença não verificada, conflito de datas e ausência de conteúdo protegido.
 - [x] Corrigir o gerador para preservar conflitos bibliográficos em vez de omiti-los; a diferença entre publicação online (2026-10-15) e fascículo (2026-11) permanece visível.
 - [x] Integrar suíte offline ao build; 39 testes aprovados, incluindo geração real com fixture derivada do registro selecionado, em [execução #47259879103](https://github.com/2exlab/2exlab.github.io/actions/runs/47259879103).
-- [x] Revisar o pacote audiovisual e integrar o sincronizador oficial Gemini Notebook, com dry-run por padrão, OAuth local e D-014; PR #60.
+- [x] Retirar o sincronizador de ingestão externo do fluxo ativo e adotar o pacote editorial versionado como entrada do renderizador HyperFrames (D-024).
 - [ ] Executar OAuth com conta Google pessoal e sincronizar o pacote autoral + artigo 2ex-lab até estado `ACTIVE`. Se for solicitado cartão/faturamento, interromper.
-- [ ] Gerar Video Overview na interface (não há endpoint de geração na API atual), revisar e registrar a saída.
+- [ ] Gerar o MP4 do Episódio 01 pelo workflow HyperFrames, revisar e registrar o artifact.
 
 ## 6. Critérios de aceite
 
@@ -159,6 +159,4 @@ Qualquer revisão dessa política exige nova decisão expressa do fundador e an�
 - OpenAlex — API e autenticação: https://help.openalex.org/api/authentication/
 
 ---
-**Fluxo operacional atualizado (D-021, 2026-12-06):** autenticação e sincronização por API não são pendências do fluxo audiovisual vigente. O pacote e o artigo autoral do 2ex-lab são adicionados manualmente à interface do Gemini Notebook. A seleção editorial, a leitura das fontes originais e a revisão humana continuam obrigatórias. A integração técnica não autoriza ingestão de fontes de terceiros, publicação automática ou publicação de vídeo.
-
-**Controle de revisão:** arquitetura/D-014 no PR #44; Fase A no PR #46; Fase B no PR #49; Fases C/D no PR #50.
+**Fluxo operacional atualizado (D-024, 2026-12-11):** o pacote editorial é consumido diretamente pelo renderizador HyperFrames. Não há autenticação, sincronização ou ingestão de fontes em plataformas externas. A seleção editorial, a leitura das fontes originais e a revisão humana continuam obrigatórias. O workflow não publica, envia ou agenda vídeos.
