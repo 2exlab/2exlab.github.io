@@ -108,7 +108,7 @@ A estratégia vigente prioriza descoberta orgânica, RSS e canais editoriais ati
 
 A propriedade GA4 existe (G-GG6S038SX0), mas sua tag não está instalada no site publicado; PR #31 permanece draft. Não ativar rastreamento sem avaliação específica de privacidade e consentimento. Usar Search Console, YouTube Studio e GitHub Traffic como fontes agregadas.
 
-O canal YouTube @2exlab foi identificado pelo vidIQ com zero inscritos, zero visualizações acumuladas e zero vídeos na consulta de 11/12/2026. O RSS, sitemap e robots já existem. A biblioteca de recursos, página de participação e nota de privacidade estão sendo preparadas em PR próprio. Participação inicial será por e-mail e RSS, sem comentários ou formulários públicos.
+O canal YouTube @2exlab foi identificado pelo vidIQ com zero inscritos, zero visualizações acumuladas e zero vídeos na consulta de 11/12/2026. O RSS, sitemap e robots já existem. A biblioteca de recursos, página de participação e nota de privacidade foram integradas à `main` pelo PR #76 em 11/12/2026; o build da branch principal passou, mas o deploy manual ainda não foi executado. Participação inicial é por e-mail e RSS, sem comentários ou formulários públicos.
 
 Normas: docs/distribution-measurement.md, docs/reader-privacy-and-participation.md, docs/monetization.md e D-023 em DECISIONS.md.
 A biblioteca /recursos/ também reúne uma seleção inicial, sem comissão, de recursos de acessibilidade documentados oficialmente: Reading mode no Android, recursos de acessibilidade do Windows 11 e Falar Conteúdo da Tela/Seleção no iPhone. Requisitos, limitações e lacunas de privacidade estão registrados em docs/resource-evaluation.md; não há alegação de testes práticos ou eficácia clínica.
