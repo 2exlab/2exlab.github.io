@@ -105,7 +105,7 @@ A esteira científica do 2ex-lab prepara pesquisa, dossiês e um pacote editoria
 5. **Adaptação audiovisual:** definir público, promessa editorial, pergunta central, arco narrativo, roteiro falado autoral, direção visual/storyboard, termos a pronunciar, dados que exigem visualização e ressalvas essenciais.
 6. **Pacote de episódio:** gerar um único arquivo Markdown com metadados bibliográficos, identificadores, links para fontes originais, proveniência, licenças verificadas, dossiê, brief, roteiro, storyboard e checklist de acessibilidade/revisão. Conforme D-014, não copiar nem armazenar abstracts/resumos de terceiros ou textos integrais.
 7. **Renderização HyperFrames:** o workflow lê o pacote versionado, gera narração local, transcreve localmente, alinha legendas e renderiza MP4. Não exige copiar roteiro, falas ou textos de tela para outra interface.
-8. **Artifact e revisão:** disponibilizar MP4, SRT e relatórios como artifact autenticado e temporário. A revisão humana verifica conteúdo, voz, pronúncia, imagens, legendas, acessibilidade, direitos e continuidade visual. A saída não é automaticamente aprovada.
+8. **Artifact e revisão:** disponibilizar MP4, SRT e relatórios como artifact temporário do GitHub Actions. A revisão humana verifica conteúdo, voz, pronúncia, imagens, legendas, acessibilidade, direitos e continuidade visual. A saída não é automaticamente aprovada.
 9. **Distribuição:** o workflow não faz upload, deploy, publicação ou agendamento. Qualquer transferência autorizada começa como Privado; publicação pública depende de autorização explícita posterior do fundador.
 
 #### Arquitetura e limites
@@ -263,7 +263,7 @@ A geração audiovisual é executada pelo renderizador HyperFrames, diretamente 
 
 1. **Renderização:** compor cenas, gerar narração local, transcrever, alinhar legendas e renderizar o MP4.
 2. **Validação:** verificar dimensões, duração, áudio, alinhamento, layout, contraste e integridade do arquivo.
-3. **Artifact:** disponibilizar MP4, SRT e relatórios como artifact autenticado e temporário, sem URL pública.
+3. **Artifact:** disponibilizar MP4, SRT e relatórios como artifact temporário do GitHub Actions, sem URL pública.
 4. **Revisão humana:** assistir ao vídeo completo e conferir conteúdo, voz, pronúncia, imagens, legendas, acessibilidade, direitos, créditos e metadados.
 5. **Transferência:** não automatizar upload. Se houver autorização específica, enviar manualmente como Privado para avaliação.
 6. **Publicação:** manter privado até autorização explícita posterior do fundador para tornar público ou agendar.
@@ -278,7 +278,7 @@ Não criar previews públicos, deploys, hospedagem temporária ou integrações 
 | Artigo de origem | URL canônica do artigo publicado |
 | Versão do pacote | Commit/versão consultada |
 | Render | Dimensões, duração e resultado do CI |
-| Artifact | Nome, data e expiração do artifact autenticado |
+| Artifact | Nome, data e expiração do artifact do GitHub Actions |
 | Legendas | Arquivo SRT e estado da revisão |
 | Revisão | Estado da conferência de conteúdo, vídeo e metadados |
 | Aprovação | Aprovação humana explícita e data |
