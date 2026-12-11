@@ -16,9 +16,10 @@
 ### P0 — Renderizador HyperFrames e Episódio 01 (D-024)
 **Estado:** implementação preparada em branch isolada a partir da `main`. A validação ponta a ponta e o artefato MP4 ainda dependem do CI; nenhuma publicação, transferência ou deploy foi executado.
 - [x] Recuperar o estado real da `main`, do pacote de produção do Episódio 01 e da implementação HyperFrames já testada na PR #63.
-- [x] Não integrar a PR #63 diretamente: ela está em draft, baseada em documentação e decisões antigas e não é compatível com a D-021 vigente na `main`.
+- [x] Não integrar a PR #63 diretamente: ela estava baseada em documentação e decisões antigas; encerrada como obsoleta, sem merge, com branch preservada apenas como referência histórica.
 - [x] Criar renderer 16:9 que consome o pacote versionado, preserva as sete cenas e produz narração local, transcrição alinhada, legendas queimadas e arquivo SRT.
 - [x] Criar workflow de CI com artifact do GitHub Actions de revisão, retenção de um dia e sem preview público.
+- [x] Confirmar testes offline do renderer, testes científicos/editoriais e build do site verdes na execução de 11/12/2026; render real ainda em andamento.
 - [ ] Validar parser, testes offline, HyperFrames check e render real do MP4 1920×1080 com áudio.
 - [ ] Conferir duração de 150–195 s, legibilidade, sincronização, pronúncia, direção de arte e fidelidade científica em revisão humana.
 - [ ] Somente após revisão e autorização específica, transferir manualmente como Privado para avaliação no YouTube Studio.
