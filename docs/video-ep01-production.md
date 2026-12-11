@@ -1,3 +1,5 @@
+> **Documento histórico — não usar como fonte operacional.** Este registro foi substituído pelo pacote atual em `docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md`. O MP4 anterior não integra o fluxo vigente. A direção de arte, o roteiro e os critérios atuais devem ser lidos no pacote canônico e em `docs/hyperframes-episode-renderer.md`.
+
 # Episódio 01 — pacote de produção audiovisual
 
 **Projeto:** 2ex-lab  
