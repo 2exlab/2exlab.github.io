@@ -1,6 +1,7 @@
 ## 2026-12-11 — Distribuição, monetização ética e participação de leitores (D-023)
 
-- Criada biblioteca dinâmica /recursos/, que agrega recomendações apenas de artigos publicados e exibe disclosure quando houver links afiliados; o estado vazio informa que não há recomendações publicadas, sem inventar produtos.
+- Criada biblioteca /recursos/ com três conjuntos de recursos de acessibilidade documentados oficialmente (Android Reading mode, Windows 11 e iPhone), sem comissão, e área dinâmica para recomendações ligadas a artigos publicados; estado vazio transparente para recomendações comerciais/editoriais ainda não existentes.
+- Avaliações iniciais, requisitos, limites, privacidade e fontes oficiais registrados em docs/resource-evaluation.md. Não foram declarados testes práticos nem eficácia clínica.
 - Criadas as páginas /participar/ (sugestões por e-mail e RSS) e /privacidade/ (descrição factual dos recursos de dados atuais). Não foram adicionados comentários, formulários públicos, cadastro ou upload.
 - Artigos recebem canal de comentário editorial por e-mail, compartilhamento Bluesky e cópia do link; homepage, navegação e sitemap apontam para os novos recursos.
 - Schema de recomendações ampliado com campos opcionais de público, acessibilidade, privacidade, custos, limitações e evidência.
