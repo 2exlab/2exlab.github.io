@@ -17,7 +17,7 @@ const itemList = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
   name: 'Recursos e ferramentas avaliados pelo 2ex-lab',
-  description: 'Recursos digitais e ferramentas mencionados em conteúdos publicados, com critérios de utilidade, acessibilidade, privacidade e transparência.',
+  description: 'Recursos de acessibilidade documentados oficialmente e ferramentas recomendadas em conteúdos publicados, com critérios de utilidade, privacidade e transparência.',
   url: 'https://2exlab.github.io/recursos/',
   mainEntity: {
     '@type': 'ItemList',
@@ -29,12 +29,12 @@ const itemList = {
 };
 const suggestionHref = 'mailto:2exlab.br@gmail.com?subject=' + encodeURIComponent('Sugestão de recurso para avaliação — 2ex-lab') + '&body=' + encodeURIComponent('Olá, 2ex-lab.\n\nGostaria de sugerir este recurso para avaliação editorial:\n\nNome e link:\n\nNecessidade que pode atender:\n\nObrigado(a).');
 ---
-<BaseLayout title="Recursos e ferramentas | 2ex-lab" description="Biblioteca de recursos e ferramentas mencionados em conteúdos publicados pelo 2ex-lab, com critérios transparentes de avaliação.">
+<BaseLayout title="Recursos e ferramentas | 2ex-lab" description="Recursos de acessibilidade documentados e ferramentas recomendadas pelo 2ex-lab, com critérios transparentes de avaliação.">
   <script type="application/ld+json" set:html={JSON.stringify(itemList)} />
   <main id="main-content" class="shell page">
     <p class="eyebrow">RECURSOS · CRITÉRIOS EDITORIAIS</p>
     <h1>Ferramentas com <em>contexto.</em></h1>
-    <p class="dek">Esta biblioteca reúne recursos que aparecem em pesquisas e guias do 2ex-lab. Uma ferramenta só entra quando existe uma necessidade concreta, uma justificativa editorial e informação suficiente para explicar seus limites.</p>
+    <p class="dek">Esta biblioteca reúne recursos de acessibilidade documentados oficialmente e ferramentas que podem aparecer em pesquisas e guias do 2ex-lab. Uma recomendação só entra quando existe uma necessidade concreta, uma justificativa editorial e informação suficiente para explicar seus limites.</p>
     <section class="platform-resources" aria-labelledby="platform-heading">
       <h2 id="platform-heading">Recursos de acessibilidade sem comissão</h2>
       <p class="section-intro">Começamos por funções já documentadas nos principais sistemas operacionais. São referências para experimentar, não prescrições nem promessas de resultado. Nenhuma destas indicações gera comissão para o 2ex-lab.</p>
