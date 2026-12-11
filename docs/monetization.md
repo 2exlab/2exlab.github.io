@@ -2,17 +2,15 @@
 
 ## Princípio
 
-A sustentabilidade financeira ajuda a manter pesquisa e divulgação científica acessíveis. A monetização nunca deve comprometer independência editorial, rigor, privacidade, acessibilidade ou confiança.
+A sustentabilidade financeira ajuda a manter pesquisa e divulgação científica acessíveis. A monetização nunca deve comprometer independência editorial, rigor, privacidade, acessibilidade ou confiança. O conteúdo científico principal permanece aberto, sem cadastro, compra ou apoio obrigatório.
 
 ## 1. Apoio voluntário
 
-O 2ex-lab pode aceitar contribuições voluntárias por uma página Buy Me a Coffee. O apoio:
-- é opcional e não libera conteúdo exclusivo nem altera conclusões;
-- não deve gerar pop-ups, banners intrusivos, urgência artificial ou pedidos repetidos;
-- deve explicar brevemente como os recursos ajudam a manter o projeto;
-- não deve prometer benefícios fiscais ou recibos de doação sem base jurídica.
-
-Página pública informada pelo responsável do projeto: [buymeacoffee.com/2exlab](https://buymeacoffee.com/2exlab). O convite de apoio deve permanecer discreto, opcional e sem conteúdo exclusivo.
+- O canal atualmente implementado no site é o Pix, na página Sobre.
+- O apoio é opcional, não libera conteúdo exclusivo e não altera conclusões ou decisões editoriais.
+- O convite deve permanecer discreto, sem pop-ups, banners intrusivos, urgência artificial ou pedidos repetidos.
+- Não prometer benefícios fiscais ou recibos de doação sem base jurídica.
+- Buy Me a Coffee não está ativado como canal de pagamento no site; qualquer ativação futura exige verificação de taxas, disponibilidade de saque no Brasil e termos atuais.
 
 ## 2. Afiliados em conteúdo Evergreen
 
@@ -35,7 +33,15 @@ Antes ou junto da primeira recomendação comissionada, exibir claramente:
 
 Não basta esconder a informação em uma página genérica de política. Em redes sociais, identificar conteúdo comercial de forma clara como “Publicidade” ou “Link de afiliado”, conforme o contexto e as regras aplicáveis.
 
-## 3. Critérios de seleção e conflito de interesses
+## 3. Produtos próprios, serviços e parcerias
+
+- Guias, materiais educativos e produtos digitais podem ser considerados depois de validar demanda real e capacidade de atualização.
+- Serviços de UX, acessibilidade digital, capacitação ou consultoria podem ser explorados como frente institucional separada do conteúdo científico; escopo, qualificação, preço e condições devem ser definidos antes de qualquer oferta pública.
+- Patrocínios, publieditoriais e avaliações pagas não serão ativados nesta fase.
+- Nenhuma empresa poderá pagar para influenciar pauta, conclusão, posição de ferramenta ou avaliação científica.
+- Produtos e serviços clínicos exigem cuidado especial: não apresentar o 2ex-lab como prestador clínico nem endossar eficácia sem evidência apropriada.
+
+## 4. Critérios de seleção e conflito de interesses
 
 - Não aceitar comissão para alterar uma conclusão científica ou ocultar limitações.
 - Não recomendar produto apenas porque oferece comissão maior.
@@ -45,7 +51,7 @@ Não basta esconder a informação em uma página genérica de política. Em red
 - Separar conteúdo científico, opinião editorial e conteúdo comercial.
 - Corrigir ou remover recomendações que deixem de ser adequadas.
 
-## 4. Experiência não invasiva
+## 5. Experiência não invasiva
 
 - Sem anúncios pop-up, autoplay, intersticiais ou notificações insistentes.
 - Sem anúncios comportamentais ou rastreadores de afiliados adicionais instalados pelo 2ex-lab.
@@ -53,7 +59,7 @@ Não basta esconder a informação em uma página genérica de política. Em red
 - Recomendações comerciais somente em artigos nos quais agreguem valor.
 - Não condicionar acesso a conteúdo científico a cadastro, compra ou apoio.
 
-## 5. Fontes e referências de conformidade
+## 6. Fontes e referências de conformidade
 
 - [Buy Me a Coffee — termos e taxas](https://buymeacoffee.com/terms)
 - [Buy Me a Coffee — países com pagamentos disponíveis](https://help.buymeacoffee.com/en/articles/6258038-supported-countries-for-payouts)
