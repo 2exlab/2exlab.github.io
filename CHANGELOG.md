@@ -1,3 +1,9 @@
+## 2026-12-11 — Complemento de evidência conceitual na pauta de IA × 2e
+- Na revisão científica do PR #68, identificada e lida a contribuição teórica Ronksley-Pavia & Munro (2026), DOI `10.3390/educsci16070990`, publicada em 23/06/2026, antes da busca ERIC (20/08/2026) da revisão de Alsamiri. O artigo não aparece na bibliografia da revisão de escopo.
+- O texto teórico propõe cinco dimensões de possível alinhamento funcional entre GenAI e perfis de altas habilidades/2e, mas explicita que o quadro é exploratório e requer validação empírica; não contém ensaio com estudantes nem resultados de aprendizagem medidos.
+- Atualizado o artigo de IA, pacote editorial e novo dossiê contextual. A contagem de dois estudos elegíveis da revisão Alsamiri permanece, mas agora é contextualizada como resultado da estratégia de busca/critério, não inventário absoluto da produção conceitual.
+- Nenhum conteúdo protegido de terceiros foi copiado; artigo permanece `in-review`. Build do HEAD atualizado pendente.
+ 
 ## 2026-12-11 — Atualização de GitHub Actions
 - PR #37 integrado: `actions/deploy-pages` v4 → v5, merge commit `d8ce1048f74c293804eda47b310d23f803b3fb69` (branch main inclui esta atualização).
 - PR #38 integrado: `peter-evans/create-pull-request` v7 → v8, merge commit `e755db4c61189151f24678823f8d52cd1db0f13c`.
