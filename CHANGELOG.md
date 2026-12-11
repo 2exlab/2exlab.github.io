@@ -1,3 +1,8 @@
+## 2026-12-11 — Revisão de interpretação estatística do estudo sensorial
+- Corrigida a síntese do estudo Johnson-Constantin et al. (2026), DOI `10.1177/00169862261448142`: os coeficientes dos modelos são apresentados em escala logarítmica e os autores alertam que valores numéricos modestos podem representar diferenças proporcionais relevantes.
+- Removida a classificação genérica dos efeitos como "pequenos", que não era sustentada diretamente pela interpretação dos autores.
+- Atualizados artigo, dossiê e pacote editorial. Novo CI pendente.
+ 
 ## 2026-12-11 — CI final do PR #68
 - Build #589 do HEAD `807755affc76e37f59c56efcac59ef38d58e72e5` aprovado: validação da automação científica, testes offline editoriais/científicos, diagnóstico Astro/TypeScript, build Astro e verificação de páginas/links internos. [Execução #589](https://github.com/2exlab/2exlab.github.io/actions/runs/48806851841).
 - PR #68 permanece draft e os quatro artigos continuam `in-review`; CI não substitui revisão humana nem autoriza publicação.
