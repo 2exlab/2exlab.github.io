@@ -1,3 +1,9 @@
+## 2026-12-11 — Publicação de artigo sobre leitura e escrita na 2e com dislexia
+- Revisão humana e aprovação expressa do fundador concluídas em 2026-12-11; artigo publicado com revisor humano identificado.
+- Integrados o artigo autoral, o dossiê científico e o pacote editorial de Alonso Benito, Pérez Sánchez & Bueno Villaverde (2026), DOI `10.3390/jintelligence14060108`.
+- Preservados os limites: amostra retrospectiva de 111 estudantes em centro espanhol, contexto linguístico específico, ausência de correção para comparações múltiplas e possível sobreposição não esclarecida com estudo correlato.
+- CI do PR de origem #69 aprovado após atualização editorial; nova validação da branch consolidada obrigatória.
+ 
 ## 2026-12-11 — Revisão de interpretação estatística do estudo sensorial
 - Corrigida a síntese do estudo Johnson-Constantin et al. (2026), DOI `10.1177/00169862261448142`: os coeficientes dos modelos são apresentados em escala logarítmica e os autores alertam que valores numéricos modestos podem representar diferenças proporcionais relevantes.
 - Removida a classificação genérica dos efeitos como "pequenos", que não era sustentada diretamente pela interpretação dos autores.
