@@ -30,6 +30,8 @@ Uma pesquisa brasileira publicada em 2026 investigou a estrutura interna de uma 
 
 O resultado é relevante para a educação especial no Brasil, mas precisa ser interpretado com precisão: o estudo apresenta evidências de validade relacionadas à estrutura interna da escala. Ele não estabelece, por si só, uma ferramenta diagnóstica definitiva, normas nacionais ou validade para identificar todas as formas de dupla excepcionalidade.
 
+Para uma introdução mais ampla aos desafios de identificação e mascaramento, veja também [Dupla excepcionalidade: conceitos, perfis e mascaramento cognitivo](/pesquisas/dupla-excepcionalidade-identificacao-e-mascaramento/).
+
 ## O que a pesquisa avaliou?
 
 Clarissa Maria Marques Ogeda e Sadao Omote publicaram o estudo na *Revista Brasileira de Educação Especial*. A pesquisa examinou a versão para professores da Escala para Identificação do(a) Estudante Duplamente Excepcional — Altas Habilidades com TDAH (EIDEAH/TDAH).
