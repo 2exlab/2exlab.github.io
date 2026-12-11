@@ -1,6 +1,6 @@
 ## 2026-12-11 — Novo rascunho científico: motivação acadêmica em estudantes 2e
 - Lido o texto completo de Ba et al. (2026), DOI `10.1177/01623532261433004`, artigo Open Access sob CC BY 4.0.
-- Preparados artigo, dossiê e pacote editorial na branch `editorial/academic-motivation-2e-2026-12-11`.
+- Preparados artigo, dossiê e pacote editorial na branch `editorial/academic-motivation-2e-2026-12-11`; incorporado estudo qualitativo complementar de Lenvik (2026), DOI `10.3390/educsci16091489`, com apenas dois casos e sem inferência de eficácia.
 - Ressalva central preservada: diferença multivariada aparece nos relatos dos responsáveis, mas não nos autorrelatos infantis; TDAH e SLD são agregados nas análises principais e autismo foi excluído.
 - Artigo permanece `editorialStatus: in-review`; nenhuma revisão humana do fundador foi presumida e nenhum deploy foi realizado para este rascunho.
 
