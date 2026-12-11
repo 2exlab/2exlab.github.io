@@ -42,7 +42,7 @@ Enquanto a privacidade e o custo zero forem prioritários, usar fontes agregadas
 
 - Search Console: cliques, impressões, CTR, posição, consultas, páginas, países e dispositivos.
 - YouTube Studio: visualizações, impressões, CTR de miniaturas, duração média, tempo de exibição e inscritos, quando houver vídeos públicos.
-- GitHub Insights → Traffic: visualizações e visitantes do repositório/site associados ao GitHub, com janela curta de retenção; interpretar como indicador complementar, não como analytics completo.
+- GitHub Insights → Traffic: visualizações e visitantes da página do repositório, além de clones, com janela curta de retenção. Isso não mede visitas ao site GitHub Pages; usar apenas como indicador complementar de interesse no repositório, nunca como audiência editorial.
 - Plataformas de afiliados: cliques, pedidos e comissões apenas quando houver programa realmente aprovado e ativo.
 - Apoio via Pix: valores recebidos observados no canal financeiro do projeto; não instalar pixels ou identificadores de doadores no site.
 
