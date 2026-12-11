@@ -82,6 +82,6 @@ Aplicar a seção 13 de docs/audiovisual-editorial.md em toda imagem, cena, thum
 - Medir por fontes agregadas: Search Console, YouTube Studio e GitHub Traffic; registrar período e limitações.
 - Participação inicial por e-mail e RSS. Não implantar comentários, cadastro, formulários públicos ou upload sem nova avaliação de segurança, privacidade e moderação.
 - Não solicitar nem publicar dados pessoais/sensíveis de saúde, laudos, prontuários ou dados de crianças.
-- A biblioteca de recursos só agrega recomendações editoriais vinculadas a artigos publicados. Disclosure afiliado claro; avaliar acessibilidade, privacidade, segurança, custo total, limitações e alternativas.
+- A biblioteca pode reunir funções de acessibilidade documentadas oficialmente, sem comissão, e recomendações editoriais vinculadas a artigos publicados. Disclosure afiliado claro; avaliar acessibilidade, privacidade, segurança, custo total, limitações e alternativas.
 - Não aceitar inserções pagas. Produtos e serviços próprios dependem de validação de demanda, escopo e condições antes de oferta pública.
 - Consulte docs/distribution-measurement.md, docs/reader-privacy-and-participation.md e docs/monetization.md.
