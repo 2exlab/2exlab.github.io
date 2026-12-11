@@ -176,6 +176,7 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] Confirmar que a revisão sistemática sobre intervenções para estudantes autistas com altas habilidades (Radhakrishnan et al., 2026) já está coberta por artigo publicado em 28/11; não criar duplicata.
 - [x] Avaliar a revisão narrativa estruturada sobre coexistência entre autismo e TDAH (Adamou, 2026) e o estudo primário EPINED (Canals et al., 2024), preservando a distinção entre triagem, diagnóstico e registros.
 - [x] Avaliar estudo psicométrico brasileiro de Ogeda & Omote (2026), DOI 10.1590/1980-54702026v32e0084; registrar limites de amostra regional, ausência de normas nacionais e impossibilidade de uso diagnóstico isolado.
-- [x] Preparar três artigos internos, três dossiês científicos e três pacotes editoriais na branch `editorial/research-drafts-ai-2e-adhd-autism-2026-12-11`; artigos mantidos em `editorialStatus: in-review`, sem rotas públicas. PR #68 draft; CI em validação.
-- [ ] Revisão humana do fundador e aprovação editorial individual dos três artigos antes de alterar o status para `approved` ou `published`.
+- [x] Avaliar estudo Johnson-Constantin et al. (2026), DOI 10.1177/00169862261448142, sobre altas habilidades, TDAH e processamento sensorial; registrar que o estudo excluiu TEA, usou relatos parentais e encontrou interação específica em registro sensorial.
+- [x] Preparar quatro artigos internos, quatro dossiês científicos e quatro pacotes editoriais na branch `editorial/research-drafts-ai-2e-adhd-autism-2026-12-11`; artigos mantidos em `editorialStatus: in-review`, sem rotas públicas. PR #68 draft; CI em validação.
+- [ ] Revisão humana do fundador e aprovação editorial individual dos quatro artigos antes de alterar o status para `approved` ou `published`.
 - [ ] Após a revisão, integrar os artigos aprovados e executar o fluxo de publicação manual; não executar deploy sem autorização explícita e validação final.
