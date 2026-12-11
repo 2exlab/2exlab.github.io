@@ -58,6 +58,8 @@ Não basta esconder a informação em uma página genérica de política. Em red
 - No máximo um convite discreto de apoio em locais institucionais adequados.
 - Recomendações comerciais somente em artigos nos quais agreguem valor.
 - Não condicionar acesso a conteúdo científico a cadastro, compra ou apoio.
+- A biblioteca reúne funções de acessibilidade documentadas oficialmente, sem comissão, e recomendações ligadas a artigos publicados; não aceita inserções pagas.
+- A avaliação inicial dos recursos gratuitos e seus limites está em docs/resource-evaluation.md.
 
 ## 6. Fontes e referências de conformidade
 
