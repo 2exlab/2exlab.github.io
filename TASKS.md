@@ -107,6 +107,26 @@
 - [ ] Testar leitura óptica do QR em aparelho físico; não realizar pagamento de teste.
 - [x] Manter monetização discreta, voluntária e subordinada à independência editorial.
 
+### P1 — Distribuição, monetização ética e participação (D-023, 2026-12-11)
+
+- [x] Recuperar o estado do Search Console, GA4 e YouTube: 0 cliques/impressões GSC nos últimos 28 dias; URLs prioritárias desconhecidas pelo Google; GA4 configurado administrativamente, mas sem tag no site; canal YouTube @2exlab sem vídeos/inscritos/visualizações na consulta.
+- [x] Manter PR #31 (GA4) em draft; não instalar rastreamento sem revisão de privacidade/consentimento.
+- [x] Criar biblioteca /recursos/ com recursos de acessibilidade documentados oficialmente, sem comissão, e espaço dinâmico para recomendações ligadas a artigos publicados; ampliar schema para registrar adequação, acessibilidade, privacidade, custo, limitações e evidência.
+- [x] Pesquisar três conjuntos de recursos gratuitos/nativos (Android Reading mode, Windows 11 Accessibility, iPhone Speak Screen/Selection), registrar requisitos, limites e privacidade em docs/resource-evaluation.md; não atribuir eficácia clínica nem declarar testes práticos não realizados.
+- [x] Criar /participar/ com sugestões por e-mail e RSS, sem formulário, cadastro ou comentários.
+- [x] Criar /privacidade/ com descrição factual dos dados e recursos atualmente presentes.
+- [x] Adicionar CTA de participação, compartilhamento Bluesky e cópia de link nos artigos; adicionar links institucionais e novas rotas ao sitemap.
+- [x] Registrar baseline e rotina mínima em docs/distribution-measurement.md; atualizar política de monetização e padrão Evergreen.
+- [x] CI do PR validado na execução #633 (commit 63125cad): testes offline, Astro/TypeScript, build e validação de páginas/links internos concluídos com sucesso.
+- [ ] Revisão humana final do conteúdo, leitura em dispositivo móvel e navegação por teclado/contraste antes de integrar à main.
+- [ ] Conferir no Search Console se https://2exlab.github.io/sitemap.xml já está submetido/processado; se não, submeter uma única vez e acompanhar o estado.
+- [ ] Reinspecionar homepage, páginas centrais e artigos prioritários após o Google processar o sitemap.
+- [x] Pesquisar programas de afiliados compatíveis com Brasil: Awin (inscrição publisher gratuita, programas individuais sujeitos a aprovação), Amazon Associados (três vendas qualificadas em 180 dias; adiar candidatura) e Hotmart (cadastro gratuito, seleção de produtos exige diligência reforçada). Relatório em docs/affiliate-programs-research.md; nenhuma conta ou dado financeiro foi enviado.
+- [ ] Após indexação e sinais iniciais de audiência, reavaliar a candidatura à Awin e programas específicos; não aderir a produtos genéricos.
+- [ ] Selecionar os primeiros recursos apenas após avaliação individual de utilidade, evidência, acessibilidade, privacidade, custo e alternativas; não inventar recomendações ou links comissionados.
+- [ ] Validar demanda antes de desenvolver produtos digitais próprios ou publicar ofertas de serviços; manter serviços clínicos fora do escopo.
+- [ ] Atualizar o baseline mensal após surgirem dados orgânicos e vídeos públicos; nenhuma publicação audiovisual sem seguir D-021.
+
 ## Bloqueios e dependências
 - Qualquer mudança com custo depende de autorização expressa.
 - Publicação de conteúdo científico depende de revisão e aprovação humana.

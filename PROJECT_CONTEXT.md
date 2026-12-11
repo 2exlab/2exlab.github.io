@@ -101,3 +101,14 @@ A experiência profissional do fundador em UX, gestão de sistemas e tecnologia 
 ## Direção de arte audiovisual — baseline confirmado (2026-12-03)
 
 A identidade visual dos vídeos deve manter continuidade a partir da imagem-mestra enviada pelo fundador: estética editorial científica moderna, minimalista e sofisticada; paleta azul-marinho profundo, azul-petróleo e âmbar; tipografia limpa; composição arejada; infográficos verificáveis; tom acolhedor e adulto. A gramática exata de contornos, formas, textura, proporções e códigos HEX depende da inspeção do arquivo original e não deve ser inventada. Norma: seção 13 de docs/audiovisual-editorial.md.
+
+## Distribuição, mensuração e participação (D-023 — 2026-12-11)
+
+A estratégia vigente prioriza descoberta orgânica, RSS e canais editoriais ativos. A inspeção inicial do Search Console retornou zero cliques/impressões nos últimos 28 dias e status “URL is unknown to Google” para a homepage, páginas centrais, sitemap, robots, RSS e seis artigos recentes. Isso não prova ausência absoluta de visitantes; indica que a descoberta orgânica ainda não é mensurável na propriedade consultada.
+
+A propriedade GA4 existe (G-GG6S038SX0), mas sua tag não está instalada no site publicado; PR #31 permanece draft. Não ativar rastreamento sem avaliação específica de privacidade e consentimento. Usar Search Console, YouTube Studio e GitHub Traffic como fontes agregadas.
+
+O canal YouTube @2exlab foi identificado pelo vidIQ com zero inscritos, zero visualizações acumuladas e zero vídeos na consulta de 11/12/2026. O RSS, sitemap e robots já existem. A biblioteca de recursos, página de participação e nota de privacidade estão sendo preparadas em PR próprio. Participação inicial será por e-mail e RSS, sem comentários ou formulários públicos.
+
+Normas: docs/distribution-measurement.md, docs/reader-privacy-and-participation.md, docs/monetization.md e D-023 em DECISIONS.md.
+A biblioteca /recursos/ também reúne uma seleção inicial, sem comissão, de recursos de acessibilidade documentados oficialmente: Reading mode no Android, recursos de acessibilidade do Windows 11 e Falar Conteúdo da Tela/Seleção no iPhone. Requisitos, limitações e lacunas de privacidade estão registrados em docs/resource-evaluation.md; não há alegação de testes práticos ou eficácia clínica.

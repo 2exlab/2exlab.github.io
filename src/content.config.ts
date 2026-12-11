@@ -41,6 +41,12 @@ const articles = defineCollection({
       relationship: z.enum(['affiliate', 'editorial']),
       rationale: z.string().min(20),
       alternatives: z.array(z.string()).default([]),
+      audience: z.string().optional(),
+      accessibilityNotes: z.string().optional(),
+      privacyNotes: z.string().optional(),
+      costNotes: z.string().optional(),
+      limitations: z.string().optional(),
+      evidenceNotes: z.string().optional(),
       lastChecked: z.coerce.date().optional()
     })).default([])
   }).superRefine((article, context) => {
