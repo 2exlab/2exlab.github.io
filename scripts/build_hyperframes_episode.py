@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Build a 16:9 HyperFrames project from the approved 2ex-lab Episode 01 package."""
 from __future__ import annotations
-import argparse, html, json, re, shutil, subprocess
+import argparse, html, json, os, re, shutil, subprocess
 from difflib import SequenceMatcher
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md"
 WIDTH, HEIGHT, FPS = 1920, 1080, 30
+FINAL_CAPTION_HOLD = 0.8
 # Semantic families follow D-013; exact master-image HEX values remain unverified.
 COLORS = {"background": "midnightblue", "surface": "teal", "ink": "white",
           "muted": "lightsteelblue", "accent": "goldenrod"}
@@ -149,7 +150,14 @@ def render_project(scenes, output: Path, voiceover: Path|None=None, transcript: 
     if voiceover and not voiceover.is_file(): raise FileNotFoundError(voiceover)
     if transcript and not voiceover: raise ValueError("Transcrição exige narração correspondente.")
     voice_duration=probe_duration(voiceover) if voiceover else None
-    if transcript: timings,cues,coverage=align(scenes,transcript,voice_duration); total=voice_duration
+    if transcript:
+        timings,cues,coverage=align(scenes,transcript,voice_duration)
+        total=voice_duration+FINAL_CAPTION_HOLD
+        if timings:
+            start,last_duration=timings[-1]
+            timings[-1]=(start,last_duration+FINAL_CAPTION_HOLD)
+        if cues:
+            cues[-1]["end"]=min(total,cues[-1]["end"]+FINAL_CAPTION_HOLD)
     else: timings,cues,total=estimate(scenes); coverage=None
     (output/"narration.txt").write_text("\n\n".join(s["narration"] for s in scenes)+"\n",encoding="utf-8")
     audio=""; voice_name=None
@@ -167,26 +175,26 @@ def render_project(scenes, output: Path, voiceover: Path|None=None, transcript: 
 #root{{position:absolute;inset:0;background:var(--navy);color:var(--ink);font-family:Inter,Arial,sans-serif}}
 .scene{{position:absolute;inset:0;padding:92px 132px 150px;display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center;
 background:radial-gradient(circle at 82% 46%,rgba(0,128,128,.22),transparent 38%),var(--navy)}}
-.eyebrow{{font-size:25px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);font-weight:700;margin:0 0 32px}}
+.eyebrow{{font-size:28px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);font-weight:700;margin:0 0 32px}}
 h1{{font-size:66px;line-height:1.08;letter-spacing:-.025em;margin:0 0 28px;max-width:850px;font-weight:700}}
 .screen{{font-size:30px;line-height:1.35;color:var(--muted);max-width:820px;margin:0}}
-.brand{{position:absolute;left:132px;bottom:58px;font-size:23px;letter-spacing:.12em;color:var(--muted)}}.brand b{{color:var(--amber)}}
+.brand{{position:absolute;top:48px;right:132px;left:auto;bottom:auto;font-size:28px;letter-spacing:.08em;color:var(--amber);font-weight:800}}
 .diagram{{height:540px;position:relative;display:flex;align-items:center;justify-content:center;color:var(--ink)}}
-.path{{position:absolute;left:8%;right:8%;height:116px;border:3px solid var(--teal);border-radius:70px;display:flex;align-items:center;padding:0 34px;font-size:23px;letter-spacing:.1em;font-weight:700}}
+.path{{position:absolute;left:8%;right:8%;height:116px;border:3px solid var(--teal);border-radius:70px;display:flex;align-items:center;padding:0 34px;font-size:28px;letter-spacing:.1em;font-weight:700}}
 .path-a{{top:26%}}.path-b{{bottom:22%;border-color:var(--amber);justify-content:flex-end}}
-.coexist{{position:absolute;background:var(--navy);border:2px solid var(--muted);border-radius:16px;padding:24px 32px;text-align:center;font-size:21px;line-height:1.35;letter-spacing:.08em}}
-.overlap .circle{{position:absolute;width:340px;height:340px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-size:24px;font-weight:700;line-height:1.35;border:3px solid var(--teal);background:rgba(0,128,128,.18)}}
+.coexist{{position:absolute;background:var(--navy);border:2px solid var(--muted);border-radius:16px;padding:24px 32px;text-align:center;font-size:28px;line-height:1.35;letter-spacing:.08em}}
+.overlap .circle{{position:absolute;width:340px;height:340px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-size:28px;font-weight:700;line-height:1.35;border:3px solid var(--teal);background:rgba(0,128,128,.18)}}
 .circle-a{{left:4%}}.circle-b{{right:4%;border-color:var(--amber)!important;background:rgba(218,165,32,.15)!important}}
 .overlap-label{{position:relative;z-index:2;background:var(--navy);border:2px solid var(--muted);border-radius:50%;width:120px;height:120px;display:grid;place-items:center;font-size:42px;font-weight:800}}
 .metrics{{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr auto;gap:18px;align-items:stretch}}.metric{{border:2px solid var(--teal);border-radius:18px;padding:30px 16px;display:flex;flex-direction:column;justify-content:center;text-align:center}}
-.metric:nth-child(2){{border-color:var(--amber)}}.metric strong{{font-size:65px;color:var(--amber)}}.metric span{{font-size:24px;color:var(--muted);margin-top:14px}}.group-shapes{{grid-column:1/-1;display:flex;justify-content:space-evenly;align-items:center;padding:8px}}.group-shapes span{{width:62px;height:62px;border:3px solid var(--teal);border-radius:50%;background:rgba(255,255,255,.04)}}.group-shapes span:nth-child(2){{border-color:var(--amber)}}
-.profile{{flex-direction:row;gap:18px}}.profile .sheet,.profile .context{{padding:34px 26px;border:2px solid var(--teal);border-radius:14px;font-size:25px;letter-spacing:.08em;text-align:center;min-width:210px}}.profile .expansion{{font-size:52px;color:var(--amber)}}.profile .context{{display:flex;flex-direction:column;gap:24px;border-color:var(--amber)}}.profile .context span:last-child{{font-weight:800;color:var(--amber)}}
-.cautions{{flex-direction:column;gap:28px}}.cautions div{{width:100%;padding:30px;border-left:8px solid var(--amber);background:rgba(255,255,255,.07);font-size:26px;letter-spacing:.08em}}
+.metric:nth-child(2){{border-color:var(--amber)}}.metric strong{{font-size:65px;color:var(--amber)}}.metric span{{font-size:28px;color:var(--muted);margin-top:14px}}.group-shapes{{grid-column:1/-1;display:flex;justify-content:space-evenly;align-items:center;padding:8px}}.group-shapes span{{width:62px;height:62px;border:3px solid var(--teal);border-radius:50%;background:rgba(255,255,255,.04)}}.group-shapes span:nth-child(2){{border-color:var(--amber)}}
+.profile{{flex-direction:row;gap:18px}}.profile .sheet,.profile .context{{padding:34px 26px;border:2px solid var(--teal);border-radius:14px;font-size:28px;letter-spacing:.08em;text-align:center;min-width:210px}}.profile .expansion{{font-size:52px;color:var(--amber)}}.profile .context{{display:flex;flex-direction:column;gap:24px;border-color:var(--amber)}}.profile .context span:last-child{{font-weight:800;color:var(--amber)}}
+.cautions{{flex-direction:column;gap:28px}}.cautions div{{width:100%;padding:30px;border-left:8px solid var(--amber);background:rgba(255,255,255,.07);font-size:28px;letter-spacing:.08em}}
 .closing{{flex-direction:column;gap:24px}}.closing strong{{font-size:94px;font-weight:800;letter-spacing:-.04em}}.closing i{{width:110px;height:8px;background:var(--amber);display:block}}
-.closing small{{font-size:22px;letter-spacing:.12em;color:var(--muted)}}</style></head><body>
+.closing small{{font-size:28px;letter-spacing:.12em;color:var(--muted)}}</style></head><body>
 <div id="root" data-composition-id="{cid}" data-width="1920" data-height="1080"><section class="scene" data-hold>
-<div id="{cid}-content"><p class="eyebrow">2ex-lab · {title}</p><h1>{screen}</h1><p class="screen">EPISÓDIO 01 · DUPLA EXCEPCIONALIDADE</p></div>
-{diagram(i)}<div class="brand">2ex-lab <b>·</b> CIÊNCIA E NEURODIVERSIDADE</div></section></div>
+<div id="{cid}-content"><p class="eyebrow">{title}</p><h1>{screen}</h1><p class="screen">EPISÓDIO 01 · DUPLA EXCEPCIONALIDADE</p></div>
+{diagram(i)}<div class="brand">2ex-lab</div></section></div>
 <script>const tl=gsap.timeline({{paused:true}});tl.fromTo("#{cid}-content",{{opacity:0,y:18}},{{opacity:1,y:0,duration:.45,ease:"power2.out"}},0);
 window.__timelines=window.__timelines||{{}};window.__timelines["{cid}"]=tl;</script></body></html>'''
         (comps/f"{cid}.html").write_text(page,encoding="utf-8")
@@ -207,7 +215,7 @@ body{{font-family:Inter,Arial,sans-serif}}#episode-01{{position:relative;width:1
     (output/"captions.srt").write_text("\n".join(srt),encoding="utf-8")
     metadata={"project":"2ex-lab-episode-01","source":"docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md",
       "composition":{"width":WIDTH,"height":HEIGHT,"fps":FPS,"duration_seconds":round(total,3)},"scene_count":len(scenes),
-      "caption_count":len(cues),"voiceover":{"included":bool(voiceover),"file":voice_name,"duration_seconds":voice_duration},
+      "caption_count":len(cues),"voiceover":{"included":bool(voiceover),"file":voice_name,"voice":os.environ.get("HYPERFRAMES_TTS_VOICE","pf_dora") if voiceover else None,"speed":float(os.environ.get("HYPERFRAMES_TTS_SPEED","0.76")) if voiceover else None,"duration_seconds":voice_duration,"final_caption_hold_seconds":FINAL_CAPTION_HOLD if transcript else 0},
       "caption_timing":"local-whisper-word-aligned; burned-in and SRT; human review required" if transcript else "estimated; human review required",
       "transcript_alignment_coverage":round(coverage,4) if coverage is not None else None,"palette":COLORS,
       "palette_status":"semantic draft based on D-013; exact master-image values not verified",
