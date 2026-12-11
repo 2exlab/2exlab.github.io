@@ -74,3 +74,14 @@ A experiência profissional do fundador em UX, gestão de sistemas e tecnologia 
 ## Direção de arte audiovisual
 
 Aplicar a seção 13 de docs/audiovisual-editorial.md em toda imagem, cena, thumbnail e material derivado. A imagem-mestra fornecida pelo fundador é a referência de continuidade. Manter azul-marinho profundo, azul-petróleo e âmbar, estética editorial científica minimalista, legibilidade móvel e consistência de contornos, formas e textura. Não inventar HEX ou atributos da imagem que não tenham sido extraídos do arquivo original. Evitar B-roll genérico, clichês e estilos visuais misturados. Toda peça permanece sujeita à revisão humana e à autorização de publicação.
+
+## Distribuição, privacidade e participação de leitores (D-023)
+
+- Priorizar SEO técnico, RSS e canais efetivamente ativos; nunca inventar perfis, audiência ou métricas.
+- Não instalar GA4, pixels, remarketing ou rastreamento comportamental sem avaliação específica de privacidade/consentimento. Manter PR #31 em draft.
+- Medir por fontes agregadas: Search Console, YouTube Studio e GitHub Traffic; registrar período e limitações.
+- Participação inicial por e-mail e RSS. Não implantar comentários, cadastro, formulários públicos ou upload sem nova avaliação de segurança, privacidade e moderação.
+- Não solicitar nem publicar dados pessoais/sensíveis de saúde, laudos, prontuários ou dados de crianças.
+- A biblioteca de recursos só agrega recomendações editoriais vinculadas a artigos publicados. Disclosure afiliado claro; avaliar acessibilidade, privacidade, segurança, custo total, limitações e alternativas.
+- Não aceitar inserções pagas. Produtos e serviços próprios dependem de validação de demanda, escopo e condições antes de oferta pública.
+- Consulte docs/distribution-measurement.md, docs/reader-privacy-and-participation.md e docs/monetization.md.
