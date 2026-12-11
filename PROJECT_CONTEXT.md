@@ -88,7 +88,7 @@ O pacote contém somente metadados bibliográficos, identificadores, links, prov
 
 O sincronizador de ingestão externo e seus documentos foram retirados do fluxo operacional. A produção audiovisual vigente usa o pacote editorial do projeto como entrada do HyperFrames, com processamento local de voz e transcrição. Nenhuma ferramenta externa de geração integra o fluxo.
 
-**Fluxo operacional vigente — D-024 (2026-12-11):** a esteira científica prepara o pacote completo; HyperFrames gera o MP4, a narração local e as legendas sincronizadas; o workflow disponibiliza artifact autenticado por um dia para revisão. O upload, se autorizado após a revisão, é manual e inicialmente privado no YouTube Studio. Não há publicação, agendamento, deploy ou preview público automático.
+**Fluxo operacional vigente — D-024 (2026-12-11):** a esteira científica prepara o pacote completo; HyperFrames gera o MP4, a narração local e as legendas sincronizadas; o workflow disponibiliza artifact de GitHub Actions com retenção de um dia para revisão. O upload, se autorizado após a revisão, é manual e inicialmente privado no YouTube Studio. Não há publicação, agendamento, deploy ou preview público automático.
 
 Não há upload automatizado, Vercel ou nova integração neste fluxo. Investimento financeiro permanece zero e D-014 continua proibindo copiar abstracts/resumos e textos integrais de terceiros. Nenhum vídeo é publicado sem revisão humana e autorização explícita.
 
