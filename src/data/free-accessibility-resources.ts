@@ -1,6 +1,7 @@
 export const freeAccessibilityResources = [
   {
     name: 'Reading mode — Android',
+    verifiedAt: '11/12/2026',
     category: 'Leitura e apresentação do texto',
     description: 'Permite ajustar tema, contraste, cor, fonte, tamanho, espaçamento, voz e velocidade de leitura em páginas e aplicativos com textos longos; também pode ler o conteúdo em voz alta.',
     audience: 'Pessoas que desejam reduzir elementos visuais durante a leitura ou experimentar leitura em voz alta. A adequação varia conforme preferência, tarefa e dispositivo.',
@@ -15,6 +16,7 @@ export const freeAccessibilityResources = [
   },
   {
     name: 'Acessibilidade — Windows 11',
+    verifiedAt: '11/12/2026',
     category: 'Leitura, voz, visão e foco',
     description: 'O sistema reúne recursos como Narrador, Lupa, temas de contraste, acesso por voz, legendas ao vivo e ajustes de texto. A disponibilidade depende da versão e do hardware.',
     audience: 'Pessoas que queiram experimentar leitura de tela, ampliação, controle por voz, legendas ou ajustes visuais no computador.',
@@ -29,6 +31,7 @@ export const freeAccessibilityResources = [
   },
   {
     name: 'Leitura e fala — iPhone',
+    verifiedAt: '11/12/2026',
     category: 'Leitura e apresentação do texto',
     description: 'Os recursos Falar Conteúdo da Tela e Falar Seleção permitem ouvir o texto exibido ou selecionado, ajustar voz, idioma e velocidade da fala.',
     audience: 'Pessoas que prefiram alternar entre leitura visual e escuta, ou testar diferentes formas de acessar textos no iPhone.',
