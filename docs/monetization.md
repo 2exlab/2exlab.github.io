@@ -65,4 +65,6 @@ Não basta esconder a informação em uma página genérica de política. Em red
 - [Buy Me a Coffee — países com pagamentos disponíveis](https://help.buymeacoffee.com/en/articles/6258038-supported-countries-for-payouts)
 - [CONAR — diretrizes e Guia de Marketing e Publicidade por Influenciadores Digitais](https://www.conar.org.br/diretrizes)
 
+A triagem de redes de afiliados e condições de elegibilidade está em docs/affiliate-programs-research.md. Nenhuma inscrição foi feita; a candidatura fica condicionada a tráfego, adequação dos programas e verificação dos dados de pagamento.
+
 Esta política é editorial e operacional, não substitui orientação contábil ou jurídica. O responsável deve verificar obrigações fiscais e termos dos programas de afiliados antes de receber pagamentos ou comissões.
