@@ -86,6 +86,19 @@ jobs:
           retention-days: 1
           compression-level: 0
 
+      - name: Preserve diagnostics when rendering fails
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: 2exlab-episode-01-diagnostics
+          path: |
+            ${{ runner.temp }}/2exlab-episode-01/reports/
+            ${{ runner.temp }}/2exlab-episode-01/captions.srt
+            ${{ runner.temp }}/2exlab-episode-01/production.json
+          if-no-files-found: warn
+          retention-days: 1
+          compression-level: 0
+
       - name: Remove temporary render project
         if: always()
         run: rm -rf "${RUNNER_TEMP}/2exlab-episode-01"
