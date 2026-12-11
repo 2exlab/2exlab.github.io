@@ -168,3 +168,12 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [ ] Executar manualmente nova descoberta real pelo [workflow Discover scientific literature](https://github.com/2exlab/2exlab.github.io/actions/workflows/discover-research.yml) e revisar datas descartadas, PMCID normalizados, warnings, deduplicação e preservação editorial. A integração disponível não oferece disparo de workflow; requer um clique do responsável em **Run workflow**.
 - [ ] Reconciliar o PR #53 após nova descoberta: preservar dossiê e pacote de Lesecq, sem incorporar o inbox histórico de 230 registros; alinhar metadados e validar a geração automatizada.
 - [ ] Analisar o material suplementar do estudo Lesecq e resolver/registrar as divergências numéricas antes de qualquer nova edição do artigo. A versão publicada deve permanecer sem recomendação de ponto de corte.
+
+
+### P0 — Novas pautas científicas (2026-12-11)
+- [x] Avaliar a revisão de escopo sobre IA e estudantes 2e (Alsamiri, 2026): dois estudos empíricos elegíveis, com limitações de busca em base única e triagem por um revisor; evitar promessas de eficácia.
+- [x] Confirmar que a revisão sistemática sobre intervenções para estudantes autistas com altas habilidades (Radhakrishnan et al., 2026) já está coberta por artigo publicado em 28/11; não criar duplicata.
+- [x] Avaliar a revisão narrativa estruturada sobre coexistência entre autismo e TDAH (Adamou, 2026) e o estudo primário EPINED (Canals et al., 2024), preservando a distinção entre triagem, diagnóstico e registros.
+- [x] Preparar dois artigos internos, dois dossiês científicos e dois pacotes editoriais na branch `editorial/research-drafts-ai-2e-adhd-autism-2026-12-11`; artigos mantidos em `editorialStatus: in-review`, sem rotas públicas.
+- [ ] Revisão humana do fundador e aprovação editorial individual dos dois artigos antes de alterar o status para `approved` ou `published`.
+- [ ] Após a revisão, integrar os artigos aprovados e executar o fluxo de publicação manual; não executar deploy sem autorização explícita e validação final.
