@@ -24,14 +24,14 @@ source_count: 3
 3. Ronksley-Pavia et al. (2025), ensaios de pedagogia com perfis sintéticos, DOI 10.1177/1932202X251346349.
 
 ## 3. Síntese editorial
-A revisão principal localizou dois estudos empíricos elegíveis. Um avaliou tutoria híbrida em uma amostra pequena de adolescentes bilíngues com disgrafia motora e TDAH; outro experimentou perfis sintéticos para apoiar ensaio pedagógico por professores, sem estudantes reais. A literatura não permite concluir que IA melhore de forma generalizável resultados de estudantes 2e.
+A revisão principal reportou dois estudos elegíveis, mas apenas um avaliou intervenção com estudantes reais. O outro experimentou perfis sintéticos para apoiar ensaio pedagógico por professores, sem medir resultados de aprendizagem em alunos. A literatura não permite concluir que IA melhore de forma generalizável resultados de estudantes 2e.
 
 ## 4. Matriz de afirmações
 | Afirmação | Fonte | Limite |
 | --- | --- | --- |
 | A revisão identificou dois estudos empíricos elegíveis. | Alsamiri (2026), métodos/resultados. | Busca principal em ERIC, complemento manual e um único revisor. |
 | Um estudo avaliou tutoria humano–IA com 12 adolescentes 2e. | Mahmoudi-Dehaki & Nasr-Esfahani (2025); Alsamiri (2026). | Amostra pequena, seleção intencional, intervenção combinada. |
-| Um estudo usou perfis sintéticos, sem estudantes reais. | Ronksley-Pavia et al. (2025); Alsamiri (2026). | Não mede resultados de aprendizagem em alunos. |
+| Um estudo usou perfis sintéticos, sem estudantes reais. | Ronksley-Pavia et al. (2025); Alsamiri (2026). | Não mede resultados de aprendizagem em alunos; não equivale a evidência de eficácia educacional. |
 | Não há demonstração de eficácia generalizável da IA para 2e. | Síntese dos dois estudos e limites da revisão. | Conclusão limitada ao escopo da busca. |
 | Sistemas adaptativos podem reproduzir mascaramento. | Hipótese discutida por Alsamiri (2026). | Não testada empiricamente na população 2e. |
 
