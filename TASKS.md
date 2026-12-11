@@ -111,7 +111,8 @@
 
 - [x] Recuperar o estado do Search Console, GA4 e YouTube: 0 cliques/impressões GSC nos últimos 28 dias; URLs prioritárias desconhecidas pelo Google; GA4 configurado administrativamente, mas sem tag no site; canal YouTube @2exlab sem vídeos/inscritos/visualizações na consulta.
 - [x] Manter PR #31 (GA4) em draft; não instalar rastreamento sem revisão de privacidade/consentimento.
-- [x] Criar biblioteca dinâmica /recursos/ baseada somente em recomendações associadas a artigos publicados; ampliar schema para registrar adequação, acessibilidade, privacidade, custo, limitações e evidência.
+- [x] Criar biblioteca /recursos/ com recursos de acessibilidade documentados oficialmente, sem comissão, e espaço dinâmico para recomendações ligadas a artigos publicados; ampliar schema para registrar adequação, acessibilidade, privacidade, custo, limitações e evidência.
+- [x] Pesquisar três conjuntos de recursos gratuitos/nativos (Android Reading mode, Windows 11 Accessibility, iPhone Speak Screen/Selection), registrar requisitos, limites e privacidade em docs/resource-evaluation.md; não atribuir eficácia clínica nem declarar testes práticos não realizados.
 - [x] Criar /participar/ com sugestões por e-mail e RSS, sem formulário, cadastro ou comentários.
 - [x] Criar /privacidade/ com descrição factual dos dados e recursos atualmente presentes.
 - [x] Adicionar CTA de participação, compartilhamento Bluesky e cópia de link nos artigos; adicionar links institucionais e novas rotas ao sitemap.
