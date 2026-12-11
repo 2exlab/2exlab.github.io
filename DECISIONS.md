@@ -131,9 +131,9 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 
 ### D-022 — Delegação condicional para preparação e publicação editorial
 - **Data:** 2026-12-11.
-- **Estado:** autorização operacional expressa pelo fundador; registrada nesta branch/PR para revisão humana antes da integração.
+- **Estado:** autorização operacional expressa pelo fundador em 2026-12-11; revisão humana e autorização individual dos seis artigos foram confirmadas pelo fundador, com integração e deploy concluídos.
 - **Decisão:** o fundador autoriza o agente a conduzir, sem interrupções desnecessárias, descoberta, triagem, leitura das fontes, síntese autoral, dossiês, pacotes editoriais, testes automatizados e preparação de PRs; também autoriza a integração e publicação de artigos que cumpram os critérios editoriais e científicos já aprovados.
 - **Condição obrigatória:** esta delegação não substitui nem revoga a D-002. Cada artigo continua exigindo verificação das fontes, revisão editorial e aprovação humana real antes de receber status `approved` ou `published`. O campo `humanReviewedBy` só pode identificar uma pessoa que efetivamente revisou e aprovou aquele artigo.
 - **Publicação:** após a aprovação humana de cada artigo, o agente pode executar as etapas técnicas de integração e publicação que estiverem disponíveis, respeitando a política de deploy manual. Se a interface de execução do workflow não estiver disponível ao agente, a ação manual mínima do fundador será solicitada.
-- **Escopo atual:** PR #68 contém quatro artigos em `editorialStatus: in-review`; nenhum foi integrado à `main`, gerou rota pública ou foi publicado nesta etapa.
+- **Execução confirmada em 2026-12-11:** seis artigos foram integrados à `main` pelos PRs #68, #71 e #72, com metadados de revisão humana, e o workflow manual de GitHub Pages concluiu com sucesso na execução #48810812433. A verificação HTTP independente das rotas permanece pendente por limitação de DNS no ambiente.
 - **Restrições inalteradas:** investimento financeiro zero, D-014 (não copiar abstracts/textos integrais de terceiros), revisão humana obrigatória, sem publicação automática e sem deploy sem autorização/validação.
