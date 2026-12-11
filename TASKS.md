@@ -4,6 +4,13 @@
 
 ## Próximas ações
 
+### P0 — Publicação científica aprovada (2026-12-11)
+- [x] Concluir revisão humana e aprovação editorial individual dos seis artigos preparados nesta rodada.
+- [x] Integrar os quatro artigos de IA × 2e, coexistência autismo/TDAH, escala brasileira AH/SD + TDAH e processamento sensorial AH/SD + TDAH pelo PR #68.
+- [x] Integrar o artigo sobre leitura e escrita na adolescência com altas habilidades e dislexia pelo PR #71.
+- [x] Integrar o artigo sobre experiências escolares de adultos autistas com altas habilidades pelo PR #72.
+- [ ] Executar o workflow manual de deploy do GitHub Pages após a validação final da main; conferir as URLs públicas e o sitemap.
+ 
 ### P0 — Fluxo audiovisual Gemini Notebook → YouTube privado → vidIQ (D-021)
 **Estado operacional:** a avaliação do MP4/Short 001 foi adiada pelo fundador em 2026-12-09. Manter PR #63 como draft, sem integração, novo render, upload ou avaliação até nova solicitação. Preservar o artefato e os scripts HyperFrames já validados; nenhuma alteração audiovisual faz parte desta rodada.
 - [x] Registrar a sequência operacional aprovada: pacote da esteira editorial → geração no Gemini Notebook → envio manual pelo YouTube Studio como Privado → avaliação humana inicial → otimização vidIQ → conferência final → autorização explícita para publicação/agendamento.
