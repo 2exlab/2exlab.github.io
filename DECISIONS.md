@@ -137,3 +137,15 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Publicação:** após a aprovação humana de cada artigo, o agente pode executar as etapas técnicas de integração e publicação que estiverem disponíveis, respeitando a política de deploy manual. Se a interface de execução do workflow não estiver disponível ao agente, a ação manual mínima do fundador será solicitada.
 - **Execução confirmada em 2026-12-11:** seis artigos foram integrados à `main` pelos PRs #68, #71 e #72, com metadados de revisão humana, e o workflow manual de GitHub Pages concluiu com sucesso na execução #48810812433. A verificação HTTP independente das rotas permanece pendente por limitação de DNS no ambiente.
 - **Restrições inalteradas:** investimento financeiro zero, D-014 (não copiar abstracts/textos integrais de terceiros), revisão humana obrigatória, sem publicação automática e sem deploy sem autorização/validação.
+
+### D-023 — Distribuição, mensuração e participação de leitores com privacidade desde a concepção
+
+- **Data:** 2026-12-11.
+- **Estado:** aprovada pelo fundador; implementação proposta em PR isolado, sem deploy automático.
+- **Decisão:** ampliar distribuição e sustentabilidade financeira sem comprometer independência editorial, privacidade, custo zero ou baixa manutenção.
+- **Mensuração:** não instalar GA4, pixels, remarketing ou rastreadores comportamentais no site nesta fase. Manter PR #31 em draft até avaliação específica de finalidade, minimização, retenção, consentimento e transparência. Usar Search Console, YouTube Studio e GitHub Traffic como fontes agregadas complementares, sempre com período e limitações.
+- **Distribuição:** priorizar busca orgânica, sitemap, RSS, compartilhamento direto e canais efetivamente ativos. Não inventar perfis, audiência ou métricas. Seguir D-021 para audiovisual.
+- **Participação:** começar por e-mail (mailto) e RSS. Não implantar comentários, cadastro, formulários públicos ou upload nesta fase. Não solicitar laudos, prontuários, dados de crianças ou informações sensíveis de saúde. Relatos não substituem evidência e não serão publicados de forma identificável sem autorização específica.
+- **Recursos e monetização:** biblioteca dinâmica agrega somente recomendações ligadas a artigos publicados e avaliadas editorialmente. Links afiliados exigem disclosure claro, finalidade, público, limitações, acessibilidade, privacidade, custo, alternativas e data de verificação. Não aceitar inserções pagas.
+- **Produtos e serviços próprios:** guias e produtos digitais dependem de validação de demanda; serviços dependem de escopo, qualificação, preço e condições claramente definidos antes de oferta pública. Não fazer promessas clínicas.
+- **Referências:** docs/distribution-measurement.md, docs/reader-privacy-and-participation.md e docs/monetization.md.
