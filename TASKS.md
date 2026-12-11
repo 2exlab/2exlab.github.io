@@ -153,9 +153,9 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 
 ### P2 — Diretriz audiovisual (D-010; operacionalizada pela D-024)
 - [x] Registrar diretriz audiovisual integrada à D-008, com pesquisa, narrativa, linguagem visual, acessibilidade, ferramentas e revisão humana.
-- [ ] Escolher a pauta do Episódio 01 após triagem editorial e pesquisa científica atualizada.
-- [ ] Montar dossiê de evidências e definir pergunta central, público, promessa e arco narrativo.
-- [ ] Preparar roteiro autoral e plano visual/storyboard com fontes verificáveis.
+- [x] Escolher e documentar a pauta do Episódio 01 após triagem editorial e pesquisa científica.
+- [x] Montar dossiê de evidências e definir pergunta central, público, promessa e arco narrativo.
+- [x] Preparar roteiro autoral e plano visual/storyboard com fontes verificáveis.
 - [x] Definir HyperFrames como motor de composição/renderização e documentar o fluxo de revisão (D-024).
 - [ ] Revisar roteiro, peça audiovisual, legendas, thumbnail e descrição; registrar revisão humana.
 - [ ] Obter autorização explícita do fundador antes de publicar ou agendar o episódio no YouTube.
@@ -190,7 +190,7 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] Corrigir a filtragem de datas futuras em OpenAlex, PubMed, Europe PMC, Crossref e registros já existentes; registrar quantos registros foram descartados (PR #65, integrado).
 - [x] Normalizar PMCID retornado pelo PubMed quando o campo incluir rótulos adicionais e rejeitar identificadores que sejam apenas NIHMS (PR #65, integrado).
 - [x] Atualizar a descrição do workflow para refletir OpenAlex, PubMed e Europe PMC, com Crossref como enriquecedor (PR #65).
-- [x] Atualizar a documentação técnica para refletir a precedência operacional da D-024 sobre o fluxo anterior de geração externa (PR #65).
+- [x] Atualizar a documentação técnica para refletir a precedência operacional da D-021 então vigente sobre a integração histórica de ingestão externa (PR #65).
 - [x] Validar a suíte científica e o build no PR #65; ambos aprovados. Build da main após integração em validação na execução #554.
 - [ ] Executar manualmente nova descoberta real pelo [workflow Discover scientific literature](https://github.com/2exlab/2exlab.github.io/actions/workflows/discover-research.yml) e revisar datas descartadas, PMCID normalizados, warnings, deduplicação e preservação editorial. A integração disponível não oferece disparo de workflow; requer um clique do responsável em **Run workflow**.
 - [ ] Reconciliar o PR #53 após nova descoberta: preservar dossiê e pacote de Lesecq, sem incorporar o inbox histórico de 230 registros; alinhar metadados e validar a geração automatizada.
