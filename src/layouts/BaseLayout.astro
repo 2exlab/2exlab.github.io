@@ -38,6 +38,7 @@ const path = Astro.url.pathname;
         <a href={`${base}arquivo/`} aria-current={path.startsWith('/arquivo/') ? 'page' : undefined}>Arquivo</a>
         <a href={`${base}categorias/`} aria-current={path.startsWith('/categorias/') ? 'page' : undefined}>Temas</a>
         <a href={`${base}tags/`} aria-current={path.startsWith('/tags/') ? 'page' : undefined}>Tags</a>
+        <a href={`${base}recursos/`} aria-current={path.startsWith('/recursos/') ? 'page' : undefined}>Recursos</a>
         <a href={`${base}sobre/`} aria-current={path.startsWith('/sobre/') ? 'page' : undefined}>Sobre</a>
       </nav>
       <details class="accessibility-tools">
@@ -65,7 +66,7 @@ const path = Astro.url.pathname;
       <a class="brand footer-brand" href={base} aria-label="2ex-lab — página inicial"><span class="brand-name">2ex-lab<span class="brand-dot">.</span></span></a>
       <p>Pesquisa e divulgação científica independente. Evidências em contexto, conhecimento acessível.</p>
       <nav aria-label="Navegação e contato">
-        <a href={`${base}pesquisas/`}>Pesquisas</a><a href={`${base}arquivo/`}>Arquivo</a><a href={`${base}categorias/`}>Temas</a><a href={`${base}tags/`}>Tags</a><a href={`${base}sobre/`}>Sobre</a><a href={`${base}rss.xml`}>RSS</a>
+        <a href={`${base}pesquisas/`}>Pesquisas</a><a href={`${base}arquivo/`}>Arquivo</a><a href={`${base}categorias/`}>Temas</a><a href={`${base}tags/`}>Tags</a><a href={`${base}recursos/`}>Recursos</a><a href={`${base}participar/`}>Participar</a><a href={`${base}sobre/`}>Sobre</a><a href={`${base}privacidade/`}>Privacidade</a><a href={`${base}rss.xml`}>RSS</a>
         <a href="mailto:2exlab.br@gmail.com">Contato: 2exlab.br@gmail.com</a>
         <a href={`${base}sobre/#apoie`}>Apoie o 2ex-lab</a>
         <a href="https://github.com/2exlab/2exlab.github.io" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
