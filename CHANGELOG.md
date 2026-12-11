@@ -9,7 +9,7 @@
 - Triagem de afiliados documentada em docs/affiliate-programs-research.md: Awin é candidato posterior; Amazon deve aguardar audiência por exigir três vendas qualificadas em 180 dias; Hotmart exige diligência produto a produto. Nenhuma conta foi criada.
 - Registrada D-023: manter GA4 em draft e não instalar rastreamento sem revisão específica; priorizar Search Console, RSS, YouTube Studio e GitHub Traffic.
 - Baseline consultado: Search Console retornou 0 cliques/impressões em 28 dias e “URL is unknown to Google” nas URLs prioritárias; canal YouTube @2exlab com zero inscritos, views acumuladas e vídeos na consulta vidIQ. Isso não prova ausência absoluta de visitantes.
-- CI do PR validado na execução #629: testes offline, Astro/TypeScript, build e verificação de páginas/links internos concluídos com sucesso. Depois da execução, houve apenas ajuste textual na descrição da página de recursos e atualização documental do baseline de 90 dias.
+- CI do PR validado na execução #633 (commit 63125cad): testes offline, Astro/TypeScript, build e verificação de páginas/links internos concluídos com sucesso.
 - Revisão humana final, conferência visual móvel, verificação/submissão do sitemap no Search Console e rechecagem da indexação continuam pendentes. Nenhuma integração à main, publicação ou deploy nesta etapa.
 
 ## 2026-12-11 — Deploy público dos seis artigos
