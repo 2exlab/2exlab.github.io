@@ -51,14 +51,13 @@ Este arquivo registra decisões duradouras e sua justificativa. Não substitui a
 - **Princípio orientador:** “A ciência fundamenta. A tecnologia possibilita. A experiência humana orienta.”
 - **Consequência:** atualizar MASTER_PROMPT, AGENTS, PROJECT_CONTEXT e políticas editoriais; não alterar automaticamente categorias, identidade visual, artigos ou páginas públicas nesta etapa.
 
-### D-011 — Esteira científica integrada ao NotebookLM
-- **Estado:** aprovada pelo fundador em 2026-12-03; Fases A–D implementadas e integradas à main pelo PR #50 em 2026-12-04; Fase E (validação operacional com pauta real e revisão humana) permanece pendente.
-- **Decisão:** conectar o fluxo de descoberta e curadoria científica do 2ex-lab à preparação de conteúdo para NotebookLM por meio de uma esteira automatizada. A esteira descobre literatura em Crossref, OpenAlex, PubMed e Europe PMC; seleciona e deduplica resultados; verifica metadados, fontes e acesso/licença; gera dossiês científicos rastreáveis; e prepara um pacote Markdown compartilhado por artigo e vídeo, com brief editorial, fontes, referências, limitações, estruturas narrativas, roteiro e direção visual. O pacote contém somente metadados, links e informações de licença verificadas; não copia abstracts/resumos nem textos integrais de terceiros, conforme D-014.
-- **Entrega ao NotebookLM:** disponibilizar um pacote por episódio em uma única página/link Markdown ou HTML para reduzir a inclusão a uma única ação manual quando a conta pessoal não oferecer API oficial adequada. Não presumir sincronização automática do site nem exigir que o fundador copie e organize fontes individualmente.
-- **Integração (regra histórica geral):** somente API oficial, gratuita e autorizada poderia automatizar a inclusão direta no NotebookLM. A aplicação audiovisual dessa possibilidade foi posteriormente restringida pela D-021: no fluxo vigente, não configurar OAuth, sincronização por API ou automação de ingestão.
-- **Prioridade técnica:** Fases A–D implementadas e integradas. A próxima etapa é a Fase E: executar descoberta real, realizar seleção humana, gerar um pacote real e conferir uma amostra; não ampliar a automação antes de validar qualidade e esforço operacional.
-- **Limites:** NotebookLM é ferramenta de produção, não fonte de autoridade científica. Checagem das fontes, revisão humana de cada formato e autorização explícita antes de publicar continuam obrigatórias. Investimento financeiro permanece R$ 0.
-- **Referências:** `docs/editorial-multiformat-pipeline.md`, `docs/audiovisual-editorial.md` e tarefas P0 em `TASKS.md`.
+### D-011 — Esteira científica e pacote editorial compartilhado
+- **Estado:** aprovada em 2026-12-03; fases de descoberta, normalização, deduplicação, dossiês e pacote editorial integradas à `main`. A decisão audiovisual anterior foi substituída pela D-024 em 2026-12-11.
+- **Decisão:** manter uma esteira científica compartilhada para artigos e audiovisual. Ela consulta Crossref, OpenAlex, PubMed e Europe PMC; normaliza e deduplica registros; verifica metadados, proveniência e acesso/licença; gera dossiês rastreáveis e um pacote Markdown por pauta.
+- **Conteúdo do pacote:** pergunta central, público, promessa, fontes bibliográficas, identificadores, links, limitações, afirmações rastreáveis, estrutura narrativa, roteiro autoral, direção visual, acessibilidade e metadados editoriais.
+- **Direitos:** o pacote contém somente metadados, links, proveniência e licenças verificadas. Não copiar abstracts/resumos nem textos integrais de terceiros, conforme D-014.
+- **Limites:** a esteira prepara materiais, mas não valida conclusões científicas, não substitui leitura das fontes originais e não aprova nem publica conteúdo. Revisão humana continua obrigatória.
+- **Referências:** `docs/editorial-multiformat-pipeline.md`, `docs/evidence-dossiers.md` e tarefas P0 em `TASKS.md`.
 
 ## Como registrar novas decisões
 
@@ -80,7 +79,7 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Estado:** aprovada pelo fundador para registro operacional em 2026-12-03.
 - **Decisão:** tratar audiovisual como frente editorial própria do 2ex-lab, integrada à D-008 e ao fluxo multiplataforma, com rigor científico equivalente ao conteúdo escrito e contribuição narrativa/visual específica.
 - **Critérios:** pergunta central, público, pilar editorial, promessa honesta, dossiê científico verificado, narrativa autoral, formato escolhido conforme a pauta, identidade visual consistente e acessibilidade desde o roteiro.
-- **Ferramentas:** IA e NotebookLM são auxiliares opcionais, nunca autoridade científica nem substitutos de checagem/revisão. Manter investimento zero e verificar limites, privacidade, exportação e risco de cobrança.
+- **Ferramentas:** sistemas automatizados são auxiliares de produção, nunca autoridade científica nem substitutos de checagem/revisão. Manter investimento zero, privacidade e revisão humana.
 - **Revisão/publicação:** cada peça (roteiro, áudio, vídeo, Short, thumbnail, descrição e legendas) exige revisão humana apropriada. Nenhuma publicação ou programação sem autorização explícita do fundador.
 - **Sequenciamento:** validar um episódio principal antes de escalar Shorts, podcast/Spotify ou novas plataformas. A pauta do primeiro episódio será escolhida após triagem e pesquisa, não presumida a partir de listas históricas.
 - **Referência normativa:** `docs/audiovisual-editorial.md` e `docs/editorial-multiformat-pipeline.md`.
@@ -116,18 +115,12 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Referência:** PR #44 e `docs/scientific-dossier-pipeline-plan.md`.
 
 
-### D-021 — Fluxo audiovisual: Gemini Notebook, avaliação privada e otimização vidIQ
+### D-021 — Fluxo audiovisual anterior: geração externa e avaliação privada
 - **Data:** 2026-12-06.
-- **Estado:** aprovado expressamente pelo fundador; vigente e substitui a sequência operacional anterior da seção 11.8 para novos episódios.
-- **Decisão:** a esteira editorial científica do 2ex-lab prepara o pacote completo do episódio; o Gemini Notebook/NotebookLM gera o vídeo a partir desse pacote. O formato não fica restrito a Shorts: vídeos principais e documentários mais longos são permitidos e devem ter duração adequada à pergunta, à evidência e à narrativa.
-- **Direção de arte:** preservar a direção de arte já aprovada e registrada nos guias e no pacote de cada episódio. O Gemini Notebook não deve impor automaticamente uma estética própria nem alterar paleta, tipografia, composição, tom, continuidade visual ou critérios de acessibilidade.
-- **Sequência operacional:** (1) esteira editorial prepara pesquisa, dossiê, roteiro, fontes permitidas, direção visual e orientações de metadados; (2) fundador gera o vídeo no Gemini Notebook; (3) vídeo é enviado manualmente pelo YouTube Studio com visibilidade **Privado**, sem agendamento, para avaliação; (4) após a avaliação humana inicial, vidIQ apoia a otimização de título, descrição, tags, palavras-chave e demais metadados disponíveis, além da inclusão de links para fontes, artigo de origem e links de afiliados quando forem genuinamente pertinentes; (5) metadados e links passam por conferência final; (6) somente autorização explícita do fundador permite tornar público ou agendar.
-- **Papel do vidIQ:** ferramenta de otimização posterior ao envio privado e à avaliação inicial; não é gerador do vídeo nem método de upload. Não pode alterar conclusões científicas, ressalvas, promessa, escopo ou direção de arte. Toda recomendação substantiva retorna ao editorial.
-- **Afiliados:** links somente quando houver relação real com o tema e utilidade para a audiência; nunca influenciam pauta, conclusão ou recomendação científica. Identificar claramente a natureza comercial/afiliada conforme as regras aplicáveis. Não inserir links por obrigação ou quando não houver pertinência.
-- **Restrições:** investimento financeiro zero; usar somente recursos gratuitos já disponíveis; sem OAuth, sincronização por API, automação de upload, Vercel ou novas integrações nesta sequência. Preservar D-014: não copiar abstracts nem textos integrais protegidos para o pacote ou para ferramentas externas; usar metadados, links e licenças verificadas.
-- **Revisão:** a avaliação privada não equivale à autorização de publicação. Revisar conteúdo, narração, imagens, legendas, acessibilidade, metadados, links e disclosures antes de pedir autorização final.
-- **Referências:** docs/editorial-multiformat-pipeline.md seção 11.9; docs/audiovisual-editorial.md; tarefas P0 em TASKS.md.
-
+- **Estado:** substituída pela D-024 em 2026-12-11; não utilizar como procedimento operacional.
+- **Registro histórico:** a sequência anterior previa preparar o pacote editorial, gerar o vídeo em uma plataforma externa, transferir manualmente para avaliação privada, revisar o conteúdo e otimizar metadados antes de eventual publicação.
+- **Regras preservadas:** investimento financeiro zero, direção de arte aprovada, D-014, revisão humana individual e autorização explícita do fundador antes de tornar qualquer vídeo público ou agendar.
+- **Motivo da substituição:** reduzir etapas manuais, manter a composição visual sob controle do projeto e gerar o artefato diretamente a partir do pacote editorial versionado.
 
 ### D-022 — Delegação condicional para preparação e publicação editorial
 - **Data:** 2026-12-11.
@@ -149,3 +142,15 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Recursos e monetização:** biblioteca reúne funções de acessibilidade documentadas oficialmente, sem comissão, e recomendações ligadas a artigos publicados e avaliadas editorialmente. Links afiliados exigem disclosure claro, finalidade, público, limitações, acessibilidade, privacidade, custo, alternativas e data de verificação. Não aceitar inserções pagas.
 - **Produtos e serviços próprios:** guias e produtos digitais dependem de validação de demanda; serviços dependem de escopo, qualificação, preço e condições claramente definidos antes de oferta pública. Não fazer promessas clínicas.
 - **Referências:** docs/distribution-measurement.md, docs/reader-privacy-and-participation.md e docs/monetization.md.
+
+
+### D-024 — HyperFrames como motor de renderização audiovisual
+- **Data:** 2026-12-11.
+- **Estado:** aprovada pelo fundador para implementação e validação técnica; integração à `main` depende de revisão do PR e CI verde.
+- **Decisão:** HyperFrames é o motor principal de composição e renderização audiovisual do 2ex-lab. O pacote editorial versionado é a fonte única de roteiro, storyboard, fontes, ressalvas e direção visual. O pipeline gera narração e transcrição localmente, sincroniza legendas e produz MP4 sem exigir cópia manual de conteúdo para outra plataforma.
+- **Primeiro alvo:** Episódio 01, master 16:9, 1920×1080, 30 fps, sete cenas e duração editorial prevista de 150–195 segundos, conforme `docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md`.
+- **Automação:** o GitHub Actions executa testes offline, renderização e verificações técnicas; disponibiliza MP4, SRT e relatórios como artifact autenticado por um dia. O artifact não é preview público nem armazenamento permanente.
+- **Limites científicos e editoriais:** o renderizador não pesquisa, não valida evidências e não altera roteiro ou conclusões. A revisão humana do roteiro e do vídeo é obrigatória. A paleta semântica segue D-013, mas os valores cromáticos exatos permanecem pendentes de inspeção da imagem-mestra.
+- **Distribuição:** nenhum upload, deploy, publicação ou agendamento automático. Qualquer transferência autorizada começa com visibilidade Privado; publicação pública ou agendamento exige autorização explícita posterior do fundador.
+- **Restrições:** R$ 0, sem APIs pagas, créditos comerciais, serviços de geração externos ou novos provedores. Preservar D-014 e D-002.
+- **Referência técnica:** `docs/hyperframes-episode-renderer.md` e `docs/audiovisual-editorial.md`.
