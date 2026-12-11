@@ -1,6 +1,6 @@
 ---
-title: "Uma escala para identificar estudantes 2e com altas habilidades e TDAH: o que foi validado no Brasil?"
-description: "Estudo brasileiro com 271 professores reduziu uma escala de 39 para 32 itens, mas ainda aponta limites e necessidade de novas validações."
+title: "Uma escala para identificar estudantes 2e com altas habilidades e TDAH: evidências iniciais no Brasil"
+description: "Estudo com 271 professores reduziu uma escala de 39 para 32 itens e apresenta evidências iniciais de validade, ainda sem normas nacionais definitivas."
 pubDate: 2026-12-11
 authors:
   - "2ex-lab"
