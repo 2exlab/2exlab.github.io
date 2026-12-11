@@ -4,6 +4,13 @@
 
 ## Próximas ações
 
+### P1 — Rascunho científico: motivação acadêmica em estudantes 2e (2026-12-11)
+- [x] Ler o artigo original de Ba et al. (2026), DOI `10.1177/01623532261433004`, e verificar método, amostra, resultados, licença e limitações.
+- [x] Ler estudo qualitativo complementar de Lenvik (2026), DOI `10.3390/educsci16091489`, e registrar limites dos dois casos.
+- [x] Preparar artigo autoral, dossiê e pacote editorial na branch `editorial/academic-motivation-2e-2026-12-11`.
+- [ ] Revisão humana do fundador; manter `editorialStatus: in-review` até aprovação individual.
+- [ ] Após aprovação, validar CI, integrar e executar o deploy manual autorizado.
+
 ### P0 — Publicação científica aprovada (2026-12-11)
 - [x] Concluir revisão humana e aprovação editorial individual dos seis artigos preparados nesta rodada.
 - [x] Integrar os quatro artigos de IA × 2e, coexistência autismo/TDAH, escala brasileira AH/SD + TDAH e processamento sensorial AH/SD + TDAH pelo PR #68.

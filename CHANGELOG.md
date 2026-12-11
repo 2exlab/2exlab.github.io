@@ -1,3 +1,9 @@
+## 2026-12-11 — Novo rascunho científico: motivação acadêmica em estudantes 2e
+- Lido o texto completo de Ba et al. (2026), DOI `10.1177/01623532261433004`, artigo Open Access sob CC BY 4.0.
+- Preparados artigo, dossiê e pacote editorial na branch `editorial/academic-motivation-2e-2026-12-11`; incorporado estudo qualitativo complementar de Lenvik (2026), DOI `10.3390/educsci16091489`, com apenas dois casos e sem inferência de eficácia.
+- Ressalva central preservada: diferença multivariada aparece nos relatos dos responsáveis, mas não nos autorrelatos infantis; TDAH e SLD são agregados nas análises principais e autismo foi excluído.
+- Artigo permanece `editorialStatus: in-review`; nenhuma revisão humana do fundador foi presumida e nenhum deploy foi realizado para este rascunho.
+
 ## 2026-12-11 — Deploy público dos seis artigos
 - Workflow manual `Deploy 2ex-lab to GitHub Pages` executado no commit `931a12e3753b4284c8cf1009dad0a525f7fe5ba9`; execução [#48810812433](https://github.com/2exlab/2exlab.github.io/actions/runs/48810812433) concluída com sucesso.
 - Jobs `build` e `deploy` concluídos; validação de páginas/links internos e submissão do sitemap ao IndexNow concluídas.
