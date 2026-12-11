@@ -69,7 +69,7 @@ jobs:
           print(f"Validated MP4: 1920x1080, {duration:.2f}s, audio present")
           PY
 
-      - name: Preserve authenticated review artifact for one day
+      - name: Preserve short-lived review artifact for one day
         uses: actions/upload-artifact@v4
         with:
           name: 2exlab-episode-01-review
