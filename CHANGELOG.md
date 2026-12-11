@@ -1,3 +1,9 @@
+## 2026-12-11 — Nova síntese sobre experiências escolares de adultos autistas 2e
+- Avaliado o estudo aberto Townend et al. (2026), DOI `10.3390/educsci16081254`, com entrevistas retrospectivas de 17 adultos autistas com altas habilidades de Austrália, Estados Unidos e Canadá.
+- Preparados artigo interno, dossiê científico e pacote editorial na branch `editorial/adult-autistic-2e-education-experiences-2026-12-11`.
+- Registrados critérios heterogêneos de identificação (15 diagnósticos formais de autismo, 2 autodeclarações; evidências psicométricas históricas ou TOPF >90º percentil para altas habilidades), barreiras, facilitadores e limites do estudo qualitativo retrospectivo.
+- Artigo permanece `in-review`; sem aprovação humana, integração ou deploy.
+ 
 ## 2026-12-11 — Higiene operacional, dependências e reconciliação da descoberta
 - PR #39 integrado à `main` por squash commit `e8ab8053344adae66267b30c3dedea4aa3f61ca3`: atualização de `actions/checkout` v4 → v7 em seis workflows. CI do PR aprovado em [#48360627591](https://github.com/2exlab/2exlab.github.io/actions/runs/48360627591); validação da `main` após o merge concluída com sucesso no build [#563](https://github.com/2exlab/2exlab.github.io/actions/runs/48802002423).
 - PR #52 convertido em draft: contém inbox de descoberta de 07/12 anterior às correções do PR #65, com 11.476 linhas adicionadas; não integrar nem usar como base de dados atual. A branch permanece porque PR #53 depende dela.
