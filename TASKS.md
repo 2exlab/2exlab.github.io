@@ -117,7 +117,6 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] Confirmar presença de `SECURITY.md` e `.github/dependabot.yml`; `package-lock.json` permanece ausente.
 - [x] Preparar SECURITY.md com canal privado institucional e escopo proporcional à arquitetura estática.
 - [x] Configurar Dependabot semanal para GitHub Actions, com limite de três PRs abertos.
-- [ ] Gerar e validar `package-lock.json` genuíno antes de habilitar Dependabot npm, `npm ci` ou `npm audit` no CI.
 - [ ] Avaliar CodeQL sem duplicar eventual configuração padrão habilitada pelo GitHub.
 - [ ] Revisar permissões e referências das Actions em todos os workflows.
 - [x] Validar configuração por PR: build do PR #36 concluído com sucesso (workflow #294); integração ainda depende da validação final.
