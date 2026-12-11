@@ -257,85 +257,31 @@ Preparar título, descrição, palavras-chave/tags e demais metadados exclusivam
 - Não afirmar que o vídeo possui artigo correspondente até conferir a URL publicada e seu conteúdo.
 - Antes de qualquer alteração, apresentar o pacote completo de metadados para revisão humana. Só gravar alterações depois de aprovação explícita.
 
-### 11.3 Geração, transferência e publicação
+### 11.3 Renderização, revisão e distribuição — D-024
 
-- Preservar integralmente o fluxo HyperFrames já validado: templates, composição, identidade visual, renderização e etapas aprovadas não devem ser alterados para resolver problemas de transferência.
-- O arquivo final de vídeo deve ser transferido para o YouTube sem serviços pagos, cobrança por uso, cartões ou créditos pagos.
-- Padrão operacional escolhido em 05/12/2026: simplificar revisão e publicação usando o YouTube Studio diretamente, sem depender do vidIQ. Não introduzir OAuth, Colab, Vercel, integrações não oficiais ou ferramentas adicionais sem necessidade comprovada.
-- A transferência direta do MP4 do fluxo HyperFrames para o YouTube Studio ainda deve ser tratada como etapa técnica a validar até que o procedimento seja executado com sucesso e registrado. Não declarar uma integração automática que não tenha sido testada.
-- O vídeo deve permanecer **Privado** durante a revisão. Não usar “Não listado” como padrão e não alterar a privacidade para público sem aprovação explícita.
-- Não publicar automaticamente. O responsável revisa o vídeo no YouTube e aprova separadamente qualquer mudança de visibilidade.
-- O uso anterior do vidIQ no envio do vídeo 2042 é um registro histórico de execução, não autorização para manter o vidIQ como dependência da esteira futura.
+A geração audiovisual é executada pelo renderizador HyperFrames, diretamente a partir do pacote editorial versionado. O pipeline prepara e renderiza; não publica.
 
-### 11.4 Registro obrigatório por vídeo
+1. **Renderização:** compor cenas, gerar narração local, transcrever, alinhar legendas e renderizar o MP4.
+2. **Validação:** verificar dimensões, duração, áudio, alinhamento, layout, contraste e integridade do arquivo.
+3. **Artifact:** disponibilizar MP4, SRT e relatórios como artifact autenticado e temporário, sem URL pública.
+4. **Revisão humana:** assistir ao vídeo completo e conferir conteúdo, voz, pronúncia, imagens, legendas, acessibilidade, direitos, créditos e metadados.
+5. **Transferência:** não automatizar upload. Se houver autorização específica, enviar manualmente como Privado para avaliação.
+6. **Publicação:** manter privado até autorização explícita posterior do fundador para tornar público ou agendar.
 
-Manter um registro único por peça audiovisual com os seguintes campos:
+Não criar previews públicos, deploys, hospedagem temporária ou integrações de upload. Não introduzir serviços externos de geração, cobrança por uso, créditos, cartões ou APIs comerciais. Preservar D-014, D-002 e a direção de arte aprovada. A paleta semântica segue D-013, mas os valores cromáticos exatos dependem da inspeção da imagem-mestra original.
+
+### 11.4 Registro mínimo por peça audiovisual
 
 | Campo | Regra |
 | --- | --- |
-| Identificador interno | Nome/ID do arquivo renderizado, sem tratá-lo como pauta |
-| Artigo de origem | URL exata do artigo publicado no 2ex-lab |
-| Versão do artigo | Commit/versão ou data de atualização consultada |
-| Arquivo final | Nome do MP4 e confirmação de renderização |
-| Ferramenta de geração | HyperFrames e referência da sessão, quando disponível |
-| Transferência | Método realmente utilizado e estado do teste |
-| URL do YouTube | Link confirmado pelo YouTube |
-| Privacidade | Privado durante revisão; mudança exige aprovação |
-| Metadados | Título, descrição e tags derivados do artigo |
+| Identificador interno | Nome/ID do pacote e do MP4 |
+| Artigo de origem | URL canônica do artigo publicado |
+| Versão do pacote | Commit/versão consultada |
+| Render | Dimensões, duração e resultado do CI |
+| Artifact | Nome, data e expiração do artifact autenticado |
+| Legendas | Arquivo SRT e estado da revisão |
 | Revisão | Estado da conferência de conteúdo, vídeo e metadados |
 | Aprovação | Aprovação humana explícita e data |
-| Publicação | Estado, data e URL final |
+| Publicação | Estado, data e URL final, somente quando autorizada |
 
-Não preencher campos desconhecidos com suposições. Marcar como “pendente de verificação” e não avançar etapas que dependam deles.
-
-### 11.5 Registro de execução — vídeo 2042
-
-- Arquivo: `2042.mp4`.
-- Vídeo no YouTube: https://www.youtube.com/watch?v=N5XyfGukbpw
-- YouTube Studio: https://studio.youtube.com/video/N5XyfGukbpw/edit
-- Estado confirmado: **Privado**, para revisão.
-- Geração: HyperFrames; preservar a produção já validada.
-- Transferência histórica: o envio foi concluído via vidIQ. Essa execução não altera a decisão posterior de simplificar a esteira futura usando o YouTube Studio diretamente.
-- Artigo específico de origem: **pendente de identificação e confirmação**. Não associar o vídeo a qualquer artigo por inferência.
-- Título, descrição e tags definitivos derivados do artigo: **pendentes**. Não modificar os metadados atuais antes de localizar o artigo e apresentar o pacote para aprovação.
-- Não alterar a privacidade nem publicar publicamente sem nova aprovação explícita.
-
-### 11.6 Regra de continuidade e prevenção de retrabalho
-
-Ao retomar qualquer tarefa do 2ex-lab, consultar primeiro este documento e os registros do GitHub antes de perguntar ao responsável ou repetir etapas. Reutilizar decisões, URLs, IDs, resultados de testes e aprovações já documentados. Solicitar ao responsável somente a informação realmente ausente e impossível de recuperar; nunca pedir que repita dados já registrados.
-
-A sequência padrão é: **artigo publicado identificado → pacote derivado de metadados → revisão/aprovação humana → render HyperFrames preservado → transferência para YouTube Studio → revisão privada → aprovação explícita de publicação**. Se uma etapa falhar, corrigir apenas essa etapa, sem reiniciar ou alterar partes já validadas.
-
-### 11.7 Novo teste de ponta a ponta — Episódio 01 (05/12/2026)
-
-- Reinício seguro a partir de artigo publicado no site, sem reutilizar nem modificar o vídeo 2042.
-- Artigo selecionado: “Altas habilidades e dificuldades de aprendizagem: o que uma pesquisa recente acrescenta ao debate sobre 2e”.
-- URL canônica: https://2exlab.github.io/pesquisas/altas-habilidades-dificuldades-aprendizagem-2e/
-- Arquivo de origem: `src/content/pesquisas/altas-habilidades-dificuldades-aprendizagem-2e.md`.
-- Estado editorial verificado no repositório: `published`; revisão humana registrada em 2026-12-03.
-- Pacote de produção criado em `docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md`.
-- O pacote contém enquadramento, roteiro falado, storyboard/direção visual, acessibilidade, metadados derivados do artigo e checklist de revisão.
-- Ressalvas científicas obrigatórias preservadas: estudo realizado na França; 301 crianças de 7 a 16 anos; divergências relatadas entre tabela e texto; análise de limiares exploratória; necessidade de replicação; não constitui critério diagnóstico nem pode ser aplicado diretamente ao Brasil.
-- Título, descrição e tags do YouTube estão apenas propostos no pacote; não foram gravados no YouTube.
-- Sessão HyperFrames de referência: https://hyperframes.studio/mcp-sessions/1dc087a4-fd89-4aa8-bcf5-32c5c4bc2314.
-- Estado: seleção, roteiro e pacote preparados; renderização/MP4, transferência para YouTube Studio e revisão privada ainda pendentes.
-- Limite operacional: não há, nesta sessão, uma ação HyperFrames conectada que permita executar o render diretamente. Não substituir por ferramenta paga, não alterar templates e não alegar que o MP4 foi gerado. Retomar pela sessão HyperFrames e pelo pacote versionado acima.
-- Segurança: qualquer transferência para YouTube deve iniciar como **Privado**; publicação pública depende de aprovação explícita posterior.
-
-
-### 11.8 Fluxo audiovisual vigente — HyperFrames (D-024, 11/12/2026)
-
-Esta seção substitui as sequências históricas de produção audiovisual. A execução dos próximos episódios deve seguir exclusivamente o procedimento abaixo.
-
-1. **Pacote editorial:** a esteira prepara pergunta, público, promessa, dossiê, afirmações rastreáveis, roteiro, direção de arte, storyboard, acessibilidade, artigo canônico e metadados derivados. Aplicar D-014: somente metadados, links, proveniência e licenças verificadas; não copiar abstracts/resumos nem textos integrais de terceiros.
-2. **Render:** HyperFrames consome o pacote versionado. Narração e transcrição são processadas localmente; legendas são sincronizadas e entregues em MP4 e SRT. O Episódio 01 usa 16:9, 1920×1080, 30 fps e sete cenas, conforme seu pacote de produção.
-3. **Validação automática:** GitHub Actions executa testes offline, diagnósticos HyperFrames e render. O CI confere dimensões, duração, áudio, alinhamento e integridade do artefato.
-4. **Artifact de revisão:** MP4, SRT e relatórios são disponibilizados por um dia como artifact autenticado. Não criar preview público, Pages temporário, deploy ou armazenamento permanente.
-5. **Revisão humana:** assistir ao vídeo completo e revisar fidelidade científica, narrativa, voz, pronúncia, imagens, legendas, acessibilidade, direitos, créditos e direção de arte. A aprovação do artigo não aprova o vídeo.
-6. **Transferência:** nenhuma transferência é automática. Se houver autorização específica, enviar manualmente ao YouTube Studio como Privado para avaliação; manter privado até autorização explícita posterior para publicar ou agendar.
-7. **Metadados e links:** título, descrição, tags, thumbnail e links devem derivar do artigo e do pacote editorial aprovado. Não criar promessa, causalidade, diagnóstico ou resultado que as fontes não sustentem.
-8. **Registro:** guardar o estado do pacote, commit de origem, resultado do CI, nome do artifact, estado da revisão e eventual autorização. Não preencher dados desconhecidos por inferência.
-
-**Guardrails obrigatórios:** investimento financeiro zero; D-014; privacidade; revisão humana; autorização explícita para publicação; nenhuma ferramenta externa de geração; nenhum upload, deploy ou agendamento automatizado. A paleta semântica de D-013 só pode ser declarada fiel após comparação com a imagem-mestra original e seus valores exatos.
-
-**Responsabilidades:** a esteira científica prepara o conteúdo; HyperFrames compõe e renderiza; GitHub Actions valida e disponibiliza o artifact temporário; o fundador revisa o vídeo e autoriza separadamente qualquer transferência ou publicação.
+Não preencher campos desconhecidos com suposições. Marcar como pendente e não avançar etapas que dependam deles.
