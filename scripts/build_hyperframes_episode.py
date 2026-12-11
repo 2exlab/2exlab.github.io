@@ -121,16 +121,16 @@ def wrap_caption(value,limit=58):
 
 def diagram(index):
     if index in (1,6):
-        return '<div class="diagram dual"><div class="path path-a">CAPACIDADES</div><div class="path path-b">NECESSIDADES DE APOIO</div><div class="coexist">COEXISTEM<br>NA MESMA PESSOA</div></div>'
+        return '<div class="diagram dual"><div class="path path-a">FACILIDADE EM UMA TAREFA</div><div class="path path-b">ESFORÇO EM OUTRA</div><div class="coexist">AS DUAS EXPERIÊNCIAS<br>NA MESMA PESSOA</div></div>'
     if index==2:
-        return '<div class="diagram overlap"><div class="circle circle-a">ALTAS<br>HABILIDADES</div><div class="circle circle-b">DIFICULDADES<br>OU CONDIÇÕES</div><div class="overlap-label">2e</div></div>'
+        return '<div class="diagram overlap"><div class="circle circle-a">POTENCIALIDADES</div><div class="circle circle-b">NECESSIDADES<br>DE APOIO</div><div class="overlap-label">2e</div></div>'
     if index==3:
-        return '<div class="diagram metrics"><div class="metric"><strong>301</strong><span>crianças</span></div><div class="metric"><strong>7–16</strong><span>anos</span></div><div class="metric"><strong>FR</strong><span>França</span></div></div>'
+        return '<div class="diagram metrics"><div class="metric"><strong>301</strong><span>crianças</span></div><div class="metric"><strong>7–16</strong><span>anos</span></div><div class="metric"><strong>FR</strong><span>França</span></div><div class="group-shapes"><span></span><span></span><span></span></div></div>'
     if index==4:
-        return '<div class="diagram profile"><div>RESULTADOS</div><div>CONTEXTO</div><div>PERFIL COMPLETO</div></div>'
+        return '<div class="diagram profile"><div class="sheet">FICHA DE AVALIAÇÃO</div><div class="expansion">→</div><div class="context"><span>CONTEXTO</span><span>MÚLTIPLAS DIMENSÕES</span></div></div>'
     if index==5:
-        return '<div class="diagram cautions"><div>CONTEXTO FRANCÊS</div><div>ANÁLISE EXPLORATÓRIA</div><div>REPLICAÇÃO NECESSÁRIA</div></div>'
-    return '<div class="diagram closing"><strong>2ex-lab</strong><i></i><small>CIÊNCIA · TECNOLOGIA · EXPERIÊNCIA HUMANA</small></div>'
+        return '<div class="diagram cautions"><div>CONTEXTO FRANCÊS</div><div>DIVERGÊNCIAS RELATADAS</div><div>NECESSIDADE DE REPLICAÇÃO</div></div>'
+    return '<div class="diagram closing"><strong>2ex-lab</strong><i></i><small>LEIA O ARTIGO</small></div>'
 
 def caption_html(index,text_value):
     cid=f"caption-{index:03d}"; safe=html.escape(wrap_caption(text_value)).replace("\n","<br>")
@@ -178,10 +178,9 @@ h1{{font-size:66px;line-height:1.08;letter-spacing:-.025em;margin:0 0 28px;max-w
 .overlap .circle{{position:absolute;width:340px;height:340px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-size:24px;font-weight:700;line-height:1.35;border:3px solid var(--teal);background:rgba(0,128,128,.18)}}
 .circle-a{{left:4%}}.circle-b{{right:4%;border-color:var(--amber)!important;background:rgba(218,165,32,.15)!important}}
 .overlap-label{{position:relative;z-index:2;background:var(--navy);border:2px solid var(--muted);border-radius:50%;width:120px;height:120px;display:grid;place-items:center;font-size:42px;font-weight:800}}
-.metrics{{gap:18px;align-items:stretch}}.metric{{flex:1;border:2px solid var(--teal);border-radius:18px;padding:34px 20px;display:flex;flex-direction:column;justify-content:center;text-align:center}}
-.metric:nth-child(2){{border-color:var(--amber)}}.metric strong{{font-size:65px;color:var(--amber)}}.metric span{{font-size:24px;color:var(--muted);margin-top:14px}}
-.profile{{flex-direction:column;gap:22px}}.profile div{{width:78%;padding:28px;border:2px solid var(--teal);border-radius:14px;font-size:26px;letter-spacing:.12em;text-align:center}}
-.profile div:nth-child(2){{width:88%;border-color:var(--amber)}}.profile div:nth-child(3){{width:100%;background:var(--teal);font-weight:800}}
+.metrics{{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr auto;gap:18px;align-items:stretch}}.metric{{border:2px solid var(--teal);border-radius:18px;padding:30px 16px;display:flex;flex-direction:column;justify-content:center;text-align:center}}
+.metric:nth-child(2){{border-color:var(--amber)}}.metric strong{{font-size:65px;color:var(--amber)}}.metric span{{font-size:24px;color:var(--muted);margin-top:14px}}.group-shapes{{grid-column:1/-1;display:flex;justify-content:space-evenly;align-items:center;padding:8px}}.group-shapes span{{width:62px;height:62px;border:3px solid var(--teal);border-radius:50%;background:rgba(255,255,255,.04)}}.group-shapes span:nth-child(2){{border-color:var(--amber)}}
+.profile{{flex-direction:row;gap:18px}}.profile .sheet,.profile .context{{padding:34px 26px;border:2px solid var(--teal);border-radius:14px;font-size:25px;letter-spacing:.08em;text-align:center;min-width:210px}}.profile .expansion{{font-size:52px;color:var(--amber)}}.profile .context{{display:flex;flex-direction:column;gap:24px;border-color:var(--amber)}}.profile .context span:last-child{{font-weight:800;color:var(--amber)}}
 .cautions{{flex-direction:column;gap:28px}}.cautions div{{width:100%;padding:30px;border-left:8px solid var(--amber);background:rgba(255,255,255,.07);font-size:26px;letter-spacing:.08em}}
 .closing{{flex-direction:column;gap:24px}}.closing strong{{font-size:94px;font-weight:800;letter-spacing:-.04em}}.closing i{{width:110px;height:8px;background:var(--amber);display:block}}
 .closing small{{font-size:22px;letter-spacing:.12em;color:var(--muted)}}</style></head><body>
