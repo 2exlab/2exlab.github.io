@@ -119,7 +119,8 @@
 - [ ] Validar build, Astro check, links internos, sitemap e acessibilidade no CI do PR; corrigir eventuais regressões.
 - [ ] Conferir no Search Console se https://2exlab.github.io/sitemap.xml já está submetido/processado; se não, submeter uma única vez e acompanhar o estado.
 - [ ] Reinspecionar homepage, páginas centrais e artigos prioritários após o Google processar o sitemap.
-- [ ] Pesquisar programas de afiliados compatíveis com Brasil, termos, custos, payout, restrições de nicho e requisitos; não criar contas nem fornecer dados financeiros sem necessidade/autorização.
+- [x] Pesquisar programas de afiliados compatíveis com Brasil: Awin (inscrição publisher gratuita, programas individuais sujeitos a aprovação), Amazon Associados (três vendas qualificadas em 180 dias; adiar candidatura) e Hotmart (cadastro gratuito, seleção de produtos exige diligência reforçada). Relatório em docs/affiliate-programs-research.md; nenhuma conta ou dado financeiro foi enviado.
+- [ ] Após indexação e sinais iniciais de audiência, reavaliar a candidatura à Awin e programas específicos; não aderir a produtos genéricos.
 - [ ] Selecionar os primeiros recursos apenas após avaliação individual de utilidade, evidência, acessibilidade, privacidade, custo e alternativas; não inventar recomendações ou links comissionados.
 - [ ] Validar demanda antes de desenvolver produtos digitais próprios ou publicar ofertas de serviços; manter serviços clínicos fora do escopo.
 - [ ] Atualizar o baseline mensal após surgirem dados orgânicos e vídeos públicos; nenhuma publicação audiovisual sem seguir D-021.
