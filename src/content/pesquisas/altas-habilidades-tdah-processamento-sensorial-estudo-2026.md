@@ -29,6 +29,8 @@ Crianças com altas habilidades/superdotação e transtorno do déficit de aten�
 
 O resultado mais específico foi uma associação entre a combinação de altas habilidades e TDAH e uma pontuação menor em registro sensorial — dimensão que descreve a facilidade com que estímulos são percebidos. Os autores interpretam esse padrão como possível maior atenção a estímulos do ambiente e dificuldade de filtragem. Entretanto, os efeitos foram pequenos, as medidas vieram dos relatos dos pais e o estudo não incluiu crianças autistas.
 
+Este estudo excluiu crianças com transtorno do espectro autista. Para uma análise de outra população e outro recorte, veja [Processamento sensorial, autismo e participação no ambiente](/pesquisas/processamento-sensorial-autismo-ambiente-participacao/); os resultados dos dois trabalhos não devem ser tratados como se viessem da mesma amostra.
+
 ## O que a pesquisa investigou?
 
 Matthieu Johnson-Constantin e colaboradores publicaram o estudo em *Gifted Child Quarterly*. A pesquisa examinou sensibilidade e processamento sensorial em crianças com altas habilidades intelectuais, TDAH ou ambos.
