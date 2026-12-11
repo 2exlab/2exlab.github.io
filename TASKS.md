@@ -117,7 +117,7 @@
 - [x] Criar /privacidade/ com descrição factual dos dados e recursos atualmente presentes.
 - [x] Adicionar CTA de participação, compartilhamento Bluesky e cópia de link nos artigos; adicionar links institucionais e novas rotas ao sitemap.
 - [x] Registrar baseline e rotina mínima em docs/distribution-measurement.md; atualizar política de monetização e padrão Evergreen.
-- [x] CI do PR validado na execução #629: testes offline, Astro/TypeScript, build e validação de páginas/links internos concluídos com sucesso. A última alteração posterior na página de recursos foi apenas textual; nenhuma lógica funcional foi alterada.
+- [x] CI do PR validado na execução #633 (commit 63125cad): testes offline, Astro/TypeScript, build e validação de páginas/links internos concluídos com sucesso.
 - [ ] Revisão humana final do conteúdo, leitura em dispositivo móvel e navegação por teclado/contraste antes de integrar à main.
 - [ ] Conferir no Search Console se https://2exlab.github.io/sitemap.xml já está submetido/processado; se não, submeter uma única vez e acompanhar o estado.
 - [ ] Reinspecionar homepage, páginas centrais e artigos prioritários após o Google processar o sitemap.
