@@ -63,14 +63,14 @@ Não inventar dados, gráficos, imagens de estudos ou citações. Não usar imag
 
 ## 6. Experiência audiovisual e formato
 
-O formato deve ser escolhido em função da pergunta, da audiência, da evidência e do valor explicativo. Não presumir que todo conteúdo deva ser podcast, conversa, apresentação de slides ou Video Overview.
+O formato deve ser escolhido em função da pergunta, da audiência, da evidência e do valor explicativo. Não presumir que todo conteúdo deva ser podcast, conversa ou apresentação de slides.
 
 Avaliar, sem compromisso prévio:
 - vídeo narrado com infográficos;
 - explicação visual com apresentador ou voz;
 - conversa/entrevista, quando houver participantes reais e contribuição substantiva;
 - demonstração de tecnologia, quando o uso real for relevante e verificável;
-- Video Overview ou outros recursos assistidos por IA, como rascunho ou alternativa de produção, nunca como autoridade editorial.
+- Renderização narrativa e visual própria, com HyperFrames, quando adequada à pergunta e ao pacote editorial.
 
 Não fixar duração por hábito. Usar apenas o tempo necessário para responder bem à pergunta. Um formato mais curto só é adequado se preservar contexto e ressalvas essenciais. Shorts devem tratar uma ideia completa, não funcionar apenas como teaser.
 
@@ -96,10 +96,9 @@ Não confiar cegamente em legendas automáticas, transcrições ou narração ge
 - Não ativar assinaturas, APIs pagas, serviços externos ou integrações não oficiais sem autorização expressa.
 - IA pode auxiliar pesquisa, organização, storyboard, roteiro, imagens de apoio e edição; toda saída deve ser verificada.
 - Não inserir dados pessoais, material confidencial ou conteúdo sem direito de uso em ferramentas externas.
-- Gemini Notebook é a ferramenta de geração audiovisual no fluxo vigente D-021. Embora exista documentação histórica de API/sincronizador, OAuth e ingestão por API não fazem parte do procedimento operacional atual; não configurar nem executar essa integração sem nova decisão expressa. A inclusão do pacote é manual pela interface. Não enviar artigos de terceiros como fontes diretas; preservar D-014.
-- Video Overview/Audio Overview não é formato obrigatório nem substitui roteiro, verificação das fontes e revisão humana. A API ainda não gera artefatos/Video Overview; essa etapa permanece na interface e deve ser revisada.
-- Não assumir sincronização automática do site nem disponibilidade permanente de funcionalidades de ferramentas externas.
-- **Fluxo operacional vigente (D-021):** gerar vídeos, inclusive documentários e vídeos longos quando a pauta exigir, diretamente no Gemini Notebook; preservar a direção de arte aprovada; enviar manualmente pelo YouTube Studio como Privado para avaliação; somente após a avaliação inicial usar vidIQ para otimizar metadados e links; manter privado até autorização explícita. Não configurar OAuth, sincronização por API ou upload automatizado neste fluxo.
+- HyperFrames é o motor de composição e renderização do 2ex-lab (D-024). O pacote editorial versionado fornece roteiro, storyboard, fontes permitidas, ressalvas e direção visual. A narração e a transcrição são processadas localmente; o alinhamento abaixo de 80% interrompe o render. O MP4 e o arquivo SRT são entregues como artifact autenticado e temporário para revisão.
+- O renderizador não pesquisa, não valida afirmações científicas e não altera o roteiro. Não copiar abstracts/resumos ou textos integrais de terceiros; preservar D-014.
+- O workflow não faz upload, deploy, publicação, agendamento ou preview público. Se houver autorização posterior para transferência, o envio começa como Privado para revisão humana; tornar público ou agendar exige autorização explícita adicional.
 
 ## 9. Revisão humana e autorização de publicação
 
