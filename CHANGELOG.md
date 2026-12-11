@@ -1,3 +1,11 @@
+## 2026-12-11 — Publicação autorizada de artigos científicos
+- Revisão humana e aprovação expressa do fundador registradas para os seis artigos preparados nesta rodada; revisor e data identificados nos metadados de cada artigo.
+- PR #68 integrou quatro artigos (IA × 2e; coexistência autismo/TDAH; escala brasileira AH/SD + TDAH; processamento sensorial AH/SD + TDAH) pelo squash commit c7ce6c4dab9a067bdfce704921556158f59e784b.
+- PR #71 integrou o artigo sobre perfis de leitura e escrita em adolescentes com altas habilidades e dislexia pelo squash commit 4d79d3f1fb0a5fad7ee4885389019023e15c09a6.
+- Esta atualização integra o artigo sobre experiências escolares de adultos autistas com altas habilidades, DOI 10.3390/educsci16081254, com dossiê e pacote editorial.
+- Os artigos mantêm limites metodológicos e de generalização; nenhum conteúdo protegido de terceiros foi reproduzido.
+- Os builds dos PRs #68 e #71 passaram. A validação pós-merge da main e o deploy manual permanecem etapas separadas.
+ 
 ## 2026-12-11 — Publicação de artigo sobre leitura e escrita na 2e com dislexia
 - Revisão humana e aprovação expressa do fundador concluídas em 2026-12-11; artigo publicado com revisor humano identificado.
 - Integrados o artigo autoral, o dossiê científico e o pacote editorial de Alonso Benito, Pérez Sánchez & Bueno Villaverde (2026), DOI `10.3390/jintelligence14060108`.
@@ -11,7 +19,7 @@
  
 ## 2026-12-11 — CI final do PR #68
 - Build #589 do HEAD `807755affc76e37f59c56efcac59ef38d58e72e5` aprovado: validação da automação científica, testes offline editoriais/científicos, diagnóstico Astro/TypeScript, build Astro e verificação de páginas/links internos. [Execução #589](https://github.com/2exlab/2exlab.github.io/actions/runs/48806851841).
-- PR #68 permanece draft e os quatro artigos continuam `in-review`; CI não substitui revisão humana nem autoriza publicação.
+- PR #68 integrado à main pelo squash commit c7ce6c4dab9a067bdfce704921556158f59e784b; os quatro artigos foram aprovados pelo fundador, marcados como published e integrados após CI verde.
 
 ## 2026-12-11 — Complemento de evidência conceitual na pauta de IA × 2e
 - Na revisão científica do PR #68, identificada e lida a contribuição teórica Ronksley-Pavia & Munro (2026), DOI `10.3390/educsci16070990`, publicada em 23/06/2026, antes da busca ERIC (20/08/2026) da revisão de Alsamiri. O artigo não aparece na bibliografia da revisão de escopo.
@@ -29,13 +37,13 @@
 - Identificada a revisão sistemática Radhakrishnan et al. (2026), DOI `10.3390/educsci16060941`, mas confirmado que o artigo correspondente já existe e está publicado em `src/content/pesquisas/intervencoes-estudantes-autistas-altas-habilidades-2e.md`; nenhuma duplicata criada.
 - Avaliada a revisão de escopo Alsamiri (2026), DOI `10.3389/fpsyg.2026.1927003`: 65 registros, cinco textos completos e dois estudos elegíveis; apenas um envolveu estudantes reais. Limitações: ERIC como base principal, triagem por um revisor, idioma inglês, protocolo não registrado publicamente e sem busca dedicada de literatura cinzenta.
 - Avaliada a revisão narrativa estruturada Adamou (2026), DOI `10.3390/brainsci16121345`, e o estudo primário EPINED de Canals et al. (2024), DOI `10.1002/aur.3146`. O conteúdo diferencia triagem, diagnóstico confirmado e registro administrativo; não extrapola a estimativa espanhola para o Brasil.
-- Criados quatro artigos autorais em status `in-review`, quatro dossiês e quatro pacotes editoriais na branch `editorial/research-drafts-ai-2e-adhd-autism-2026-12-11`. Nenhum abstract, texto integral, item de escala ou figura de terceiros foi copiado. Nenhum artigo foi publicado ou integrado à `main`.
+- Preparados quatro artigos autorais, cinco dossiês científicos/contextuais e quatro pacotes editoriais. Após revisão humana e autorização expressa do fundador em 2026-12-11, os quatro artigos foram publicados e integrados pelo PR #68 (squash c7ce6c4dab9a067bdfce704921556158f59e784b). Nenhum abstract, texto integral, item de escala ou figura de terceiros foi copiado.
 - Incluído estudo brasileiro de Ogeda & Omote (2026), DOI `10.1590/1980-54702026v32e0084`: 271 professores de 24 escolas da região de Marília/SP; escala reduzida de 39 para 32 itens; CFI/TLI melhoram, mas RMSEA/SRMR permanecem ligeiramente acima de 0,08; autores recomendam novas validações e normatização. Não tratar os percentuais da amostra como prevalência nem a escala como diagnóstico.
 - D-022 registra autorização operacional condicional para o agente preparar e publicar artigos que cumpram os critérios, sem revogar D-002: revisão humana e aprovação individual continuam obrigatórias.
-- A revisão humana individual e aprovação editorial do fundador continuam obrigatórias; nenhum deploy foi executado.
-- Incluído estudo original de Johnson-Constantin et al. (2026), DOI `10.1177/00169862261448142`: 209 crianças em quatro grupos; interação entre altas habilidades e TDAH observada em registro sensorial, com efeitos pequenos. Medidas parentais, amostra canadense e exclusão de TEA limitam generalização; não extrapolar para 2e autista.
+- A revisão humana individual foi concluída e a aprovação editorial do fundador registrada em 2026-12-11; os quatro artigos têm humanReviewedBy e humanReviewedAt preenchidos. O deploy de produção segue dependente do workflow manual.
+- Incluído estudo original de Johnson-Constantin et al. (2026), DOI `10.1177/00169862261448142`: 209 crianças em quatro grupos; interação entre altas habilidades e TDAH observada em registro sensorial. Os coeficientes estão em escala logarítmica e não devem ser classificados como pequenos apenas pela magnitude numérica. Medidas parentais, amostra canadense e exclusão de TEA limitam generalização; não extrapolar para 2e autista.
 - A revisão sistemática sobre intervenções para estudantes autistas com altas habilidades já estava coberta por artigo publicado em 28/11, portanto foi descartada como pauta duplicada.
-- Próxima etapa: CI da branch, inspeção dos artigos e revisão humana; manter descoberta automática pendente até o fundador executar manualmente o workflow corrigido.
+- Próxima etapa: concluir a integração dos dois artigos restantes após CI verde; manter a descoberta automática pendente até executar o workflow corrigido a partir da main.
 
 ## 2026-12-11 — Higiene operacional, dependências e reconciliação da descoberta
 - PR #39 integrado à `main` por squash commit `e8ab8053344adae66267b30c3dedea4aa3f61ca3`: atualização de `actions/checkout` v4 → v7 em seis workflows. CI do PR aprovado em [#48360627591](https://github.com/2exlab/2exlab.github.io/actions/runs/48360627591); validação da `main` após o merge concluída com sucesso no build [#563](https://github.com/2exlab/2exlab.github.io/actions/runs/48802002423).
