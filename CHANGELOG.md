@@ -1,3 +1,11 @@
+## 2026-12-11 — Higiene operacional, dependências e reconciliação da descoberta
+- PR #39 integrado à `main` por squash commit `e8ab8053344adae66267b30c3dedea4aa3f61ca3`: atualização de `actions/checkout` v4 → v7 em seis workflows. CI do PR aprovado em [#48360627591](https://github.com/2exlab/2exlab.github.io/actions/runs/48360627591); execução pós-merge não retornou no conector e permanece sem confirmação.
+- PR #52 convertido em draft: contém inbox de descoberta de 07/12 anterior às correções do PR #65, com 11.476 linhas adicionadas; não integrar nem usar como base de dados atual. A branch permanece porque PR #53 depende dela.
+- PR #63 continua draft e pausado; descrição operacional foi simplificada para refletir D-021 (upload Privado) e proibir qualquer atividade com o MP4 até nova solicitação.
+- Confirmado que `SECURITY.md` e `.github/dependabot.yml` existem na `main`; `package-lock.json` não existe. Tentativa de clone para gerar lockfile falhou por erro de resolução DNS de `github.com`; nenhuma dependência foi instalada nem alterada localmente.
+- Nenhum deploy, publicação científica, upload audiovisual ou alteração de conteúdo público foi realizado.
+- Próximo passo: executar manualmente o workflow de descoberta corrigido a partir da `main`, revisar o novo inbox e então reconciliar o dossiê/pacote autoral do PR #53 sem carregar inbox histórico.
+
 ## 2026-12-09 — Integridade dos metadados científicos corrigida (PR #65)
 - Inspeção do inbox de descoberta de 2026-12-07 encontrou uma publicação futura e 19 valores PMCID não canônicos.
 - PR #65 integrado à `main` pelo squash commit `7f7903e2971247f34cb4dab1ad289e8ed0fc5449`.
