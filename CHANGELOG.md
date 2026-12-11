@@ -4,7 +4,7 @@
 - PR #71 integrou o artigo sobre perfis de leitura e escrita em adolescentes com altas habilidades e dislexia pelo squash commit 4d79d3f1fb0a5fad7ee4885389019023e15c09a6.
 - Esta atualização integra o artigo sobre experiências escolares de adultos autistas com altas habilidades, DOI 10.3390/educsci16081254, com dossiê e pacote editorial.
 - Os artigos mantêm limites metodológicos e de generalização; nenhum conteúdo protegido de terceiros foi reproduzido.
-- Os builds dos PRs #68 e #71 passaram. A validação pós-merge da main e o deploy manual permanecem etapas separadas.
+- Os builds dos PRs #68, #71 e #72 passaram. O build pós-merge da main no commit 30c7d7ee53c8a34f3ac99e32362b57be66cf61ca passou na execução [#48810060450](https://github.com/2exlab/2exlab.github.io/actions/runs/48810060450). O deploy manual do GitHub Pages ainda não foi executado.
  
 ## 2026-12-11 — Publicação de artigo sobre leitura e escrita na 2e com dislexia
 - Revisão humana e aprovação expressa do fundador concluídas em 2026-12-11; artigo publicado com revisor humano identificado.
