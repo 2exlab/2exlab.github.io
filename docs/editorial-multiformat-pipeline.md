@@ -92,30 +92,31 @@ Gerar apenas os formatos que agreguem valor. Cada peça deve apontar para o arti
 
 Não copiar o artigo integralmente para voz ou vídeo. Não criar volume repetitivo de vídeos com a mesma estrutura superficial. Não omitir ressalvas essenciais ao encurtar o conteúdo.
 
-### 7. Esteira científica integrada ao NotebookLM — requisito inegociável (D-011)
+### 7. Esteira científica e renderização audiovisual — D-011/D-024
 
-O NotebookLM é o destino de produção audiovisual, mas o trabalho de pesquisa, seleção, verificação, síntese e adaptação deve ser preparado pelo próprio pipeline do 2ex-lab. Não reduzir esta etapa a colar um prompt e pesquisar fontes manualmente.
+A esteira científica do 2ex-lab prepara pesquisa, dossiês e um pacote editorial único, reutilizável por artigo e vídeo. HyperFrames consome o pacote para compor e renderizar o audiovisual; não é fonte de evidência científica e não substitui leitura, verificação ou revisão humana.
 
 #### Fluxo obrigatório
 
 1. **Descoberta:** consultar Crossref, OpenAlex, PubMed e Europe PMC, respeitando disponibilidade, limites e condições de uso.
-2. **Seleção e deduplicação:** agrupar registros equivalentes por DOI, PMID, PMCID, título normalizado e outros identificadores; priorizar relevância, qualidade metodológica, atualidade e acesso verificável.
-3. **Verificação:** confirmar título, autores, periódico, data, DOI/URL, tipo de publicação, estado de revisão por pares, população, método, resultados, limitações, financiamento/conflitos e indicadores de acesso/licença na fonte. A leitura da publicação original é obrigatória; não inferir dados ausentes nem copiar conteúdo protegido.
+2. **Seleção e deduplicação:** agrupar registros por DOI, PMID, PMCID, título normalizado e outros identificadores; priorizar relevância, qualidade metodológica, atualidade e acesso verificável.
+3. **Verificação:** confirmar metadados, tipo de publicação, população, método, resultados, limitações, financiamento/conflitos e indicadores de acesso/licença na fonte original. Não inferir dados ausentes.
 4. **Dossiê científico:** organizar pergunta, método, população, resultados, limitações, o que se pode e não se pode concluir, referências completas e links persistentes. Distinguir evidência, interpretação e lacunas.
-5. **Adaptação audiovisual:** gerar público, promessa editorial, pergunta central, arco narrativo, roteiro falado autoral, instruções/prompt para NotebookLM, direção visual/storyboard, termos a pronunciar, dados que exigem visualização e ressalvas essenciais.
-6. **Pacote de episódio:** gerar um único arquivo Markdown com metadados bibliográficos, identificadores, links para as fontes originais, proveniência e informações de licença somente quando verificadas, além do dossiê, brief, estrutura de artigo, roteiro de trabalho, prompt e direção visual. Conforme D-014, não copiar nem armazenar abstracts/resumos de terceiros ou textos integrais, mesmo quando abertos ou gratuitos. A leitura da fonte original e a síntese autoral com revisão humana continuam obrigatórias. O pacote deve possuir um único link para reduzir a inclusão manual no NotebookLM a uma ação simples.
-7. **NotebookLM:** adicionar o pacote/link como fonte e produzir o Video Overview ou outro formato adequado, quando disponível. Não presumir que o NotebookLM sincronize o site ou aceite importação em lote.
-8. **Revisão:** verificar separadamente fidelidade científica, roteiro, narração, imagens, legendas, acessibilidade e metadados. Nenhuma publicação sem aprovação humana explícita.
+5. **Adaptação audiovisual:** definir público, promessa editorial, pergunta central, arco narrativo, roteiro falado autoral, direção visual/storyboard, termos a pronunciar, dados que exigem visualização e ressalvas essenciais.
+6. **Pacote de episódio:** gerar um único arquivo Markdown com metadados bibliográficos, identificadores, links para fontes originais, proveniência, licenças verificadas, dossiê, brief, roteiro, storyboard e checklist de acessibilidade/revisão. Conforme D-014, não copiar nem armazenar abstracts/resumos de terceiros ou textos integrais.
+7. **Renderização HyperFrames:** o workflow lê o pacote versionado, gera narração local, transcreve localmente, alinha legendas e renderiza MP4. Não exige copiar roteiro, falas ou textos de tela para outra interface.
+8. **Artifact e revisão:** disponibilizar MP4, SRT e relatórios como artifact temporário do GitHub Actions. A revisão humana verifica conteúdo, voz, pronúncia, imagens, legendas, acessibilidade, direitos e continuidade visual. A saída não é automaticamente aprovada.
+9. **Distribuição:** o workflow não faz upload, deploy, publicação ou agendamento. Qualquer transferência autorizada começa como Privado; publicação pública depende de autorização explícita posterior do fundador.
 
-#### Arquitetura e limites de integração
+#### Arquitetura e limites
 
-- Prioridade de implementação: esteira compartilhada de descoberta, deduplicação, verificação e geração de dossiês, reutilizável por artigos e vídeos; depois, adaptador de pacote por episódio para NotebookLM.
-- Componentes propostos a consolidar com o que já existe: `research-discovery`, `evidence-curation`, `video-dossier` e `github-actions`. Inspecionar a automação existente antes de criar componentes duplicados.
-- A saída deve ser versionável e rastreável no GitHub, com fontes, datas de consulta, estado editorial e histórico de revisão.
-- Para NotebookLM pessoal, a entrega por um único link/página é o caminho operacional previsto enquanto não houver API oficial adequada. A inclusão direta só pode ser automatizada por API oficial, gratuita e autorizada.
-- Não usar robôs de navegador, extensões, scraping autenticado, endpoints privados ou APIs não oficiais. Não depender de serviços pagos, cartões, billing ou créditos que violem a política de custo zero.
-- Não exigir que o fundador pesquise, copie, deduplique e organize manualmente cada fonte. Sua intervenção deve se concentrar na validação editorial e na revisão final.
-- NotebookLM é ferramenta de síntese/produção; nunca substitui as fontes científicas originais nem a verificação humana.
+- Priorizar a esteira científica compartilhada já implementada; não criar outra máquina de estados nem duplicar adaptadores.
+- O pacote versionado é a fonte única de roteiro, storyboard, ressalvas e referências.
+- HyperFrames é um renderer, não um agente editorial: não pesquisa, não seleciona estudos, não valida afirmações e não reescreve conclusões.
+- Narração e transcrição são processadas localmente no runner. A correspondência roteiro/transcrição abaixo de 80% interrompe o render.
+- O artifact expira em um dia e fica na execução do GitHub Actions. Não é preview público do site; como o repositório é público, não tratar o arquivo como confidencial nem incluir dados sensíveis.
+- Não introduzir serviços pagos, APIs comerciais, créditos, cartões ou plataformas externas de geração.
+- Não exigir que o fundador copie, cole ou organize manualmente fontes, falas, legendas ou textos de tela. Sua intervenção concentra-se na revisão editorial e audiovisual.
 - A esteira prepara materiais; não aprova nem publica artigos ou vídeos automaticamente.
 
 ### 8. Afiliados e monetização
@@ -215,7 +216,7 @@ Se o calendário gerar sobrecarga, reduzir a frequência antes de comprometer qu
 
 ### Etapa futura: podcast e Spotify
 
-A distribuição em áudio e o Spotify ficam explicitamente fora do primeiro ciclo. Só retomar depois que o fluxo artigo → Video Overview → YouTube estiver validado, publicado e sustentável. Não criar contas, feeds RSS ou integrações de podcast nesta etapa.
+A distribuição em áudio e o Spotify ficam explicitamente fora do primeiro ciclo. Só retomar depois que o fluxo artigo → render HyperFrames → revisão humana estiver validado, publicado e sustentável. Não criar contas, feeds RSS ou integrações de podcast nesta etapa.
 
 ## Princípio transversal — ciência em diálogo com tecnologia (D-012)
 
@@ -256,113 +257,31 @@ Preparar título, descrição, palavras-chave/tags e demais metadados exclusivam
 - Não afirmar que o vídeo possui artigo correspondente até conferir a URL publicada e seu conteúdo.
 - Antes de qualquer alteração, apresentar o pacote completo de metadados para revisão humana. Só gravar alterações depois de aprovação explícita.
 
-### 11.3 Geração, transferência e publicação
+### 11.3 Renderização, revisão e distribuição — D-024
 
-- Preservar integralmente o fluxo HyperFrames já validado: templates, composição, identidade visual, renderização e etapas aprovadas não devem ser alterados para resolver problemas de transferência.
-- O arquivo final de vídeo deve ser transferido para o YouTube sem serviços pagos, cobrança por uso, cartões ou créditos pagos.
-- Padrão operacional escolhido em 05/12/2026: simplificar revisão e publicação usando o YouTube Studio diretamente, sem depender do vidIQ. Não introduzir OAuth, Colab, Vercel, integrações não oficiais ou ferramentas adicionais sem necessidade comprovada.
-- A transferência direta do MP4 do fluxo HyperFrames para o YouTube Studio ainda deve ser tratada como etapa técnica a validar até que o procedimento seja executado com sucesso e registrado. Não declarar uma integração automática que não tenha sido testada.
-- O vídeo deve permanecer **Privado** durante a revisão. Não usar “Não listado” como padrão e não alterar a privacidade para público sem aprovação explícita.
-- Não publicar automaticamente. O responsável revisa o vídeo no YouTube e aprova separadamente qualquer mudança de visibilidade.
-- O uso anterior do vidIQ no envio do vídeo 2042 é um registro histórico de execução, não autorização para manter o vidIQ como dependência da esteira futura.
+A geração audiovisual é executada pelo renderizador HyperFrames, diretamente a partir do pacote editorial versionado. O pipeline prepara e renderiza; não publica.
 
-### 11.4 Registro obrigatório por vídeo
+1. **Renderização:** compor cenas, gerar narração local, transcrever, alinhar legendas e renderizar o MP4.
+2. **Validação:** verificar dimensões, duração, áudio, alinhamento, layout, contraste e integridade do arquivo.
+3. **Artifact:** disponibilizar MP4, SRT e relatórios como artifact temporário do GitHub Actions, sem URL pública.
+4. **Revisão humana:** assistir ao vídeo completo e conferir conteúdo, voz, pronúncia, imagens, legendas, acessibilidade, direitos, créditos e metadados.
+5. **Transferência:** não automatizar upload. Se houver autorização específica, enviar manualmente como Privado para avaliação.
+6. **Publicação:** manter privado até autorização explícita posterior do fundador para tornar público ou agendar.
 
-Manter um registro único por peça audiovisual com os seguintes campos:
+Não criar previews públicos, deploys, hospedagem temporária ou integrações de upload. Não introduzir serviços externos de geração, cobrança por uso, créditos, cartões ou APIs comerciais. Preservar D-014, D-002 e a direção de arte aprovada. A paleta semântica segue D-013, mas os valores cromáticos exatos dependem da inspeção da imagem-mestra original.
+
+### 11.4 Registro mínimo por peça audiovisual
 
 | Campo | Regra |
 | --- | --- |
-| Identificador interno | Nome/ID do arquivo renderizado, sem tratá-lo como pauta |
-| Artigo de origem | URL exata do artigo publicado no 2ex-lab |
-| Versão do artigo | Commit/versão ou data de atualização consultada |
-| Arquivo final | Nome do MP4 e confirmação de renderização |
-| Ferramenta de geração | HyperFrames e referência da sessão, quando disponível |
-| Transferência | Método realmente utilizado e estado do teste |
-| URL do YouTube | Link confirmado pelo YouTube |
-| Privacidade | Privado durante revisão; mudança exige aprovação |
-| Metadados | Título, descrição e tags derivados do artigo |
+| Identificador interno | Nome/ID do pacote e do MP4 |
+| Artigo de origem | URL canônica do artigo publicado |
+| Versão do pacote | Commit/versão consultada |
+| Render | Dimensões, duração e resultado do CI |
+| Artifact | Nome, data e expiração do artifact do GitHub Actions |
+| Legendas | Arquivo SRT e estado da revisão |
 | Revisão | Estado da conferência de conteúdo, vídeo e metadados |
 | Aprovação | Aprovação humana explícita e data |
-| Publicação | Estado, data e URL final |
+| Publicação | Estado, data e URL final, somente quando autorizada |
 
-Não preencher campos desconhecidos com suposições. Marcar como “pendente de verificação” e não avançar etapas que dependam deles.
-
-### 11.5 Registro de execução — vídeo 2042
-
-- Arquivo: `2042.mp4`.
-- Vídeo no YouTube: https://www.youtube.com/watch?v=N5XyfGukbpw
-- YouTube Studio: https://studio.youtube.com/video/N5XyfGukbpw/edit
-- Estado confirmado: **Privado**, para revisão.
-- Geração: HyperFrames; preservar a produção já validada.
-- Transferência histórica: o envio foi concluído via vidIQ. Essa execução não altera a decisão posterior de simplificar a esteira futura usando o YouTube Studio diretamente.
-- Artigo específico de origem: **pendente de identificação e confirmação**. Não associar o vídeo a qualquer artigo por inferência.
-- Título, descrição e tags definitivos derivados do artigo: **pendentes**. Não modificar os metadados atuais antes de localizar o artigo e apresentar o pacote para aprovação.
-- Não alterar a privacidade nem publicar publicamente sem nova aprovação explícita.
-
-### 11.6 Regra de continuidade e prevenção de retrabalho
-
-Ao retomar qualquer tarefa do 2ex-lab, consultar primeiro este documento e os registros do GitHub antes de perguntar ao responsável ou repetir etapas. Reutilizar decisões, URLs, IDs, resultados de testes e aprovações já documentados. Solicitar ao responsável somente a informação realmente ausente e impossível de recuperar; nunca pedir que repita dados já registrados.
-
-A sequência padrão é: **artigo publicado identificado → pacote derivado de metadados → revisão/aprovação humana → render HyperFrames preservado → transferência para YouTube Studio → revisão privada → aprovação explícita de publicação**. Se uma etapa falhar, corrigir apenas essa etapa, sem reiniciar ou alterar partes já validadas.
-
-### 11.7 Novo teste de ponta a ponta — Episódio 01 (05/12/2026)
-
-- Reinício seguro a partir de artigo publicado no site, sem reutilizar nem modificar o vídeo 2042.
-- Artigo selecionado: “Altas habilidades e dificuldades de aprendizagem: o que uma pesquisa recente acrescenta ao debate sobre 2e”.
-- URL canônica: https://2exlab.github.io/pesquisas/altas-habilidades-dificuldades-aprendizagem-2e/
-- Arquivo de origem: `src/content/pesquisas/altas-habilidades-dificuldades-aprendizagem-2e.md`.
-- Estado editorial verificado no repositório: `published`; revisão humana registrada em 2026-12-03.
-- Pacote de produção criado em `docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md`.
-- O pacote contém enquadramento, roteiro falado, storyboard/direção visual, acessibilidade, metadados derivados do artigo e checklist de revisão.
-- Ressalvas científicas obrigatórias preservadas: estudo realizado na França; 301 crianças de 7 a 16 anos; divergências relatadas entre tabela e texto; análise de limiares exploratória; necessidade de replicação; não constitui critério diagnóstico nem pode ser aplicado diretamente ao Brasil.
-- Título, descrição e tags do YouTube estão apenas propostos no pacote; não foram gravados no YouTube.
-- Sessão HyperFrames de referência: https://hyperframes.studio/mcp-sessions/1dc087a4-fd89-4aa8-bcf5-32c5c4bc2314.
-- Estado: seleção, roteiro e pacote preparados; renderização/MP4, transferência para YouTube Studio e revisão privada ainda pendentes.
-- Limite operacional: não há, nesta sessão, uma ação HyperFrames conectada que permita executar o render diretamente. Não substituir por ferramenta paga, não alterar templates e não alegar que o MP4 foi gerado. Retomar pela sessão HyperFrames e pelo pacote versionado acima.
-- Segurança: qualquer transferência para YouTube deve iniciar como **Privado**; publicação pública depende de aprovação explícita posterior.
-
-
-### 11.8 Fluxo audiovisual simplificado — registro histórico (05/12/2026; substituído pela D-021 em 06/12/2026)
-
-**Estado:** histórico; não usar como sequência operacional para novos episódios. A decisão vigente é a seção 11.9.
-
-Esta decisão substitui, para os próximos episódios, as tentativas de integração direta com HyperFrames, ReelSDK, automação de renderização e transferência automatizada. Os registros anteriores permanecem como histórico; não são etapas obrigatórias do fluxo atual.
-
-**Fluxo aprovado:**
-
-1. **Editorial 2ex-lab prepara o pacote:** pesquisa e evidências verificadas; limites e ressalvas; roteiro; orientação visual; instruções para o Gemini Notebook/NotebookLM; referência ao artigo publicado; e diretrizes editoriais para metadados. Aplicar a política científica vigente: registrar metadados, links e licenças verificadas, sem copiar abstracts ou textos integrais protegidos.
-2. **Produção no Gemini Notebook (NotebookLM):** o responsável pelo projeto envia o pacote como fonte e gera o vídeo usando os recursos disponíveis na própria ferramenta. Não criar integração, API ou automação adicional.
-3. **Revisão humana:** o responsável assiste ao vídeo completo e confere fidelidade científica, roteiro, narração, imagens, legendas, acessibilidade, clareza e presença das ressalvas. Corrigir ou regenerar antes de publicar quando necessário.
-4. **Publicação manual:** após a revisão, o responsável envia e publica o vídeo pelo YouTube Studio. Não há publicação automática nem transferência automatizada. A decisão de visibilidade é feita pelo responsável no momento da publicação.
-5. **SEO e descoberta no YouTube com vidIQ:** depois que o vídeo estiver no YouTube, usar o vidIQ para analisar e otimizar título, descrição, tags, palavras-chave e demais recursos disponíveis no plano gratuito. As recomendações devem obedecer ao pacote editorial aprovado e apontar para o artigo específico de origem.
-6. **GEO e consistência editorial:** usar as orientações do pacote editorial e do artigo como fonte de entidades, conceitos, contexto e referências. O vidIQ pode apoiar a descoberta e a otimização dos metadados disponíveis, mas não substitui a estrutura GEO do site, a fonte científica nem a validação editorial. Não prometer posicionamento em buscadores ou citações por sistemas de IA.
-
-**Guardrails obrigatórios:**
-- Investimento financeiro permanece em R$ 0: não comprar créditos, não ativar planos pagos, não cadastrar cartão e não usar recursos que impliquem cobrança.
-- Não enviar ao Gemini Notebook arquivos internos, dados pessoais ou materiais de terceiros além do que a política de direitos autorais permite. Preferir o pacote editorial aprovado e fontes públicas verificadas.
-- O vidIQ não pode alterar conclusões, ressalvas, escopo, promessa editorial ou vínculo com o artigo. Se uma recomendação exigir mudança substantiva, devolver ao editorial para revisão.
-- Nenhum título, descrição ou tag pode inventar resultados, causalidade, diagnóstico, generalização ou promessa que o artigo não sustente.
-- O artigo publicado continua sendo a fonte canônica; cada vídeo deve apontar para seu URL exato.
-- A revisão humana acontece antes da publicação. O vidIQ atua depois, na otimização de descoberta, sem substituir essa revisão.
-- HyperFrames permanece preservado como trabalho já validado e pode ser retomado somente se houver uma necessidade concreta e uma decisão posterior. ReelSDK fica como experimento não adotado; não integrar nem enviar conteúdo a ele por padrão.
-- Não criar tarefas extras, automações, contas ou integrações enquanto o fluxo manual simples estiver funcionando.
-
-**Responsabilidades resumidas:** editorial prepara e define as regras; responsável pelo projeto gera no Gemini Notebook, revisa e publica no YouTube; vidIQ otimiza a descoberta e os metadados dentro das regras editoriais e do orçamento zero.
-
-
-### 11.9 Fluxo audiovisual vigente — Gemini Notebook, YouTube privado e vidIQ (D-021, 06/12/2026)
-
-Esta seção substitui a ordem operacional da seção 11.8. Preserva-se o histórico, mas a execução dos próximos episódios deve seguir exclusivamente esta sequência.
-
-1. **Pacote editorial:** a esteira científica prepara o pacote completo: pergunta e público; dossiê e fontes verificadas; afirmações rastreáveis; roteiro falado; estrutura narrativa; direção de arte; storyboard/instruções visuais; acessibilidade; artigo canônico de origem; e orientações para SEO/GEO e metadados. Aplicar D-014: somente metadados, links e licenças verificadas; não copiar abstracts/resumos nem textos integrais de terceiros.
-2. **Geração no Gemini Notebook:** o fundador adiciona o pacote e as fontes permitidas ao Gemini Notebook/NotebookLM e gera o vídeo na própria interface. O formato pode ser um vídeo principal ou documentário mais longo; não limitar a produção a Shorts. A duração deve decorrer da necessidade editorial, sem preenchimento artificial.
-3. **Direção de arte:** preservar integralmente a direção de arte aprovada do 2ex-lab, conforme guias vigentes e pacote específico. Manter identidade, continuidade entre cenas, hierarquia, legibilidade, acessibilidade e tom editorial. Não aceitar uma estética padrão do gerador que descaracterize o projeto.
-4. **Envio privado para avaliação:** após exportar o vídeo, o fundador faz o upload manual pelo YouTube Studio e define a visibilidade como **Privado**, sem agendamento. O vidIQ não é o uploader e não substitui o YouTube Studio. Registrar o link privado para revisão.
-5. **Avaliação humana inicial:** assistir ao vídeo completo e avaliar fidelidade científica, narrativa, narração, imagens, legendas, acessibilidade, direitos, créditos e consistência com o pacote. Se necessário, corrigir ou regenerar o vídeo antes de avançar.
-6. **Otimização posterior com vidIQ:** somente depois do envio privado e da avaliação inicial, usar o vidIQ para pesquisar e ajustar título, descrição, tags, palavras-chave e demais metadados disponíveis no plano gratuito. As sugestões devem permanecer subordinadas ao artigo, às fontes e às orientações editoriais. Não prometer resultados de SEO/GEO nem transformar métricas de ferramenta em evidência científica.
-7. **Links e monetização contextual:** incluir URL exata do artigo de origem e fontes relevantes. Links de afiliados podem ser incluídos na descrição somente quando houver pertinência editorial e utilidade real para a audiência, com identificação clara da relação comercial. Não inserir recomendações artificiais nem permitir que comissão determine pauta, conclusão ou destaque.
-8. **Conferência final e autorização:** revisar novamente título, descrição, tags, metadados, links, disclosures e thumbnail. O vídeo permanece privado até aprovação explícita do fundador para publicação ou agendamento. Avaliação privada, otimização pelo vidIQ e aprovação editorial não equivalem, isoladamente, à autorização de publicação.
-
-**Limites operacionais:** investimento financeiro zero; usar somente recursos gratuitos já disponíveis; não configurar OAuth, sincronização por API, upload automatizado, Vercel ou novas integrações para este fluxo. Não copiar conteúdo científico protegido para o NotebookLM. Se a ferramenta não preservar a direção de arte ou não produzir qualidade suficiente, ajustar o pacote ou regenerar; não alterar a identidade do projeto para acomodar a ferramenta.
-
-**Responsabilidades:** a esteira editorial pesquisa, estrutura e define limites; o fundador gera, envia como privado e avalia; vidIQ otimiza metadados após a avaliação inicial; o fundador confere a versão final e autoriza ou não a publicação.
+Não preencher campos desconhecidos com suposições. Marcar como pendente e não avançar etapas que dependam deles.

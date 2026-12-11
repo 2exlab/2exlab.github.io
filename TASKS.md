@@ -13,23 +13,24 @@
 - [ ] Verificar por requisição externa as seis URLs públicas e o sitemap; a tentativa nesta sessão falhou por indisponibilidade de resolução DNS no ambiente, portanto a disponibilidade pública ainda não foi confirmada independentemente.
 - [ ] Executar nova descoberta real pelo workflow [Discover scientific literature](https://github.com/2exlab/2exlab.github.io/actions/workflows/discover-research.yml), selecionando `main` e clicando em **Run workflow**; o conector disponível não oferece `workflow_dispatch`.
  
-### P0 — Fluxo audiovisual Gemini Notebook → YouTube privado → vidIQ (D-021)
-**Estado operacional:** a avaliação do MP4/Short 001 foi adiada pelo fundador em 2026-12-09. Manter PR #63 como draft, sem integração, novo render, upload ou avaliação até nova solicitação. Preservar o artefato e os scripts HyperFrames já validados; nenhuma alteração audiovisual faz parte desta rodada.
-- [x] Registrar a sequência operacional aprovada: pacote da esteira editorial → geração no Gemini Notebook → envio manual pelo YouTube Studio como Privado → avaliação humana inicial → otimização vidIQ → conferência final → autorização explícita para publicação/agendamento.
-- [x] Alinhar os pacotes existentes de Lesecq e EP01 ao fluxo manual D-021 e à política D-014: fontes externas permanecem para leitura humana, sem ingestão de abstracts/textos integrais por terceiros.
-- [x] Alinhar o gerador `scripts/build_editorial_package.py` para que novos pacotes também instruam a inclusão manual no Gemini Notebook, sem ingestão de fontes de terceiros, e registrem upload privado, avaliação humana e vidIQ na ordem D-021.
-- [x] Alinhar `MASTER_PROMPT.md` e `AGENTS.md` ao fluxo vigente D-021, deixando a antiga sincronização por API explicitamente como histórico técnico.
-- [ ] Gerar o vídeo principal a partir do pacote editorial no Gemini Notebook; permitir documentários e vídeos longos quando a pauta exigir, sem duração artificial.
-- [ ] Preservar e conferir a direção de arte aprovada do 2ex-lab no vídeo gerado.
-- [ ] Enviar o vídeo manualmente pelo YouTube Studio com visibilidade Privado e obter o link para avaliação.
-- [ ] Realizar avaliação humana inicial do vídeo completo.
-- [ ] Após a avaliação inicial, otimizar título, descrição, tags, palavras-chave, metadados e links com vidIQ, respeitando o pacote editorial.
-- [ ] Incluir links de afiliados somente quando pertinentes, úteis e claramente identificados; conferir fontes e artigo de origem.
-- [ ] Revisar novamente metadados, links, disclosures e vídeo; solicitar autorização explícita antes de publicar ou agendar.
+### P0 — Renderizador HyperFrames e Episódio 01 (D-024)
+**Estado:** implementação preparada em branch isolada a partir da `main`. A validação ponta a ponta e o artefato MP4 ainda dependem do CI; nenhuma publicação, transferência ou deploy foi executado.
+- [x] Recuperar o estado real da `main`, do pacote de produção do Episódio 01 e da implementação HyperFrames já testada na PR #63.
+- [x] Não integrar a PR #63 diretamente: ela estava baseada em documentação e decisões antigas; encerrada como obsoleta, sem merge, com branch preservada apenas como referência histórica.
+- [x] Criar renderer 16:9 que consome o pacote versionado, preserva as sete cenas e produz narração local, transcrição alinhada, legendas queimadas e arquivo SRT.
+- [x] Criar workflow de CI com artifact do GitHub Actions de revisão, retenção de um dia e sem preview público.
+- [x] Confirmar testes offline do renderer, testes científicos/editoriais e build do site verdes na execução de 11/12/2026; render real ainda em andamento.
+- [x] Validar parser, testes offline, HyperFrames check inicial e render real: o primeiro render foi bloqueado pelo gate de qualidade (131,2 s; 14 erros de layout; nenhum MP4 liberado).
+- [x] Ajustar a velocidade inicial da narração para 0,76, acrescentar retenção final de 0,8 s e preservar relatório detalhado/artefato diagnóstico quando o gate falhar.
+- [x] Corrigir a sobreposição entre legenda e marca, movendo a assinatura para o topo, e aplicar piso tipográfico de 28 px.
+- [ ] Corrigir os 14 erros de layout identificados no relatório detalhado e reexecutar até gerar MP4 1920×1080 com áudio.
+- [ ] Conferir duração de 150–195 s, legibilidade, sincronização, pronúncia, direção de arte e fidelidade científica em revisão humana.
+- [ ] Somente após revisão e autorização específica, transferir manualmente como Privado para avaliação no YouTube Studio.
+- [ ] Manter vídeo privado até autorização explícita posterior para publicação ou agendamento.
 
 
-### P0 — Esteira científica integrada ao NotebookLM (D-011)
-- [x] Recuperar e confirmar o fluxo previamente acordado: Crossref/OpenAlex/PubMed/Europe PMC → seleção e deduplicação → dossiê científico → roteiro/prompt/fontes/direção visual → pacote único para NotebookLM → revisão humana.
+### P0 — Esteira científica compartilhada (D-011)
+- [x] Recuperar e confirmar o fluxo previamente acordado: Crossref/OpenAlex/PubMed/Europe PMC → seleção e deduplicação → dossiê científico → roteiro/fontes/direção visual → pacote editorial único → revisão humana.
 - [x] Inspecionar e consolidar o estado real da automação de descoberta de literatura já existente, sem duplicar componentes — auditoria de 03/12/2026 consolidada; correções A–C integradas no PR #42 (merge commit `23672f525b5b8891b07a68bf8d9fe57ca753e669`). Limites e lacunas remanescentes registrados no CHANGELOG.
 - [x] Revisar e aprovar a arquitetura da esteira e registrar a política conservadora D-014 (metadados, links e licenças verificadas; sem copiar abstracts/textos integrais) no PR #44.
 - [x] Integrar a Fase A à `main` pelo PR #46 após rebase limpo: normalização, deduplicação, remoção preventiva de conteúdo protegido e 14 testes offline; CI e build do PR aprovados.
@@ -45,9 +46,9 @@
 - [x] Selecionar editorialmente a pesquisa Lesecq et al. (2026), DOI 10.1002/dys.70050, e revisar a amostra/dossiê e o pacote audiovisual.
 - [x] Executar o ponto de entrada real do gerador com os metadados selecionados de Lesecq; validar DOI/PMID/PMCID, proveniência, links, licença não verificada, conflito entre datas, ausência de conteúdo protegido e portões de publicação. Teste de integração aprovado na suíte de 39 testes e build do PR #60: [execução #47259879103](https://github.com/2exlab/2exlab.github.io/actions/runs/47259879103).
 - [x] Corrigir o gerador para preservar conflitos bibliográficos no pacote; o conflito entre publicação online (2026-10-15) e fascículo (2026-11) não pode desaparecer.
-- [x] Implementar o sincronizador local para a API oficial Gemini Notebook: envia apenas o pacote autoral e o artigo próprio do 2ex-lab; dry-run por padrão; sem token em GitHub Actions; D-014 preservada (PR #60).
+- [x] Retirar do fluxo ativo o sincronizador de ingestão externo; o pacote editorial versionado passa a alimentar diretamente o renderizador HyperFrames.
 - [x] Não executar a configuração OAuth nem a sincronização por API no fluxo audiovisual atual; substituídas pelo procedimento manual D-021.
-- [x] Registrar que a geração do vídeo ocorre diretamente na interface do Gemini Notebook, conforme D-021; a geração real permanece na tarefa P0 específica acima.
+- [x] Registrar HyperFrames como motor principal de composição e renderização audiovisual (D-024); a validação do Episódio 01 permanece na tarefa P0 específica acima.
 - [x] Registrar revisão humana e autorização explícita como portões obrigatórios; execução de cada episódio permanece na tarefa P0 D-021.
 - [x] Garantir que o mesmo conjunto de dossiês e fontes alimente artigo e vídeo por meio de um pacote Markdown único, sem duplicar a pesquisa.
 - [x] Manter revisão humana e autorização explícita antes de qualquer publicação; o pacote e o workflow não publicam nem agendam conteúdo.
@@ -100,7 +101,7 @@
 - [ ] Mapear workflows, gatilhos, permissões, limites e riscos de custo.
 - [ ] Verificar descoberta de literatura aberta e limites das fontes utilizadas.
 - [x] Definir pipeline de preparação sem publicação científica automática não aprovada.
-- [x] Definir reaproveitamento para YouTube/NotebookLM sem dependências pagas.
+- [x] Definir reaproveitamento para YouTube e formatos audiovisuais sem dependências pagas.
 
 ### P2 — Sustentabilidade
 - [x] Conferir payload Pix e checksum do código apresentado na página.
@@ -154,12 +155,12 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [ ] Reavaliar antispam e verificação de arquivos caso o site passe a aceitar dados ou uploads de visitantes.
 
 
-### P2 — Diretriz e primeiro ciclo audiovisual (D-010)
+### P2 — Diretriz audiovisual (D-010; operacionalizada pela D-024)
 - [x] Registrar diretriz audiovisual integrada à D-008, com pesquisa, narrativa, linguagem visual, acessibilidade, ferramentas e revisão humana.
-- [ ] Escolher a pauta do Episódio 01 após triagem editorial e pesquisa científica atualizada.
-- [ ] Montar dossiê de evidências e definir pergunta central, público, promessa e arco narrativo.
-- [ ] Preparar roteiro autoral e plano visual/storyboard com fontes verificáveis.
-- [ ] Escolher formato e ferramenta após avaliar adequação, custo zero, privacidade e exportação; não presumir Video Overview como padrão.
+- [x] Escolher e documentar a pauta do Episódio 01 após triagem editorial e pesquisa científica.
+- [x] Montar dossiê de evidências e definir pergunta central, público, promessa e arco narrativo.
+- [x] Preparar roteiro autoral e plano visual/storyboard com fontes verificáveis.
+- [x] Definir HyperFrames como motor de composição/renderização e documentar o fluxo de revisão (D-024).
 - [ ] Revisar roteiro, peça audiovisual, legendas, thumbnail e descrição; registrar revisão humana.
 - [ ] Obter autorização explícita do fundador antes de publicar ou agendar o episódio no YouTube.
 - [ ] Avaliar esforço, qualidade e dados disponíveis após o primeiro episódio antes de derivar Shorts ou iniciar podcast/Spotify.
@@ -171,22 +172,21 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [ ] Aplicar a diretriz ao próximo ciclo editorial (artigos e audiovisual), com revisão de evidências, limitações, acessibilidade, privacidade, custos e alternativas não digitais.
 - [ ] Revisar páginas institucionais e modelos editoriais para incorporar a perspectiva profissional apenas onde agregue valor, sem alterar conteúdo público sem revisão e autorização.
 
-### P1 — Episódio 01 audiovisual: direção de arte e correção final
+### P1 — Episódio 01: direção de arte e validação visual
 
 - [x] Definir a direção de arte-base: azul-marinho profundo, azul-petróleo, âmbar; estética editorial científica minimalista e sofisticada; continuidade visual baseada na imagem-mestra do fundador.
 - [x] Registrar regras de consistência visual e acessibilidade em docs/audiovisual-editorial.md.
-- [x] Registrar o estado de continuidade conhecido da versão de trabalho (2min19s, 1920×1080, narração em português; registro histórico, artefato não revalidado neste ambiente) em docs/video-ep01-production.md.
-- [ ] Reinspecionar o arquivo MP4 atual e substituir o B-roll inadequado no trecho aproximado 01:01–01:13 por diagrama conceitual fiel ao tema 2e.
-- [x] Confirmar a fonte e o contexto dos percentuais 60% e 7%: Maki et al. (2026), proporção de estudos revisados, não prevalência populacional. Sincronização final de fala/imagem/legenda permanece pendente.
+- [x] Marcar as anotações antigas de produção como históricas; o pacote canônico atual é `docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md`.
+- [ ] Recuperar a imagem-mestra original e conferir códigos cromáticos, traços, geometria, textura e tipografia antes de declarar fidelidade visual exata.
 - [ ] Extrair códigos HEX e características exatas de traço, geometria, textura e tipografia da imagem-mestra quando o arquivo estiver disponível no pacote de produção.
 - [ ] Revisar novamente vídeo completo, áudio, legendas, créditos, descrição e thumbnail; registrar revisão humana.
 - [ ] Obter aprovação explícita do fundador antes de publicar/agendar no YouTube.
 
-### P1 — NotebookLM: Episódio 01
-- [x] Consolidar em um único pacote Markdown a pauta, dossiê de evidências, roteiro falado inicial, direção de arte e prompt do Video Overview: docs/notebooklm-ep01-source-pack.md.
-- [x] Incluir quatro revisões científicas com DOI/URLs e limites de generalização; contextualizar os percentuais 60% e 7% como proporções de estudos da revisão de Maki et al. (2026).
-- [ ] Fundador importar as quatro fontes científicas e o pacote editorial no notebook 2ex-lab | Produção YouTube.
-- [ ] Gerar Video Overview no NotebookLM e trazer o resultado para revisão de conteúdo, imagens, áudio e legendas.
+### P1 — Pacote canônico de produção do Episódio 01
+- [x] Consolidar em um único pacote Markdown a pauta, dossiê de evidências, roteiro falado, direção de arte e storyboard: docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md.
+- [x] Incluir fontes científicas, DOI/URLs, limites de generalização e ressalvas específicas do estudo selecionado.
+- [x] Manter fontes e pacote no repositório versionado; o renderizador consome o roteiro e o storyboard diretamente, sem cópia manual.
+- [ ] Gerar o MP4 do Episódio 01 pelo workflow HyperFrames e revisar conteúdo, imagens, áudio e legendas.
 - [ ] Corrigir discrepâncias e obter aprovação explícita antes de qualquer publicação.
 
 
@@ -194,7 +194,7 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] Corrigir a filtragem de datas futuras em OpenAlex, PubMed, Europe PMC, Crossref e registros já existentes; registrar quantos registros foram descartados (PR #65, integrado).
 - [x] Normalizar PMCID retornado pelo PubMed quando o campo incluir rótulos adicionais e rejeitar identificadores que sejam apenas NIHMS (PR #65, integrado).
 - [x] Atualizar a descrição do workflow para refletir OpenAlex, PubMed e Europe PMC, com Crossref como enriquecedor (PR #65).
-- [x] Atualizar a documentação técnica para refletir a precedência operacional da D-021 sobre a integração histórica Gemini Notebook API (PR #65).
+- [x] Atualizar a documentação técnica para refletir a precedência operacional da D-021 então vigente sobre a integração histórica de ingestão externa (PR #65).
 - [x] Validar a suíte científica e o build no PR #65; ambos aprovados. Build da main após integração em validação na execução #554.
 - [ ] Executar manualmente nova descoberta real pelo [workflow Discover scientific literature](https://github.com/2exlab/2exlab.github.io/actions/workflows/discover-research.yml) e revisar datas descartadas, PMCID normalizados, warnings, deduplicação e preservação editorial. A integração disponível não oferece disparo de workflow; requer um clique do responsável em **Run workflow**.
 - [ ] Reconciliar o PR #53 após nova descoberta: preservar dossiê e pacote de Lesecq, sem incorporar o inbox histórico de 230 registros; alinhar metadados e validar a geração automatizada.

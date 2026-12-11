@@ -161,16 +161,13 @@ No 2ex-lab, ciência vem antes da promessa. Acompanhe o artigo e consulte as fon
 - Movimento lento e funcional; sem flashes, cortes frenéticos ou animação ornamental.
 - Distinguir ilustração conceitual de evidência observada.
 
-## 6. Gemini Notebook — fontes e instrução de produção
+## 6. Renderização HyperFrames — instruções de produção
 
-### Fontes a adicionar manualmente pela interface
+### Entrada do renderizador
 
-1. **Este pacote Markdown** como fonte de orientação editorial.
-2. **Artigo autoral do 2ex-lab** como fonte web: https://2exlab.github.io/pesquisas/altas-habilidades-dificuldades-aprendizagem-2e/
+Este pacote e o artigo canônico do 2ex-lab são a base editorial versionada. O renderizador HyperFrames consome o roteiro e o storyboard do pacote de produção do Episódio 01; não é necessário copiar falas, textos de tela ou fontes para outra interface.
 
-A inclusão é manual pela interface do Gemini Notebook. Não configurar OAuth, sincronização por API ou automação de ingestão neste fluxo (D-021). Usar somente recursos gratuitos já disponíveis; interromper se houver solicitação de pagamento, cartão ou faturamento.
-
-Os links Wiley, PubMed, PubMed Central e da revisão de 2024 abaixo são referências bibliográficas para leitura e verificação humana. **Não os adicione como fontes independentes no Gemini Notebook.** A ingestão de páginas de terceiros pode armazenar abstracts ou textos integrais, contrariando a D-014. Não enviar PDFs, suplementos, figuras, tabelas ou conteúdo de terceiros.
+Os links Wiley, PubMed, PubMed Central e da revisão de 2024 são referências bibliográficas para leitura e verificação humana. Não importar páginas, abstracts/resumos, PDFs, suplementos, figuras, tabelas ou textos integrais de terceiros, conforme D-014.
 
 **Referências para consulta externa (não importar como fontes nesta etapa):**
 - [Publicação original — Wiley, Lesecq et al. (2026)](https://onlinelibrary.wiley.com/doi/10.1002/dys.70050)
@@ -181,19 +178,19 @@ Os links Wiley, PubMed, PubMed Central e da revisão de 2024 abaixo são referê
 
 Os registros PubMed/PMC são pontos de verificação bibliográfica e acesso; não contam como estudos independentes adicionais.
 
-### Prompt mestre para NotebookLM
+### Diretriz de composição e narrativa para HyperFrames
 
-Produza um rascunho de vídeo principal em português brasileiro para o canal 2ex-lab, usando exclusivamente este pacote editorial e o artigo autoral do 2ex-lab adicionados manualmente ao Gemini Notebook. O formato e a duração devem ser adequados à pergunta e à narrativa, sem limitar o episódio a Shorts nem alongá-lo artificialmente. Os links de Wiley, PubMed, PMC e Kranz são referências bibliográficas externas, não fontes ingeridas nesta etapa; não alegue ter consultado diretamente seu conteúdo durante a geração. O episódio deve explicar a pergunta científica investigada por Lesecq et al. (2026), o desenho comparativo de três grupos, o uso de avaliações cognitivas/de linguagem e a análise exploratória CART, e então explicitar as divergências internas da publicação e os limites de generalização.
+O vídeo deve explicar a pergunta científica investigada por Lesecq et al. (2026), o desenho comparativo de três grupos, o uso de avaliações cognitivas/de linguagem e a análise exploratória CART, explicitando as divergências internas da publicação e os limites de generalização. A composição deve usar o roteiro e o storyboard canônicos do Episódio 01, em português brasileiro, com duração adequada à pergunta e sem alongamento artificial. As referências externas são para leitura e verificação humana; o renderizador não deve alegar ter lido fontes que não estejam no dossiê.
 
 Não apresente percentuais de sensibilidade/especificidade nem pontos de corte nesta versão. Não tente resolver a divergência escolhendo valores. Diga que o suplemento ainda não foi analisado e que a questão permanece pendente. Não transforme resultados exploratórios em protocolo diagnóstico, não sugira diagnóstico individual e não generalize o recorte de altas habilidades + SLD para todas as pessoas 2e.
 
-Diferencie claramente: (1) o que os autores investigaram; (2) o que os resultados permitem sugerir; (3) o que permanece incerto; (4) a interpretação editorial do 2ex-lab. Não invente citações, falas, personagens, depoimentos, cenas documentais ou dados. Não use fontes externas que não estejam no notebook.
+Diferencie claramente: (1) o que os autores investigaram; (2) o que os resultados permitem sugerir; (3) o que permanece incerto; (4) a interpretação editorial do 2ex-lab. Não invente citações, falas, personagens, depoimentos, cenas documentais ou dados. Não usar material externo que não esteja autorizado no pacote.
 
 A direção visual deve seguir a imagem-mestra do 2ex-lab e a seção 13 de docs/audiovisual-editorial.md: ilustração editorial científica minimalista e sofisticada, azul-marinho profundo, azul-petróleo e âmbar, neutros para respiro, tipografia legível, composição arejada, uma ideia por quadro, contornos e textura consistentes com a referência. Não usar estética infantil, 3D, B-roll genérico, clichês de neurodivergência ou gráficos com números não autorizados. Descrever verbalmente toda informação visual essencial.
 
 Narração calma em português brasileiro, com pausas, ritmo compreensível e termos científicos pronunciados corretamente. Não incluir chamada comercial. Encerrar respondendo à pergunta inicial e indicando o artigo e as fontes originais.
 
-O resultado é apenas um rascunho. Após exportar, enviar manualmente pelo YouTube Studio com visibilidade Privado, sem agendamento, para avaliação humana. Somente depois da avaliação inicial usar vidIQ para otimizar metadados, sempre respeitando este pacote e as fontes. O vídeo permanece privado até autorização explícita do fundador para publicação ou agendamento.
+O MP4 e o SRT gerados pelo workflow são artefatos internos de revisão, não aprovação editorial. O workflow não faz upload, publicação ou agendamento. Qualquer transferência autorizada começa como Privado no YouTube Studio e permanece assim até autorização explícita do fundador.
 
 ## 7. SEO e GEO para YouTube
 
@@ -285,13 +282,12 @@ dupla excepcionalidade, 2e, altas habilidades, superdotação, dificuldades de a
 - [x] Artigo relacionado publicado no site.
 - [x] Fonte primária e revisão contextual registradas no dossiê.
 - [x] Roteiro de trabalho preparado sem usar os percentuais disputados.
-- [x] Direção visual, storyboard, prompt NotebookLM, SEO/GEO e thumbnail definidos em nível de briefing.
+- [x] Direção visual, storyboard, diretriz de composição HyperFrames, SEO/GEO e thumbnail definidos em nível de briefing.
 - [ ] Analisar o material suplementar e reavaliar se a divergência pode ser esclarecida.
 - [ ] Conferir status de correção/retratação e licença específica na fonte oficial.
-- [ ] Importar manualmente as fontes e este pacote no NotebookLM.
-- [ ] Gerar Video Overview ou escolher formato alternativo após avaliar qualidade e custo.
-- [ ] Revisar a saída do NotebookLM contra as fontes.
-- [ ] Produzir/editar vídeo, legendas e thumbnail.
+- [x] Definir o pacote versionado como entrada do renderizador HyperFrames.
+- [ ] Gerar MP4 e SRT pelo workflow automatizado.
+- [ ] Revisar o vídeo completo, o áudio, as legendas e a direção de arte contra as fontes.
 - [ ] Revisão humana final da peça audiovisual.
 - [ ] Autorização explícita para publicar/agendar no YouTube.
 
