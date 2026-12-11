@@ -1,3 +1,11 @@
+## 2026-12-11 — PR #76 integrado: distribuição, privacidade e participação (D-023)
+
+- PR #76 integrado à `main` por squash no commit `190480c7d283ff29f4d4e63933948612d9a403d2`.
+- O build da `main` concluiu com sucesso na execução [#48840990398](https://github.com/2exlab/2exlab.github.io/actions/runs/48840990398).
+- As rotas `/recursos/`, `/participar/` e `/privacidade/`, os ajustes de navegação/sitemap e os recursos de participação e compartilhamento estão agora no código da branch principal.
+- Nenhum deploy foi executado. A publicação em GitHub Pages continua manual e requer autorização específica; a revisão visual em dispositivo móvel, teclado e contraste permanece pendente.
+- A auditoria anexada de 03/12 foi confrontada com o histórico atual: correções A–C já haviam sido integradas pelo PR #42; PubMed/Europe PMC e o gerador compartilhado de pacotes já estavam implementados. D-014 permanece inalterada.
+
 ## 2026-12-11 — Distribuição, monetização ética e participação de leitores (D-023)
 
 - Criada biblioteca /recursos/ com três conjuntos de recursos de acessibilidade documentados oficialmente (Android Reading mode, Windows 11 e iPhone), sem comissão, e área dinâmica para recomendações ligadas a artigos publicados; estado vazio transparente para recomendações comerciais/editoriais ainda não existentes.

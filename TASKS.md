@@ -118,7 +118,8 @@
 - [x] Adicionar CTA de participação, compartilhamento Bluesky e cópia de link nos artigos; adicionar links institucionais e novas rotas ao sitemap.
 - [x] Registrar baseline e rotina mínima em docs/distribution-measurement.md; atualizar política de monetização e padrão Evergreen.
 - [x] CI do PR validado na execução #633 (commit 63125cad): testes offline, Astro/TypeScript, build e validação de páginas/links internos concluídos com sucesso.
-- [ ] Revisão humana final do conteúdo, leitura em dispositivo móvel e navegação por teclado/contraste antes de integrar à main.
+- [x] Integrar PR #76 por squash em 2026-12-11 (merge commit `190480c7d283ff29f4d4e63933948612d9a403d2`); build da `main` aprovado na execução [#48840990398](https://github.com/2exlab/2exlab.github.io/actions/runs/48840990398). Deploy manual não executado.
+- [ ] Revisão humana final do conteúdo, leitura em dispositivo móvel e navegação por teclado/contraste antes do próximo deploy manual.
 - [ ] Conferir no Search Console se https://2exlab.github.io/sitemap.xml já está submetido/processado; se não, submeter uma única vez e acompanhar o estado.
 - [ ] Reinspecionar homepage, páginas centrais e artigos prioritários após o Google processar o sitemap.
 - [x] Pesquisar programas de afiliados compatíveis com Brasil: Awin (inscrição publisher gratuita, programas individuais sujeitos a aprovação), Amazon Associados (três vendas qualificadas em 180 dias; adiar candidatura) e Hotmart (cadastro gratuito, seleção de produtos exige diligência reforçada). Relatório em docs/affiliate-programs-research.md; nenhuma conta ou dado financeiro foi enviado.
