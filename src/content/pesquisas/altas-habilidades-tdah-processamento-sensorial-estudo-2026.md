@@ -27,7 +27,7 @@ citations:
 
 Crianças com altas habilidades/superdotação e transtorno do déficit de atenção/hiperatividade (TDAH) podem apresentar experiências sensoriais diferentes das observadas em crianças que têm apenas uma dessas características. Uma pesquisa publicada em 2026 investigou essa questão em 209 crianças de 6 a 16 anos, comparando quatro grupos: altas habilidades, TDAH, a combinação de ambos e um grupo sem essas condições.
 
-O resultado mais específico foi uma associação entre a combinação de altas habilidades e TDAH e uma pontuação menor em registro sensorial — dimensão que descreve a facilidade com que estímulos são percebidos. Os autores interpretam esse padrão como possível maior atenção a estímulos do ambiente e dificuldade de filtragem. Entretanto, os efeitos foram pequenos, as medidas vieram dos relatos dos pais e o estudo não incluiu crianças autistas.
+O resultado mais específico foi uma associação entre a combinação de altas habilidades e TDAH e uma pontuação menor em registro sensorial — dimensão que descreve a facilidade com que estímulos são percebidos. Os autores interpretam esse padrão como possível maior atenção a estímulos do ambiente e dificuldade de filtragem. Entretanto, os coeficientes dos modelos foram apresentados em escala logarítmica. Os autores alertam que magnitudes numéricas aparentemente modestas nessa escala podem corresponder a diferenças proporcionais relevantes. As medidas vieram dos relatos dos pais e o estudo não incluiu crianças autistas.
 
 Este estudo excluiu crianças com transtorno do espectro autista. Para uma análise de outra população e outro recorte, veja [Processamento sensorial, autismo e participação no ambiente](/pesquisas/processamento-sensorial-autismo-ambiente-participacao/); os resultados dos dois trabalhos não devem ser tratados como se viessem da mesma amostra.
 
@@ -71,7 +71,7 @@ A interação entre altas habilidades e TDAH apareceu de forma estatisticamente 
 
 No instrumento utilizado, uma pontuação menor em registro sensorial sugere que a pessoa pode perceber estímulos com maior facilidade, em vez de deixar passar sinais do ambiente. Os autores discutem que essa configuração pode dificultar a filtragem de informações concorrentes e contribuir para experiências de sobrecarga.
 
-A interpretação precisa permanecer proporcional ao resultado: os efeitos simples foram geralmente pequenos e a interação não apareceu em todas as dimensões avaliadas. O estudo não demonstra que todas as crianças 2e com TDAH tenham sobrecarga sensorial.
+A interpretação precisa permanecer proporcional ao resultado: a interação apareceu em uma dimensão específica, e não em todas as medidas. Como os coeficientes foram calculados em escala logarítmica, sua magnitude numérica não deve ser classificada diretamente como pequena; os próprios autores alertam que valores modestos podem representar diferenças proporcionais relevantes. O estudo não demonstra que todas as crianças 2e com TDAH tenham sobrecarga sensorial.
 
 ## O que esse resultado não significa?
 
