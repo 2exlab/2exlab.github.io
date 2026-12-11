@@ -22,7 +22,7 @@ source_count: 1
 Johnson-Constantin et al. (2026), Gifted Child Quarterly, DOI 10.1177/00169862261448142. Open Access CC BY-NC 4.0.
 
 ## 3. Síntese editorial
-Amostra de 209 crianças de Quebec, com quatro grupos comparativos. Altas habilidades se associaram a medidas de sensibilidade na subamostra de 90; TDAH se associou a diferentes dimensões de processamento sensorial. A interação altas habilidades × TDAH apareceu em registro sensorial, com pontuação menor no grupo combinado. Os autores interpretam esse resultado como maior percepção de estímulos e possível dificuldade de filtragem, mas os efeitos foram pequenos.
+Amostra de 209 crianças de Quebec, com quatro grupos comparativos. Altas habilidades se associaram a medidas de sensibilidade na subamostra de 90; TDAH se associou a diferentes dimensões de processamento sensorial. A interação altas habilidades × TDAH apareceu em registro sensorial, com pontuação menor no grupo combinado. Os autores interpretam esse resultado como maior percepção de estímulos e possível dificuldade de filtragem. Os coeficientes foram estimados em escala logarítmica e não devem ser classificados como pequenos apenas por sua magnitude numérica.
 
 ## 4. Matriz de afirmações
 | Afirmação | Fonte | Limite |
@@ -30,13 +30,13 @@ Amostra de 209 crianças de Quebec, com quatro grupos comparativos. Altas habili
 | A amostra teve 209 crianças em quatro grupos. | Johnson-Constantin et al. (2026), método. | 159 pais; amostra canadense, não nacional. |
 | Altas habilidades se associaram a medidas de sensibilidade. | Johnson-Constantin et al. (2026), resultados. | HSPS em subamostra de 90 responsáveis. |
 | TDAH se associou a várias dimensões de processamento sensorial. | Johnson-Constantin et al. (2026), resultados. | Relatos parentais, sem medida fisiológica. |
-| A interação apareceu em registro sensorial. | Johnson-Constantin et al. (2026), resultados. | Efeito específico, pequeno; não generalizar para todas as dimensões. |
+| A interação apareceu em registro sensorial. | Johnson-Constantin et al. (2026), resultados. | Efeito específico; coeficientes em escala logarítmica; não generalizar para todas as dimensões. |
 | Resultados não se aplicam a 2e com TEA. | Johnson-Constantin et al. (2026), critérios de exclusão. | TEA foi excluído da amostra. |
 
 ## 5. Direção editorial
 - Explicar a diferença entre sensibilidade e processamento sensorial.
 - Apresentar os quatro grupos e o tamanho amostral antes dos achados.
 - Não confundir efeitos principais com interação estatística.
-- Destacar que a interação foi específica ao registro sensorial e que os efeitos simples foram pequenos.
+- Destacar que a interação foi específica ao registro sensorial e que os coeficientes foram apresentados em escala logarítmica; não classificar sua magnitude numérica isoladamente.
 - Informar que as medidas foram respondidas por pais e que TEA foi excluído.
 - Não sugerir terapia ou ferramenta sensorial específica.
