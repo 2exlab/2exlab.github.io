@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
+import { freeAccessibilityResources } from '../../data/free-accessibility-resources';
 
 const base = import.meta.env.BASE_URL;
 const articles = await getCollection('articles', ({ data }) => data.editorialStatus === 'published');
@@ -20,12 +21,10 @@ const itemList = {
   url: 'https://2exlab.github.io/recursos/',
   mainEntity: {
     '@type': 'ItemList',
-    itemListElement: recommendations.map((item, index) => ({
-      '@type': 'ListItem',
-      position: index + 1,
-      name: item.name,
-      url: item.url
-    }))
+    itemListElement: [
+      ...freeAccessibilityResources.map((item, index) => ({ '@type': 'ListItem', position: index + 1, name: item.name, url: item.url })),
+      ...recommendations.map((item, index) => ({ '@type': 'ListItem', position: freeAccessibilityResources.length + index + 1, name: item.name, url: item.url }))
+    ]
   }
 };
 const suggestionHref = 'mailto:2exlab.br@gmail.com?subject=' + encodeURIComponent('Sugestão de recurso para avaliação — 2ex-lab') + '&body=' + encodeURIComponent('Olá, 2ex-lab.\n\nGostaria de sugerir este recurso para avaliação editorial:\n\nNome e link:\n\nNecessidade que pode atender:\n\nObrigado(a).');
@@ -36,8 +35,29 @@ const suggestionHref = 'mailto:2exlab.br@gmail.com?subject=' + encodeURIComponen
     <p class="eyebrow">RECURSOS · CRITÉRIOS EDITORIAIS</p>
     <h1>Ferramentas com <em>contexto.</em></h1>
     <p class="dek">Esta biblioteca reúne recursos que aparecem em pesquisas e guias do 2ex-lab. Uma ferramenta só entra quando existe uma necessidade concreta, uma justificativa editorial e informação suficiente para explicar seus limites.</p>
+    <section class="platform-resources" aria-labelledby="platform-heading">
+      <h2 id="platform-heading">Recursos de acessibilidade sem comissão</h2>
+      <p class="section-intro">Começamos por funções já documentadas nos principais sistemas operacionais. São referências para experimentar, não prescrições nem promessas de resultado. Nenhuma destas indicações gera comissão para o 2ex-lab.</p>
+      <div class="resource-list">
+        {freeAccessibilityResources.map((item) => (
+          <article class="resource-card">
+            <span class="relationship">{item.category}</span>
+            <h3>{item.name}</h3>
+            <p>{item.description}</p>
+            <p><strong>Para quem pode fazer sentido:</strong> {item.audience}</p>
+            <p><strong>Disponibilidade:</strong> {item.availability}</p>
+            <p><strong>Limitações:</strong> {item.limitations}</p>
+            <p><strong>Privacidade:</strong> {item.privacy}</p>
+            <p><strong>Custo:</strong> {item.cost}</p>
+            <p><strong>Base da indicação:</strong> {item.evidence}</p>
+            <a href={item.url} target="_blank" rel="noopener noreferrer">{item.sourceLabel} ↗</a>
+            {item.privacyUrl && <p class="source"><a href={item.privacyUrl} target="_blank" rel="noopener noreferrer">Detalhes técnicos de privacidade ↗</a></p>}
+          </article>
+        ))}
+      </div>
+    </section>
     <section class="directory" aria-labelledby="directory-heading">
-      <h2 id="directory-heading">Recursos avaliados</h2>
+      <h2 id="directory-heading">Recomendações relacionadas a artigos publicados</h2>
       {recommendations.length > 0 ? (
         <>
           {hasAffiliate && <p class="disclosure"><strong>Transparência comercial:</strong> alguns links desta página podem ser afiliados. Se você comprar por eles, o 2ex-lab poderá receber comissão, sem custo adicional para você. A relação comercial não determina a seleção, a análise nem as conclusões editoriais.</p>}
@@ -91,5 +111,5 @@ const suggestionHref = 'mailto:2exlab.br@gmail.com?subject=' + encodeURIComponen
   </main>
 </BaseLayout>
 <style>
-.page{max-width:900px;min-height:70vh;padding-top:clamp(32px,5vw,58px);padding-bottom:80px}.eyebrow{color:var(--accent);font:600 10px/1.6 ui-monospace;letter-spacing:.12em}.page h1{font:800 clamp(38px,6vw,62px)/1.08 Inter;letter-spacing:-.065em;margin:16px 0}.page h1 em{font-style:normal;color:var(--accent)}.dek{max-width:720px;color:var(--muted);font-size:17px;line-height:1.8}.directory,.criteria{margin-top:44px;padding-top:26px;border-top:1px solid var(--line)}.directory h2,.criteria h2{font:700 23px Inter}.resource-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}.resource-card{border:1px solid var(--line);padding:20px;min-width:0}.resource-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.resource-card h3{font:700 18px/1.35 Inter;margin:0}.relationship{flex:0 0 auto;color:var(--muted);font-size:10px}.resource-card p,.criteria p,.criteria li{color:var(--muted);font-size:13px;line-height:1.8}.resource-card .rationale{color:var(--text)}.resource-card a,.empty-state a,.criteria a{color:var(--link);font-weight:650}.resource-card .source{margin-top:18px;padding-top:12px;border-top:1px solid var(--line)}.resource-card small{color:var(--muted);font-size:10px}.disclosure{padding:14px;border-left:3px solid var(--accent);background:var(--surface);font-size:12px;line-height:1.8}.empty-state{padding:22px;border:1px solid var(--line);background:var(--surface)}.empty-state p{color:var(--muted);font-size:14px;line-height:1.8}.criteria ul{padding-left:22px}.criteria li{margin:10px 0}@media(max-width:520px){.resource-card{padding:16px}.resource-heading{display:block}.relationship{display:block;margin-top:8px}}
+.page{max-width:900px;min-height:70vh;padding-top:clamp(32px,5vw,58px);padding-bottom:80px}.eyebrow{color:var(--accent);font:600 10px/1.6 ui-monospace;letter-spacing:.12em}.page h1{font:800 clamp(38px,6vw,62px)/1.08 Inter;letter-spacing:-.065em;margin:16px 0}.page h1 em{font-style:normal;color:var(--accent)}.dek{max-width:720px;color:var(--muted);font-size:17px;line-height:1.8}.platform-resources,.directory,.criteria{margin-top:44px;padding-top:26px;border-top:1px solid var(--line)}.platform-resources h2,.directory h2,.criteria h2{font:700 23px Inter}.section-intro{max-width:740px;color:var(--muted);font-size:13px;line-height:1.8}.resource-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}.resource-card{border:1px solid var(--line);padding:20px;min-width:0}.resource-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.resource-card h3{font:700 18px/1.35 Inter;margin:0}.relationship{flex:0 0 auto;color:var(--muted);font-size:10px}.resource-card p,.criteria p,.criteria li{color:var(--muted);font-size:13px;line-height:1.8}.resource-card .rationale{color:var(--text)}.resource-card a,.empty-state a,.criteria a{color:var(--link);font-weight:650}.resource-card .source{margin-top:18px;padding-top:12px;border-top:1px solid var(--line)}.resource-card small{color:var(--muted);font-size:10px}.disclosure{padding:14px;border-left:3px solid var(--accent);background:var(--surface);font-size:12px;line-height:1.8}.empty-state{padding:22px;border:1px solid var(--line);background:var(--surface)}.empty-state p{color:var(--muted);font-size:14px;line-height:1.8}.criteria ul{padding-left:22px}.criteria li{margin:10px 0}@media(max-width:520px){.resource-card{padding:16px}.resource-heading{display:block}.relationship{display:block;margin-top:8px}}
 </style>
