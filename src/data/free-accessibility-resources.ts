@@ -10,7 +10,8 @@ export const freeAccessibilityResources = [
     cost: 'Não há preço ou assinatura indicado na documentação de suporte consultada; disponibilidade pode variar por aparelho, região e loja.',
     evidence: 'Fonte oficial confirma funcionalidades e requisitos técnicos. Isso não demonstra eficácia clínica ou benefício universal.',
     url: 'https://support.google.com/accessibility/android/answer/13026948?hl=pt-BR',
-    sourceLabel: 'Documentação oficial do Google'
+    sourceLabel: 'Documentação oficial do Google',
+    privacyUrl: undefined
   },
   {
     name: 'Acessibilidade — Windows 11',
@@ -37,6 +38,7 @@ export const freeAccessibilityResources = [
     cost: 'Recurso de acessibilidade do sistema; exige iPhone compatível. Não há compra separada indicada na documentação consultada.',
     evidence: 'Fonte oficial confirma funcionalidades e caminhos de configuração. Isso não demonstra eficácia clínica ou benefício universal.',
     url: 'https://support.apple.com/pt-br/guide/iphone/-iph96b214f0/ios',
-    sourceLabel: 'Documentação oficial da Apple'
+    sourceLabel: 'Documentação oficial da Apple',
+    privacyUrl: undefined
   }
 ] as const;
