@@ -39,6 +39,9 @@ export const GET: APIRoute = async () => {
     { path: 'tags/' },
     { path: 'arquivo/' },
     { path: 'sobre/' },
+    { path: 'recursos/' },
+    { path: 'participar/' },
+    { path: 'privacidade/' },
     ...[...categoryCounts.entries()]
       .filter(([slug, count]) => count >= 2 && researchCategories.some((category) => category.slug === slug))
       .map(([slug]) => ({ path: `categorias/${slug}/`, lastmod: categoryDates.get(slug) })),
