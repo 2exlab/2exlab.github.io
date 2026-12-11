@@ -152,10 +152,7 @@ def render_project(scenes, output: Path, voiceover: Path|None=None, transcript: 
     voice_duration=probe_duration(voiceover) if voiceover else None
     if transcript:
         timings,cues,coverage=align(scenes,transcript,voice_duration)
-        total=voice_duration+FINAL_CAPTION_HOLD
-        if timings:
-            start,last_duration=timings[-1]
-            timings[-1]=(start,last_duration+FINAL_CAPTION_HOLD)
+        total=voice_duration
         if cues:
             cues[-1]["end"]=min(total,cues[-1]["end"]+FINAL_CAPTION_HOLD)
     else: timings,cues,total=estimate(scenes); coverage=None
