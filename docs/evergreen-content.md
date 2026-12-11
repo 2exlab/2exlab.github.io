@@ -22,6 +22,8 @@ Artigos Evergreen são conteúdos de referência que respondem a dúvidas recorr
 8. Fontes primárias, revisões e data da última atualização.
 9. Recomendações comerciais opcionais, identificadas como afiliadas quando houver comissão.
 
+Para cada ferramenta recomendada, registrar público/contexto, acessibilidade, idioma, compatibilidade, privacidade, segurança, custo total, limitações, base de evidências e data da última verificação. Separar indicação editorial de relação comercial; oferecer alternativas gratuitas, não digitais ou já disponíveis no dispositivo. Não atribuir eficácia clínica com base em popularidade, depoimentos, usabilidade ou utilidade percebida.
+
 ## Regras para sugerir tecnologias
 
 Sugerir uma ferramenta somente quando ela resolver uma necessidade descrita no texto. Considerar opções não digitais e recursos já disponíveis no sistema operacional. Avaliar acessibilidade, idioma, custo total, coleta de dados, publicidade, idade mínima, compatibilidade e dependência de internet.
