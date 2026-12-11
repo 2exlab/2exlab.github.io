@@ -1,3 +1,11 @@
+## 2026-12-11 — D-024 e renderizador HyperFrames 16:9 do Episódio 01 (PR #78)
+
+- Aprovada a adoção do HyperFrames como motor de composição/renderização, com o pacote editorial versionado como fonte única. A narração e a transcrição são processadas localmente; o vídeo recebe legendas sincronizadas e também entrega SRT.
+- Criados renderer 16:9 (1920×1080, 30 fps), testes offline, workflow de render e artifact do GitHub Actions com retenção de um dia.
+- Removidos do fluxo ativo os documentos, testes e sincronizador da integração anterior; a documentação operacional passou a refletir D-024. A PR #63 foi encerrada como obsoleta, sem merge; a branch foi preservada apenas para histórico.
+- Na execução de commit `5a3defe`, os testes offline do renderer e da esteira científica/editorial passaram; o build do site também passou. A renderização real do MP4 ainda estava em andamento neste registro.
+- A paleta usa nomes semânticos das famílias D-013; os valores exatos permanecem pendentes de comparação humana com a imagem-mestra. Nenhum upload, deploy, preview público ou publicação foi realizado.
+
 ## 2026-12-11 — PR #76 integrado: distribuição, privacidade e participação (D-023)
 
 - PR #76 integrado à `main` por squash no commit `190480c7d283ff29f4d4e63933948612d9a403d2`.
