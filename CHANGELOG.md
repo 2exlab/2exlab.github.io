@@ -1,3 +1,11 @@
+## 2026-12-11 — Nova síntese sobre leitura e escrita em adolescentes 2e com dislexia
+- Avaliado o estudo aberto Alonso Benito, Pérez Sánchez & Bueno Villaverde (2026), DOI `10.3390/jintelligence14060108`, com 111 estudantes em três grupos e instrumentos PROESC/PROLEC-SE-R.
+- Preparados artigo interno, dossiê científico e pacote editorial na branch `editorial/reading-writing-profiles-2e-dyslexia-2026-12-11`.
+- Recorte editorial distinto dos artigos publicados: perfil de leitura/escrita por processo na adolescência, sem repetir revisão geral sobre mascaramento nem o artigo sobre limiares exploratórios de Lesecq.
+- Limites registrados: amostra pequena e de centro especializado único, desenho retrospectivo, espanhol como língua de avaliação, ausência de correção para comparações múltiplas e impossibilidade de interpretar resultados não significativos como equivalência.
+- O mesmo grupo de autores publicou estudo correlato de gênero (DOI `10.3390/educsci16030410`) com avaliações no mesmo centro e período aproximado; possível sobreposição de participantes não foi esclarecida. Não tratar como replicação independente.
+- Artigo permanece `in-review`; sem aprovação humana, integração ou deploy.
+ 
 ## 2026-12-11 — Higiene operacional, dependências e reconciliação da descoberta
 - PR #39 integrado à `main` por squash commit `e8ab8053344adae66267b30c3dedea4aa3f61ca3`: atualização de `actions/checkout` v4 → v7 em seis workflows. CI do PR aprovado em [#48360627591](https://github.com/2exlab/2exlab.github.io/actions/runs/48360627591); validação da `main` após o merge concluída com sucesso no build [#563](https://github.com/2exlab/2exlab.github.io/actions/runs/48802002423).
 - PR #52 convertido em draft: contém inbox de descoberta de 07/12 anterior às correções do PR #65, com 11.476 linhas adicionadas; não integrar nem usar como base de dados atual. A branch permanece porque PR #53 depende dela.
