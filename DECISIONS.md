@@ -127,3 +127,13 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Restrições:** investimento financeiro zero; usar somente recursos gratuitos já disponíveis; sem OAuth, sincronização por API, automação de upload, Vercel ou novas integrações nesta sequência. Preservar D-014: não copiar abstracts nem textos integrais protegidos para o pacote ou para ferramentas externas; usar metadados, links e licenças verificadas.
 - **Revisão:** a avaliação privada não equivale à autorização de publicação. Revisar conteúdo, narração, imagens, legendas, acessibilidade, metadados, links e disclosures antes de pedir autorização final.
 - **Referências:** docs/editorial-multiformat-pipeline.md seção 11.9; docs/audiovisual-editorial.md; tarefas P0 em TASKS.md.
+
+
+### D-022 — Delegação condicional para preparação e publicação editorial
+- **Data:** 2026-12-11.
+- **Estado:** autorização operacional expressa pelo fundador; registrada nesta branch/PR para revisão humana antes da integração.
+- **Decisão:** o fundador autoriza o agente a conduzir, sem interrupções desnecessárias, descoberta, triagem, leitura das fontes, síntese autoral, dossiês, pacotes editoriais, testes automatizados e preparação de PRs; também autoriza a integração e publicação de artigos que cumpram os critérios editoriais e científicos já aprovados.
+- **Condição obrigatória:** esta delegação não substitui nem revoga a D-002. Cada artigo continua exigindo verificação das fontes, revisão editorial e aprovação humana real antes de receber status `approved` ou `published`. O campo `humanReviewedBy` só pode identificar uma pessoa que efetivamente revisou e aprovou aquele artigo.
+- **Publicação:** após a aprovação humana de cada artigo, o agente pode executar as etapas técnicas de integração e publicação que estiverem disponíveis, respeitando a política de deploy manual. Se a interface de execução do workflow não estiver disponível ao agente, a ação manual mínima do fundador será solicitada.
+- **Escopo atual:** PR #68 contém quatro artigos em `editorialStatus: in-review`; nenhum foi integrado à `main`, gerou rota pública ou foi publicado nesta etapa.
+- **Restrições inalteradas:** investimento financeiro zero, D-014 (não copiar abstracts/textos integrais de terceiros), revisão humana obrigatória, sem publicação automática e sem deploy sem autorização/validação.

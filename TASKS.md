@@ -111,6 +111,7 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 
 ### P1 — Segurança e integridade da cadeia de desenvolvimento
 - [x] Atualizar `actions/checkout` de v4 para v7 nos seis workflows pelo PR #39 (squash `e8ab8053344adae66267b30c3dedea4aa3f61ca3`); CI do PR aprovado na execução [#48360627591](https://github.com/2exlab/2exlab.github.io/actions/runs/48360627591); a validação da `main` já contendo o merge passou no build [#563](https://github.com/2exlab/2exlab.github.io/actions/runs/48802002423).
+- [x] Atualizar `actions/deploy-pages` de v4 para v5 (PR #37, merge `d8ce1048f74c293804eda47b310d23f803b3fb69`) e `peter-evans/create-pull-request` de v7 para v8 (PR #38, merge `e755db4c61189151f24678823f8d52cd1db0f13c`); build pós-merge da `main` #568 aprovado. O uso real das duas Actions permanece a validar em execução de deploy/discovery.
 - [x] Remover a lógica residual de preview de PR da rota pública de pesquisas; somente artigos `published` geram rotas. PR #66 integrado e build #557 aprovado.
 - [ ] Gerar e validar um `package-lock.json` genuíno em ambiente com npm/rede disponíveis; só então avaliar `npm ci`, Dependabot npm e auditoria npm. Tentativa de clone nesta sessão falhou por resolução DNS de `github.com`; não fabricar o lockfile manualmente.
 - [ ] Confirmar na conta e no repositório o estado de Dependency graph, Dependabot alerts, Dependabot security updates, secret scanning, push protection e CodeQL; a tela global compartilhada não comprova o estado do repositório.
@@ -168,3 +169,15 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [ ] Executar manualmente nova descoberta real pelo [workflow Discover scientific literature](https://github.com/2exlab/2exlab.github.io/actions/workflows/discover-research.yml) e revisar datas descartadas, PMCID normalizados, warnings, deduplicação e preservação editorial. A integração disponível não oferece disparo de workflow; requer um clique do responsável em **Run workflow**.
 - [ ] Reconciliar o PR #53 após nova descoberta: preservar dossiê e pacote de Lesecq, sem incorporar o inbox histórico de 230 registros; alinhar metadados e validar a geração automatizada.
 - [ ] Analisar o material suplementar do estudo Lesecq e resolver/registrar as divergências numéricas antes de qualquer nova edição do artigo. A versão publicada deve permanecer sem recomendação de ponto de corte.
+
+
+### P0 — Novas pautas científicas (2026-12-11)
+- [x] Avaliar a revisão de escopo sobre IA e estudantes 2e (Alsamiri, 2026): dois estudos elegíveis, com limitações de busca em base única e triagem por um revisor; evitar promessas de eficácia.
+- [x] Complementar a pauta de IA com o artigo teórico Ronksley-Pavia & Munro (2026), DOI 10.3390/educsci16070990, publicado antes da busca ERIC da revisão de Alsamiri e não citado por ela; classificar como quadro conceitual, sem evidência de intervenção ou eficácia.
+- [x] Confirmar que a revisão sistemática sobre intervenções para estudantes autistas com altas habilidades (Radhakrishnan et al., 2026) já está coberta por artigo publicado em 28/11; não criar duplicata.
+- [x] Avaliar a revisão narrativa estruturada sobre coexistência entre autismo e TDAH (Adamou, 2026) e o estudo primário EPINED (Canals et al., 2024), preservando a distinção entre triagem, diagnóstico e registros.
+- [x] Avaliar estudo psicométrico brasileiro de Ogeda & Omote (2026), DOI 10.1590/1980-54702026v32e0084; registrar limites de amostra regional, ausência de normas nacionais e impossibilidade de uso diagnóstico isolado.
+- [x] Avaliar estudo Johnson-Constantin et al. (2026), DOI 10.1177/00169862261448142, sobre altas habilidades, TDAH e processamento sensorial; registrar que o estudo excluiu TEA, usou relatos parentais e encontrou interação específica em registro sensorial.
+- [x] Preparar quatro artigos internos, cinco dossiês científicos (incluindo fonte conceitual contextual), quatro pacotes editoriais na branch `editorial/research-drafts-ai-2e-adhd-autism-2026-12-11`; artigos mantidos em `editorialStatus: in-review`, sem rotas públicas. PR #68 draft; build anterior #578 aprovado e validação do HEAD atualizado pendente.
+- [ ] Revisão humana do fundador e aprovação editorial individual dos quatro artigos antes de alterar o status para `approved` ou `published`; D-022 registra delegação condicional, sem revogar D-002.
+- [ ] Após a revisão, integrar os artigos aprovados e executar o fluxo de publicação manual; não executar deploy sem autorização explícita e validação final.
