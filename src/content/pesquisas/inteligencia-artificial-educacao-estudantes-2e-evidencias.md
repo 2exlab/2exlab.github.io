@@ -33,7 +33,7 @@ citations:
 
 A inteligência artificial (IA) é frequentemente apresentada como uma forma de personalizar o ensino. Para estudantes com dupla excepcionalidade (2e), que podem reunir altas habilidades e uma ou mais deficiências ou condições do neurodesenvolvimento, essa promessa parece intuitiva: adaptar desafios às áreas de força e oferecer apoio onde existem barreiras.
 
-Mas o que já foi demonstrado em pesquisas com estudantes 2e? Uma revisão de escopo publicada em 2026 encontrou apenas dois estudos que atenderam aos critérios principais. Um investigou tutoria híbrida com IA em um grupo pequeno de adolescentes; o outro trabalhou com perfis sintéticos, sem participação de estudantes reais. A conclusão responsável não é que a IA já funciona para 2e, mas que a investigação empírica ainda está começando.
+Mas o que já foi demonstrado em pesquisas com estudantes 2e? Uma revisão de escopo publicada em 2026 reportou dois estudos elegíveis. Mas apenas um envolveu estudantes reais: o outro trabalhou com perfis sintéticos, sem participação de alunos nem medição de resultados de aprendizagem em pessoas. A conclusão responsável não é que a IA já funciona para 2e, mas que a investigação empírica ainda está começando.
 
 ## O que a revisão de 2026 procurou?
 
@@ -63,7 +63,7 @@ Os autores também identificaram limites nos resultados gerados, como inconsist�
 
 ## O que ainda não foi demonstrado?
 
-A revisão encontrou uma base muito pequena e concentrada em dois artigos publicados em 2025 no mesmo periódico e na mesma edição temática. Não identificou estudos elegíveis que demonstrassem resultados de sistemas de análise de aprendizagem, identificação automatizada ou plataformas adaptativas em amostras 2e explicitamente caracterizadas.
+A revisão encontrou uma base muito pequena e concentrada em dois artigos publicados em 2025 no mesmo periódico e na mesma edição temática. Apenas um dos dois avaliou uma intervenção com estudantes reais; o outro examinou a produção de estratégias com perfis sintéticos. Assim, para resultados de aprendizagem observados em alunos, a evidência direta identificada se resume a uma amostra pequena. A revisão não identificou estudos elegíveis que demonstrassem resultados de sistemas de análise de aprendizagem, identificação automatizada ou plataformas adaptativas em amostras 2e explicitamente caracterizadas.
 
 Também não encontrou evidência direta de que sistemas de IA consigam identificar perfis mascarados, melhorar a identificação de necessidades ou produzir benefícios duradouros para estudantes 2e. A hipótese de que a personalização baseada no desempenho observado possa reproduzir o mascaramento é apresentada pela revisão como uma questão de pesquisa, não como um efeito já comprovado.
 
@@ -96,7 +96,7 @@ Esses pontos são critérios de avaliação tecnológica e não uma lista de int
 
 A revisão é útil por delimitar a pergunta e explicitar o tamanho reduzido da literatura, mas seus próprios métodos também impõem limites. A busca principal utilizou uma única base de dados, ERIC, complementada por buscas manuais. A seleção dos registros foi conduzida por um único revisor. O protocolo não foi registrado em uma base pública, a publicação foi restrita ao idioma inglês e não foi realizada uma busca específica de literatura cinzenta.
 
-Essas limitações significam que os dois estudos identificados não devem ser interpretados como prova de que apenas dois trabalhos existem em todo o campo. São os dois que atenderam aos critérios e foram encontrados pelo método descrito. Uma busca mais ampla, em diferentes bases e idiomas, pode localizar outras pesquisas. Além disso, para o estudo de tutoria híbrida, os detalhes aqui resumidos estão limitados ao resumo público e à descrição feita pela revisão de escopo, pois o texto integral da publicação primária não estava acessível durante esta avaliação.
+Essas limitações significam que os dois estudos identificados não devem ser interpretados como prova de que apenas dois trabalhos existem em todo o campo. São os dois que atenderam aos critérios e foram encontrados pelo método descrito. Uma busca mais ampla, em diferentes bases e idiomas, pode localizar outras pesquisas. Além disso, para o estudo de tutoria híbrida, os detalhes aqui resumidos estão limitados ao resumo público e à descrição feita pela revisão de escopo, pois o texto integral da publicação primária não estava acessível durante esta avaliação. A revisão classifica como elegível também um estudo com perfis sintéticos, embora esse trabalho não tenha participantes estudantes nem resultados de aprendizagem medidos em alunos; por isso, os dois estudos não devem ser tratados como duas demonstrações equivalentes de benefício educacional.
 
 ## Conclusão
 
