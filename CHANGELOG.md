@@ -1,3 +1,9 @@
+## 2026-12-11 — Atualização de GitHub Actions
+- PR #37 integrado: `actions/deploy-pages` v4 → v5, merge commit `d8ce1048f74c29392? ` (branch main inclui esta atualização).
+- PR #38 integrado: `peter-evans/create-pull-request` v7 → v8, merge commit `e755db4c61189151f24678823f8d52cd1db0f13c`.
+- Build pós-merge da `main` #568 aprovado: https://github.com/2exlab/2exlab.github.io/actions/runs/48804086272.
+- A execução real de discovery ainda é necessária para validar o fluxo de criação de PR com a Action v8; a Action de deploy não foi executada porque nenhum deploy foi autorizado.
+ 
 ## 2026-12-11 — Novas pautas científicas e drafts editoriais
 - Identificada a revisão sistemática Radhakrishnan et al. (2026), DOI `10.3390/educsci16060941`, mas confirmado que o artigo correspondente já existe e está publicado em `src/content/pesquisas/intervencoes-estudantes-autistas-altas-habilidades-2e.md`; nenhuma duplicata criada.
 - Avaliada a revisão de escopo Alsamiri (2026), DOI `10.3389/fpsyg.2026.1927003`: 65 registros, cinco textos completos e dois estudos empíricos elegíveis. Limitações: ERIC como base principal, triagem por um revisor, idioma inglês, protocolo não registrado publicamente e sem busca dedicada de literatura cinzenta.
