@@ -1,5 +1,6 @@
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 from scripts.build_hyperframes_episode import parse_episode, render_project, align
 
@@ -73,6 +74,29 @@ class HyperFramesEpisodeTests(unittest.TestCase):
             self.assertEqual(cues[0]["text"], "Olá mundo.")
             self.assertEqual(cues[1]["text"], "Como você está?")
             self.assertEqual(len(timings), 1)
+
+    def test_final_caption_hold_extends_video_but_not_audio(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            voiceover = root / "voice.wav"
+            voiceover.write_bytes(b"synthetic")
+            transcript = root / "transcript.json"
+            transcript.write_text(
+                '[{"text":"Olá","start":0.10,"end":0.30},'
+                '{"text":"mundo.","start":0.31,"end":0.50}]',
+                encoding="utf-8",
+            )
+            scenes = [{"number":1,"title":"Teste","timing_reference":"0:00",
+                       "narration":"Olá mundo.","screen":"Teste."}]
+            output = root / "episode"
+            with patch("scripts.build_hyperframes_episode.probe_duration", return_value=1.5):
+                metadata = render_project(scenes, output, voiceover, transcript)
+            html_doc = (output / "index.html").read_text(encoding="utf-8")
+            self.assertIn('data-duration="1.500"', html_doc)
+            self.assertIn('data-duration="2.300"', html_doc)
+            self.assertAlmostEqual(metadata["composition"]["duration_seconds"], 2.3)
+            self.assertAlmostEqual(metadata["voiceover"]["duration_seconds"], 1.5)
+            self.assertEqual(metadata["voiceover"]["final_caption_hold_seconds"], 0.8)
 
     def test_escapes_source_markup(self):
         scenes = [{"number":1,"title":"Teste","timing_reference":"0:00",
