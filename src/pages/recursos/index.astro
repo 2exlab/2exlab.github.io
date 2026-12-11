@@ -51,6 +51,7 @@ const suggestionHref = 'mailto:2exlab.br@gmail.com?subject=' + encodeURIComponen
             <p><strong>Custo:</strong> {item.cost}</p>
             <p><strong>Base da indicação:</strong> {item.evidence}</p>
             <a href={item.url} target="_blank" rel="noopener noreferrer">{item.sourceLabel} ↗</a>
+            <small>Documentação verificada em {item.verifiedAt} · sem comissão</small>
             {item.privacyUrl && <p class="source"><a href={item.privacyUrl} target="_blank" rel="noopener noreferrer">Detalhes técnicos de privacidade ↗</a></p>}
           </article>
         ))}
