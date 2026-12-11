@@ -1,3 +1,12 @@
+## 2026-12-11 — Novas pautas científicas e drafts editoriais
+- Identificada a revisão sistemática Radhakrishnan et al. (2026), DOI `10.3390/educsci16060941`, mas confirmado que o artigo correspondente já existe e está publicado em `src/content/pesquisas/intervencoes-estudantes-autistas-altas-habilidades-2e.md`; nenhuma duplicata criada.
+- Avaliada a revisão de escopo Alsamiri (2026), DOI `10.3389/fpsyg.2026.1927003`: 65 registros, cinco textos completos e dois estudos empíricos elegíveis. Limitações: ERIC como base principal, triagem por um revisor, idioma inglês, protocolo não registrado publicamente e sem busca dedicada de literatura cinzenta.
+- Avaliada a revisão narrativa estruturada Adamou (2026), DOI `10.3390/brainsci16121345`, e o estudo primário EPINED de Canals et al. (2024), DOI `10.1002/aur.3146`. O conteúdo diferencia triagem, diagnóstico confirmado e registro administrativo; não extrapola a estimativa espanhola para o Brasil.
+- Criados dois artigos autorais em status `in-review`, dois dossiês e dois pacotes editoriais na branch `editorial/research-drafts-ai-2e-adhd-autism-2026-12-11`. Nenhum abstract, texto integral ou figura de terceiros foi copiado. Nenhum artigo foi publicado ou integrado à `main`.
+- A revisão humana individual e aprovação editorial do fundador continuam obrigatórias; nenhum deploy foi executado.
+- A revisão sistemática sobre intervenções para estudantes autistas com altas habilidades já estava coberta por artigo publicado em 28/11, portanto foi descartada como pauta duplicada.
+- Próxima etapa: CI da branch, inspeção dos artigos e revisão humana; manter descoberta automática pendente até o fundador executar manualmente o workflow corrigido.
+
 ## 2026-12-11 — Higiene operacional, dependências e reconciliação da descoberta
 - PR #39 integrado à `main` por squash commit `e8ab8053344adae66267b30c3dedea4aa3f61ca3`: atualização de `actions/checkout` v4 → v7 em seis workflows. CI do PR aprovado em [#48360627591](https://github.com/2exlab/2exlab.github.io/actions/runs/48360627591); validação da `main` após o merge concluída com sucesso no build [#563](https://github.com/2exlab/2exlab.github.io/actions/runs/48802002423).
 - PR #52 convertido em draft: contém inbox de descoberta de 07/12 anterior às correções do PR #65, com 11.476 linhas adicionadas; não integrar nem usar como base de dados atual. A branch permanece porque PR #53 depende dela.
