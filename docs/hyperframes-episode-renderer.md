@@ -9,7 +9,7 @@ O pacote editorial versionado é a única fonte de roteiro, storyboard, ressalva
 3. O workflow executa narração local com Kokoro-82M, transcrição local com Whisper e alinhamento de legendas.
 4. HyperFrames compõe as cenas e renderiza o MP4.
 5. O CI verifica dimensões, duração, presença de áudio, correspondência entre roteiro e transcrição, layout e contraste.
-6. O MP4, o SRT e os relatórios ficam disponíveis como artifact autenticado por 1 dia, sem URL pública.
+6. O MP4, o SRT e os relatórios ficam disponíveis como artifact do GitHub Actions por 1 dia, sem URL pública.
 7. A revisão humana do vídeo continua obrigatória. Upload, publicação ou agendamento não são executados pelo workflow.
 
 ## Episódio 01
@@ -47,7 +47,7 @@ Os diagramas são metáforas conceituais. Não inventam proporções, resultados
 - Usa runner padrão do GitHub Actions e dependências open-source; não adiciona serviço pago, cartão, API comercial ou hospedagem.
 - Telemetria HyperFrames desativada.
 - Áudio e transcrição são processados no runner; não são enviados a APIs externas.
-- O artifact exige acesso autenticado ao repositório e expira em 1 dia.
+- O artifact fica disponível na execução do GitHub Actions por 1 dia. Como o repositório é público, não deve ser tratado como confidencial; não incluir dados sensíveis.
 - Não cria preview público, site temporário, deploy, upload, agendamento ou publicação.
 - Nenhum vídeo pode ser publicado sem revisão humana própria e autorização explícita do fundador.
 
