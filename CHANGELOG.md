@@ -1,3 +1,9 @@
+## 2026-12-11 — Deploy público dos seis artigos
+- Workflow manual `Deploy 2ex-lab to GitHub Pages` executado no commit `931a12e3753b4284c8cf1009dad0a525f7fe5ba9`; execução [#48810812433](https://github.com/2exlab/2exlab.github.io/actions/runs/48810812433) concluída com sucesso.
+- Jobs `build` e `deploy` concluídos; validação de páginas/links internos e submissão do sitemap ao IndexNow concluídas.
+- A disponibilidade HTTP das seis rotas e do sitemap não pôde ser confirmada externamente nesta sessão por falha de resolução DNS no ambiente; manter essa verificação como pendente, sem declarar indisponibilidade do site.
+- Próxima etapa da esteira: executar nova descoberta a partir da `main`; o disparo manual requer a interface do GitHub Actions, pois o conector não expõe `workflow_dispatch`.
+
 ## 2026-12-11 — Publicação autorizada de artigos científicos
 - Revisão humana e aprovação expressa do fundador registradas para os seis artigos preparados nesta rodada; revisor e data identificados nos metadados de cada artigo.
 - PR #68 integrou quatro artigos (IA × 2e; coexistência autismo/TDAH; escala brasileira AH/SD + TDAH; processamento sensorial AH/SD + TDAH) pelo squash commit c7ce6c4dab9a067bdfce704921556158f59e784b.
