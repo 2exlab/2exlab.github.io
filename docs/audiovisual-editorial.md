@@ -96,7 +96,7 @@ Não confiar cegamente em legendas automáticas, transcrições ou narração ge
 - Não ativar assinaturas, APIs pagas, serviços externos ou integrações não oficiais sem autorização expressa.
 - IA pode auxiliar pesquisa, organização, storyboard, roteiro, imagens de apoio e edição; toda saída deve ser verificada.
 - Não inserir dados pessoais, material confidencial ou conteúdo sem direito de uso em ferramentas externas.
-- HyperFrames é o motor de composição e renderização do 2ex-lab (D-024). O pacote editorial versionado fornece roteiro, storyboard, fontes permitidas, ressalvas e direção visual. A narração e a transcrição são processadas localmente; o alinhamento abaixo de 80% interrompe o render. O MP4 e o arquivo SRT são entregues como artifact autenticado e temporário para revisão.
+- HyperFrames é o motor de composição e renderização do 2ex-lab (D-024). O pacote editorial versionado fornece roteiro, storyboard, fontes permitidas, ressalvas e direção visual. A narração e a transcrição são processadas localmente; o alinhamento abaixo de 80% interrompe o render. O MP4 e o arquivo SRT são entregues como artifact temporário do GitHub Actions para revisão.
 - O renderizador não pesquisa, não valida afirmações científicas e não altera o roteiro. Não copiar abstracts/resumos ou textos integrais de terceiros; preservar D-014.
 - O workflow não faz upload, deploy, publicação, agendamento ou preview público. Se houver autorização posterior para transferência, o envio começa como Privado para revisão humana; tornar público ou agendar exige autorização explícita adicional.
 
