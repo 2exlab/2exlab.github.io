@@ -11,6 +11,7 @@ Aumentar a descoberta dos conteúdos e medir resultados sem rastreamento invasiv
 | Canal/indicador | Estado observado | Interpretação |
 |---|---|---|
 | Google Search Console — últimos 28 dias | 0 cliques e 0 impressões retornados | Não há desempenho orgânico mensurável no período consultado. Não prova ausência absoluta de visitantes. |
+| Google Search Console — últimos 3 meses (08/09 a 08/12/2026) | 0 linhas retornadas para páginas, consultas e dispositivos | A propriedade não apresentou dados de desempenho nessas dimensões no período de 90 dias. |
 | Inspeção de URLs no Search Console | Homepage, /pesquisas/, /sobre/, sitemap, robots, RSS e seis artigos recentes retornaram “URL is unknown to Google” | O Google ainda não apresenta estado de indexação conhecido para essas URLs na propriedade consultada. A inspeção não é um rastreamento ao vivo. |
 | Propriedade GA4 | Propriedade e web stream configurados; ID G-GG6S038SX0 | Configuração administrativa não comprova coleta no site. |
 | Tag GA4 no site publicado | Não instalada; PR #31 permanece draft | Não considerar sessões, eventos ou conversões GA4 como métricas disponíveis. |
