@@ -63,6 +63,14 @@ Esse trabalho não utilizou estudantes reais como participantes e não mediu res
 
 Os autores também identificaram limites nos resultados gerados, como inconsistências, pressupostos culturais e respostas que exigiam refinamento. O trabalho destaca a necessidade de supervisão humana e de avaliação das estratégias em situações reais.
 
+## Uma contribuição conceitual publicada em 2026
+
+Além dos trabalhos mapeados como elegíveis pela revisão de escopo, Michelle Ronksley-Pavia e John Munro publicaram, em junho de 2026, um artigo teórico sobre possíveis pontos de alinhamento entre padrões de processamento de IA generativa e características cognitivas descritas em parte da literatura sobre estudantes com altas habilidades e 2e.
+
+O texto propõe cinco dimensões para investigação: movimento conceitual associativo, integração de conhecimentos entre áreas, continuidade temática, apoio à memória de trabalho e flexibilidade de ritmo. Os autores apresentam essas relações como um **quadro conceitual**, não como equivalência entre cognição humana e processamento computacional nem como resultado de uma intervenção testada com estudantes. O próprio artigo afirma que as proposições precisam de validação empírica.
+
+Essa publicação é relevante para o debate, mas não acrescenta uma demonstração de eficácia. Ela também não aparece entre as referências da revisão de Alsamiri, embora tenha sido publicada antes da busca principal dessa revisão. Isso reforça uma cautela: os dois estudos elegíveis são o resultado da estratégia e dos critérios daquela revisão, não um inventário definitivo de toda a produção conceitual sobre o tema.
+
 ## O que ainda não foi demonstrado?
 
 A revisão encontrou uma base muito pequena e concentrada em dois artigos publicados em 2025 no mesmo periódico e na mesma edição temática. Apenas um dos dois avaliou uma intervenção com estudantes reais; o outro examinou a produção de estratégias com perfis sintéticos. Assim, para resultados de aprendizagem observados em alunos, a evidência direta identificada se resume a uma amostra pequena. A revisão não identificou estudos elegíveis que demonstrassem resultados de sistemas de análise de aprendizagem, identificação automatizada ou plataformas adaptativas em amostras 2e explicitamente caracterizadas.
@@ -111,6 +119,7 @@ Para o 2ex-lab, a principal conclusão é metodológica: tecnologia deve ser ava
 - Alsamiri, Y. (2026). *Artificial intelligence and twice-exceptional (2e) learners in educational settings: a scoping review of an emerging evidence base (2020–2026).* Frontiers in Psychology, 17, 1927003. [https://doi.org/10.3389/fpsyg.2026.1927003](https://doi.org/10.3389/fpsyg.2026.1927003).
 - Mahmoudi-Dehaki, M.; Nasr-Esfahani, N. (2025). *Supporting 2e Bilingual Students With Motor Dysgraphia and ADHD in Writing: Efficacy and Acceptability of Human–AI Hybrid Tutoring.* Journal of Advanced Academics, 36(4), 640–670. [https://doi.org/10.1177/1932202X251348549](https://doi.org/10.1177/1932202X251348549).
 - Ronksley-Pavia, M.; Ronksley-Pavia, S.; Bigum, C. (2025). *Experimenting With Generative AI to Create Personalized Learning Experiences for Twice-Exceptional and Multi-Exceptional Neurodivergent Students.* Journal of Advanced Academics, 36(4), 601–639. [https://doi.org/10.1177/1932202X251346349](https://doi.org/10.1177/1932202X251346349).
+- Ronksley-Pavia, M.; Munro, J. (2026). *Personalising Learning for Gifted and Twice-Exceptional Students: Leveraging Generative Artificial Intelligence for Strengths-Based, Neuroaffirming Education.* Education Sciences, 16(7), 990. [https://doi.org/10.3390/educsci16070990](https://doi.org/10.3390/educsci16070990).
 
 ---
 
