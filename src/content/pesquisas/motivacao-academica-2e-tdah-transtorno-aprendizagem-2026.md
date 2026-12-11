@@ -25,6 +25,9 @@ citations:
   - title: "Academic Motivation in Gifted-Only and Twice-Exceptional Elementary Students With ADHD or Specific Learning Disorder: A Differential Portrait Based on the Self-Determination Theory and Gender Differences"
     url: "https://doi.org/10.1177/01623532261433004"
     doi: "10.1177/01623532261433004"
+  - title: "“Boredom Backs You into a Corner”: A Case Study of Two Twice-Exceptional Students with ADHD"
+    url: "https://doi.org/10.3390/educsci16091489"
+    doi: "10.3390/educsci16091489"
 ---
 Motivação acadêmica não é a mesma coisa que interesse, esforço ou nota escolar. Ela envolve diferentes razões para aprender, a percepção de competência e a relação que a criança estabelece com as atividades escolares. Um estudo publicado em 2026 investigou essas dimensões em crianças com altas habilidades/superdotação, comparando estudantes identificados apenas com altas habilidades e estudantes com dupla excepcionalidade (2e) associada ao TDAH ou a transtornos específicos de aprendizagem.
 
@@ -89,6 +92,14 @@ A Teoria da Autodeterminação ajuda a organizar essa discussão em torno de aut
 
 Uma implicação editorial importante é evitar explicações simplistas como “falta de interesse” ou “preguiça” quando uma criança não realiza determinada tarefa. A investigação da motivação precisa considerar a atividade, o contexto, a percepção de competência, as barreiras de aprendizagem e a perspectiva da própria criança.
 
+### Um complemento qualitativo: tédio, autonomia e participação
+
+Uma segunda pesquisa de 2026 ajuda a contextualizar essa discussão, mas não funciona como confirmação estatística do estudo canadense. Lenvik analisou retrospectivamente dois casos de estudantes 2e com TDAH: um aluno do 7º ano nos Estados Unidos, acompanhado por observação em sala, e um aluno do 10º ano na Noruega, entrevistado sobre sua experiência escolar. Os dados haviam sido coletados em pesquisas diferentes, em 2013 e 2017, e foram reanalisados por análise temática reflexiva.
+
+Nos dois casos, a autora identificou padrões de desengajamento, tédio e baixo aproveitamento, associados a oportunidades limitadas de participação e escolha. O estudante norueguês descreveu maior satisfação em uma escola que lhe permitia escolher atividades e trabalhar com interesses próprios. O caso do estudante observado nos Estados Unidos não teve entrevista direta, o que limita a interpretação de sua experiência subjetiva.
+
+A autora apresenta o Schoolwide Enrichment Model como uma possível estrutura para organizar oportunidades baseadas em pontos fortes e interesses, mas ressalta que os dois casos **não demonstram a eficácia desse modelo**. Com apenas dois participantes, métodos diferentes e contextos distintos, os achados servem para formular perguntas e hipóteses educacionais, não para generalizar recomendações.
+
 ## Limitações importantes
 
 Os resultados precisam ser lidos considerando algumas restrições metodológicas:
@@ -117,8 +128,16 @@ A principal contribuição desta pesquisa não é oferecer uma regra sobre como 
 
 ## Referência científica
 
+**Fonte principal**
+
 Ba, A., Dumas, C., François-Sévigny, J., Hui, O., Cloutier, M., Lelièvre, G., & Pilon, M. (2026). Academic Motivation in Gifted-Only and Twice-Exceptional Elementary Students With ADHD or Specific Learning Disorder: A Differential Portrait Based on the Self-Determination Theory and Gender Differences. *Journal for the Education of the Gifted, 49*(2), 151–173.
 
 [Consultar o artigo original — DOI 10.1177/01623532261433004](https://doi.org/10.1177/01623532261433004).
+
+**Fonte qualitativa complementar**
+
+Lenvik, A. (2026). “Boredom Backs You into a Corner”: A Case Study of Two Twice-Exceptional Students with ADHD. *Education Sciences, 16*(9), 1489.
+
+[Consultar o estudo de caso — DOI 10.3390/educsci16091489](https://doi.org/10.3390/educsci16091489).
 
 *Síntese editorial autoral do 2ex-lab. O estudo original deve ser consultado para detalhes metodológicos, tabelas e interpretação completa dos resultados.*
