@@ -20,7 +20,9 @@
 - [x] Criar renderer 16:9 que consome o pacote versionado, preserva as sete cenas e produz narração local, transcrição alinhada, legendas queimadas e arquivo SRT.
 - [x] Criar workflow de CI com artifact do GitHub Actions de revisão, retenção de um dia e sem preview público.
 - [x] Confirmar testes offline do renderer, testes científicos/editoriais e build do site verdes na execução de 11/12/2026; render real ainda em andamento.
-- [ ] Validar parser, testes offline, HyperFrames check e render real do MP4 1920×1080 com áudio.
+- [x] Validar parser, testes offline, HyperFrames check inicial e render real: o primeiro render foi bloqueado pelo gate de qualidade (131,2 s; 14 erros de layout; nenhum MP4 liberado).
+- [x] Ajustar a velocidade inicial da narração para 0,82 e preservar relatório detalhado/artefato diagnóstico quando o gate falhar.
+- [ ] Corrigir os 14 erros de layout identificados no relatório detalhado e reexecutar até gerar MP4 1920×1080 com áudio.
 - [ ] Conferir duração de 150–195 s, legibilidade, sincronização, pronúncia, direção de arte e fidelidade científica em revisão humana.
 - [ ] Somente após revisão e autorização específica, transferir manualmente como Privado para avaliação no YouTube Studio.
 - [ ] Manter vídeo privado até autorização explícita posterior para publicação ou agendamento.
