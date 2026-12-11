@@ -84,7 +84,7 @@
 ### P1 — Higiene de pull requests e governança
 - [x] Encerrar PRs #23 e #24 como supersedidos: as regras de tendências, metadados e revisão humana já estão na `main`.
 - [x] Converter PR #31 (GA4) em draft; não integrar sem avaliação de privacidade/consentimento e autorização do fundador.
-- [ ] Reconciliar PR #53 sem incorporar o inbox histórico de 230 registros; preservar apenas dossiê/pacote editorial depois da nova descoberta.
+- [ ] Executar a descoberta real corrigida pela interface do GitHub Actions; o conector não oferece `workflow_dispatch`. PR #52 (inbox de 07/12) foi convertido em draft por estar desatualizado em relação ao PR #65; PR #53 permanece draft e baseado na branch histórica do #52. Não integrar nenhum dos dois inboxes. Depois da nova descoberta, reconciliar PR #53 preservando somente dossiê/pacote autorais.
 - [ ] Manter PR #63 em draft e adiar qualquer avaliação, renderização ou upload do MP4 até nova solicitação do fundador.
 
 ### P2 — Automação e distribuição
@@ -110,13 +110,14 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 
 
 ### P1 — Segurança e integridade da cadeia de desenvolvimento
+- [x] Atualizar `actions/checkout` de v4 para v7 nos seis workflows pelo PR #39 (squash `e8ab8053344adae66267b30c3dedea4aa3f61ca3`); CI do PR aprovado na execução [#48360627591](https://github.com/2exlab/2exlab.github.io/actions/runs/48360627591). A execução pós-merge ainda não foi confirmada pelo conector.
 - [x] Remover a lógica residual de preview de PR da rota pública de pesquisas; somente artigos `published` geram rotas. PR #66 integrado e build #557 aprovado.
-- [ ] Gerar e validar um `package-lock.json` genuíno em ambiente com npm/rede disponíveis; só então avaliar `npm ci`, Dependabot npm e auditoria npm. No estado atual, `package-lock.json` não existe e não deve ser fabricado manualmente.
+- [ ] Gerar e validar um `package-lock.json` genuíno em ambiente com npm/rede disponíveis; só então avaliar `npm ci`, Dependabot npm e auditoria npm. Tentativa de clone nesta sessão falhou por resolução DNS de `github.com`; não fabricar o lockfile manualmente.
 - [ ] Confirmar na conta e no repositório o estado de Dependency graph, Dependabot alerts, Dependabot security updates, secret scanning, push protection e CodeQL; a tela global compartilhada não comprova o estado do repositório.
-- [x] Confirmar ausência de SECURITY.md, dependabot.yml e package-lock.json na main.
+- [x] Confirmar presença de `SECURITY.md` e `.github/dependabot.yml`; `package-lock.json` permanece ausente.
 - [x] Preparar SECURITY.md com canal privado institucional e escopo proporcional à arquitetura estática.
 - [x] Configurar Dependabot semanal para GitHub Actions, com limite de três PRs abertos.
-- [ ] Gerar e validar package-lock.json genuíno antes de habilitar Dependabot npm, npm ci ou npm audit no CI.
+- [ ] Gerar e validar `package-lock.json` genuíno antes de habilitar Dependabot npm, `npm ci` ou `npm audit` no CI.
 - [ ] Avaliar CodeQL sem duplicar eventual configuração padrão habilitada pelo GitHub.
 - [ ] Revisar permissões e referências das Actions em todos os workflows.
 - [x] Validar configuração por PR: build do PR #36 concluído com sucesso (workflow #294); integração ainda depende da validação final.
@@ -166,5 +167,5 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] Atualizar a documentação técnica para refletir a precedência operacional da D-021 sobre a integração histórica Gemini Notebook API (PR #65).
 - [x] Validar a suíte científica e o build no PR #65; ambos aprovados. Build da main após integração em validação na execução #554.
 - [ ] Executar manualmente nova descoberta real pelo [workflow Discover scientific literature](https://github.com/2exlab/2exlab.github.io/actions/workflows/discover-research.yml) e revisar datas descartadas, PMCID normalizados, warnings, deduplicação e preservação editorial. A integração disponível não oferece disparo de workflow; requer um clique do responsável em **Run workflow**.
-- [ ] Reconciliar o PR #53: preservar dossiê e pacote de Lesecq, mas não incorporar seu inbox histórico de 230 registros sobre a descoberta mais recente; alinhar metadados e validar a geração automatizada.
+- [ ] Reconciliar o PR #53 após nova descoberta: preservar dossiê e pacote de Lesecq, sem incorporar o inbox histórico de 230 registros; alinhar metadados e validar a geração automatizada.
 - [ ] Analisar o material suplementar do estudo Lesecq e resolver/registrar as divergências numéricas antes de qualquer nova edição do artigo. A versão publicada deve permanecer sem recomendação de ponto de corte.
