@@ -107,6 +107,23 @@
 - [ ] Testar leitura óptica do QR em aparelho físico; não realizar pagamento de teste.
 - [x] Manter monetização discreta, voluntária e subordinada à independência editorial.
 
+### P1 — Distribuição, monetização ética e participação (D-023, 2026-12-11)
+
+- [x] Recuperar o estado do Search Console, GA4 e YouTube: 0 cliques/impressões GSC nos últimos 28 dias; URLs prioritárias desconhecidas pelo Google; GA4 configurado administrativamente, mas sem tag no site; canal YouTube @2exlab sem vídeos/inscritos/visualizações na consulta.
+- [x] Manter PR #31 (GA4) em draft; não instalar rastreamento sem revisão de privacidade/consentimento.
+- [x] Criar biblioteca dinâmica /recursos/ baseada somente em recomendações associadas a artigos publicados; ampliar schema para registrar adequação, acessibilidade, privacidade, custo, limitações e evidência.
+- [x] Criar /participar/ com sugestões por e-mail e RSS, sem formulário, cadastro ou comentários.
+- [x] Criar /privacidade/ com descrição factual dos dados e recursos atualmente presentes.
+- [x] Adicionar CTA de participação, compartilhamento Bluesky e cópia de link nos artigos; adicionar links institucionais e novas rotas ao sitemap.
+- [x] Registrar baseline e rotina mínima em docs/distribution-measurement.md; atualizar política de monetização e padrão Evergreen.
+- [ ] Validar build, Astro check, links internos, sitemap e acessibilidade no CI do PR; corrigir eventuais regressões.
+- [ ] Conferir no Search Console se https://2exlab.github.io/sitemap.xml já está submetido/processado; se não, submeter uma única vez e acompanhar o estado.
+- [ ] Reinspecionar homepage, páginas centrais e artigos prioritários após o Google processar o sitemap.
+- [ ] Pesquisar programas de afiliados compatíveis com Brasil, termos, custos, payout, restrições de nicho e requisitos; não criar contas nem fornecer dados financeiros sem necessidade/autorização.
+- [ ] Selecionar os primeiros recursos apenas após avaliação individual de utilidade, evidência, acessibilidade, privacidade, custo e alternativas; não inventar recomendações ou links comissionados.
+- [ ] Validar demanda antes de desenvolver produtos digitais próprios ou publicar ofertas de serviços; manter serviços clínicos fora do escopo.
+- [ ] Atualizar o baseline mensal após surgirem dados orgânicos e vídeos públicos; nenhuma publicação audiovisual sem seguir D-021.
+
 ## Bloqueios e dependências
 - Qualquer mudança com custo depende de autorização expressa.
 - Publicação de conteúdo científico depende de revisão e aprovação humana.
