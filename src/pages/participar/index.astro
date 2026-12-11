@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL;
+const email = '2exlab.br@gmail.com';
+const makeMailto = (subject: string, body: string) =>
+  'mailto:' + email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+const researchHref = makeMailto('Pergunta ou sugestão de pauta — 2ex-lab', 'Olá, 2ex-lab.\n\nGostaria de sugerir uma pergunta para investigação científica:\n\nTema ou pergunta:\n\nPor que considero relevante:\n\nFonte ou referência (se houver):\n\nObrigado(a).');
+const resourceHref = makeMailto('Sugestão de ferramenta ou recurso — 2ex-lab', 'Olá, 2ex-lab.\n\nGostaria de sugerir um recurso para avaliação editorial:\n\nNome e link:\n\nNecessidade que pode atender:\n\nLimitações ou observações que conheço:\n\nObrigado(a).');
+const correctionHref = makeMailto('Correção ou comentário editorial — 2ex-lab', 'Olá, 2ex-lab.\n\nArtigo ou página:\n\nTrecho ou informação a revisar:\n\nFonte que fundamenta a observação:\n\nObrigado(a).');
+---
+<BaseLayout title="Participe | 2ex-lab" description="Envie perguntas, sugestões de pesquisa, ferramentas para avaliação e correções editoriais ao 2ex-lab.">
+  <main id="main-content" class="shell page">
+    <p class="eyebrow">PARTICIPAÇÃO · ESCUTA EDITORIAL</p>
+    <h1>Boas perguntas também fazem <em>ciência avançar.</em></h1>
+    <p class="dek">As perguntas de leitores ajudam a identificar temas pouco explicados, necessidades reais e lacunas de informação. Você pode contribuir sem criar conta e sem publicar dados pessoais em uma área de comentários.</p>
+    <section class="participation-list" aria-label="Formas de participação">
+      <article><h2>Sugerir uma pergunta de pesquisa</h2><p>Conte qual dúvida merece uma investigação. A sugestão pode orientar uma pauta, mas não implica promessa de publicação ou resposta individual.</p><a href={researchHref}>Enviar pergunta por e-mail ↗</a></article>
+      <article><h2>Indicar ferramenta ou recurso</h2><p>Compartilhe uma tecnologia, material ou serviço que mereça avaliação. A indicação não garante recomendação: o recurso será analisado por utilidade, acessibilidade, privacidade, segurança, custo e limitações.</p><a href={resourceHref}>Sugerir recurso por e-mail ↗</a></article>
+      <article><h2>Apontar correção ou atualização</h2><p>Se encontrar erro, referência quebrada ou evidência nova relevante, envie o link da página e, quando possível, a fonte que sustenta a observação.</p><a href={correctionHref}>Enviar correção editorial ↗</a></article>
+    </section>
+    <section class="privacy-note">
+      <h2>Privacidade e cuidado</h2>
+      <ul>
+        <li>Os links abrem seu aplicativo de e-mail; nenhuma mensagem é enviada automaticamente pelo site.</li>
+        <li>Não envie laudos, prontuários, documentos, dados de crianças ou informações pessoais/sensíveis de saúde.</li>
+        <li>Não publique informações identificáveis de terceiros. Relatos não serão tratados como evidência científica.</li>
+        <li>Uma pergunta pode inspirar uma pauta. Qualquer uso de relato identificável dependerá de autorização específica.</li>
+        <li>Este canal não oferece diagnóstico, orientação clínica individual ou atendimento de urgência.</li>
+      </ul>
+      <p>Preferimos receber perguntas e fontes verificáveis, não dados íntimos. Consulte a <a href={base + 'privacidade/'}>nota de privacidade</a>.</p>
+    </section>
+    <section class="follow">
+      <h2>Acompanhar novas pesquisas</h2>
+      <p>O site oferece um feed RSS gratuito. Você pode adicioná-lo a qualquer leitor de feeds compatível, sem cadastro no 2ex-lab.</p>
+      <a href={base + 'rss.xml'}>Assinar o feed RSS ↗</a>
+    </section>
+  </main>
+</BaseLayout>
+<style>
+.page{max-width:850px;min-height:70vh;padding-top:clamp(32px,5vw,58px);padding-bottom:80px}.eyebrow{color:var(--accent);font:600 10px/1.6 ui-monospace;letter-spacing:.12em}.page h1{font:800 clamp(38px,6vw,62px)/1.08 Inter;letter-spacing:-.065em;margin:16px 0}.page h1 em{font-style:normal;color:var(--accent)}.dek{max-width:720px;color:var(--muted);font-size:17px;line-height:1.8}.participation-list{display:grid;gap:0;margin-top:42px;border-top:1px solid var(--line)}.participation-list article,.privacy-note,.follow{padding:24px 0;border-bottom:1px solid var(--line)}.participation-list h2,.privacy-note h2,.follow h2{font:700 20px Inter;margin:0 0 10px}.participation-list p,.privacy-note p,.privacy-note li,.follow p{color:var(--muted);font-size:14px;line-height:1.8}.participation-list a,.privacy-note a,.follow a{color:var(--link);font-weight:650}.privacy-note ul{padding-left:22px}.privacy-note li{margin:8px 0}
+</style>
