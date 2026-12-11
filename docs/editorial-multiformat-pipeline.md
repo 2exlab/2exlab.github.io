@@ -114,7 +114,7 @@ A esteira científica do 2ex-lab prepara pesquisa, dossiês e um pacote editoria
 - O pacote versionado é a fonte única de roteiro, storyboard, ressalvas e referências.
 - HyperFrames é um renderer, não um agente editorial: não pesquisa, não seleciona estudos, não valida afirmações e não reescreve conclusões.
 - Narração e transcrição são processadas localmente no runner. A correspondência roteiro/transcrição abaixo de 80% interrompe o render.
-- O artifact expira em um dia e exige acesso autenticado ao repositório; não é preview público nem armazenamento permanente.
+- O artifact expira em um dia e fica na execução do GitHub Actions. Não é preview público do site; como o repositório é público, não tratar o arquivo como confidencial nem incluir dados sensíveis.
 - Não introduzir serviços pagos, APIs comerciais, créditos, cartões ou plataformas externas de geração.
 - Não exigir que o fundador copie, cole ou organize manualmente fontes, falas, legendas ou textos de tela. Sua intervenção concentra-se na revisão editorial e audiovisual.
 - A esteira prepara materiais; não aprova nem publica artigos ou vídeos automaticamente.
