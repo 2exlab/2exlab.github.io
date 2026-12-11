@@ -1,3 +1,14 @@
+## 2026-12-11 — Distribuição, monetização ética e participação de leitores (D-023)
+
+- Criada biblioteca dinâmica /recursos/, que agrega recomendações apenas de artigos publicados e exibe disclosure quando houver links afiliados; o estado vazio informa que não há recomendações publicadas, sem inventar produtos.
+- Criadas as páginas /participar/ (sugestões por e-mail e RSS) e /privacidade/ (descrição factual dos recursos de dados atuais). Não foram adicionados comentários, formulários públicos, cadastro ou upload.
+- Artigos recebem canal de comentário editorial por e-mail, compartilhamento Bluesky e cópia do link; homepage, navegação e sitemap apontam para os novos recursos.
+- Schema de recomendações ampliado com campos opcionais de público, acessibilidade, privacidade, custos, limitações e evidência.
+- Atualizadas políticas de monetização e conteúdo Evergreen; documentados baseline de distribuição e rotina mensal em docs/distribution-measurement.md.
+- Registrada D-023: manter GA4 em draft e não instalar rastreamento sem revisão específica; priorizar Search Console, RSS, YouTube Studio e GitHub Traffic.
+- Baseline consultado: Search Console retornou 0 cliques/impressões em 28 dias e “URL is unknown to Google” nas URLs prioritárias; canal YouTube @2exlab com zero inscritos, views acumuladas e vídeos na consulta vidIQ. Isso não prova ausência absoluta de visitantes.
+- Alterações em branch isolada; build/CI, inspeção HTTP e processamento do sitemap ainda pendentes. Nenhuma integração à main, publicação ou deploy nesta etapa.
+
 ## 2026-12-11 — Deploy público dos seis artigos
 - Workflow manual `Deploy 2ex-lab to GitHub Pages` executado no commit `931a12e3753b4284c8cf1009dad0a525f7fe5ba9`; execução [#48810812433](https://github.com/2exlab/2exlab.github.io/actions/runs/48810812433) concluída com sucesso.
 - Jobs `build` e `deploy` concluídos; validação de páginas/links internos e submissão do sitemap ao IndexNow concluídas.
