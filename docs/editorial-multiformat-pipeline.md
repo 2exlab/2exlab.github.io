@@ -216,7 +216,7 @@ Se o calendário gerar sobrecarga, reduzir a frequência antes de comprometer qu
 
 ### Etapa futura: podcast e Spotify
 
-A distribuição em áudio e o Spotify ficam explicitamente fora do primeiro ciclo. Só retomar depois que o fluxo artigo → Video Overview → YouTube estiver validado, publicado e sustentável. Não criar contas, feeds RSS ou integrações de podcast nesta etapa.
+A distribuição em áudio e o Spotify ficam explicitamente fora do primeiro ciclo. Só retomar depois que o fluxo artigo → render HyperFrames → revisão humana estiver validado, publicado e sustentável. Não criar contas, feeds RSS ou integrações de podcast nesta etapa.
 
 ## Princípio transversal — ciência em diálogo com tecnologia (D-012)
 
