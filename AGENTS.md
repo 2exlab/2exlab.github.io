@@ -48,17 +48,17 @@ Ao concluir uma sessão, atualize TASKS.md e CHANGELOG.md se houver mudança rel
 
 Se uma instrução do usuário entrar em conflito com uma restrição de segurança, custo, privacidade ou integridade científica, explique o conflito e proponha a alternativa segura de menor fricção.
 
-## Produção audiovisual — fluxo vigente D-021
+## Produção audiovisual — HyperFrames (D-024)
 
-- Siga `docs/audiovisual-editorial.md` e `docs/editorial-multiformat-pipeline.md` para pauta, pesquisa, roteiro, direção de arte, acessibilidade e distribuição.
-- Trate vídeo como formato editorial próprio, com pergunta central, público, promessa, narrativa autoral e valor próprio. Formato e duração devem decorrer da pauta; vídeos principais longos/documentários são permitidos, sem alongamento artificial.
-- Pesquise e verifique as publicações originais antes de roteirizar. Diferencie achados, interpretação, hipótese, experiência e tendência.
-- A esteira prepara o pacote completo. A inclusão no Gemini Notebook é manual: adicionar o pacote editorial e, quando pertinente, o artigo autoral do 2ex-lab. Links de terceiros servem à leitura e verificação humana; não importar páginas, abstracts/resumos, PDFs ou textos integrais de terceiros como fontes (D-014).
-- Não configurar OAuth, sincronização por API ou automação de ingestão no fluxo atual. A documentação/sincronizador de API anteriores permanecem como histórico técnico, não como procedimento ativo.
-- O Gemini Notebook gera o vídeo. Enviar manualmente pelo YouTube Studio com visibilidade **Privado**, sem agendamento. Fazer avaliação humana inicial; somente depois usar vidIQ para SEO/GEO e metadados, sempre subordinado ao pacote editorial.
-- Manter o vídeo privado até autorização explícita do fundador para publicar ou agendar. vidIQ não gera nem envia o vídeo. Não usar Vercel ou serviços pagos; investimento financeiro permanece zero.
-- Revisar separadamente roteiro, áudio, vídeo, thumbnail, descrição e legendas. A aprovação de um artigo não aprova automaticamente seus derivados.
-
+- Siga `docs/audiovisual-editorial.md`, `docs/editorial-multiformat-pipeline.md` e `docs/hyperframes-episode-renderer.md`.
+- O pacote editorial versionado é a fonte única de roteiro, storyboard, ressalvas e referências. Não duplicar pesquisa nem pedir ao fundador que copie falas ou textos de tela.
+- HyperFrames compõe e renderiza o vídeo a partir do pacote. A narração (Kokoro) e a transcrição/alinhamento (Whisper) são processados localmente no runner; o adaptador não pesquisa, não valida ciência e não altera o roteiro.
+- O fluxo inicial do Episódio 01 é 16:9, 1920×1080, 30 fps, sete cenas, conforme `docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md`. Outros formatos devem derivar de decisão editorial explícita.
+- O workflow gera um artifact autenticado de curta duração para revisão; não cria preview público, deploy ou armazenamento permanente.
+- Revisar separadamente roteiro, áudio, vídeo, legendas, thumbnail, descrição, direitos, acessibilidade e metadados. A aprovação de um artigo não aprova automaticamente seus derivados.
+- Nenhum upload, publicação ou agendamento é executado automaticamente. O vídeo permanece privado durante eventual avaliação no YouTube e só pode se tornar público após autorização explícita do fundador.
+- Preservar investimento financeiro zero, D-014, privacidade e direção de arte aprovada. Não introduzir outras ferramentas de geração ou serviços pagos.
+ 
 ## Esteira científica
 
 A esteira automatiza descoberta, deduplicação, metadados, dossiês e preparação de pacotes reutilizáveis por artigo e vídeo. Ela não valida conclusões científicas nem publica conteúdo. Manter checkpoints humanos, links rastreáveis, proveniência e licenças verificadas. Não exigir que o fundador pesquise, copie e organize manualmente múltiplas fontes.
