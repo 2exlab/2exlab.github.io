@@ -18,7 +18,7 @@
 - [x] Recuperar o estado real da `main`, do pacote de produção do Episódio 01 e da implementação HyperFrames já testada na PR #63.
 - [x] Não integrar a PR #63 diretamente: ela está em draft, baseada em documentação e decisões antigas e não é compatível com a D-021 vigente na `main`.
 - [x] Criar renderer 16:9 que consome o pacote versionado, preserva as sete cenas e produz narração local, transcrição alinhada, legendas queimadas e arquivo SRT.
-- [x] Criar workflow de CI com artifact autenticado de revisão, retenção de um dia e sem preview público.
+- [x] Criar workflow de CI com artifact do GitHub Actions de revisão, retenção de um dia e sem preview público.
 - [ ] Validar parser, testes offline, HyperFrames check e render real do MP4 1920×1080 com áudio.
 - [ ] Conferir duração de 150–195 s, legibilidade, sincronização, pronúncia, direção de arte e fidelidade científica em revisão humana.
 - [ ] Somente após revisão e autorização específica, transferir manualmente como Privado para avaliação no YouTube Studio.
