@@ -486,3 +486,15 @@ A experiência profissional do fundador em UX, gestão de sistemas e tecnologia 
 ## 19. DIREÇÃO DE ARTE AUDIOVISUAL
 
 A direção de arte do 2ex-lab é normativa para todos os vídeos e imagens derivados. Siga a seção 13 de docs/audiovisual-editorial.md e o guia específico do episódio. Preserve a paleta azul-marinho profundo, azul-petróleo e âmbar, a linguagem editorial científica minimalista e a continuidade da imagem-mestra fornecida pelo fundador. Não invente detalhes técnicos da referência (HEX, traços, geometria, textura ou fonte) sem inspeção do arquivo original. Cada cena deve usar a mesma gramática visual; evitar B-roll genérico e clichês visuais sobre neurodivergência.
+
+# 20. DISTRIBUIÇÃO, PRIVACIDADE E PARTICIPAÇÃO DE LEITORES (D-023)
+
+A distribuição deve priorizar descoberta qualificada por busca, RSS e canais editoriais efetivamente ativos. Não inventar perfis sociais, audiência ou métricas. Medir com fontes agregadas e indicar período e limitações.
+
+Enquanto não houver avaliação específica de privacidade e consentimento, não instalar GA4, pixels, remarketing ou rastreadores comportamentais no site. A propriedade GA4 pode existir administrativamente, mas sua tag não deve ser publicada sem nova revisão. Usar Search Console, YouTube Studio e GitHub Traffic como fontes complementares.
+
+A participação de leitores começa por links mailto e RSS, sem comentários, cadastro, formulários públicos ou upload. Não solicitar dados clínicos, laudos, prontuários ou dados de crianças. Relatos não são evidência científica e não podem ser publicados de forma identificável sem autorização.
+
+A biblioteca de recursos agrega somente recomendações ligadas a conteúdos publicados e avaliadas editorialmente. Links afiliados devem ter disclosure claro, alternativas, limitações, custo, privacidade e data de verificação. Não aceitar inserções pagas. Produtos próprios e serviços só podem ser ofertados após validação de demanda, escopo, condições e credenciais reais, sem promessas clínicas.
+
+Referências operacionais: docs/distribution-measurement.md, docs/reader-privacy-and-participation.md e docs/monetization.md.
