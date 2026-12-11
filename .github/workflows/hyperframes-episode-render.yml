@@ -1,0 +1,87 @@
+name: HyperFrames Episode 01 render
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "scripts/build_hyperframes_episode.py"
+      - "scripts/render_hyperframes_episode.sh"
+      - "tests/test_hyperframes_episode.py"
+      - "docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md"
+      - "docs/hyperframes-episode-renderer.md"
+      - ".github/workflows/hyperframes-episode-render.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      HYPERFRAMES_NO_TELEMETRY: "1"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate renderer offline
+        run: |
+          python -m py_compile scripts/build_hyperframes_episode.py
+          python -m unittest discover -s tests -p 'test_hyperframes_episode.py' -v
+          bash -n scripts/render_hyperframes_episode.sh
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22.23.4"
+
+      - name: Ensure FFmpeg
+        run: |
+          if command -v ffmpeg >/dev/null 2>&1 && command -v ffprobe >/dev/null 2>&1; then
+            ffmpeg -version | sed -n '1p'
+            ffprobe -version | sed -n '1p'
+          else
+            timeout 180 sudo apt-get update -qq
+            timeout 180 sudo apt-get install --no-install-recommends --yes ffmpeg
+          fi
+
+      - name: Render Episode 01
+        run: bash scripts/render_hyperframes_episode.sh "${RUNNER_TEMP}/2exlab-episode-01"
+
+      - name: Validate final MP4
+        run: |
+          VIDEO="${RUNNER_TEMP}/2exlab-episode-01/renders/episode-01-review.mp4"
+          test -s "$VIDEO"
+          test "$(ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=s=x:p=0 "$VIDEO")" = "1920x1080"
+          ffprobe -v error -select_streams a:0 -show_entries stream=codec_type -of csv=p=0 "$VIDEO" | grep -qx audio
+          python - "$VIDEO" <<'PY'
+          import subprocess,sys
+          raw=subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",sys.argv[1]],text=True)
+          duration=float(raw.strip())
+          if not 150 <= duration <= 195:
+              raise SystemExit(f"Duration outside editorial target: {duration:.2f}s")
+          print(f"Validated MP4: 1920x1080, {duration:.2f}s, audio present")
+          PY
+
+      - name: Preserve authenticated review artifact for one day
+        uses: actions/upload-artifact@v4
+        with:
+          name: 2exlab-episode-01-review
+          path: |
+            ${{ runner.temp }}/2exlab-episode-01/renders/episode-01-review.mp4
+            ${{ runner.temp }}/2exlab-episode-01/captions.srt
+            ${{ runner.temp }}/2exlab-episode-01/production.json
+            ${{ runner.temp }}/2exlab-episode-01/reports/
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 0
+
+      - name: Remove temporary render project
+        if: always()
+        run: rm -rf "${RUNNER_TEMP}/2exlab-episode-01"
