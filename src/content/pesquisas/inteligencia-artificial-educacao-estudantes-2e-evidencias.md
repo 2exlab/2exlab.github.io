@@ -35,6 +35,8 @@ A inteligência artificial (IA) é frequentemente apresentada como uma forma de 
 
 Mas o que já foi demonstrado em pesquisas com estudantes 2e? Uma revisão de escopo publicada em 2026 reportou dois estudos elegíveis. Mas apenas um envolveu estudantes reais: o outro trabalhou com perfis sintéticos, sem participação de alunos nem medição de resultados de aprendizagem em pessoas. A conclusão responsável não é que a IA já funciona para 2e, mas que a investigação empírica ainda está começando.
 
+Essa discussão se conecta à pesquisa sobre apoios educacionais para estudantes autistas com altas habilidades, já sintetizada pelo 2ex-lab em [Intervenções para estudantes autistas com altas habilidades: o que sabemos?](/pesquisas/intervencoes-estudantes-autistas-altas-habilidades-2e/). A existência de estratégias pedagógicas estudadas, porém, não comprova que sistemas de IA as reproduzam com a mesma qualidade.
+
 ## O que a revisão de 2026 procurou?
 
 Yasir Alsamiri publicou em *Frontiers in Psychology* uma revisão de escopo sobre aplicações de IA em pesquisas educacionais com estudantes 2e. O trabalho seguiu a extensão PRISMA-ScR, definiu previamente critérios de elegibilidade e procurou estudos publicados entre 2020 e a data da busca em 2026.
