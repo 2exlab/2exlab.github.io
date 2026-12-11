@@ -15,7 +15,9 @@ tags:
   - "pesquisa-empirica"
 sourceType: "original-study"
 evidenceStatus: "peer-reviewed"
-editorialStatus: "in-review"
+editorialStatus: "published"
+humanReviewedBy: "Rodolfo Calado"
+humanReviewedAt: "2026-12-11"
 editorialOrigin: "scientific-discovery"
 doi: "10.1177/00169862261448142"
 sourceUrl: "https://doi.org/10.1177/00169862261448142"
@@ -108,7 +110,7 @@ Na prática, decisões sobre apoio devem considerar a experiência relatada pela
 
 A pesquisa de 2026 amplia uma área ainda pouco estudada: a interação entre altas habilidades intelectuais, TDAH e processamento sensorial. Em uma amostra canadense de 209 crianças, a combinação de altas habilidades e TDAH esteve associada a menor registro sensorial, enquanto os efeitos principais de cada característica apareceram em outras dimensões.
 
-O achado é promissor, mas específico. Os efeitos foram pequenos, as medidas dependeram de relatos parentais, a amostra não representa todas as populações e crianças autistas foram excluídas. O estudo não autoriza generalizações sobre todas as pessoas 2e.
+O achado é promissor, mas específico. A magnitude dos efeitos não deve ser classificada apenas pela escala numérica dos coeficientes logarítmicos; as medidas dependeram de relatos parentais, a amostra não representa todas as populações e crianças autistas foram excluídas. O estudo não autoriza generalizações sobre todas as pessoas 2e.
 
 Para o 2ex-lab, a contribuição central é reforçar que perfis de dupla excepcionalidade precisam ser compreendidos em suas combinações e contextos, sem pressupor um padrão sensorial universal.
 
