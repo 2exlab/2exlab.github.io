@@ -96,7 +96,7 @@ Esses pontos são critérios de avaliação tecnológica e não uma lista de int
 
 A revisão é útil por delimitar a pergunta e explicitar o tamanho reduzido da literatura, mas seus próprios métodos também impõem limites. A busca principal utilizou uma única base de dados, ERIC, complementada por buscas manuais. A seleção dos registros foi conduzida por um único revisor. O protocolo não foi registrado em uma base pública, a publicação foi restrita ao idioma inglês e não foi realizada uma busca específica de literatura cinzenta.
 
-Essas limitações significam que os dois estudos identificados não devem ser interpretados como prova de que apenas dois trabalhos existem em todo o campo. São os dois que atenderam aos critérios e foram encontrados pelo método descrito. Uma busca mais ampla, em diferentes bases e idiomas, pode localizar outras pesquisas.
+Essas limitações significam que os dois estudos identificados não devem ser interpretados como prova de que apenas dois trabalhos existem em todo o campo. São os dois que atenderam aos critérios e foram encontrados pelo método descrito. Uma busca mais ampla, em diferentes bases e idiomas, pode localizar outras pesquisas. Além disso, para o estudo de tutoria híbrida, os detalhes aqui resumidos estão limitados ao resumo público e à descrição feita pela revisão de escopo, pois o texto integral da publicação primária não estava acessível durante esta avaliação.
 
 ## Conclusão
 
