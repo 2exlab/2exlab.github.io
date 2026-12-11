@@ -47,7 +47,7 @@ Os diagramas são metáforas conceituais. Não inventam proporções, resultados
 - Usa runner padrão do GitHub Actions e dependências open-source; não adiciona serviço pago, cartão, API comercial ou hospedagem.
 - Telemetria HyperFrames desativada.
 - Áudio e transcrição são processados no runner; não são enviados a APIs externas.
-- O artifact fica disponível na execução do GitHub Actions por 1 dia. Como o repositório é público, não deve ser tratado como confidencial; não incluir dados sensíveis.
+- O artifact de revisão fica disponível na execução do GitHub Actions por 1 dia; se o gate falhar, um artifact diagnóstico preserva relatórios e metadados pelo mesmo prazo. Como o repositório é público, não deve ser tratado como confidencial; não incluir dados sensíveis.
 - Não cria preview público, site temporário, deploy, upload, agendamento ou publicação.
 - Nenhum vídeo pode ser publicado sem revisão humana própria e autorização explícita do fundador.
 
