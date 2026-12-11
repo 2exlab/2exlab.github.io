@@ -4,7 +4,7 @@ package_id: "motivacao-academica-2e-tdah-2026"
 package_type: editorial-research-workspace
 formats: "artigo"
 publication_status: internal-review-only
-source_count: 1
+source_count: 2
 ---
 
 # Pacote editorial — Motivação acadêmica em estudantes 2e
@@ -20,6 +20,7 @@ source_count: 1
 
 ## 2. Fonte científica
 1. Ba, A., Dumas, C., François-Sévigny, J., Hui, O., Cloutier, M., Lelièvre, G., & Pilon, M. (2026). *Academic Motivation in Gifted-Only and Twice-Exceptional Elementary Students With ADHD or Specific Learning Disorder: A Differential Portrait Based on the Self-Determination Theory and Gender Differences*. Journal for the Education of the Gifted, 49(2), 151–173. Publicação online em 14/03/2026; edição de junho de 2026. DOI: https://doi.org/10.1177/01623532261433004.
+2. Lenvik, A. (2026). *“Boredom Backs You into a Corner”: A Case Study of Two Twice-Exceptional Students with ADHD*. Education Sciences, 16(9), 1489. DOI: https://doi.org/10.3390/educsci16091489.
 - Acesso: Open Access.
 - Licença: CC BY 4.0, confirmada na página da editora: https://creativecommons.org/licenses/by/4.0/.
 - Conflitos: autores declaram não haver potenciais conflitos.
@@ -30,6 +31,8 @@ O estudo reuniu 214 responsáveis por crianças de 8 a 12 anos; 103 crianças ta
 
 Na análise multivariada dos relatos dos responsáveis, o grupo 2e apresentou resultados menores em motivação intrínseca, regulação integrada e autoeficácia. Entretanto, a MANOVA baseada nos autorrelatos das crianças não mostrou diferença multivariada geral significativa entre os grupos. As análises também identificaram interações com gênero em dimensões específicas, que não devem ser convertidas em regras universais.
 
+Como contexto qualitativo, Lenvik (2026) reanalisou dois casos de estudantes 2e com TDAH, em países e etapas escolares diferentes, identificando temas de participação conduzida pelo estudante, autoconfiança, interesses e diagnóstico. O estudo não demonstra eficácia de intervenção ou do Schoolwide Enrichment Model; seus dois casos são apenas pistas contextuais, não uma replicação.
+
 ## 4. Matriz de afirmações
 | Afirmação | Fonte | Limite |
 | --- | --- | --- |
@@ -39,6 +42,7 @@ Na análise multivariada dos relatos dos responsáveis, o grupo 2e apresentou re
 | Autorrelatos infantis sem efeito multivariado geral significativo | Ba et al. (2026), resultados | Ressalva central, não omitir. |
 | Interações com gênero em dimensões específicas | Ba et al. (2026), resultados | Não universalizar; análise considerou meninas e meninos. |
 | Autismo excluído | Ba et al. (2026), método | Não extrapolar para 2e autista. |
+| Dois casos qualitativos ilustram tédio, autonomia e interesses | Lenvik (2026) | Reanálise de dados de dois estudos distintos; não generalizável nem evidência de eficácia do SEM. |
 
 ## 5. Estrutura do artigo
 1. Motivação acadêmica não equivale a notas ou comportamento visível.
