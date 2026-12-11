@@ -9,7 +9,9 @@
 - [x] Integrar os quatro artigos de IA × 2e, coexistência autismo/TDAH, escala brasileira AH/SD + TDAH e processamento sensorial AH/SD + TDAH pelo PR #68.
 - [x] Integrar o artigo sobre leitura e escrita na adolescência com altas habilidades e dislexia pelo PR #71.
 - [x] Integrar o artigo sobre experiências escolares de adultos autistas com altas habilidades pelo PR #72.
-- [ ] Executar o workflow manual de deploy do GitHub Pages; o build pós-merge da main (commit 30c7d7ee53c8a34f3ac99e32362b57be66cf61ca) passou na execução [#48810060450](https://github.com/2exlab/2exlab.github.io/actions/runs/48810060450). Depois, conferir as seis URLs públicas e o sitemap.
+- [x] Executar o workflow manual de deploy do GitHub Pages no commit `931a12e3753b4284c8cf1009dad0a525f7fe5ba9`; build e deploy concluídos com sucesso na execução [#48810812433](https://github.com/2exlab/2exlab.github.io/actions/runs/48810812433), incluindo validação das páginas/links internos e submissão do sitemap ao IndexNow.
+- [ ] Verificar por requisição externa as seis URLs públicas e o sitemap; a tentativa nesta sessão falhou por indisponibilidade de resolução DNS no ambiente, portanto a disponibilidade pública ainda não foi confirmada independentemente.
+- [ ] Executar nova descoberta real pelo workflow [Discover scientific literature](https://github.com/2exlab/2exlab.github.io/actions/workflows/discover-research.yml), selecionando `main` e clicando em **Run workflow**; o conector disponível não oferece `workflow_dispatch`.
  
 ### P0 — Fluxo audiovisual Gemini Notebook → YouTube privado → vidIQ (D-021)
 **Estado operacional:** a avaliação do MP4/Short 001 foi adiada pelo fundador em 2026-12-09. Manter PR #63 como draft, sem integração, novo render, upload ou avaliação até nova solicitação. Preservar o artefato e os scripts HyperFrames já validados; nenhuma alteração audiovisual faz parte desta rodada.
