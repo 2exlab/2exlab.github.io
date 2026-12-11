@@ -1,12 +1,12 @@
 ## 2026-12-11 — Atualização de GitHub Actions
-- PR #37 integrado: `actions/deploy-pages` v4 → v5, merge commit `d8ce1048f74c29392? ` (branch main inclui esta atualização).
+- PR #37 integrado: `actions/deploy-pages` v4 → v5, merge commit `d8ce1048f74c293804eda47b310d23f803b3fb69` (branch main inclui esta atualização).
 - PR #38 integrado: `peter-evans/create-pull-request` v7 → v8, merge commit `e755db4c61189151f24678823f8d52cd1db0f13c`.
 - Build pós-merge da `main` #568 aprovado: https://github.com/2exlab/2exlab.github.io/actions/runs/48804086272.
 - A execução real de discovery ainda é necessária para validar o fluxo de criação de PR com a Action v8; a Action de deploy não foi executada porque nenhum deploy foi autorizado.
  
 ## 2026-12-11 — Novas pautas científicas e drafts editoriais
 - Identificada a revisão sistemática Radhakrishnan et al. (2026), DOI `10.3390/educsci16060941`, mas confirmado que o artigo correspondente já existe e está publicado em `src/content/pesquisas/intervencoes-estudantes-autistas-altas-habilidades-2e.md`; nenhuma duplicata criada.
-- Avaliada a revisão de escopo Alsamiri (2026), DOI `10.3389/fpsyg.2026.1927003`: 65 registros, cinco textos completos e dois estudos empíricos elegíveis. Limitações: ERIC como base principal, triagem por um revisor, idioma inglês, protocolo não registrado publicamente e sem busca dedicada de literatura cinzenta.
+- Avaliada a revisão de escopo Alsamiri (2026), DOI `10.3389/fpsyg.2026.1927003`: 65 registros, cinco textos completos e dois estudos elegíveis; apenas um envolveu estudantes reais. Limitações: ERIC como base principal, triagem por um revisor, idioma inglês, protocolo não registrado publicamente e sem busca dedicada de literatura cinzenta.
 - Avaliada a revisão narrativa estruturada Adamou (2026), DOI `10.3390/brainsci16121345`, e o estudo primário EPINED de Canals et al. (2024), DOI `10.1002/aur.3146`. O conteúdo diferencia triagem, diagnóstico confirmado e registro administrativo; não extrapola a estimativa espanhola para o Brasil.
 - Criados três artigos autorais em status `in-review`, três dossiês e três pacotes editoriais na branch `editorial/research-drafts-ai-2e-adhd-autism-2026-12-11`. Nenhum abstract, texto integral, item de escala ou figura de terceiros foi copiado. Nenhum artigo foi publicado ou integrado à `main`.
 - Incluído estudo brasileiro de Ogeda & Omote (2026), DOI `10.1590/1980-54702026v32e0084`: 271 professores de 24 escolas da região de Marília/SP; escala reduzida de 39 para 32 itens; CFI/TLI melhoram, mas RMSEA/SRMR permanecem ligeiramente acima de 0,08; autores recomendam novas validações e normatização. Não tratar os percentuais da amostra como prevalência nem a escala como diagnóstico.
