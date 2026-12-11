@@ -5,6 +5,7 @@
 - Artigos recebem canal de comentário editorial por e-mail, compartilhamento Bluesky e cópia do link; homepage, navegação e sitemap apontam para os novos recursos.
 - Schema de recomendações ampliado com campos opcionais de público, acessibilidade, privacidade, custos, limitações e evidência.
 - Atualizadas políticas de monetização e conteúdo Evergreen; documentados baseline de distribuição e rotina mensal em docs/distribution-measurement.md.
+- Triagem de afiliados documentada em docs/affiliate-programs-research.md: Awin é candidato posterior; Amazon deve aguardar audiência por exigir três vendas qualificadas em 180 dias; Hotmart exige diligência produto a produto. Nenhuma conta foi criada.
 - Registrada D-023: manter GA4 em draft e não instalar rastreamento sem revisão específica; priorizar Search Console, RSS, YouTube Studio e GitHub Traffic.
 - Baseline consultado: Search Console retornou 0 cliques/impressões em 28 dias e “URL is unknown to Google” nas URLs prioritárias; canal YouTube @2exlab com zero inscritos, views acumuladas e vídeos na consulta vidIQ. Isso não prova ausência absoluta de visitantes.
 - Alterações em branch isolada; build/CI, inspeção HTTP e processamento do sitemap ainda pendentes. Nenhuma integração à main, publicação ou deploy nesta etapa.
