@@ -16,7 +16,7 @@
 - Atualizadas políticas de monetização e conteúdo Evergreen; documentados baseline de distribuição e rotina mensal em docs/distribution-measurement.md.
 - Triagem de afiliados documentada em docs/affiliate-programs-research.md: Awin é candidato posterior; Amazon deve aguardar audiência por exigir três vendas qualificadas em 180 dias; Hotmart exige diligência produto a produto. Nenhuma conta foi criada.
 - Registrada D-023: manter GA4 em draft e não instalar rastreamento sem revisão específica; priorizar Search Console, RSS, YouTube Studio e GitHub Traffic.
-- Baseline consultado: Search Console retornou 0 cliques/impressões em 28 dias e “URL is unknown to Google” nas URLs prioritárias; canal YouTube @2exlab com zero inscritos, views acumuladas e vídeos na consulta vidIQ. Isso não prova ausência absoluta de visitantes.
+- Baseline consultado: Search Console retornou 0 cliques/impressões em 28 dias e “URL is unknown to Google” nas URLs prioritárias; canal YouTube @2exlab com zero inscritos, views acumuladas e vídeos na consulta ferramenta de otimização de metadados. Isso não prova ausência absoluta de visitantes.
 - CI do PR validado na execução #633 (commit 63125cad): testes offline, Astro/TypeScript, build e verificação de páginas/links internos concluídos com sucesso.
 - Revisão humana final, conferência visual móvel, verificação/submissão do sitemap no Search Console e rechecagem da indexação continuam pendentes. Nenhuma integração à main, publicação ou deploy nesta etapa.
 
@@ -97,13 +97,13 @@
 - PRs #23 e #24 encerrados como supersedidos por recursos já presentes na `main`; PR #31 convertido em draft para aguardar avaliação de privacidade/consentimento.
 - PR #53 permanece draft; não incorporar seu inbox histórico de 230 registros. PR #63 permanece draft e a avaliação do MP4/Short 001 está adiada por solicitação do fundador.
 
-## 2026-12-04 — Pacote audiovisual do estudo Lesecq e integração oficial com Gemini Notebook
+## 2026-12-04 — Pacote audiovisual do estudo Lesecq e integração oficial com plataforma externa de produção
 - PR #55 integrado (`d7655b6`): pacote interno de pré-produção para o artigo já publicado sobre Lesecq et al. (2026), com roteiro falado, dossiê autoral, storyboard, direção visual D-013, SEO/GEO, descrição, tags, thumbnail e checklist de acessibilidade.
-- PR #56 integrado (`d82f4ea`): gerador de pacotes passou a incluir estruturas próprias de YouTube (SEO/GEO, thumbnail, NotebookLM, direção visual e acessibilidade).
+- PR #56 integrado (`d82f4ea`): gerador de pacotes passou a incluir estruturas próprias de YouTube (SEO/GEO, thumbnail, plataforma externa de produção, direção visual e acessibilidade).
 - PR #58 integrado (`5d2e2b6`): o gerador preserva conflitos bibliográficos; CI passou a executar toda a suíte offline. O teste de integração chama o ponto de entrada real do gerador com os metadados selecionados de Lesecq e confirma proveniência, links, licença não verificada, datas conflitantes e ausência de conteúdo protegido.
-- PR #60 integrado (`264cd01`): sincronizador local para a API oficial Gemini Notebook, em Public Preview. Envia somente o pacote autoral e o artigo autoral do 2ex-lab; não ingere páginas Wiley/PubMed/PMC como fontes, preservando D-014.
+- PR #60 integrado (`264cd01`): sincronizador local para a API oficial plataforma externa de produção, em Public Preview. Envia somente o pacote autoral e o artigo autoral do 2ex-lab; não ingere páginas Wiley/PubMed/PMC como fontes, preservando D-014.
 - Validação no PR #60: 39 testes offline aprovados; `py_compile`, Astro/TypeScript, build e validação de páginas/links internos aprovados em [execução #47259879103](https://github.com/2exlab/2exlab.github.io/actions/runs/47259879103).
-- A API Gemini Notebook é gratuita durante a Public Preview, mas exige conta Google pessoal, projeto Cloud e OAuth. A API ainda não gera Video Overview; essa etapa continua na interface.
+- A API plataforma externa de produção é gratuita durante a Public Preview, mas exige conta Google pessoal, projeto Cloud e OAuth. A API ainda não gera vídeo gerado externamente; essa etapa continua na interface.
 - Estado: pacote de pré-produção pronto e integração de ingestão implementada; a primeira autenticação e sincronização no notebook pessoal ainda dependem do responsável. Nenhum vídeo foi gerado, publicado ou agendado. Sem custos, sem Vercel, sem tokens no GitHub Actions.
 - PRs #57 e #59 foram encerrados como duplicados dos PRs consolidados #58 e #60.
 
@@ -165,10 +165,10 @@
 - A auditoria de 03/12 foi baseada no snapshot do repositório e em testes locais simulados/estáticos; não incluiu instalação de dependências, build local nem consulta real às APIs. A cobertura PubMed/Europe PMC e o pacote único por episódio permanecem pendentes; a política sobre inclusão de abstracts/textos integrais requer decisão do fundador.
 - Nenhum conteúdo científico foi publicado. Achados adicionais da auditoria permanecem fora do escopo e não foram alterados.
 
-## 2026-12-03 — Pacote de produção NotebookLM do Episódio 01
-- Criado docs/notebooklm-ep01-source-pack.md com quatro revisões científicas, limites de evidência, síntese, roteiro falado inicial, direção de arte e prompt de Video Overview.
+## 2026-12-03 — Pacote de produção plataforma externa de produção do Episódio 01
+- Criado docs/plataforma externa de produção-ep01-source-pack.md com quatro revisões científicas, limites de evidência, síntese, roteiro falado inicial, direção de arte e prompt de vídeo gerado externamente.
 - Os percentuais 60% e 7% foram enquadrados como proporções de estudos na revisão de Maki et al. (2026), não como prevalência de pessoas 2e.
-- O pacote é material de preparação; a importação no NotebookLM, geração, revisão humana e aprovação de publicação permanecem pendentes.
+- O pacote é material de preparação; a importação no plataforma externa de produção, geração, revisão humana e aprovação de publicação permanecem pendentes.
 - Nenhum vídeo foi gerado ou publicado nesta etapa.
 
 ## 2026-12-03 — Direção de arte e continuidade do Episódio 01 (D-013)
@@ -178,17 +178,17 @@
 - Criado pacote de produção do Episódio 01 com o estado conhecido da versão de trabalho e a correção pendente de B-roll no trecho aproximado 01:01–01:13.
 - Não foram alterados arquivos públicos do site, não foi feita publicação e não foi agendado conteúdo.
 
-## 2026-12-03 — Requisito inegociável: esteira científica → NotebookLM (D-011)
-- O fundador reafirmou o fluxo previamente acordado: descoberta em Crossref/OpenAlex/PubMed/Europe PMC, seleção/deduplicação, dossiê científico, roteiro/prompt/fontes/direção visual e pacote de link único para NotebookLM.
+## 2026-12-03 — Requisito inegociável: esteira científica → plataforma externa de produção (D-011)
+- O fundador reafirmou o fluxo previamente acordado: descoberta em Crossref/OpenAlex/PubMed/Europe PMC, seleção/deduplicação, dossiê científico, roteiro/prompt/fontes/direção visual e pacote de link único para plataforma externa de produção.
 - A prioridade é implementar primeiro a esteira compartilhada de descoberta científica e geração de dossiês, reutilizável em artigos e vídeos.
-- A inclusão direta no NotebookLM só poderá usar API oficial, gratuita e autorizada; até lá, um único pacote/link para importação manual é o limite operacional aceitável para a conta pessoal.
+- A inclusão direta no plataforma externa de produção só poderá usar API oficial, gratuita e autorizada; até lá, um único pacote/link para importação manual é o limite operacional aceitável para a conta pessoal.
 - Requisito de menor fricção para o fundador; sem serviços pagos, integrações não oficiais ou publicação automática. Revisão humana e autorização de publicação permanecem obrigatórias.
 
 ## 2026-12-03 — Diretriz editorial audiovisual (D-010)
 - Registrada a produção audiovisual como frente editorial própria, integrada ao posicionamento D-008.
 - Criado `docs/audiovisual-editorial.md` com critérios de pauta, pesquisa, narrativa, linguagem visual, acessibilidade, ferramentas, custo zero, revisão humana e distribuição.
 - Alinhados MASTER_PROMPT, AGENTS, PROJECT_CONTEXT, DECISIONS, TASKS e o fluxo editorial multiplataforma.
-- Formato e duração deixam de ser presumidos: NotebookLM/Video Overview é opção auxiliar, não padrão obrigatório.
+- Formato e duração deixam de ser presumidos: plataforma externa de produção/vídeo gerado externamente é opção auxiliar, não padrão obrigatório.
 - Primeiro ciclo valida um episódio principal antes de ampliar para Shorts, podcast/Spotify ou outras plataformas. Nenhuma publicação sem autorização explícita.
 - Alterações documentais propostas em branch isolada; integração depende de revisão e validação.
 
@@ -249,11 +249,11 @@
 - PR #45 permanece aberto e baseado na branch documental do PR #44. Nenhuma integração à `main`, alteração no site, deploy, consulta externa ou publicação foi realizada. Próxima etapa: integrar PR #44, atualizar a base do PR #45 para `main` e revisar o diff final antes de integrar a Fase A.
 
 
-## 2026-12-06 — Correção do fluxo audiovisual: Gemini Notebook, YouTube privado e vidIQ (D-021)
-- Registrada a sequência vigente: pacote da esteira editorial → geração no Gemini Notebook (incluindo vídeos longos/documentários quando apropriado) → preservação da direção de arte → upload manual pelo YouTube Studio como Privado → avaliação humana inicial → otimização de metadados com vidIQ → conferência final → autorização explícita para publicação/agendamento.
-- vidIQ atua somente depois do envio privado e da avaliação inicial; não é ferramenta de geração nem método de upload. Título, descrição, tags, palavras-chave e metadados devem respeitar o pacote editorial e as fontes.
+## 2026-12-06 — Correção do fluxo audiovisual: plataforma externa de produção, YouTube privado e ferramenta de otimização de metadados (D-021)
+- Registrada a sequência vigente: pacote da esteira editorial → geração no plataforma externa de produção (incluindo vídeos longos/documentários quando apropriado) → preservação da direção de arte → upload manual pelo YouTube Studio como Privado → avaliação humana inicial → otimização de metadados com ferramenta de otimização de metadados → conferência final → autorização explícita para publicação/agendamento.
+- ferramenta de otimização de metadados atua somente depois do envio privado e da avaliação inicial; não é ferramenta de geração nem método de upload. Título, descrição, tags, palavras-chave e metadados devem respeitar o pacote editorial e as fontes.
 - Links de afiliados somente quando pertinentes e úteis, com identificação clara da relação comercial; nunca podem influenciar conclusões ou pauta.
-- Alinhados os pacotes existentes de Lesecq e EP01 ao procedimento manual: inclusão pela interface do Gemini Notebook, fontes de terceiros apenas para leitura humana (D-014), upload privado pelo YouTube Studio e vidIQ somente após avaliação humana inicial.
+- Alinhados os pacotes existentes de Lesecq e EP01 ao procedimento manual: inclusão pela interface do plataforma externa de produção, fontes de terceiros apenas para leitura humana (D-014), upload privado pelo YouTube Studio e ferramenta de otimização de metadados somente após avaliação humana inicial.
 - Alinhado também o gerador de novos pacotes editoriais para produzir instruções compatíveis com D-014 e D-021, evitando reintroduzir ingestão de fontes externas por URL ou API.
 - Atualizados `MASTER_PROMPT.md` e `AGENTS.md` para que as instruções globais aos agentes não reativem OAuth/API nem conflitem com a sequência manual aprovada.
 - Esclarecida em `DECISIONS.md` a precedência da D-021 sobre a permissão geral de integração descrita historicamente na D-011; `PROJECT_CONTEXT.md` distingue a esteira científica do procedimento audiovisual.
