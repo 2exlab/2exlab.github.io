@@ -26,13 +26,14 @@ VOICE_ENV="$OUTPUT/.venv"
 python3 -m venv "$VOICE_ENV"
 "$VOICE_ENV/bin/python" -m pip install --disable-pip-version-check --quiet kokoro-onnx soundfile
 export HYPERFRAMES_PYTHON="$VOICE_ENV/bin/python"
+RAW_VOICEOVER="$OUTPUT/assets/voiceover-raw.wav"
 VOICEOVER="$OUTPUT/assets/voiceover.wav"
 TTS_VOICE="${HYPERFRAMES_TTS_VOICE:-pf_dora}"
 TTS_SPEED="${HYPERFRAMES_TTS_SPEED:-0.76}"
 export HYPERFRAMES_TTS_VOICE="$TTS_VOICE"
 export HYPERFRAMES_TTS_SPEED="$TTS_SPEED"
 npx --yes hyperframes@0.10.15 tts --text-file "$OUTPUT/narration.txt" \
-  --voice "$TTS_VOICE" --lang pt-br --speed "$TTS_SPEED" --output "$VOICEOVER" --json > "$REPORTS/tts.json"
+  --voice "$TTS_VOICE" --lang pt-br --speed "$TTS_SPEED" --output "$RAW_VOICEOVER" --json > "$REPORTS/tts.json"
 python3 - "$REPORTS/tts.json" <<'PY'
 import json,sys
 from pathlib import Path
@@ -40,6 +41,7 @@ result=json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
 if result.get("langApplied") is not True: raise SystemExit("Fonemização pt-BR não confirmada; render interrompido.")
 if float(result.get("durationSeconds",0))<=0: raise SystemExit("Duração de narração inválida.")
 PY
+ffmpeg -hide_banner -loglevel error -y -i "$RAW_VOICEOVER" -af "apad=pad_dur=0.8" -c:a pcm_s16le "$VOICEOVER"
 npx --yes hyperframes@0.10.15 transcribe "$VOICEOVER" --dir "$OUTPUT" \
   --engine whisper --model tiny --language pt --json > "$REPORTS/transcribe.json"
 python3 "$ROOT/scripts/build_hyperframes_episode.py" --output "$OUTPUT" \
