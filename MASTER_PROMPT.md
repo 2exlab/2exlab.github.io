@@ -495,6 +495,6 @@ Enquanto não houver avaliação específica de privacidade e consentimento, nã
 
 A participação de leitores começa por links mailto e RSS, sem comentários, cadastro, formulários públicos ou upload. Não solicitar dados clínicos, laudos, prontuários ou dados de crianças. Relatos não são evidência científica e não podem ser publicados de forma identificável sem autorização.
 
-A biblioteca de recursos agrega somente recomendações ligadas a conteúdos publicados e avaliadas editorialmente. Links afiliados devem ter disclosure claro, alternativas, limitações, custo, privacidade e data de verificação. Não aceitar inserções pagas. Produtos próprios e serviços só podem ser ofertados após validação de demanda, escopo, condições e credenciais reais, sem promessas clínicas.
+A biblioteca de recursos pode reunir funções de acessibilidade documentadas oficialmente, sem comissão, e recomendações ligadas a conteúdos publicados e avaliadas editorialmente. Links afiliados devem ter disclosure claro, alternativas, limitações, custo, privacidade e data de verificação. Não aceitar inserções pagas. Produtos próprios e serviços só podem ser ofertados após validação de demanda, escopo, condições e credenciais reais, sem promessas clínicas.
 
 Referências operacionais: docs/distribution-measurement.md, docs/reader-privacy-and-participation.md e docs/monetization.md.
