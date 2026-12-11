@@ -28,7 +28,7 @@ python3 -m venv "$VOICE_ENV"
 export HYPERFRAMES_PYTHON="$VOICE_ENV/bin/python"
 VOICEOVER="$OUTPUT/assets/voiceover.wav"
 TTS_VOICE="${HYPERFRAMES_TTS_VOICE:-pf_dora}"
-TTS_SPEED="${HYPERFRAMES_TTS_SPEED:-0.95}"
+TTS_SPEED="${HYPERFRAMES_TTS_SPEED:-0.82}"
 npx --yes hyperframes@0.10.15 tts --text-file "$OUTPUT/narration.txt" \
   --voice "$TTS_VOICE" --lang pt-br --speed "$TTS_SPEED" --output "$VOICEOVER" --json > "$REPORTS/tts.json"
 python3 - "$REPORTS/tts.json" <<'PY'
