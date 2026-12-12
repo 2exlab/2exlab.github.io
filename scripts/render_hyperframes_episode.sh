@@ -32,6 +32,7 @@ RAW_VOICEOVER="$OUTPUT/assets/voiceover-raw.wav"
 VOICEOVER="$OUTPUT/assets/voiceover.wav"
 TTS_VOICE="${HYPERFRAMES_TTS_VOICE:-pf_dora}"
 # Conversational default; keep the selected Brazilian Portuguese voice unchanged.
+# A candidate MP4 is retained by the workflow for human review even when the editorial duration gate rejects it.
 TTS_SPEED="${HYPERFRAMES_TTS_SPEED:-0.90}"
 export HYPERFRAMES_TTS_VOICE="$TTS_VOICE"
 export HYPERFRAMES_TTS_SPEED="$TTS_SPEED"
