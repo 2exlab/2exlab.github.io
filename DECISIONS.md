@@ -155,3 +155,14 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Distribuição:** nenhum upload, deploy, publicação ou agendamento automático. Qualquer transferência autorizada começa com visibilidade Privado; publicação pública ou agendamento exige autorização explícita posterior do fundador.
 - **Restrições:** R$ 0, sem APIs pagas, créditos comerciais, serviços de geração externos ou novos provedores. Preservar D-014 e D-002.
 - **Referência técnica:** `docs/hyperframes-episode-renderer.md` e `docs/audiovisual-editorial.md`.
+
+
+### D-025 — Linha audiovisual de tecnologia e ajuste de cadência da narração
+- **Data:** 2026-12-12.
+- **Estado:** implementação documental e técnica proposta em PR #78 isolada; revisão humana do MP4 pendente.
+- **Decisão:** o canal do YouTube terá duas linhas editoriais distintas e complementares: (1) divulgação científica sobre 2e/neurodivergências; (2) comparativos e avaliações contextuais de tecnologia, acessibilidade e UX. Ambas reutilizam a mesma identidade, renderer HyperFrames, infraestrutura editorial e gate de revisão humana.
+- **Linha de tecnologia:** pautas começam por necessidades reais, não por produtos. Comparações devem explicitar método, versões, data, evidências, itens não verificados, privacidade, acessibilidade, custo e adequação por cenário. Não fabricar rankings nem alegar eficácia clínica.
+- **Monetização:** comissões nunca determinam pauta, avaliação ou conclusão. Afiliados, quando justificados, ficam no artigo correspondente do site, com disclosure próximo ao link e alternativas sem afiliação. A descrição do YouTube permanece sujeita à D-015 e aponta somente para o artigo interno correspondente.
+- **Narração:** manter Kokoro local e a voz feminina pt-BR `pf_dora`; ajustar velocidade padrão de 0,76 para 0,90 para reduzir a lentidão artificial. A naturalidade final não é declarada aprovada antes da revisão humana do vídeo.
+- **Restrições:** investimento zero; nenhuma ferramenta, integração, API paga, upload, deploy ou publicação automática. A PR #78 permanece isolada até o gate humano.
+- **Referências:** `docs/youtube-technology-accessibility-editorial.md`, `docs/hyperframes-episode-renderer.md` e `docs/audiovisual-editorial.md`.
