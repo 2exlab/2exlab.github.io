@@ -219,7 +219,7 @@ body{{font-family:Inter,Arial,sans-serif}}#episode-01{{position:relative;width:1
     (output/"captions.srt").write_text("\n".join(srt),encoding="utf-8")
     metadata={"project":"2ex-lab-episode-01","source":"docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md",
       "composition":{"width":WIDTH,"height":HEIGHT,"fps":FPS,"duration_seconds":round(total,3)},"scene_count":len(scenes),
-      "caption_count":len(cues),"voiceover":{"included":bool(voiceover),"file":voice_name,"voice":os.environ.get("HYPERFRAMES_TTS_VOICE","pf_dora") if voiceover else None,"speed":float(os.environ.get("HYPERFRAMES_TTS_SPEED","0.76")) if voiceover else None,"duration_seconds":voice_duration,"final_caption_hold_seconds":FINAL_CAPTION_HOLD if transcript else 0},
+      "caption_count":len(cues),"voiceover":{"included":bool(voiceover),"file":voice_name,"voice":os.environ.get("HYPERFRAMES_TTS_VOICE","pf_dora") if voiceover else None,"speed":float(os.environ.get("HYPERFRAMES_TTS_SPEED","0.90")) if voiceover else None,"duration_seconds":voice_duration,"final_caption_hold_seconds":FINAL_CAPTION_HOLD if transcript else 0},
       "caption_timing":"local-whisper-word-aligned; burned-in and SRT; human review required" if transcript else "estimated; human review required",
       "transcript_alignment_coverage":round(coverage,4) if coverage is not None else None,"palette":COLORS,
       "palette_status":"semantic draft based on D-013; exact master-image values not verified",
