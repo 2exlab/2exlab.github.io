@@ -269,3 +269,13 @@
 - Integrações de ingestão e upload automatizado foram retiradas. Investimento financeiro zero e D-014 permanecem vigentes.
 - As seções históricas de produção foram consolidadas e substituídas pelo procedimento D-024.
 - Alteração documental proposta em branch isolada; nenhuma publicação pública, upload de vídeo ou mudança no site foi realizada.
+
+
+## 2026-12-12 — Ajuste de narração e linha editorial de tecnologia no YouTube
+
+- Ajustada a velocidade padrão da narração Kokoro de 0,76 para 0,90, mantendo a voz feminina pt-BR `pf_dora` e o processamento local; a mudança busca reduzir a cadência artificialmente lenta sem trocar de motor ou introduzir ferramenta.
+- Documentado que a avaliação final de naturalidade, pronúncia, ritmo e inteligibilidade permanece no gate humano do MP4.
+- Criada `docs/youtube-technology-accessibility-editorial.md`: linha editorial própria para comparativos, acessibilidade na prática e avaliações contextuais de tecnologia/UX.
+- Definida matriz de avaliação, distinção entre alegações do fabricante, testes, relatos e inferências, salvaguardas de privacidade e monetização ética.
+- Mantida a infraestrutura HyperFrames e a regra D-015: descrição do YouTube aponta para o artigo correspondente no site; eventuais afiliados permanecem no artigo, com divulgação clara e alternativas.
+- Tudo permanece isolado na PR #78; sem merge, upload, deploy, publicação ou nova integração.
