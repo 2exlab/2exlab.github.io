@@ -14,7 +14,7 @@
 - [ ] Executar nova descoberta real pelo workflow [Discover scientific literature](https://github.com/2exlab/2exlab.github.io/actions/workflows/discover-research.yml), selecionando `main` e clicando em **Run workflow**; o conector disponível não oferece `workflow_dispatch`.
  
 ### P0 — Renderizador HyperFrames e Episódio 01 (D-024)
-**Estado:** implementação preparada em branch isolada a partir da `main`. A validação ponta a ponta e o artefato MP4 ainda dependem do CI; nenhuma publicação, transferência ou deploy foi executado.
+**Estado:** primeiro MP4 completo gerado pelo CI (170,7 s, 1920×1080, H.264, áudio AAC, SRT e artifact). A inspeção automatizada encontrou uma sobreposição de legendas e apontamentos informativos de transição; a implementação foi endurecida com intervalo mínimo de 80 ms, legendas de 44 px e bloqueio de warnings/oclusões. A nova execução está pendente. Nenhuma publicação, transferência ou deploy foi executado.
 - [x] Recuperar o estado real da `main`, do pacote de produção do Episódio 01 e da implementação HyperFrames já testada na PR #63.
 - [x] Não integrar a PR #63 diretamente: ela estava baseada em documentação e decisões antigas; encerrada como obsoleta, sem merge, com branch preservada apenas como referência histórica.
 - [x] Criar renderer 16:9 que consome o pacote versionado, preserva as sete cenas e produz narração local, transcrição alinhada, legendas queimadas e arquivo SRT.
@@ -23,7 +23,8 @@
 - [x] Validar parser, testes offline, HyperFrames check inicial e render real: o primeiro render foi bloqueado pelo gate de qualidade (131,2 s; 14 erros de layout; nenhum MP4 liberado).
 - [x] Ajustar a velocidade inicial da narração para 0,76, acrescentar retenção final de 0,8 s e preservar relatório detalhado/artefato diagnóstico quando o gate falhar.
 - [x] Corrigir a sobreposição entre legenda e marca, movendo a assinatura para o topo, e aplicar piso tipográfico de 28 px.
-- [ ] Corrigir os 14 erros de layout identificados no relatório detalhado e reexecutar até gerar MP4 1920×1080 com áudio.
+- [x] Corrigir os 14 erros de layout iniciais e gerar MP4 técnico 1920×1080 com áudio; a primeira versão completa passou no gate de formato/duração.
+- [ ] Validar a nova execução com gate estrito: zero warnings de layout e zero ocorrências de sobreposição/oclusão; revisar a legibilidade móvel após ampliar as legendas para 44 px.
 - [ ] Conferir duração de 150–195 s, legibilidade, sincronização, pronúncia, direção de arte e fidelidade científica em revisão humana.
 - [ ] Somente após revisão e autorização específica, transferir manualmente como Privado para avaliação no YouTube Studio.
 - [ ] Manter vídeo privado até autorização explícita posterior para publicação ou agendamento.
