@@ -53,7 +53,7 @@ A linha tem critérios de pauta e avaliação próprios, mas reutiliza a infraes
 6. **Teste ou análise documental:** testar em condições descritas quando houver acesso legítimo. Se não houver teste prático, classificar explicitamente como análise documental e não alegar experiência de uso.
 7. **Matriz comparativa:** apresentar evidências, limitações e itens não verificados. Não fabricar notas numéricas, rankings ou conclusões quando os dados não forem comparáveis.
 8. **Roteiro e artigo:** preparar um roteiro falado autoral e um artigo correspondente no site. O artigo é a referência detalhada, com método, fontes, tabela, limitações e atualização.
-9. **Renderização:** usar a mesma esteira HyperFrames, com a linha editorial identificada no pacote. Nenhuma ferramenta ou integração adicional é necessária.
+9. **Renderização:** usar a mesma esteira HyperFrames, com um pacote de sete cenas no formato canônico. O renderizador aceita a fonte por \\`HYPERFRAMES_EPISODE_SOURCE\\`; o Episódio 01 permanece como padrão quando a variável não é definida. Nenhuma ferramenta ou integração adicional é necessária.
 10. **Gate final:** revisar vídeo completo, fala, demonstrações, legendas, afirmações, preços, privacidade, direitos, metadados e artigo de destino. Só então solicitar autorização explícita para publicação.
 
 ## 5. Critérios mínimos de comparação
