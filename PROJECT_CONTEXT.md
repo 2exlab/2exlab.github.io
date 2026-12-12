@@ -80,7 +80,7 @@ Atualize este arquivo somente quando houver mudança duradoura no objetivo, arqu
 A produção audiovisual é uma frente editorial própria, submetida ao rigor científico e aos pilares D-008. Cada peça parte de pergunta central, público definido, promessa editorial honesta e dossiê de evidências; acrescenta valor narrativo e visual, sem ser mera leitura de artigo ou reação a tendências. Formato e duração são escolhidos caso a caso. A identidade é moderna, minimalista e sofisticada, com infográficos verificáveis e acessibilidade planejada desde o roteiro. HyperFrames é o motor de composição e renderização; o pacote editorial versionado é sua fonte única. A revisão humana de cada peça e a autorização explícita antes de publicar/agendar permanecem obrigatórias. Investimento financeiro permanece zero. Norma: [docs/audiovisual-editorial.md](docs/audiovisual-editorial.md).
 
 
-## Esteira científica compartilhada — D-011; fluxo audiovisual específico — D-021
+## Esteira científica compartilhada — D-011; fluxo audiovisual — D-024
 
 A esteira de descoberta e normalização (OpenAlex, Crossref, PubMed e Europe PMC), seleção editorial, dossiês e geração de pacote Markdown compartilhado para artigos e vídeos está integrada à `main` pelas Fases A–D (PRs #46, #49 e #50). Os adaptadores PubMed e Europe PMC foram validados em smoke test real e habilitados na configuração; a descoberta agendada seguinte deve confirmar seu comportamento conjunto em uma execução completa.
 
@@ -90,7 +90,7 @@ O sincronizador de ingestão externo e seus documentos foram retirados do fluxo 
 
 **Fluxo operacional vigente — D-024 (2026-12-11):** a esteira científica prepara o pacote completo; HyperFrames gera o MP4, a narração local e as legendas sincronizadas; o workflow disponibiliza artifact de GitHub Actions com retenção de um dia para revisão. O artifact do Actions não é confidencial porque o repositório é público; não incluir dados sensíveis. O upload, se autorizado após a revisão, é manual e inicialmente privado no YouTube Studio. Não há publicação, agendamento, deploy ou preview público automático.
 
-Não há upload automatizado, Vercel ou nova integração neste fluxo. Investimento financeiro permanece zero e D-014 continua proibindo copiar abstracts/resumos e textos integrais de terceiros. Nenhum vídeo é publicado sem revisão humana e autorização explícita.
+Não há upload automatizado nem integração externa de geração neste fluxo. Investimento financeiro permanece zero e D-014 continua proibindo copiar abstracts/resumos e textos integrais de terceiros. Nenhum vídeo é publicado sem revisão humana e autorização explícita.
 
 ## Princípio editorial permanente — paralelo ciência e tecnologia (D-012)
 
