@@ -60,8 +60,11 @@ for section in ("layout","craft"):
     item=report.get(section)
     if isinstance(item,dict):
         print(f"{section}_detail=" + json.dumps(item, ensure_ascii=False))
-if int(sys.argv[2])!=0 or report.get("ok") is not True or report.get("browserSkipped") is not False:
-    raise SystemExit("HyperFrames check não passou; detalhes preservados em reports/check.json.")
+layout=report.get("layout",{})
+overlaps=[finding for finding in layout.get("findings",[]) if finding.get("code") in ("content_overlap","text_occluded")]
+if (int(sys.argv[2])!=0 or report.get("ok") is not True or report.get("browserSkipped") is not False
+    or layout.get("errorCount",0)>0 or layout.get("warningCount",0)>0 or overlaps):
+    raise SystemExit("HyperFrames check não passou: sobreposição/oclusão ou warning de layout; detalhes preservados em reports/check.json.")
 PY
 npx --yes hyperframes@0.10.15 snapshot --at 0,3,8
 mkdir -p "$OUTPUT/renders"
