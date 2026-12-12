@@ -1,11 +1,11 @@
 # Pacote de produção audiovisual — Episódio 01
 
 **Projeto:** 2ex-lab  
-**Estado:** roteiro e direção de produção preparados; renderização e revisão do MP4 pendentes.  
+**Estado:** roteiro e direção de produção preparados; renderização automatizada pelo workflow HyperFrames e revisão humana do MP4 pendentes.  
 **Formato:** vídeo principal 16:9, 1920×1080.  
 **Idioma:** português brasileiro.  
 **Duração-alvo:** 2min30s–3min15s.  
-**Ferramenta de produção:** HyperFrames, preservando o fluxo e os templates já validados.  
+**Motor de composição/renderização:** HyperFrames, acionado pelo workflow versionado em `docs/hyperframes-episode-renderer.md`.  
 **Custo previsto:** R$ 0; não usar créditos pagos, APIs pagas ou serviços que exijam cartão.
 
 ## 1. Fonte editorial canônica
@@ -165,6 +165,6 @@ dupla excepcionalidade, 2e, altas habilidades, dificuldades de aprendizagem, tra
 | Revisão privada do vídeo | Pendente |
 | Aprovação para publicação pública | Não concedida |
 
-**Sessão HyperFrames de referência:** https://hyperframes.studio/mcp-sessions/1dc087a4-fd89-4aa8-bcf5-32c5c4bc2314
+**Renderizador do projeto:** `scripts/render_hyperframes_episode.sh` e workflow `.github/workflows/hyperframes-episode-render.yml`.
 
-**Regra de segurança:** não reutilizar nem alterar o vídeo 2042. Este é um novo episódio, derivado do artigo acima. Preservar os templates e a composição HyperFrames previamente validados. Se a sessão não estiver disponível, não improvisar uma ferramenta substituta nem criar cobrança: interromper apenas a etapa de renderização e registrar o impedimento.
+**Regra de segurança:** não reutilizar nem alterar o vídeo 2042. Este é um novo episódio, derivado do artigo acima. Preservar os templates e a composição HyperFrames previamente validados. Se o workflow falhar, corrigir a etapa identificada e preservar o pacote editorial; não substituir por serviço pago nem criar dependência externa.

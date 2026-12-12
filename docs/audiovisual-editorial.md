@@ -63,21 +63,21 @@ Não inventar dados, gráficos, imagens de estudos ou citações. Não usar imag
 
 ## 6. Experiência audiovisual e formato
 
-O formato deve ser escolhido em função da pergunta, da audiência, da evidência e do valor explicativo. Não presumir que todo conteúdo deva ser podcast, conversa, apresentação de slides ou Video Overview.
+O formato deve ser escolhido em função da pergunta, da audiência, da evidência e do valor explicativo. Não presumir que todo conteúdo deva ser podcast, conversa ou apresentação de slides.
 
 Avaliar, sem compromisso prévio:
 - vídeo narrado com infográficos;
 - explicação visual com apresentador ou voz;
 - conversa/entrevista, quando houver participantes reais e contribuição substantiva;
 - demonstração de tecnologia, quando o uso real for relevante e verificável;
-- Video Overview ou outros recursos assistidos por IA, como rascunho ou alternativa de produção, nunca como autoridade editorial.
+- Renderização narrativa e visual própria, com HyperFrames, quando adequada à pergunta e ao pacote editorial.
 
 Não fixar duração por hábito. Usar apenas o tempo necessário para responder bem à pergunta. Um formato mais curto só é adequado se preservar contexto e ressalvas essenciais. Shorts devem tratar uma ideia completa, não funcionar apenas como teaser.
 
 ## 7. Acessibilidade audiovisual
 
 Acessibilidade é requisito de produção, não acabamento opcional. Verificar:
-- legendas revisadas, sincronizadas e fiéis ao conteúdo;
+- legendas revisadas, sincronizadas e fiéis ao conteúdo, com tamanho legível em telas móveis;
 - identificação de falantes quando necessário;
 - texto em tela legível em dispositivos móveis e com tempo suficiente de leitura;
 - contraste e tamanho tipográfico adequados;
@@ -96,10 +96,9 @@ Não confiar cegamente em legendas automáticas, transcrições ou narração ge
 - Não ativar assinaturas, APIs pagas, serviços externos ou integrações não oficiais sem autorização expressa.
 - IA pode auxiliar pesquisa, organização, storyboard, roteiro, imagens de apoio e edição; toda saída deve ser verificada.
 - Não inserir dados pessoais, material confidencial ou conteúdo sem direito de uso em ferramentas externas.
-- Gemini Notebook é a ferramenta de geração audiovisual no fluxo vigente D-021. Embora exista documentação histórica de API/sincronizador, OAuth e ingestão por API não fazem parte do procedimento operacional atual; não configurar nem executar essa integração sem nova decisão expressa. A inclusão do pacote é manual pela interface. Não enviar artigos de terceiros como fontes diretas; preservar D-014.
-- Video Overview/Audio Overview não é formato obrigatório nem substitui roteiro, verificação das fontes e revisão humana. A API ainda não gera artefatos/Video Overview; essa etapa permanece na interface e deve ser revisada.
-- Não assumir sincronização automática do site nem disponibilidade permanente de funcionalidades de ferramentas externas.
-- **Fluxo operacional vigente (D-021):** gerar vídeos, inclusive documentários e vídeos longos quando a pauta exigir, diretamente no Gemini Notebook; preservar a direção de arte aprovada; enviar manualmente pelo YouTube Studio como Privado para avaliação; somente após a avaliação inicial usar vidIQ para otimizar metadados e links; manter privado até autorização explícita. Não configurar OAuth, sincronização por API ou upload automatizado neste fluxo.
+- HyperFrames é o motor de composição e renderização do 2ex-lab (D-024). O pacote editorial versionado fornece roteiro, storyboard, fontes permitidas, ressalvas e direção visual. A narração e a transcrição são processadas localmente; o alinhamento abaixo de 80% interrompe o render. O MP4 e o arquivo SRT são entregues como artifact temporário do GitHub Actions para revisão.
+- O renderizador não pesquisa, não valida afirmações científicas e não altera o roteiro. Não copiar abstracts/resumos ou textos integrais de terceiros; preservar D-014.
+- O workflow não faz upload, deploy, publicação, agendamento ou preview público. Se houver autorização posterior para transferência, o envio começa como Privado para revisão humana; tornar público ou agendar exige autorização explícita adicional.
 
 ## 9. Revisão humana e autorização de publicação
 
@@ -171,3 +170,18 @@ A paleta nominal e a linguagem editorial acima estão confirmadas. Os códigos H
 Manter a identidade visual do 2ex-lab: ilustração editorial científica minimalista e sofisticada, paleta azul-marinho profundo + azul-petróleo + âmbar, tipografia limpa e legível, composição arejada, uma ideia por quadro, metáforas visuais precisas, tom acolhedor e adulto. Reproduzir a mesma gramática de contornos, formas, textura e proporções da imagem-mestra do episódio. Não acrescentar texto, números, gráficos ou símbolos não fornecidos; não usar clichês de neurodivergência, imagens genéricas de banco, estética infantil, 3D ou estilos mistos.
 
 Aplicar este guia em docs/audiovisual-editorial.md e no pacote específico de cada episódio. A direção de arte não substitui revisão científica, direitos de uso nem aprovação humana.
+
+
+## 14. Linha editorial de tecnologia, acessibilidade e UX no YouTube
+
+A linha de tecnologia é uma frente audiovisual própria, complementar à divulgação científica. Seu objeto não é promover ferramentas: é ajudar o público a decidir, com menos esforço e mais informação, quais soluções podem atender a uma necessidade concreta — e quando não vale a pena adotá-las.
+
+A especificação operacional completa está em [docs/youtube-technology-accessibility-editorial.md](youtube-technology-accessibility-editorial.md). Ela define pauta, comparação, teste, evidência, roteiro, monetização e atualização. A linha usa o mesmo motor HyperFrames, identidade visual, pacote versionado e portão de revisão humana da esteira existente; não cria outra infraestrutura nem integrações.
+
+Regras de separação:
+- A linha científica explica pesquisas e seus limites; a linha de tecnologia compara soluções e adequação a cenários de uso.
+- Desempenho, acessibilidade declarada, usabilidade observada e eficácia clínica são dimensões diferentes e nunca devem ser confundidas.
+- A pauta começa por uma necessidade real, não por uma comissão ou lançamento de produto.
+- Recomendações comerciais só podem aparecer no artigo correspondente do site, com divulgação explícita de eventual comissão, alternativas sem afiliação e liberdade editorial para concluir que nenhuma opção merece recomendação.
+- A descrição do YouTube continua obedecendo à D-015: link interno para o artigo correspondente, sem links externos ou links de afiliados.
+- Toda comparação deve indicar data, versão, condições de teste, limitações e itens não verificados. Sem teste prático, identificar o conteúdo como análise documental, não como avaliação de uso.
