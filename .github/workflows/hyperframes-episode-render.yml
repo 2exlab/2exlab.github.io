@@ -86,6 +86,19 @@ jobs:
           retention-days: 1
           compression-level: 0
 
+      - name: Preserve rendered candidate for human review, even if an editorial gate fails
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: 2exlab-episode-01-candidate-review
+          path: |
+            ${{ runner.temp }}/2exlab-episode-01/renders/episode-01-review.mp4
+            ${{ runner.temp }}/2exlab-episode-01/captions.srt
+            ${{ runner.temp }}/2exlab-episode-01/production.json
+          if-no-files-found: warn
+          retention-days: 1
+          compression-level: 0
+
       - name: Preserve diagnostics when rendering fails
         if: failure()
         uses: actions/upload-artifact@v4
