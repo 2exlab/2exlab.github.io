@@ -29,7 +29,7 @@ export HYPERFRAMES_PYTHON="$VOICE_ENV/bin/python"
 RAW_VOICEOVER="$OUTPUT/assets/voiceover-raw.wav"
 VOICEOVER="$OUTPUT/assets/voiceover.wav"
 TTS_VOICE="${HYPERFRAMES_TTS_VOICE:-pf_dora}"
-TTS_SPEED="${HYPERFRAMES_TTS_SPEED:-0.76}"
+TTS_SPEED="${HYPERFRAMES_TTS_SPEED:-0.90}"
 export HYPERFRAMES_TTS_VOICE="$TTS_VOICE"
 export HYPERFRAMES_TTS_SPEED="$TTS_SPEED"
 npx --yes hyperframes@0.10.15 tts --text-file "$OUTPUT/narration.txt" \
