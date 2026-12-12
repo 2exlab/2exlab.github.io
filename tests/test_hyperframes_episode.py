@@ -43,7 +43,9 @@ class HyperFramesEpisodeTests(unittest.TestCase):
             self.assertIn("LEIA O ARTIGO", (output / "compositions/scene-07.html").read_text(encoding="utf-8"))
             scene1 = (output / "compositions/scene-01.html").read_text(encoding="utf-8")
             self.assertIn("top:48px;right:132px", scene1)
-            self.assertIn("font-size:28px", scene1)
+            self.assertIn("font-size:32px", scene1)
+            caption = (output / "compositions/caption-001.html").read_text(encoding="utf-8")
+            self.assertIn("font:600 44px/1.2", caption)
             self.assertNotIn("bottom:58px", scene1)
             self.assertIn(".path-a{top:10%}", scene1)
             scene2 = (output / "compositions/scene-02.html").read_text(encoding="utf-8")
@@ -77,6 +79,26 @@ class HyperFramesEpisodeTests(unittest.TestCase):
             self.assertEqual(cues[0]["text"], "Olá mundo.")
             self.assertEqual(cues[1]["text"], "Como você está?")
             self.assertEqual(len(timings), 1)
+
+    def test_consecutive_caption_cues_keep_a_safe_gap(self):
+        with tempfile.TemporaryDirectory() as temp:
+            transcript = Path(temp) / "transcript.json"
+            transcript.write_text(
+                """[
+                  {"text":"Olá","start":0.10,"end":0.70},
+                  {"text":"mundo.","start":0.71,"end":0.95},
+                  {"text":"Como","start":0.90,"end":1.00},
+                  {"text":"você","start":1.01,"end":1.10},
+                  {"text":"está?","start":1.11,"end":1.30}
+                ]""",
+                encoding="utf-8",
+            )
+            scenes = [{"number":1,"title":"Teste","timing_reference":"0:00",
+                       "narration":"Olá mundo. Como você está?","screen":"Teste."}]
+            _, cues, coverage = align(scenes, transcript, 1.5)
+            self.assertEqual(coverage, 1.0)
+            self.assertGreaterEqual(cues[1]["start"]-cues[0]["end"], 0.08)
+            self.assertGreaterEqual(cues[0]["end"]-cues[0]["start"], 0.25)
 
     def test_final_caption_hold_stays_inside_padded_audio(self):
         with tempfile.TemporaryDirectory() as temp:
