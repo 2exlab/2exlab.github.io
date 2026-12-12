@@ -137,7 +137,7 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Estado:** aprovada pelo fundador; implementação proposta em PR isolado, sem deploy automático.
 - **Decisão:** ampliar distribuição e sustentabilidade financeira sem comprometer independência editorial, privacidade, custo zero ou baixa manutenção.
 - **Mensuração:** não instalar GA4, pixels, remarketing ou rastreadores comportamentais no site nesta fase. Manter PR #31 em draft até avaliação específica de finalidade, minimização, retenção, consentimento e transparência. Usar Search Console, YouTube Studio e GitHub Traffic como fontes agregadas complementares, sempre com período e limitações.
-- **Distribuição:** priorizar busca orgânica, sitemap, RSS, compartilhamento direto e canais efetivamente ativos. Não inventar perfis, audiência ou métricas. Seguir D-021 para audiovisual.
+- **Distribuição:** priorizar busca orgânica, sitemap, RSS, compartilhamento direto e canais efetivamente ativos. Não inventar perfis, audiência ou métricas. Seguir D-024 para audiovisual.
 - **Participação:** começar por e-mail (mailto) e RSS. Não implantar comentários, cadastro, formulários públicos ou upload nesta fase. Não solicitar laudos, prontuários, dados de crianças ou informações sensíveis de saúde. Relatos não substituem evidência e não serão publicados de forma identificável sem autorização específica.
 - **Recursos e monetização:** biblioteca reúne funções de acessibilidade documentadas oficialmente, sem comissão, e recomendações ligadas a artigos publicados e avaliadas editorialmente. Links afiliados exigem disclosure claro, finalidade, público, limitações, acessibilidade, privacidade, custo, alternativas e data de verificação. Não aceitar inserções pagas.
 - **Produtos e serviços próprios:** guias e produtos digitais dependem de validação de demanda; serviços dependem de escopo, qualificação, preço e condições claramente definidos antes de oferta pública. Não fazer promessas clínicas.
@@ -146,7 +146,7 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 
 ### D-024 — HyperFrames como motor de renderização audiovisual
 - **Data:** 2026-12-11.
-- **Estado:** aprovada pelo fundador para implementação e validação técnica; integração à `main` depende de revisão do PR e CI verde.
+- **Estado:** aprovada pelo fundador; CI ponta a ponta do Episódio 01 verde e artifact gerado. Integração à `main` permanece condicionada à revisão humana do MP4 e à revisão do PR.
 - **Decisão:** HyperFrames é o motor principal de composição e renderização audiovisual do 2ex-lab. O pacote editorial versionado é a fonte única de roteiro, storyboard, fontes, ressalvas e direção visual. O pipeline gera narração e transcrição localmente, sincroniza legendas e produz MP4 sem exigir cópia manual de conteúdo para outra plataforma.
 - **PR anterior:** PR #63 foi encerrada como obsoleta e não integrada; sua branch fica apenas como referência histórica. A implementação vigente é a PR #78.
 - **Primeiro alvo:** Episódio 01, master 16:9, 1920×1080, 30 fps, sete cenas e duração editorial prevista de 150–195 segundos, conforme `docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md`.
