@@ -14,12 +14,12 @@ O pacote editorial versionado é a única fonte de roteiro, storyboard, ressalva
 
 ## Episódio 01
 
-Fonte: \`docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md\`.
+Fonte padrão: docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md. O mesmo renderer aceita outro pacote Markdown com sete cenas por meio da variável HYPERFRAMES_EPISODE_SOURCE; sem essa variável, o Episódio 01 permanece como padrão.
 
 - Master: 16:9, 1920×1080, 30 fps.
 - Duração editorial prevista: 150–195 segundos.
 - Sete cenas, conforme roteiro e storyboard do pacote.
-- Narração pt-BR gerada localmente; velocidade Kokoro padrão 0,90; voz \`pf_dora\` é apenas configuração inicial e não representa aprovação humana.
+- Narração pt-BR gerada localmente; velocidade Kokoro padrão 0,90. Mantém-se a voz feminina pf_dora; o ajuste de velocidade busca reduzir a cadência artificialmente lenta sem trocar o motor. A naturalidade final depende da revisão humana.
 - Legendas sincronizadas são queimadas no vídeo e também entregues em \`.srt\`.
 - A correspondência roteiro/transcrição deve ser de pelo menos 80%; abaixo disso, o render é interrompido.
 - O artefato é marcado como \`internal-review-only\` e \`publish_authorized=false\`.
