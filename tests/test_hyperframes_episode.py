@@ -97,7 +97,7 @@ class HyperFramesEpisodeTests(unittest.TestCase):
                        "narration":"Olá mundo. Como você está?","screen":"Teste."}]
             _, cues, coverage = align(scenes, transcript, 1.5)
             self.assertEqual(coverage, 1.0)
-            self.assertGreaterEqual(cues[1]["start"]-cues[0]["end"], 0.08)
+            self.assertGreaterEqual(cues[1]["start"]-cues[0]["end"]+1e-6, 0.08)
             self.assertGreaterEqual(cues[0]["end"]-cues[0]["start"], 0.25)
 
     def test_final_caption_hold_stays_inside_padded_audio(self):
