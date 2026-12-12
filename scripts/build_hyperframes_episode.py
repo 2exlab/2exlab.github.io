@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md"
 WIDTH, HEIGHT, FPS = 1920, 1080, 30
 FINAL_CAPTION_HOLD = 0.8
+CAPTION_GAP_SECONDS = 0.08
 # Semantic families follow D-013; exact master-image HEX values remain unverified.
 COLORS = {"background": "midnightblue", "surface": "teal", "ink": "white",
           "muted": "lightsteelblue", "accent": "goldenrod"}
@@ -82,6 +83,12 @@ def align(scenes, transcript: Path, duration: float):
     for sentence,first,last,scene_no in sentence_rows:
         start,end=span(first,last)
         cues.append({"text":sentence,"start":start,"end":max(start+.25,end),"scene":scene_no})
+    for index in range(len(cues)-1):
+        safe_end=cues[index+1]["start"]-CAPTION_GAP_SECONDS
+        if cues[index]["end"]>safe_end:
+            if safe_end<=cues[index]["start"]+.25:
+                raise ValueError("Frases consecutivas não permitem intervalo seguro de legenda; revise ou una as frases no roteiro.")
+            cues[index]["end"]=safe_end
     spans=[span(a,b) for a,b in scene_ranges]
     boundaries=[0.0]
     for i in range(len(spans)-1):
@@ -139,7 +146,7 @@ def caption_html(index,text_value):
 *{{box-sizing:border-box}}html,body{{margin:0;width:1920px;height:1080px;overflow:hidden;background:transparent}}
 #root{{position:absolute;inset:0;background:transparent}}
 .caption{{position:absolute;left:12%;right:12%;bottom:7%;padding:18px 30px;border-radius:12px;background:rgba(0,0,0,.82);
-color:white;font:500 31px/1.32 Inter,Arial,sans-serif;text-align:center;text-wrap:balance}}</style></head><body>
+color:white;font:600 44px/1.2 Inter,Arial,sans-serif;text-align:center;text-wrap:balance}}</style></head><body>
 <div id="root" data-composition-id="{cid}" data-width="1920" data-height="1080"><div class="caption" data-hold>{safe}</div></div>
 <script>const tl=gsap.timeline({{paused:true}});window.__timelines=window.__timelines||{{}};window.__timelines["{cid}"]=tl;</script>
 </body></html>'''
@@ -172,23 +179,23 @@ def render_project(scenes, output: Path, voiceover: Path|None=None, transcript: 
 #root{{position:absolute;inset:0;background:var(--navy);color:var(--ink);font-family:Inter,Arial,sans-serif}}
 .scene{{position:absolute;inset:0;padding:92px 132px 150px;display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center;
 background:radial-gradient(circle at 82% 46%,rgba(0,128,128,.22),transparent 38%),var(--navy)}}
-.eyebrow{{font-size:28px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);font-weight:700;margin:0 0 32px}}
+.eyebrow{{font-size:32px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);font-weight:700;margin:0 0 32px}}
 h1{{font-size:66px;line-height:1.08;letter-spacing:-.025em;margin:0 0 28px;max-width:850px;font-weight:700}}
-.screen{{font-size:30px;line-height:1.35;color:var(--muted);max-width:820px;margin:0}}
+.screen{{font-size:32px;line-height:1.35;color:var(--muted);max-width:820px;margin:0}}
 .brand{{position:absolute;top:48px;right:132px;left:auto;bottom:auto;font-size:28px;letter-spacing:.08em;color:var(--amber);font-weight:800}}
 .diagram{{height:540px;position:relative;display:flex;align-items:center;justify-content:center;color:var(--ink)}}
-.path{{position:absolute;left:8%;right:8%;height:116px;border:3px solid var(--teal);border-radius:70px;display:flex;align-items:center;padding:0 34px;font-size:28px;letter-spacing:.1em;font-weight:700}}
+.path{{position:absolute;left:8%;right:8%;height:116px;border:3px solid var(--teal);border-radius:70px;display:flex;align-items:center;padding:0 34px;font-size:34px;letter-spacing:.1em;font-weight:700}}
 .path-a{{top:10%}}.path-b{{bottom:10%;border-color:var(--amber);justify-content:flex-end}}
-.coexist{{position:absolute;background:var(--navy);border:2px solid var(--muted);border-radius:16px;padding:24px 32px;text-align:center;font-size:28px;line-height:1.35;letter-spacing:.08em}}
-.overlap .circle{{position:absolute;width:340px;height:340px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-size:28px;font-weight:700;line-height:1.35;border:3px solid var(--teal);background:rgba(0,128,128,.18)}}
+.coexist{{position:absolute;background:var(--navy);border:2px solid var(--muted);border-radius:16px;padding:24px 32px;text-align:center;font-size:34px;line-height:1.3;letter-spacing:.08em}}
+.overlap .circle{{position:absolute;width:340px;height:340px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-size:32px;font-weight:700;line-height:1.3;border:3px solid var(--teal);background:rgba(0,128,128,.18)}}
 .circle-a{{left:4%}}.circle-b{{right:4%;border-color:var(--amber)!important;background:rgba(218,165,32,.15)!important}}
 .overlap-label{{position:absolute;top:0;left:50%;transform:translateX(-50%);z-index:2;background:var(--navy);border:2px solid var(--muted);border-radius:50%;width:90px;height:90px;display:grid;place-items:center;font-size:42px;font-weight:800}}
 .metrics{{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr auto;gap:18px;align-items:stretch}}.metric{{border:2px solid var(--teal);border-radius:18px;padding:30px 16px;display:flex;flex-direction:column;justify-content:center;text-align:center}}
-.metric:nth-child(2){{border-color:var(--amber)}}.metric strong{{font-size:65px;color:var(--amber)}}.metric span{{font-size:28px;color:var(--muted);margin-top:14px}}.group-shapes{{grid-column:1/-1;display:flex;justify-content:space-evenly;align-items:center;padding:8px}}.group-shapes span{{width:62px;height:62px;border:3px solid var(--teal);border-radius:50%;background:rgba(255,255,255,.04)}}.group-shapes span:nth-child(2){{border-color:var(--amber)}}
-.profile{{flex-direction:row;gap:18px}}.profile .sheet,.profile .context{{padding:34px 26px;border:2px solid var(--teal);border-radius:14px;font-size:28px;letter-spacing:.08em;text-align:center;min-width:210px}}.profile .expansion{{font-size:52px;color:var(--amber)}}.profile .context{{display:flex;flex-direction:column;gap:24px;border-color:var(--amber)}}.profile .context span:last-child{{font-weight:800;color:var(--amber)}}
-.cautions{{flex-direction:column;gap:28px}}.cautions div{{width:100%;padding:30px;border-left:8px solid var(--amber);background:rgba(255,255,255,.07);font-size:28px;letter-spacing:.08em}}
+.metric:nth-child(2){{border-color:var(--amber)}}.metric strong{{font-size:65px;color:var(--amber)}}.metric span{{font-size:34px;color:var(--muted);margin-top:14px}}.group-shapes{{grid-column:1/-1;display:flex;justify-content:space-evenly;align-items:center;padding:8px}}.group-shapes span{{width:62px;height:62px;border:3px solid var(--teal);border-radius:50%;background:rgba(255,255,255,.04)}}.group-shapes span:nth-child(2){{border-color:var(--amber)}}
+.profile{{flex-direction:row;gap:18px}}.profile .sheet,.profile .context{{padding:34px 26px;border:2px solid var(--teal);border-radius:14px;font-size:34px;letter-spacing:.08em;text-align:center;min-width:210px}}.profile .expansion{{font-size:52px;color:var(--amber)}}.profile .context{{display:flex;flex-direction:column;gap:24px;border-color:var(--amber)}}.profile .context span:last-child{{font-weight:800;color:var(--amber)}}
+.cautions{{flex-direction:column;gap:28px}}.cautions div{{width:100%;padding:30px;border-left:8px solid var(--amber);background:rgba(255,255,255,.07);font-size:34px;letter-spacing:.08em}}
 .closing{{flex-direction:column;gap:24px}}.closing strong{{font-size:94px;font-weight:800;letter-spacing:-.04em}}.closing i{{width:110px;height:8px;background:var(--amber);display:block}}
-.closing small{{font-size:28px;letter-spacing:.12em;color:var(--muted)}}</style></head><body>
+.closing small{{font-size:34px;letter-spacing:.12em;color:var(--muted)}}</style></head><body>
 <div id="root" data-composition-id="{cid}" data-width="1920" data-height="1080"><section class="scene" data-hold>
 <div id="{cid}-content"><p class="eyebrow">{title}</p><h1>{screen}</h1><p class="screen">EPISÓDIO 01 · DUPLA EXCEPCIONALIDADE</p></div>
 {diagram(i)}<div class="brand">2ex-lab</div></section></div>
