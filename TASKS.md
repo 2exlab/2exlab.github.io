@@ -47,9 +47,9 @@
 - [x] Executar o ponto de entrada real do gerador com os metadados selecionados de Lesecq; validar DOI/PMID/PMCID, proveniência, links, licença não verificada, conflito entre datas, ausência de conteúdo protegido e portões de publicação. Teste de integração aprovado na suíte de 39 testes e build do PR #60: [execução #47259879103](https://github.com/2exlab/2exlab.github.io/actions/runs/47259879103).
 - [x] Corrigir o gerador para preservar conflitos bibliográficos no pacote; o conflito entre publicação online (2026-10-15) e fascículo (2026-11) não pode desaparecer.
 - [x] Retirar do fluxo ativo o sincronizador de ingestão externo; o pacote editorial versionado passa a alimentar diretamente o renderizador HyperFrames.
-- [x] Não executar a configuração OAuth nem a sincronização por API no fluxo audiovisual atual; substituídas pelo procedimento manual D-021.
+- [x] Não executar a configuração OAuth nem a sincronização por API no fluxo audiovisual atual; substituídas pela renderização local D-024.
 - [x] Registrar HyperFrames como motor principal de composição e renderização audiovisual (D-024); a validação do Episódio 01 permanece na tarefa P0 específica acima.
-- [x] Registrar revisão humana e autorização explícita como portões obrigatórios; execução de cada episódio permanece na tarefa P0 D-021.
+- [x] Registrar revisão humana e autorização explícita como portões obrigatórios; execução de cada episódio permanece na tarefa P0 D-024.
 - [x] Garantir que o mesmo conjunto de dossiês e fontes alimente artigo e vídeo por meio de um pacote Markdown único, sem duplicar a pesquisa.
 - [x] Manter revisão humana e autorização explícita antes de qualquer publicação; o pacote e o workflow não publicam nem agendam conteúdo.
 
@@ -127,7 +127,7 @@
 - [ ] Após indexação e sinais iniciais de audiência, reavaliar a candidatura à Awin e programas específicos; não aderir a produtos genéricos.
 - [ ] Selecionar os primeiros recursos apenas após avaliação individual de utilidade, evidência, acessibilidade, privacidade, custo e alternativas; não inventar recomendações ou links comissionados.
 - [ ] Validar demanda antes de desenvolver produtos digitais próprios ou publicar ofertas de serviços; manter serviços clínicos fora do escopo.
-- [ ] Atualizar o baseline mensal após surgirem dados orgânicos e vídeos públicos; nenhuma publicação audiovisual sem seguir D-021.
+- [ ] Atualizar o baseline mensal após surgirem dados orgânicos e vídeos públicos; nenhuma publicação audiovisual sem seguir D-024.
 
 ## Bloqueios e dependências
 - Qualquer mudança com custo depende de autorização expressa.
