@@ -19,7 +19,7 @@ Fonte: \`docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.
 - Master: 16:9, 1920×1080, 30 fps.
 - Duração editorial prevista: 150–195 segundos.
 - Sete cenas, conforme roteiro e storyboard do pacote.
-- Narração pt-BR gerada localmente; voz \`pf_dora\` é apenas configuração inicial e não representa aprovação humana.
+- Narração pt-BR gerada localmente; velocidade Kokoro padrão 0,90; voz \`pf_dora\` é apenas configuração inicial e não representa aprovação humana.
 - Legendas sincronizadas são queimadas no vídeo e também entregues em \`.srt\`.
 - A correspondência roteiro/transcrição deve ser de pelo menos 80%; abaixo disso, o render é interrompido.
 - O artefato é marcado como \`internal-review-only\` e \`publish_authorized=false\`.
