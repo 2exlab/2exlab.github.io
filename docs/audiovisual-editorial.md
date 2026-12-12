@@ -77,7 +77,7 @@ Não fixar duração por hábito. Usar apenas o tempo necessário para responder
 ## 7. Acessibilidade audiovisual
 
 Acessibilidade é requisito de produção, não acabamento opcional. Verificar:
-- legendas revisadas, sincronizadas e fiéis ao conteúdo;
+- legendas revisadas, sincronizadas e fiéis ao conteúdo, com tamanho legível em telas móveis;
 - identificação de falantes quando necessário;
 - texto em tela legível em dispositivos móveis e com tempo suficiente de leitura;
 - contraste e tamanho tipográfico adequados;
