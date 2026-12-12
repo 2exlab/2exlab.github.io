@@ -87,7 +87,7 @@ Gerar apenas os formatos que agreguem valor. Cada peça deve apontar para o arti
 | Artigo do site | Referência aprofundada e busca orgânica | Contexto, evidências, limitações, referências e SEO |
 | YouTube (vídeo) | Explicar uma ideia com narrativa | Roteiro autoral, exemplos cuidadosos, fontes na descrição |
 | Shorts | Descoberta e uma ideia memorável | Uma pergunta, uma explicação e uma ressalva essencial; chamada para aprofundar |
-| Podcast/Audio Overview | Formato futuro, fora do primeiro ciclo | Só retomar depois de validar o fluxo de vídeo no YouTube |
+| Podcast/episódio em áudio | Formato futuro, fora do primeiro ciclo | Só retomar depois de validar o fluxo de vídeo no YouTube |
 | Slides/carrossel | Síntese visual | Uma ideia por quadro, linguagem acessível e referências finais |
 
 Não copiar o artigo integralmente para voz ou vídeo. Não criar volume repetitivo de vídeos com a mesma estrutura superficial. Não omitir ressalvas essenciais ao encurtar o conteúdo.
