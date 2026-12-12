@@ -9,7 +9,8 @@ done
 python3 -c 'import sys; raise SystemExit(0 if sys.version_info >= (3,10) else 1)' || { echo "Python >=3.10 obrigatório." >&2; exit 1; }
 node -e 'const [a,b]=process.versions.node.split(".").map(Number); if(a<22||(a===22&&b<19)){console.error("Node.js >=22.19.0 obrigatório");process.exit(1)}'
 export HYPERFRAMES_NO_TELEMETRY=1
-python3 "$ROOT/scripts/build_hyperframes_episode.py" --output "$OUTPUT"
+EPISODE_SOURCE="${HYPERFRAMES_EPISODE_SOURCE:-$ROOT/docs/production-packages/episodio-01-altas-habilidades-aprendizagem-2e.md}"
+python3 "$ROOT/scripts/build_hyperframes_episode.py" --source "$EPISODE_SOURCE" --output "$OUTPUT"
 REPORTS="$OUTPUT/reports"; mkdir -p "$REPORTS" "$OUTPUT/assets"
 cd "$OUTPUT"
 npx --yes hyperframes@0.10.15 browser ensure
@@ -44,7 +45,7 @@ PY
 ffmpeg -hide_banner -loglevel error -y -i "$RAW_VOICEOVER" -af "apad=pad_dur=0.8" -c:a pcm_s16le "$VOICEOVER"
 npx --yes hyperframes@0.10.15 transcribe "$VOICEOVER" --dir "$OUTPUT" \
   --engine whisper --model tiny --language pt --json > "$REPORTS/transcribe.json"
-python3 "$ROOT/scripts/build_hyperframes_episode.py" --output "$OUTPUT" \
+python3 "$ROOT/scripts/build_hyperframes_episode.py" --source "$EPISODE_SOURCE" --output "$OUTPUT" \
   --voiceover "$VOICEOVER" --transcript-file "$OUTPUT/transcript.json"
 CHECK_EXIT=0
 npx --yes hyperframes@0.10.15 check --json --at-transitions > "$REPORTS/check.json" || CHECK_EXIT=$?
