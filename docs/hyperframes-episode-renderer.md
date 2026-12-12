@@ -53,4 +53,4 @@ Os diagramas são metáforas conceituais. Não inventam proporções, resultados
 
 ## Critério de aceite
 
-O motor só será considerado adequado se produzir MP4 com 1920×1080, áudio inteligível, duração dentro do intervalo editorial, legendas sincronizadas, zero erro de render e sem extrapolação visual/científica. Falha em qualquer critério bloqueia o artifact final e exige corrigir a etapa específica, sem trocar de ferramenta por conveniência.
+O motor só será considerado adequado se produzir MP4 com 1920×1080, áudio inteligível, duração dentro do intervalo editorial, legendas sincronizadas, zero erro de render, zero warning de layout e nenhuma ocorrência de `content_overlap` ou `text_occluded`, sem extrapolação visual/científica. As legendas devem manter intervalo mínimo de 80 ms entre blocos consecutivos e fonte de pelo menos 44 px no master 1080p. Falha em qualquer critério bloqueia o artifact final e exige corrigir a etapa específica, sem trocar de ferramenta por conveniência.
