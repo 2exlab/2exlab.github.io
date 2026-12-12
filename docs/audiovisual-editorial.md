@@ -170,3 +170,18 @@ A paleta nominal e a linguagem editorial acima estão confirmadas. Os códigos H
 Manter a identidade visual do 2ex-lab: ilustração editorial científica minimalista e sofisticada, paleta azul-marinho profundo + azul-petróleo + âmbar, tipografia limpa e legível, composição arejada, uma ideia por quadro, metáforas visuais precisas, tom acolhedor e adulto. Reproduzir a mesma gramática de contornos, formas, textura e proporções da imagem-mestra do episódio. Não acrescentar texto, números, gráficos ou símbolos não fornecidos; não usar clichês de neurodivergência, imagens genéricas de banco, estética infantil, 3D ou estilos mistos.
 
 Aplicar este guia em docs/audiovisual-editorial.md e no pacote específico de cada episódio. A direção de arte não substitui revisão científica, direitos de uso nem aprovação humana.
+
+
+## 14. Linha editorial de tecnologia, acessibilidade e UX no YouTube
+
+A linha de tecnologia é uma frente audiovisual própria, complementar à divulgação científica. Seu objeto não é promover ferramentas: é ajudar o público a decidir, com menos esforço e mais informação, quais soluções podem atender a uma necessidade concreta — e quando não vale a pena adotá-las.
+
+A especificação operacional completa está em [docs/youtube-technology-accessibility-editorial.md](youtube-technology-accessibility-editorial.md). Ela define pauta, comparação, teste, evidência, roteiro, monetização e atualização. A linha usa o mesmo motor HyperFrames, identidade visual, pacote versionado e portão de revisão humana da esteira existente; não cria outra infraestrutura nem integrações.
+
+Regras de separação:
+- A linha científica explica pesquisas e seus limites; a linha de tecnologia compara soluções e adequação a cenários de uso.
+- Desempenho, acessibilidade declarada, usabilidade observada e eficácia clínica são dimensões diferentes e nunca devem ser confundidas.
+- A pauta começa por uma necessidade real, não por uma comissão ou lançamento de produto.
+- Recomendações comerciais só podem aparecer no artigo correspondente do site, com divulgação explícita de eventual comissão, alternativas sem afiliação e liberdade editorial para concluir que nenhuma opção merece recomendação.
+- A descrição do YouTube continua obedecendo à D-015: link interno para o artigo correspondente, sem links externos ou links de afiliados.
+- Toda comparação deve indicar data, versão, condições de teste, limitações e itens não verificados. Sem teste prático, identificar o conteúdo como análise documental, não como avaliação de uso.
