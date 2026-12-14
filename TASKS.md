@@ -13,20 +13,21 @@
 - [ ] Verificar por requisição externa as seis URLs públicas e o sitemap; a tentativa nesta sessão falhou por indisponibilidade de resolução DNS no ambiente, portanto a disponibilidade pública ainda não foi confirmada independentemente.
 - [ ] Executar nova descoberta real pelo workflow [Discover scientific literature](https://github.com/2exlab/2exlab.github.io/actions/workflows/discover-research.yml), selecionando `main` e clicando em **Run workflow**; o conector disponível não oferece `workflow_dispatch`.
  
-### P0 — Fluxo audiovisual Gemini Notebook → YouTube privado → vidIQ (D-021)
-**Estado operacional:** a avaliação do MP4/Short 001 foi adiada pelo fundador em 2026-12-09. Manter PR #63 como draft, sem integração, novo render, upload ou avaliação até nova solicitação. Preservar o artefato e os scripts HyperFrames já validados; nenhuma alteração audiovisual faz parte desta rodada.
-- [x] Registrar a sequência operacional aprovada: pacote da esteira editorial → geração no Gemini Notebook → envio manual pelo YouTube Studio como Privado → avaliação humana inicial → otimização vidIQ → conferência final → autorização explícita para publicação/agendamento.
-- [x] Alinhar os pacotes existentes de Lesecq e EP01 ao fluxo manual D-021 e à política D-014: fontes externas permanecem para leitura humana, sem ingestão de abstracts/textos integrais por terceiros.
-- [x] Alinhar o gerador `scripts/build_editorial_package.py` para que novos pacotes também instruam a inclusão manual no Gemini Notebook, sem ingestão de fontes de terceiros, e registrem upload privado, avaliação humana e vidIQ na ordem D-021.
-- [x] Alinhar `MASTER_PROMPT.md` e `AGENTS.md` ao fluxo vigente D-021, deixando a antiga sincronização por API explicitamente como histórico técnico.
-- [ ] Gerar o vídeo principal a partir do pacote editorial no Gemini Notebook; permitir documentários e vídeos longos quando a pauta exigir, sem duração artificial.
-- [ ] Preservar e conferir a direção de arte aprovada do 2ex-lab no vídeo gerado.
-- [ ] Enviar o vídeo manualmente pelo YouTube Studio com visibilidade Privado e obter o link para avaliação.
-- [ ] Realizar avaliação humana inicial do vídeo completo.
-- [ ] Após a avaliação inicial, otimizar título, descrição, tags, palavras-chave, metadados e links com vidIQ, respeitando o pacote editorial.
-- [ ] Incluir links de afiliados somente quando pertinentes, úteis e claramente identificados; conferir fontes e artigo de origem.
-- [ ] Revisar novamente metadados, links, disclosures e vídeo; solicitar autorização explícita antes de publicar ou agendar.
+### P0 — Primeiro vídeo válido e publicação via vidIQ (D-025)
+**Estado confirmado em 2026-12-13:** o fundador ouviu o vídeo completo “O Paradoxo da Dupla Excepcionalidade” e aprovou o conteúdo audiovisual. A aprovação não equivale à aprovação do pacote final de metadados nem confirma publicação pública. A conta YouTube `@2exlab` está conectada ao vidIQ e foi retornada com `canPublish=true`.
 
+- [x] Registrar a regra editorial: vídeo é unidade independente; artigo do site é opcional; pauta, dossiê/pacote e fontes verificadas são obrigatórios.
+- [x] Aprovar a mudança de fluxo: pacote editorial → NotebookLM (áudio/narração) → BiepBop (MP4) → revisão humana → rascunho vidIQ → aprovação exata no chat → publicação vidIQ.
+- [x] Confirmar pelo vidIQ que o canal `@2exlab` está conectado e apto a publicar em 2026-12-13.
+- [x] Registrar preferência visual: minimalismo deliberado, conteúdo protagonista; waveform opcional; não inserir elementos apenas para preencher a tela.
+- [ ] Localizar/conferir o pacote e o dossiê de evidências específicos do vídeo “O Paradoxo da Dupla Excepcionalidade”; confirmar que as afirmações do vídeo têm fontes rastreáveis e ressalvas proporcionais.
+- [ ] Importar o MP4 aprovado no vidIQ pelo seletor de arquivos e concluir o processamento do upload.
+- [ ] Preparar rascunho YouTube no vidIQ com título, descrição, tags, categoria e visibilidade pública (conforme intenção de publicação), sem criar artigo ou link fictício.
+- [ ] Apresentar o vídeo e a versão exata dos metadados no chat para aprovação explícita.
+- [ ] Após aprovação da versão final, publicar pelo vidIQ e confirmar o link público/estado de entrega.
+- [ ] Se o upload do vídeo de 24 min for recusado por elegibilidade, verificar a condição de canal verificado para vídeos acima de 15 min; não editar a duração para contornar o requisito.
+
+**Limite de custo:** não usar atualização de metadados de vídeo já existente via vidIQ sem autorização, pois a ação consome 5 créditos. O fluxo de novo rascunho/publicação YouTube é o caminho gratuito.
 
 ### P0 — Esteira científica integrada ao NotebookLM (D-011)
 - [x] Recuperar e confirmar o fluxo previamente acordado: Crossref/OpenAlex/PubMed/Europe PMC → seleção e deduplicação → dossiê científico → roteiro/prompt/fontes/direção visual → pacote único para NotebookLM → revisão humana.
@@ -109,7 +110,7 @@
 
 ### P1 — Distribuição, monetização ética e participação (D-023, 2026-12-11)
 
-- [x] Recuperar o estado do Search Console, GA4 e YouTube: 0 cliques/impressões GSC nos últimos 28 dias; URLs prioritárias desconhecidas pelo Google; GA4 configurado administrativamente, mas sem tag no site; canal YouTube @2exlab sem vídeos/inscritos/visualizações na consulta.
+- [x] Recuperar o estado do Search Console, GA4 e YouTube: 0 cliques/impressões GSC nos últimos 28 dias; URLs prioritárias desconhecidas pelo Google; GA4 configurado administrativamente, mas sem tag no site; vidIQ retornou em 13/12/2026 o canal @2exlab com 0 inscritos, 0 visualizações e 1 vídeo público.
 - [x] Manter PR #31 (GA4) em draft; não instalar rastreamento sem revisão de privacidade/consentimento.
 - [x] Criar biblioteca /recursos/ com recursos de acessibilidade documentados oficialmente, sem comissão, e espaço dinâmico para recomendações ligadas a artigos publicados; ampliar schema para registrar adequação, acessibilidade, privacidade, custo, limitações e evidência.
 - [x] Pesquisar três conjuntos de recursos gratuitos/nativos (Android Reading mode, Windows 11 Accessibility, iPhone Speak Screen/Selection), registrar requisitos, limites e privacidade em docs/resource-evaluation.md; não atribuir eficácia clínica nem declarar testes práticos não realizados.
@@ -126,7 +127,7 @@
 - [ ] Após indexação e sinais iniciais de audiência, reavaliar a candidatura à Awin e programas específicos; não aderir a produtos genéricos.
 - [ ] Selecionar os primeiros recursos apenas após avaliação individual de utilidade, evidência, acessibilidade, privacidade, custo e alternativas; não inventar recomendações ou links comissionados.
 - [ ] Validar demanda antes de desenvolver produtos digitais próprios ou publicar ofertas de serviços; manter serviços clínicos fora do escopo.
-- [ ] Atualizar o baseline mensal após surgirem dados orgânicos e vídeos públicos; nenhuma publicação audiovisual sem seguir D-021.
+- [ ] Atualizar o baseline mensal após surgirem dados orgânicos e vídeos públicos; nenhuma publicação audiovisual sem seguir D-025.
 
 ## Bloqueios e dependências
 - Qualquer mudança com custo depende de autorização expressa.
@@ -171,7 +172,7 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [ ] Aplicar a diretriz ao próximo ciclo editorial (artigos e audiovisual), com revisão de evidências, limitações, acessibilidade, privacidade, custos e alternativas não digitais.
 - [ ] Revisar páginas institucionais e modelos editoriais para incorporar a perspectiva profissional apenas onde agregue valor, sem alterar conteúdo público sem revisão e autorização.
 
-### P1 — Episódio 01 audiovisual: direção de arte e correção final
+### P1 — Episódio 01 audiovisual: direção de arte e correção final (histórico; fluxo atual D-025)
 
 - [x] Definir a direção de arte-base: azul-marinho profundo, azul-petróleo, âmbar; estética editorial científica minimalista e sofisticada; continuidade visual baseada na imagem-mestra do fundador.
 - [x] Registrar regras de consistência visual e acessibilidade em docs/audiovisual-editorial.md.
@@ -182,7 +183,7 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [ ] Revisar novamente vídeo completo, áudio, legendas, créditos, descrição e thumbnail; registrar revisão humana.
 - [ ] Obter aprovação explícita do fundador antes de publicar/agendar no YouTube.
 
-### P1 — NotebookLM: Episódio 01
+### P1 — NotebookLM: Episódio 01 (histórico; fluxo atual D-025)
 - [x] Consolidar em um único pacote Markdown a pauta, dossiê de evidências, roteiro falado inicial, direção de arte e prompt do Video Overview: docs/notebooklm-ep01-source-pack.md.
 - [x] Incluir quatro revisões científicas com DOI/URLs e limites de generalização; contextualizar os percentuais 60% e 7% como proporções de estudos da revisão de Maki et al. (2026).
 - [ ] Fundador importar as quatro fontes científicas e o pacote editorial no notebook 2ex-lab | Produção YouTube.
