@@ -48,16 +48,18 @@ Ao concluir uma sessão, atualize TASKS.md e CHANGELOG.md se houver mudança rel
 
 Se uma instrução do usuário entrar em conflito com uma restrição de segurança, custo, privacidade ou integridade científica, explique o conflito e proponha a alternativa segura de menor fricção.
 
-## Produção audiovisual — fluxo vigente D-021
+## Produção audiovisual — fluxo vigente D-025
 
-- Siga `docs/audiovisual-editorial.md` e `docs/editorial-multiformat-pipeline.md` para pauta, pesquisa, roteiro, direção de arte, acessibilidade e distribuição.
-- Trate vídeo como formato editorial próprio, com pergunta central, público, promessa, narrativa autoral e valor próprio. Formato e duração devem decorrer da pauta; vídeos principais longos/documentários são permitidos, sem alongamento artificial.
-- Pesquise e verifique as publicações originais antes de roteirizar. Diferencie achados, interpretação, hipótese, experiência e tendência.
-- A esteira prepara o pacote completo. A inclusão no Gemini Notebook é manual: adicionar o pacote editorial e, quando pertinente, o artigo autoral do 2ex-lab. Links de terceiros servem à leitura e verificação humana; não importar páginas, abstracts/resumos, PDFs ou textos integrais de terceiros como fontes (D-014).
-- Não configurar OAuth, sincronização por API ou automação de ingestão no fluxo atual. A documentação/sincronizador de API anteriores permanecem como histórico técnico, não como procedimento ativo.
-- O Gemini Notebook gera o vídeo. Enviar manualmente pelo YouTube Studio com visibilidade **Privado**, sem agendamento. Fazer avaliação humana inicial; somente depois usar vidIQ para SEO/GEO e metadados, sempre subordinado ao pacote editorial.
-- Manter o vídeo privado até autorização explícita do fundador para publicar ou agendar. vidIQ não gera nem envia o vídeo. Não usar Vercel ou serviços pagos; investimento financeiro permanece zero.
-- Revisar separadamente roteiro, áudio, vídeo, thumbnail, descrição e legendas. A aprovação de um artigo não aprova automaticamente seus derivados.
+- Siga `docs/audiovisual-editorial.md` e `docs/editorial-multiformat-pipeline.md` para pauta, evidências, roteiro, direção de arte, acessibilidade e distribuição.
+- Trate cada vídeo como unidade editorial própria. Artigo do site é opcional; pauta, pacote/dossiê rastreável, fontes verificadas, pergunta central, público, promessa e narrativa autoral são obrigatórios. Não interromper a produção pela ausência de artigo.
+- Preserve D-014: links de terceiros são referências para leitura/verificação; não copiar nem importar abstracts/resumos, PDFs ou textos integrais de terceiros para pacotes/ferramentas.
+- Fluxo vigente: pacote editorial → NotebookLM para áudio/narração → BiepBop para MP4 → revisão humana integral → vidIQ para preparar e publicar no YouTube após aprovação explícita no chat.
+- O minimalismo é a linguagem visual preferencial: conteúdo protagonista, poucos elementos intencionais, respiro e legibilidade. Não acrescentar ilustrações, cortes ou animações apenas para preencher a tela; waveform é opcional.
+- Depois da aprovação do vídeo, importar o arquivo no vidIQ e criar um rascunho YouTube com título, descrição, tags e privacidade. Apresentar a versão final exata; somente a aprovação explícita dessa versão pelo fundador autoriza publicar/agendar via vidIQ.
+- A conta YouTube `@2exlab` foi verificada em 2026-12-13 como conectada e apta a publicar pelo vidIQ. Revalidar somente se a ferramenta indicar falha/reconexão.
+- Operações gratuitas de upload/draft/publicação no YouTube são o padrão. Não usar ações de atualização de vídeo existente que consumam créditos sem autorização específica; não ativar planos pagos, billing ou cartão.
+- Para vídeos acima de 15 minutos, confirmar elegibilidade/verificação do canal. Se o YouTube recusar, interromper e orientar a verificação, sem cortar o conteúdo apenas para contornar o limite.
+- Revisar separadamente conteúdo, áudio, vídeo, legendas, thumbnail, descrição, fontes, direitos e metadados. A aprovação do vídeo não substitui a aprovação da versão final de publicação.
 
 ## Esteira científica
 
