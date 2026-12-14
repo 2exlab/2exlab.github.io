@@ -173,6 +173,7 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [ ] Revisar páginas institucionais e modelos editoriais para incorporar a perspectiva profissional apenas onde agregue valor, sem alterar conteúdo público sem revisão e autorização.
 
 ### P1 — Episódio 01 audiovisual: direção de arte e correção final (histórico; fluxo atual D-025)
+**Estado:** histórico; não executar como etapa ativa para novos vídeos. Consultar o P0 D-025.
 
 - [x] Definir a direção de arte-base: azul-marinho profundo, azul-petróleo, âmbar; estética editorial científica minimalista e sofisticada; continuidade visual baseada na imagem-mestra do fundador.
 - [x] Registrar regras de consistência visual e acessibilidade em docs/audiovisual-editorial.md.
@@ -184,6 +185,7 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [ ] Obter aprovação explícita do fundador antes de publicar/agendar no YouTube.
 
 ### P1 — NotebookLM: Episódio 01 (histórico; fluxo atual D-025)
+**Estado:** histórico; não executar como etapa ativa para novos vídeos. Consultar o P0 D-025.
 - [x] Consolidar em um único pacote Markdown a pauta, dossiê de evidências, roteiro falado inicial, direção de arte e prompt do Video Overview: docs/notebooklm-ep01-source-pack.md.
 - [x] Incluir quatro revisões científicas com DOI/URLs e limites de generalização; contextualizar os percentuais 60% e 7% como proporções de estudos da revisão de Maki et al. (2026).
 - [ ] Fundador importar as quatro fontes científicas e o pacote editorial no notebook 2ex-lab | Produção YouTube.
