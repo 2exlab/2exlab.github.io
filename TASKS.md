@@ -4,6 +4,13 @@
 
 ## Próximas ações
 
+### P1 — Terceira esteira audiovisual: tecnologia, acessibilidade e reviews responsáveis (D-024)
+- [x] Registrar a diretriz editorial proposta em branch isolada: descoberta e avaliação crítica de IA, tecnologias assistivas, acessibilidade, design universal e UX inclusiva, subordinadas à missão científica do 2ex-lab.
+- [x] Definir matriz mínima de avaliação, distinção entre teste prático/análise documental/demonstração do fornecedor, disclosure comercial, independência editorial e restrição de investimento zero.
+- [ ] Revisão humana do fundador do PR documental antes de integrar à main.
+- [ ] Antes do primeiro episódio, selecionar uma necessidade concreta, verificar acesso gratuito e fontes independentes, preencher a matriz de avaliação e preparar pacote editorial; não comprar nem iniciar trial com cobrança.
+- [ ] Validar no primeiro vídeo se a demonstração, as ressalvas, o disclosure e as alternativas estão claros; manter privado até revisão e autorização explícita.
+
 ### P0 — Publicação científica aprovada (2026-12-11)
 - [x] Concluir revisão humana e aprovação editorial individual dos seis artigos preparados nesta rodada.
 - [x] Integrar os quatro artigos de IA × 2e, coexistência autismo/TDAH, escala brasileira AH/SD + TDAH e processamento sensorial AH/SD + TDAH pelo PR #68.
