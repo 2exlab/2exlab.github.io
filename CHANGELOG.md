@@ -260,3 +260,11 @@
 - OAuth, sincronização por API e upload automatizado ficam fora do fluxo atual. Investimento financeiro zero e D-014 permanecem vigentes.
 - A seção 11.8 do fluxo multiplataforma foi preservada como histórico e marcada como substituída; a seção 11.9 registra o procedimento atual.
 - Alteração documental proposta em branch isolada; nenhuma publicação pública, upload de vídeo ou mudança no site foi realizada.
+
+
+## 2026-12-14 — Inventário inicial da biblioteca de pacotes de áudio
+- Criado `docs/audio-editorial-library.md` na branch `docs/audio-package-library-2026-12-14` para organizar os dois pacotes de áudio identificados: “O Paradoxo da Dupla Excepcionalidade” e “Personalizar o Resumo em Áudio”.
+- Separados os registros de áudio do pacote histórico “2ex-lab — Audiocast Episódio 01” e do pacote de vídeo `docs/notebooklm-ep01-source-pack.md`.
+- O histórico recuperado confirmou títulos, tema e focos, mas não forneceu os prompts integrais dos dois pacotes atuais; a documentação marca essas lacunas explicitamente, sem inventar texto literal ou configurações.
+- Preservadas D-014 e D-021: inclusão manual, sem OAuth/API/ingestão de fontes de terceiros, revisão humana e nenhuma publicação automática.
+- Alteração documental isolada em branch; nenhuma alteração no site, deploy, publicação ou upload foi realizado.
