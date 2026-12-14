@@ -91,7 +91,7 @@ A esteira de descoberta e normalização (OpenAlex, Crossref, PubMed e Europe PM
 
 O pacote contém somente metadados bibliográficos, identificadores, links, proveniência e informações de acesso/licença quando verificadas. Não inclui abstracts/resumos nem textos integrais de terceiros (D-014). A leitura das publicações originais e a síntese autoral continuam obrigatórias e humanas.
 
-A documentação e o sincronizador local da API oficial Gemini Notebook (PR #60) permanecem como histórico técnico; OAuth, sincronização por API e ingestão automatizada não fazem parte do fluxo atual.
+A documentação e o sincronizador local da API oficial Gemini Notebook (PR #60) permanecem como histórico técnico; OAuth, sincronização por API e ingestão automatizada não fazem parte do fluxo atual. Para NotebookLM, usar somente artigos já publicados no domínio do 2ex-lab e o pacote autoral do episódio; DOI e links externos citados nesses artigos são referências para verificação humana, não fontes para importação direta.
 
 **Fluxo operacional vigente — D-025 (2026-12-13):** pacote editorial → NotebookLM para áudio/narração → BiepBop para MP4 → revisão humana integral → vidIQ para rascunho e publicação no YouTube após aprovação explícita no chat. Artigo relacionado é opcional. Não usar ferramentas pagas nem consumir créditos em ações de metadados sem autorização.
 
