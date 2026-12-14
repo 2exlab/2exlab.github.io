@@ -193,9 +193,10 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 ### D-027 — Uso do símbolo oficial 2ex-lab no site
 
 - **Data:** 2026-12-14.
-- **Estado:** aprovada pelo fundador; implementação proposta em branch isolada para revisão.
+- **Estado:** aprovada pelo fundador e integrada à `main` pelo PR #88 em 2026-12-14; propagação no GitHub Pages em verificação.
 - **Decisão:** substituir o wordmark textual no cabeçalho e rodapé pelo símbolo oficial enviado pelo fundador, com fundo transparente para adaptação aos temas de leitura.
 - **Favicon:** utilizar o mesmo símbolo, também sem fundo branco.
 - **Acessibilidade:** preservar o nome acessível do link para a página inicial; a imagem interna é decorativa e recebe `alt=""`.
 - **Arquivos canônicos:** `public/logo-2ex-lab.svg`, `public/favicon.svg` e regras em `docs/design-system.md`.
-- **Limites:** não alterar o restante da paleta, tipografia, navegação ou identidade audiovisual; nenhuma publicação/deploy será executada sem autorização específica.
+- **Escala aprovada:** símbolo em 68 × 68 px no desktop e 60 × 60 px no celular, alinhado verticalmente à linha do menu.
+- **Limites:** não alterar o restante da paleta, tipografia, navegação ou identidade audiovisual; deploy autorizado explicitamente pelo fundador em 2026-12-14.
