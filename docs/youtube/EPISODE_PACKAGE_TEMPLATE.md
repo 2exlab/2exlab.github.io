@@ -56,6 +56,8 @@
 - Tags:
 - Thumbnail (se necessária):
 - URL do artigo:
+- Link obrigatório de apoio Pix na descrição: https://2exlab.github.io/sobre/#apoie
+- Chamada de apoio voluntário incluída na descrição: sim/não
 - Disclosure comercial (se aplicável):
 
 ## Revisão humana

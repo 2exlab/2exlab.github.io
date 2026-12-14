@@ -177,3 +177,14 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Precedência:** D-025 substitui as partes conflitantes da D-021 e de documentos anteriores que determinem upload manual pelo YouTube Studio, afirmem que vidIQ não faz upload ou estabeleçam outra direção visual padrão. Os registros antigos permanecem como histórico, não como procedimento vigente.
 - **Documentação canônica:** docs/youtube/README.md, EDITORIAL_RULES.md, WORKFLOW.md, EPISODE_PACKAGE_TEMPLATE.md e VIDEO_LOG_TEMPLATE.md.
 - **Restrições preservadas:** investimento financeiro zero, sem OAuth/API própria ou automação fora do fluxo suportado pelo vidIQ, sem publicação sem autorização explícita, revisão humana obrigatória e direitos/privacidade respeitados.
+
+
+### D-026 — Link de apoio via Pix obrigatório nas descrições do YouTube
+
+- **Data:** 2026-12-14.
+- **Estado:** aprovada pelo fundador; implementação documental proposta em PR para revisão.
+- **Decisão:** toda descrição de vídeo do canal 2ex-lab deve incluir uma chamada discreta para apoio voluntário, com link direto para a seção de apoio via Pix da página Sobre: https://2exlab.github.io/sobre/#apoie.
+- **Implementação:** a página vinculada já apresenta o QR Code Pix e a opção de copiar o código Pix. A descrição do YouTube deve conter o link, não uma tentativa de incorporar a imagem do QR Code, pois descrições não exibem imagens incorporadas.
+- **Texto-base:** “Apoie voluntariamente o 2ex-lab: https://2exlab.github.io/sobre/#apoie”.
+- **Limites:** apoio opcional, sem conteúdo exclusivo, pressão, urgência artificial ou influência sobre pauta, evidências e conclusões. O link deve ser conferido nos metadados de cada vídeo.
+- **Referências:** docs/youtube/EDITORIAL_RULES.md, docs/youtube/WORKFLOW.md, docs/youtube/EPISODE_PACKAGE_TEMPLATE.md e docs/monetization.md.

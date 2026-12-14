@@ -56,6 +56,11 @@ As três esteiras seguem o padrão audiocast minimalista. A terceira parte de ne
 - Não recomendar compra como condição para inclusão, aprendizagem, autonomia ou bem-estar.
 - Investimento zero: não comprar, assinar, cadastrar cartão ou iniciar trial com cobrança sem autorização.
 
+## Apoio voluntário na descrição
+Toda descrição de vídeo deve incluir, de forma discreta e padronizada, um link para a seção de apoio via Pix do site: https://2exlab.github.io/sobre/#apoie. A chamada deve deixar claro que o apoio é voluntário e não condiciona o acesso ao conteúdo nem influencia conclusões editoriais. O QR Code Pix é exibido na página vinculada; não inserir a imagem do QR Code como se a descrição do YouTube aceitasse imagens incorporadas.
+
+Texto-base: “Apoie voluntariamente o 2ex-lab: https://2exlab.github.io/sobre/#apoie”
+
 ## Revisão e autorização
 A revisão humana do fundador é obrigatória. Aprovar roteiro ou pacote não significa aprovar o vídeo final. Aprovar o vídeo para upload não significa autorizar publicação pública.
 

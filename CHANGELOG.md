@@ -276,3 +276,10 @@
 - OAuth, sincronização por API e upload automatizado ficam fora do fluxo atual. Investimento financeiro zero e D-014 permanecem vigentes.
 - A seção 11.8 do fluxo multiplataforma foi preservada como histórico e marcada como substituída; a seção 11.9 registra o procedimento atual.
 - Alteração documental proposta em branch isolada; nenhuma publicação pública, upload de vídeo ou mudança no site foi realizada.
+
+
+## 2026-12-14 — Apoio Pix nas descrições do YouTube (D-026)
+- Definida chamada discreta e obrigatória para apoio voluntário em todas as descrições de vídeos do canal.
+- Link canônico: https://2exlab.github.io/sobre/#apoie, seção que já exibe o QR Code Pix e permite copiar o código.
+- Esclarecido que a descrição do YouTube recebe o link para a página; não comporta a incorporação da imagem do QR Code.
+- Alterações documentais propostas em branch isolada para revisão; nenhuma descrição publicada, vídeo ou configuração do canal foi alterada.
