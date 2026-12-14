@@ -5,8 +5,7 @@ Este documento traduz a identidade aprovada da marca em regras implementáveis p
 ## 1. Identidade da marca
 
 - Nome escrito: **2ex-lab.**
-- Logotipo: wordmark tipográfico; preservar a referência visual aprovada.
-- Fonte do wordmark: Montserrat ExtraBold (800/900).
+- Logotipo: símbolo geométrico oficial em degradê ciano–verde, com fundo transparente, conforme arquivo canônico da seção 9.
 - Fonte de interface e conteúdo: Inter.
 - Direção: editorial científica, minimalista, legível, com espaço em branco e conteúdo como protagonista.
 - O ponto verde é um elemento de reconhecimento da marca e deve ser usado com intenção.
@@ -27,7 +26,6 @@ Não introduzir novas cores primárias. Tons neutros são derivados funcionais e
 
 ## 3. Tipografia
 
-- Wordmark: Montserrat ExtraBold.
 - Títulos, corpo, interface, navegação e metadados: Inter.
 - Pesos usuais: 400 para leitura; 500/600 para ênfase; 700/800 para títulos.
 - Evitar famílias adicionais por página e fontes monoespaçadas em textos longos.
