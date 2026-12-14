@@ -239,5 +239,6 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] Preparar símbolo vetorial SVG com transparência a partir da referência enviada pelo fundador.
 - [x] Substituir wordmark do cabeçalho e rodapé e atualizar o favicon na branch isolada.
 - [x] Registrar uso, acessibilidade e arquivos canônicos no sistema de design e DECISIONS.md.
-- [ ] Validar build, favicon, cabeçalho/rodapé em temas claro, preto e sépia, e responsividade móvel no PR.
-- [ ] Revisão humana e autorização explícita antes de integrar/deploy.
+- [x] Validar build do PR (GitHub Actions #714), conferir favicon, cabeçalho/rodapé nos três temas e revisar responsividade visual com o fundador.
+- [x] Integrar PR #88 à `main` após autorização explícita (commit `03724d0a0e687ad660d123384aacc5fd7b7f99ef`).
+- [ ] Confirmar conclusão do build da `main` e propagação no GitHub Pages; conferir logo e favicon publicados.
