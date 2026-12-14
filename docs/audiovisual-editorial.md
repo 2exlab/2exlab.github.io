@@ -243,3 +243,8 @@ Produtos próprios, materiais educativos ou serviços podem ser apresentados ape
 A terceira esteira segue os mesmos controles da D-021: pacote editorial preparado; produção no Gemini Notebook/NotebookLM ou ferramenta gratuita já aprovada; avaliação humana inicial com vídeo Privado; otimização posterior de metadados com vidIQ; conferência final; autorização explícita antes de publicar ou agendar. A ferramenta de produção não substitui a avaliação do produto nem a checagem das alegações.
 
 A frequência é subordinada à qualidade e à capacidade operacional. A esteira não deve deslocar a prioridade das descobertas científicas nem exigir compras, novas assinaturas, contas pagas ou produção contínua. Não há quota fixa de reviews.
+
+
+## 15. Formato vigente do canal YouTube — audiocast minimalista (D-025)
+
+O formato padrão dos vídeos do canal é audiocast: a narração conduz e o visual acompanha discretamente. Usar os vídeos recentes enviados e avaliados pelo fundador como referência concreta. Priorizar composição estável, poucos elementos, tipografia legível e identidade editorial consistente. Evitar slides densos, B-roll genérico, infográficos decorativos, transições e animações constantes. Não alterar templates ou direção visual aprovados sem necessidade e autorização. Os episódios principais devem permanecer abaixo de 15 minutos, com margem de segurança. Regras detalhadas e modelos: docs/youtube/EDITORIAL_RULES.md e docs/youtube/WORKFLOW.md.
