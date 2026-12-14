@@ -159,14 +159,14 @@ Pendente de leitura comparativa. Não contar registros duplicados como estudos i
 - **Público e promessa:** usar o brief da seção 1; validar se é adequado ao audiovisual.
 - **Tese proporcional às fontes:** Pendente de leitura e revisão.
 - **Arco narrativo:** abertura/pergunta → contexto → evidências → limites/divergências → implicações humanas → conclusão proporcional.
-- **Roteiro falado autoral:** Pendente. Não adaptar mecanicamente o artigo nem inventar falas, dados ou exemplos como se fossem evidência.
+- **Roteiro falado autoral:** Pendente. Não adaptar mecanicamente outro formato nem inventar falas, dados ou exemplos como se fossem evidência.
 - **Plano visual/storyboard:** Pendente de criação com dados e elementos visuais rastreáveis.
 - **NotebookLM:** usar para gerar áudio/narração a partir do pacote editorial inserido manualmente. Não importar abstracts/resumos, PDFs ou textos integrais de terceiros; manter links científicos para leitura e verificação humana, conforme D-014. A saída é rascunho e deve ser conferida contra as fontes originais.
 - **BiepBop:** importar a narração e gerar o MP4, preservando o minimalismo editorial aprovado pelo 2ex-lab; não acrescentar estímulos visuais sem função de compreensão.
 - **Acessibilidade:** legendas revisadas, contraste, legibilidade móvel, ritmo compreensível e descrição verbal de informação visual.
 
 ### Pacote SEO/GEO para YouTube — completar após leitura e decisão editorial
-- **Intenção de busca:** Pendente; formular a partir da pergunta central, não apenas do título do artigo.
+- **Intenção de busca:** Pendente; formular a partir da pergunta central e do conteúdo real, não apenas de um título.
 - **Palavra-chave principal:** Pendente.
 - **Termos relacionados/cauda longa (3–6):** Pendente.
 - **Título principal e alternativas honestas:** Pendente; sem clickbait ou promessas que excedam a evidência.
@@ -186,7 +186,7 @@ Pendente de leitura comparativa. Não contar registros duplicados como estudos i
 - Paleta-base: azul-marinho profundo, azul-petróleo e âmbar, com neutros para respiro.
 - Uma ideia por quadro, composição arejada, tipografia legível e infográficos verificáveis.
 - Reproduzir a gramática visual da imagem-mestra; não inventar HEX, fonte específica, espessura de traço, geometria ou textura sem inspecionar o arquivo original.
-- Preferir diagramas a B-roll genérico; não usar estética infantil, 3D, clichês de neurodivergência ou imagens sem função narrativa.
+- Preferir diagramas somente quando explicarem relações; não preencher cenas com elementos decorativos. Não usar estética infantil, 3D, clichês de neurodivergência ou imagens sem função narrativa.
 - Prever formato 16:9, área segura para legendas, ritmo confortável e descrição verbal de informação visual.
 
 ### Fluxo NotebookLM → BiepBop → vidIQ — D-025
@@ -212,11 +212,12 @@ Pendente de leitura comparativa. Não contar registros duplicados como estudos i
 - [ ] Identificadores, metadados e links conferidos.
 - [ ] Métodos, população, resultados e limitações registrados a partir da fonte.
 - [ ] Retratações, correções, financiamento e conflitos verificados.
-- [ ] Cada afirmação do artigo ligada a uma fonte.
-- [ ] Artigo revisado por pessoa humana.
+- [ ] Cada afirmação factual do artigo/vídeo, conforme os formatos previstos, ligada a uma fonte.
+- [ ] Artigo revisado por pessoa humana (somente se o formato artigo estiver previsto).
 - [ ] Roteiro revisado separadamente por pessoa humana.
 - [ ] Vídeo, áudio, imagens, legendas, thumbnail e descrição revisados separadamente.
 - [ ] Direitos, privacidade, consentimento e acessibilidade conferidos.
+- [ ] Metadados, destino, visibilidade e eventual agendamento apresentados e aprovados no chat.
 - [ ] Aprovação explícita do fundador para cada publicação/agendamento.
 
 **Revisor humano:** Pendente.  
