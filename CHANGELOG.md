@@ -283,3 +283,10 @@
 - Link canônico: https://2exlab.github.io/sobre/#apoie, seção que já exibe o QR Code Pix e permite copiar o código.
 - Esclarecido que a descrição do YouTube recebe o link para a página; não comporta a incorporação da imagem do QR Code.
 - Alterações documentais propostas em branch isolada para revisão; nenhuma descrição publicada, vídeo ou configuração do canal foi alterada.
+
+
+## 2026-12-14 — Logo oficial no cabeçalho, rodapé e favicon (D-027)
+- Preparada versão quadrada otimizada da imagem original fornecida pelo fundador, preservando o símbolo geométrico, as cores e o fundo branco.
+- Proposta substituição do wordmark textual por imagem no cabeçalho e rodapé; links mantêm nome acessível para leitores de tela.
+- Favicon atualizado para o mesmo símbolo em PNG.
+- Alterações isoladas na branch `design/official-logo-header-favicon`, aguardando revisão e validação. Nenhum deploy ou publicação foi realizado.

@@ -233,3 +233,13 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] Definir link canônico para a descrição: https://2exlab.github.io/sobre/#apoie.
 - [ ] Integrar a regra documental após revisão do PR.
 - [ ] Aplicar e conferir o link na descrição do próximo vídeo, antes de qualquer autorização de publicação.
+
+
+### P1 — Identidade visual: logo oficial no cabeçalho, rodapé e favicon (2026-12-14)
+- [x] Receber a imagem original enviada pelo fundador e preparar versão quadrada reduzida, preservando símbolo, cores e fundo branco.
+- [x] Substituir a marca textual do cabeçalho e do rodapé pelo símbolo gráfico, mantendo rótulos acessíveis.
+- [x] Atualizar o favicon para a versão otimizada da mesma marca.
+- [x] Registrar a decisão D-027 e o escopo da alteração.
+- [ ] Revisar visualmente em desktop/mobile e nos temas claro, preto e sépia.
+- [ ] Executar build e verificações do projeto na branch/PR.
+- [ ] Integrar somente após revisão humana; deploy permanece sujeito às regras e autorizações vigentes.

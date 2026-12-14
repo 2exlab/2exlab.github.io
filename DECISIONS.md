@@ -188,3 +188,13 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Texto-base:** “Apoie voluntariamente o 2ex-lab: https://2exlab.github.io/sobre/#apoie”.
 - **Limites:** apoio opcional, sem conteúdo exclusivo, pressão, urgência artificial ou influência sobre pauta, evidências e conclusões. O link deve ser conferido nos metadados de cada vídeo.
 - **Referências:** docs/youtube/EDITORIAL_RULES.md, docs/youtube/WORKFLOW.md, docs/youtube/EPISODE_PACKAGE_TEMPLATE.md e docs/monetization.md.
+
+
+### D-027 — Aplicação da marca gráfica oficial no site
+
+- **Data:** 2026-12-14.
+- **Estado:** proposta implementada em branch isolada para revisão humana; não integrada nem publicada.
+- **Decisão:** substituir a marca textual do cabeçalho e do rodapé pelo símbolo gráfico oficial enviado pelo fundador, mantendo o fundo branco para preservar a legibilidade nos temas claro, preto e sépia.
+- **Favicon:** utilizar o mesmo símbolo em PNG quadrado otimizado, sem redesenhar ou alterar sua geometria e cores.
+- **Acessibilidade:** manter nome acessível nos links de retorno à página inicial; imagem decorativa com texto alternativo vazio para evitar anúncio duplicado por leitores de tela.
+- **Restrições:** não alterar a marca em conteúdos editoriais, vídeos ou outros canais; não executar deploy/publicação sem revisão e autorização explícita.
