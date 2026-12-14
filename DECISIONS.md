@@ -154,7 +154,7 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 ### D-024 — Terceira esteira audiovisual: tecnologia, acessibilidade e reviews responsáveis
 
 - **Data:** 2026-12-14.
-- **Estado:** aprovada pelo fundador para registro nas regras editoriais; implementação documental proposta em branch isolada, sujeita a revisão antes da integração.
+- **Estado:** aprovada pelo fundador e integrada à documentação operacional do projeto via PR #84.
 - **Decisão:** além da esteira principal de descobertas científicas e da coleção evergreen **O QUE É? — Glossário 2e & Neurodiversidade**, o canal poderá operar uma terceira esteira audiovisual de descoberta, análise crítica e review de produtos, serviços e soluções de IA, acessibilidade, design universal, UX inclusiva e tecnologias assistivas.
 - **Posicionamento:** a esteira deve partir de necessidades reais de pessoas 2e e neurodivergentes e permanecer na interseção entre ciência, tecnologia, saúde, acessibilidade e experiência humana. Não transformar o 2ex-lab em canal genérico de tecnologia ou vitrine promocional. Nome de trabalho da playlist: **Tecnologia que inclui**.
 - **Métodos de avaliação:** distinguir explicitamente teste prático, análise documental e demonstração do fornecedor. Registrar versão, plano, dispositivo, idioma, tarefas e data quando testado. Nunca inventar experiência, métricas ou funcionalidades; se não houver acesso gratuito, não comprar nem assumir trial com cobrança.
