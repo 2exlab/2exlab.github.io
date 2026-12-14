@@ -188,3 +188,14 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Texto-base:** “Apoie voluntariamente o 2ex-lab: https://2exlab.github.io/sobre/#apoie”.
 - **Limites:** apoio opcional, sem conteúdo exclusivo, pressão, urgência artificial ou influência sobre pauta, evidências e conclusões. O link deve ser conferido nos metadados de cada vídeo.
 - **Referências:** docs/youtube/EDITORIAL_RULES.md, docs/youtube/WORKFLOW.md, docs/youtube/EPISODE_PACKAGE_TEMPLATE.md e docs/monetization.md.
+
+
+### D-027 — Uso do símbolo oficial 2ex-lab no site
+
+- **Data:** 2026-12-14.
+- **Estado:** aprovada pelo fundador; implementação proposta em branch isolada para revisão.
+- **Decisão:** substituir o wordmark textual no cabeçalho e rodapé pelo símbolo oficial enviado pelo fundador, com fundo transparente para adaptação aos temas de leitura.
+- **Favicon:** utilizar o mesmo símbolo, também sem fundo branco.
+- **Acessibilidade:** preservar o nome acessível do link para a página inicial; a imagem interna é decorativa e recebe `alt=""`.
+- **Arquivos canônicos:** `public/logo-2ex-lab.svg`, `public/favicon.svg` e regras em `docs/design-system.md`.
+- **Limites:** não alterar o restante da paleta, tipografia, navegação ou identidade audiovisual; nenhuma publicação/deploy será executada sem autorização específica.

@@ -283,3 +283,11 @@
 - Link canônico: https://2exlab.github.io/sobre/#apoie, seção que já exibe o QR Code Pix e permite copiar o código.
 - Esclarecido que a descrição do YouTube recebe o link para a página; não comporta a incorporação da imagem do QR Code.
 - Alterações documentais propostas em branch isolada para revisão; nenhuma descrição publicada, vídeo ou configuração do canal foi alterada.
+
+
+## 2026-12-14 — Símbolo oficial transparente no site (D-027)
+- Preparado símbolo vetorial SVG em degradê ciano–verde, sem fundo branco.
+- Cabeçalho e rodapé passam a usar o símbolo; o link mantém nome acessível para tecnologias assistivas.
+- Favicon substituído pela mesma marca, sem placa branca.
+- Sistema de design e arquivos operacionais atualizados.
+- Implementação isolada na branch `feat/brand-mark-transparent-2026-12-14`; aguardando build, revisão humana e autorização para integração. Nenhum deploy/publicação foi realizado.
