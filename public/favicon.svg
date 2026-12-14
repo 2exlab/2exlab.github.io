@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#FFFFFF"/><path d="M12 18h28v8H20v8h16v8H20v8h20v8H12z" fill="#1D2321"/><circle cx="49" cy="52" r="5" fill="#1B5E41"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+<title id="title">Símbolo 2ex-lab</title>
+<defs><linearGradient id="brand" x1="0" y1="0" x2="1" y2=".35"><stop offset="0" stop-color="#08b8d9"/><stop offset=".48" stop-color="#12d99a"/><stop offset="1" stop-color="#18e500"/></linearGradient></defs>
+<g fill="none" stroke="url(#brand)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+<path d="M247 22 Q255 18 264 21 L420 49 Q438 53 444 72 L491 294 Q496 315 478 328 L274 477 Q255 491 237 477 L35 329 Q18 316 24 296 L75 91 Q80 71 99 65 Z"/>
+<path d="M92 72 L251 165 L425 55 M251 165 L96 314 L26 297 M251 165 L475 315 M251 165 L247 478 M96 314 L237 477 M96 314 L170 225 L425 55 M170 225 L478 328 M170 225 L75 91 M170 225 L444 72 M251 165 L420 49"/>
+<path d="M99 65 L170 225 L247 22 M264 21 L251 165 L444 72 M35 329 L96 314 L237 477 M274 477 L251 165 L491 294"/>
+</g></svg>
