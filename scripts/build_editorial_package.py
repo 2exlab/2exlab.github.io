@@ -82,6 +82,22 @@ def render_package(records: list[dict], brief: dict, slug: str) -> str:
 **Leitura da publicação original:** pendente. Metadados não substituem a leitura.
 """)
     formats = brief.get("formats") or "artigo e vídeo"
+    article_requested = "artigo" in str(formats).casefold()
+    article_section = """## 4. Entregável artigo — estrutura de trabalho
+
+1. **Resposta inicial à pergunta:** Pendente de síntese autoral após leitura.
+2. **Contexto e conceitos:** Pendente.
+3. **O que as fontes investigaram:** Pendente.
+4. **Resultados e qualidade da evidência:** Pendente.
+5. **Limitações e o que não se pode concluir:** Pendente.
+6. **Implicações proporcionais:** Pendente; não converter em recomendação clínica.
+7. **Relação entre ciência e tecnologia/UX/acessibilidade:** incluir somente se houver pertinência demonstrável; avaliar privacidade, segurança, custo e alternativas não digitais.
+8. **Referências verificáveis:** usar a seção 2 e conferir cada link.
+9. **SEO/GEO:** intenção de busca, título, descrição, slug e links internos — pendentes de definição editorial.
+""" if article_requested else """## 4. Entregável artigo — não previsto para esta pauta
+
+Esta pauta foi definida como audiovisual independente. Não criar artigo apenas para cumprir requisito de distribuição. O vídeo pode ser preparado, revisado e publicado com base neste pacote/dossiê e nas fontes verificadas. Se um artigo diretamente relacionado for produzido futuramente, sua associação será registrada como opcional.
+"""
     return f"""---
 title: {json.dumps(brief.get('title') or slug, ensure_ascii=False)}
 package_id: {json.dumps(slug, ensure_ascii=False)}
@@ -136,18 +152,7 @@ Pendente de leitura comparativa. Não contar registros duplicados como estudos i
 | --- | --- | --- | --- | --- |
 | Pendente | Pendente | Pendente | Pendente | Não revisado |
 
-## 4. Entregável artigo — estrutura de trabalho
-
-1. **Resposta inicial à pergunta:** Pendente de síntese autoral após leitura.
-2. **Contexto e conceitos:** Pendente.
-3. **O que as fontes investigaram:** Pendente.
-4. **Resultados e qualidade da evidência:** Pendente.
-5. **Limitações e o que não se pode concluir:** Pendente.
-6. **Implicações proporcionais:** Pendente; não converter em recomendação clínica.
-7. **Relação entre ciência e tecnologia/UX/acessibilidade:** incluir somente se houver pertinência demonstrável; avaliar privacidade, segurança, custo e alternativas não digitais.
-8. **Referências verificáveis:** usar a seção 2 e conferir cada link.
-9. **SEO/GEO:** intenção de busca, título, descrição, slug e links internos — pendentes de definição editorial.
-
+{article_section}
 ## 5. Entregável vídeo — estrutura de trabalho
 
 - **Pergunta narrativa:** Pendente.
@@ -156,7 +161,8 @@ Pendente de leitura comparativa. Não contar registros duplicados como estudos i
 - **Arco narrativo:** abertura/pergunta → contexto → evidências → limites/divergências → implicações humanas → conclusão proporcional.
 - **Roteiro falado autoral:** Pendente. Não adaptar mecanicamente o artigo nem inventar falas, dados ou exemplos como se fossem evidência.
 - **Plano visual/storyboard:** Pendente de criação com dados e elementos visuais rastreáveis.
-- **Gemini Notebook:** usar como ferramenta de geração audiovisual. Inserir manualmente este pacote editorial e, quando pertinente, o artigo autoral do 2ex-lab. Não importar páginas, abstracts/resumos, PDFs ou textos integrais de terceiros como fontes do notebook; manter os links científicos deste pacote para leitura e verificação humana, conforme D-014 e D-021. Saídas geradas são rascunhos e devem ser verificadas contra as publicações originais lidas pelo revisor humano.
+- **NotebookLM:** usar para gerar áudio/narração a partir do pacote editorial inserido manualmente. Não importar abstracts/resumos, PDFs ou textos integrais de terceiros; manter links científicos para leitura e verificação humana, conforme D-014. A saída é rascunho e deve ser conferida contra as fontes originais.
+- **BiepBop:** importar a narração e gerar o MP4, preservando o minimalismo editorial aprovado pelo 2ex-lab; não acrescentar estímulos visuais sem função de compreensão.
 - **Acessibilidade:** legendas revisadas, contraste, legibilidade móvel, ritmo compreensível e descrição verbal de informação visual.
 
 ### Pacote SEO/GEO para YouTube — completar após leitura e decisão editorial
@@ -164,7 +170,7 @@ Pendente de leitura comparativa. Não contar registros duplicados como estudos i
 - **Palavra-chave principal:** Pendente.
 - **Termos relacionados/cauda longa (3–6):** Pendente.
 - **Título principal e alternativas honestas:** Pendente; sem clickbait ou promessas que excedam a evidência.
-- **Descrição:** Pendente; abrir com resposta direta, identificar estudo/autores/ano/periódico, apontar para artigo canônico e fontes originais, explicitar limites.
+- **Descrição:** Pendente; abrir com resposta direta, contextualizar a pauta e as evidências, apontar para fontes originais e incluir artigo do 2ex-lab somente se existir e for diretamente relacionado; explicitar limites.
 - **Tags e hashtags:** Pendente; usar apenas termos realmente relacionados ao episódio.
 - **Capítulos:** Pendente até existir a edição final; não inventar timestamps.
 - **Transcrição:** Pendente; revisar nomes, siglas, números e links.
@@ -183,14 +189,14 @@ Pendente de leitura comparativa. Não contar registros duplicados como estudos i
 - Preferir diagramas a B-roll genérico; não usar estética infantil, 3D, clichês de neurodivergência ou imagens sem função narrativa.
 - Prever formato 16:9, área segura para legendas, ritmo confortável e descrição verbal de informação visual.
 
-### Pacote Gemini Notebook — fluxo vigente D-021
+### Fluxo NotebookLM → BiepBop → vidIQ — D-025
 - Incluir neste Markdown um manifesto de fontes com metadados, DOI/PMID/PMCID, URLs originais, proveniência e estado de licença verificada.
-- Adicionar manualmente pela interface do Gemini Notebook apenas este pacote editorial e, quando pertinente, o artigo autoral do 2ex-lab. Os links de publicações de terceiros são referências para leitura e verificação humana; não devem ser importados como fontes.
+- Adicionar manualmente este pacote ao NotebookLM para gerar áudio/narração. Artigo do site é opcional. Os links de publicações de terceiros são referências para leitura e verificação humana; não importar abstracts/resumos, PDFs ou textos integrais de terceiros.
 - Não configurar OAuth, sincronização por API ou automação de ingestão neste fluxo. Não usar ferramentas pagas nem fornecer dados de pagamento; investimento permanece zero.
-- Prompt de produção: usar exclusivamente o pacote e o artigo autoral efetivamente adicionados; distinguir achados verificados, interpretação editorial, lacunas e limites; não inventar dados, citações, imagens ou depoimentos.
+- Prompt de produção: usar o pacote editorial e fontes permitidas; distinguir achados verificados, interpretação editorial, lacunas e limites; não inventar dados, citações, imagens ou depoimentos.
 - A duração e o formato do vídeo devem decorrer da pauta; não limitar a Shorts nem alongar artificialmente. Preservar a direção de arte aprovada pelo 2ex-lab.
-- Após gerar e exportar, enviar manualmente pelo YouTube Studio com visibilidade Privado, sem agendamento. Fazer avaliação humana inicial antes de usar vidIQ para SEO/GEO e metadados. Manter privado até autorização explícita do fundador para publicar ou agendar.
-- Saída do Gemini Notebook é rascunho e deve ser confrontada com as publicações originais lidas pelo revisor humano.
+- Após gerar o áudio no NotebookLM, importar no BiepBop e exportar o MP4. Depois da revisão humana integral, importar o arquivo no vidIQ e criar rascunho YouTube com título, descrição, tags e privacidade escolhida. Apresentar a versão exata no chat; somente aprovação explícita autoriza publicação via vidIQ.
+- Áudio do NotebookLM e MP4 do BiepBop são rascunhos até revisão humana. Conferir conteúdo, áudio, visual, legendas, direitos, acessibilidade e metadados.
 
 ## 6. Integridade científica e direitos — D-014
 
