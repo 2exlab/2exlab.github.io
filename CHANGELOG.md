@@ -1,3 +1,14 @@
+## 2026-12-13 — D-025: vídeo independente de artigo e publicação via vidIQ
+
+- Aprovada pelo fundador a regra de que vídeos são unidades editoriais próprias: artigo do site é opcional; pauta, pacote/dossiê, fontes verificadas e rastreabilidade são obrigatórios.
+- Fluxo operacional alinhado à execução confirmada pelo fundador: pacote editorial → NotebookLM para áudio/narração → BiepBop para MP4 → revisão humana integral → vidIQ para rascunho YouTube → aprovação explícita da versão exata no chat → publicação via vidIQ.
+- Registrada a preferência por minimalismo deliberado, conteúdo protagonista e waveform opcional; não inserir elementos visuais apenas para preencher a tela.
+- Confirmado pelo vidIQ que o canal @2exlab está conectado e apto a publicar (`canPublish=true`). Consulta retornou 0 inscritos, 0 visualizações e 1 vídeo público no perfil do canal.
+- Atualizados protocolo mestre, instruções de agentes, contexto, decisões, diretriz audiovisual, esteira multiplataforma, gerador de pacotes e testes para remover dependência obrigatória de artigo.
+- A publicação do vídeo “O Paradoxo da Dupla Excepcionalidade” ainda não foi executada. O fundador aprovou o conteúdo audiovisual; permanecem pendentes a conferência do dossiê específico, importação no vidIQ, rascunho final de metadados e aprovação dessa versão no chat.
+- O fluxo de importação/rascunho/publicação YouTube via vidIQ não consome créditos; atualização de vídeo já existente via ferramenta de metadados consome 5 créditos e não será usada sem autorização. Para vídeos acima de 15 minutos, verificar elegibilidade do canal.
+- Esta alteração está isolada na branch `docs/video-first-valid-vidiq-publishing-2026-12-13`; CI e revisão do PR ainda pendentes. Nenhuma publicação foi realizada.
+
 ## 2026-12-11 — PR #76 integrado: distribuição, privacidade e participação (D-023)
 
 - PR #76 integrado à `main` por squash no commit `190480c7d283ff29f4d4e63933948612d9a403d2`.
