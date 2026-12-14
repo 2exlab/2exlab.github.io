@@ -52,7 +52,7 @@ Se uma instrução do usuário entrar em conflito com uma restrição de seguran
 
 - Siga `docs/audiovisual-editorial.md` e `docs/editorial-multiformat-pipeline.md` para pauta, evidências, roteiro, direção de arte, acessibilidade e distribuição.
 - Trate cada vídeo como unidade editorial própria. Artigo do site é opcional; pauta, pacote/dossiê rastreável, fontes verificadas, pergunta central, público, promessa e narrativa autoral são obrigatórios. Não interromper a produção pela ausência de artigo.
-- Preserve D-014: links de terceiros são referências para leitura/verificação; não copiar nem importar abstracts/resumos, PDFs ou textos integrais de terceiros para pacotes/ferramentas.
+- Preserve D-014 e a regra de fontes do fundador: para o NotebookLM, usar somente artigos já publicados no domínio do 2ex-lab e o pacote autoral do episódio. DOI/links externos citados nos artigos servem à verificação humana, não à importação direta. Não copiar nem importar abstracts/resumos, PDFs ou textos integrais de terceiros.
 - Fluxo vigente: pacote editorial → NotebookLM para áudio/narração → BiepBop para MP4 → revisão humana integral → vidIQ para preparar e publicar no YouTube após aprovação explícita no chat.
 - O minimalismo é a linguagem visual preferencial: conteúdo protagonista, poucos elementos intencionais, respiro e legibilidade. Não acrescentar ilustrações, cortes ou animações apenas para preencher a tela; waveform é opcional.
 - Depois da aprovação do vídeo, importar o arquivo no vidIQ e criar um rascunho YouTube com título, descrição, tags e privacidade. Apresentar a versão final exata; somente a aprovação explícita dessa versão pelo fundador autoriza publicar/agendar via vidIQ.
