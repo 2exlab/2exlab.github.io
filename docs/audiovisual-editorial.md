@@ -4,7 +4,7 @@
 
 A produção audiovisual é uma frente editorial própria do 2ex-lab, integrada ao mesmo compromisso científico, mas não reduzida à leitura em voz alta, à apresentação de artigos ou à divulgação promocional do site.
 
-Cada vídeo deve oferecer uma experiência de compreensão que justifique o formato audiovisual: uma pergunta relevante, uma narrativa clara, exemplos cuidadosamente contextualizados e uma contribuição própria para o público. O vídeo deve manter ligação rastreável com as fontes e, quando existir, com o artigo aprofundado do site.
+Cada vídeo deve oferecer uma experiência de compreensão que justifique o formato audiovisual: uma pergunta relevante, uma narrativa clara, exemplos cuidadosamente contextualizados e uma contribuição própria para o público. O vídeo deve manter ligação rastreável com a pauta, o pacote/dossiê editorial e as fontes originais. Um artigo aprofundado do site pode ser associado quando existir e tiver relação direta, mas não é requisito para produzir ou publicar o vídeo.
 
 A produção deve refletir o posicionamento D-008:
 
@@ -49,7 +49,7 @@ O roteiro deve ser autoral e adequado à linguagem falada. Não copiar o artigo 
 
 ## 5. Linguagem visual e identidade
 
-Adotar linguagem visual moderna, minimalista, sofisticada e coerente com a identidade do 2ex-lab. A forma deve servir à compreensão, não competir com ela.
+Adotar linguagem visual moderna, minimalista e sofisticada, coerente com a identidade do 2ex-lab. O minimalismo deliberado é a linguagem preferencial: o conteúdo é protagonista, o espaço negativo é intencional e a forma serve à compreensão, não compete com ela. Não tratar baixa densidade visual como falha automática; avaliar se os elementos mínimos são intencionais, legíveis, sincronizados e apoiam a narrativa. Waveform pode ser usada quando fizer sentido, mas não é elemento obrigatório nem assinatura fixa.
 
 Priorizar:
 - Diagramas, esquemas, linhas do tempo, comparações e infográficos quando ajudarem a explicar relações ou dados.
@@ -96,10 +96,10 @@ Não confiar cegamente em legendas automáticas, transcrições ou narração ge
 - Não ativar assinaturas, APIs pagas, serviços externos ou integrações não oficiais sem autorização expressa.
 - IA pode auxiliar pesquisa, organização, storyboard, roteiro, imagens de apoio e edição; toda saída deve ser verificada.
 - Não inserir dados pessoais, material confidencial ou conteúdo sem direito de uso em ferramentas externas.
-- Gemini Notebook é a ferramenta de geração audiovisual no fluxo vigente D-021. Embora exista documentação histórica de API/sincronizador, OAuth e ingestão por API não fazem parte do procedimento operacional atual; não configurar nem executar essa integração sem nova decisão expressa. A inclusão do pacote é manual pela interface. Não enviar artigos de terceiros como fontes diretas; preservar D-014.
+- NotebookLM é usado para gerar áudio/narração a partir do pacote editorial; a inclusão do pacote é manual pela interface. Não importar abstracts/resumos, PDFs ou textos integrais de terceiros; preservar D-014. Não configurar OAuth, sincronização por API ou ingestão automatizada.
 - Video Overview/Audio Overview não é formato obrigatório nem substitui roteiro, verificação das fontes e revisão humana. A API ainda não gera artefatos/Video Overview; essa etapa permanece na interface e deve ser revisada.
 - Não assumir sincronização automática do site nem disponibilidade permanente de funcionalidades de ferramentas externas.
-- **Fluxo operacional vigente (D-021):** gerar vídeos, inclusive documentários e vídeos longos quando a pauta exigir, diretamente no Gemini Notebook; preservar a direção de arte aprovada; enviar manualmente pelo YouTube Studio como Privado para avaliação; somente após a avaliação inicial usar vidIQ para otimizar metadados e links; manter privado até autorização explícita. Não configurar OAuth, sincronização por API ou upload automatizado neste fluxo.
+- **Fluxo operacional vigente (D-025):** esteira editorial → NotebookLM para áudio/narração → BiepBop para MP4 → revisão humana integral → vidIQ para rascunho e publicação no YouTube após aprovação explícita da versão final no chat. A visibilidade (Privado/Público) deve ser definida no rascunho, nunca presumida. O vidIQ pode fazer upload e aplicar tags; não publica sem aprovação. Manter investimento zero e não usar ações que consumam créditos sem autorização específica.
 
 ## 9. Revisão humana e autorização de publicação
 
@@ -109,7 +109,7 @@ Todo roteiro, narração, vídeo, Short, thumbnail e descrição deve passar por
 - direitos de uso, privacidade, consentimento e créditos;
 - legendas, contraste, legibilidade e acessibilidade;
 - título, thumbnail e descrição sem clickbait ou promessa indevida;
-- links, referências, avisos e relação com o artigo do site.
+- links e referências das fontes originais; relação com artigo do site somente quando existir e for diretamente pertinente.
 
 Registrar pessoa revisora, data e estado da peça. A aprovação de um artigo não aprova automaticamente o vídeo derivado: cada formato precisa de revisão própria. Nenhuma plataforma deve receber publicação ou agendamento sem autorização explícita do fundador.
 
