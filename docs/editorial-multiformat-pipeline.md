@@ -250,7 +250,7 @@ Manter um registro único por peça audiovisual com os seguintes campos:
 | Ferramentas de produção | NotebookLM (áudio/narração) e BiepBop (MP4), com versão/registro quando disponível |
 | Transferência | Método realmente utilizado e estado do teste |
 | URL do YouTube | Link confirmado pelo YouTube |
-| Privacidade | Privado durante revisão; mudança exige aprovação |
+| Privacidade | Escolha explícita no rascunho (Privado/Público); visibilidade pública somente após aprovação da versão exata |
 | Metadados | Título, descrição e tags derivados do pacote/dossiê; artigo é opcional |
 | Revisão | Estado da conferência de conteúdo, vídeo e metadados |
 | Aprovação | Aprovação humana explícita e data |
@@ -276,7 +276,7 @@ Ao retomar qualquer tarefa do 2ex-lab, consultar primeiro este documento e os re
 
 A sequência padrão anterior foi substituída pela D-025. Para novos vídeos, seguir a seção 11.10: pauta/dossiê independente de artigo → NotebookLM → BiepBop → revisão integral → rascunho vidIQ → aprovação exata no chat → publicação vidIQ.
 
-### 11.7 Novo teste de ponta a ponta — Episódio 01 (05/12/2026)
+### 11.7 Registro histórico — teste de ponta a ponta do Episódio 01 (05/12/2026; fluxo substituído pela D-025)
 
 - Reinício seguro a partir de artigo publicado no site, sem reutilizar nem modificar o vídeo 2042.
 - Artigo selecionado: “Altas habilidades e dificuldades de aprendizagem: o que uma pesquisa recente acrescenta ao debate sobre 2e”.
