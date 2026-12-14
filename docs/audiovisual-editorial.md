@@ -171,3 +171,75 @@ A paleta nominal e a linguagem editorial acima estão confirmadas. Os códigos H
 Manter a identidade visual do 2ex-lab: ilustração editorial científica minimalista e sofisticada, paleta azul-marinho profundo + azul-petróleo + âmbar, tipografia limpa e legível, composição arejada, uma ideia por quadro, metáforas visuais precisas, tom acolhedor e adulto. Reproduzir a mesma gramática de contornos, formas, textura e proporções da imagem-mestra do episódio. Não acrescentar texto, números, gráficos ou símbolos não fornecidos; não usar clichês de neurodivergência, imagens genéricas de banco, estética infantil, 3D ou estilos mistos.
 
 Aplicar este guia em docs/audiovisual-editorial.md e no pacote específico de cada episódio. A direção de arte não substitui revisão científica, direitos de uso nem aprovação humana.
+
+
+## 14. Terceira esteira audiovisual — tecnologia, acessibilidade e design inclusivo
+
+### Objetivo e posicionamento
+
+Além da esteira principal de descobertas científicas e da coleção evergreen **O QUE É? — Glossário 2e & Neurodiversidade**, o canal poderá manter uma terceira esteira editorial: descoberta, análise crítica e avaliação de produtos, serviços e soluções relacionados a inteligência artificial, acessibilidade, design universal, UX inclusiva e tecnologias assistivas.
+
+A série deve responder a uma necessidade concreta de pessoas 2e, neurodivergentes, familiares, educadores ou profissionais. Não transformar o canal em vitrine genérica de tecnologia, canal de unboxing ou sequência de publiposts. O foco permanece na interseção entre ciência, tecnologia, saúde, acessibilidade e experiência humana, conforme D-008 e D-012.
+
+Nome de trabalho recomendado para a playlist: **Tecnologia que inclui**. O nome pode ser revisto antes de uso público.
+
+### Escopo de pauta
+
+- Ferramentas e serviços com IA que possam apoiar comunicação, aprendizagem, organização, criação, acesso à informação ou autonomia.
+- Tecnologias assistivas, recursos de acessibilidade nativos e produtos digitais/físicos relevantes.
+- UX inclusiva, design universal, acessibilidade digital e experiência de uso em contextos reais.
+- Materiais, recursos educacionais e soluções para ambientes de aprendizagem e trabalho.
+- Descobertas de produtos, atualizações relevantes, comparativos e análises de serviços.
+
+A seleção começa pela necessidade e pelo contexto de uso, não pela novidade, popularidade, comissão ou solicitação comercial.
+
+### Formatos editoriais permitidos
+
+1. **Descoberta:** o que é a solução, qual problema declara resolver e para quem pode ser relevante.
+2. **Review crítico:** avaliação de recursos, usabilidade, acessibilidade, limitações, privacidade, custo e adequação ao contexto.
+3. **Demonstração orientada a tarefa:** mostrar um fluxo concreto, sem confundir demonstração com validação de eficácia.
+4. **Comparativo:** comparar alternativas por critérios transparentes e cenários de uso equivalentes.
+5. **Auditoria de acessibilidade/UX:** examinar barreiras e boas práticas observáveis, sem declarar conformidade integral com WCAG ou normas sem avaliação suficiente.
+6. **Acompanhamento:** atualizar avaliações quando houver mudanças materiais de preço, funcionalidades, política de dados, disponibilidade ou segurança.
+
+### Padrão de evidência e honestidade da avaliação
+
+Todo episódio deve declarar a natureza da análise:
+
+- **Teste prático:** o produto foi efetivamente utilizado; informar versão, plano, dispositivo, sistema, idioma, data, tarefas e condições relevantes.
+- **Análise documental:** avaliação baseada em documentação, demonstrações públicas, especificações e fontes independentes; não chamar de teste ou experiência própria.
+- **Demonstração do fornecedor:** identificar claramente quando imagens, resultados ou alegações vêm do próprio fabricante/fornecedor.
+
+Não inventar testes, métricas, compatibilidade, resultados, experiência de uso ou acesso a planos pagos. Se o recurso não puder ser testado gratuitamente, limitar o escopo à análise documental ou adiar a pauta. Investimento financeiro permanece R$ 0; não cadastrar cartão, iniciar trial com cobrança automática ou assumir compromisso comercial sem autorização.
+
+### Matriz mínima de avaliação
+
+Cada pacote editorial deve registrar, quando aplicável:
+
+- Necessidade atendida, público/contexto e casos em que a solução não é adequada.
+- Recursos e limitações efetivamente verificados; versão e data da verificação.
+- Acessibilidade: teclado, leitor de tela, legendas, contraste, linguagem, personalização, carga cognitiva, compatibilidade e barreiras conhecidas.
+- UX e design universal: previsibilidade, controle do usuário, flexibilidade, tolerância a erros, clareza e alternativas de interação.
+- IA: finalidade, dependência de modelos externos, erros possíveis, supervisão humana, transparência e limites de confiabilidade.
+- Privacidade e segurança: dados coletados, finalidade, retenção, compartilhamento, treinamento de modelos quando informado, controles, idade mínima e riscos para dados sensíveis; observar LGPD sem emitir certificação jurídica.
+- Custo total: plano gratuito, limites, preço recorrente, moeda, impostos quando verificáveis, custos indiretos e risco de bloqueio/exportação.
+- Compatibilidade, idioma, disponibilidade no Brasil e dependência de internet/dispositivo.
+- Alternativas gratuitas, de baixo custo, não digitais ou já disponíveis no sistema operacional.
+- Evidências independentes e distinção entre usabilidade, desempenho técnico, impacto funcional e eficácia clínica.
+- Relação comercial, produto recebido, comissão ou outro conflito de interesses.
+
+Não presumir que uma ferramenta seja adequada a todas as pessoas autistas, com TDAH, AH/SD ou 2e. Usar linguagem condicional e centrada na pessoa. Não diagnosticar, prescrever, tratar nem atribuir benefício clínico sem evidência apropriada.
+
+### Independência editorial e monetização
+
+A avaliação deve ser independente da possibilidade de monetização. Comissão, preço, parceria, produto recebido ou interesse comercial nunca determinam pauta, nota, conclusão, posição em comparativos ou omissão de limitações. Não aceitar pagamento para garantir avaliação positiva, cobertura, ranking ou recomendação. Patrocínios e publieditoriais permanecem desativados até decisão específica.
+
+Quando houver link afiliado, declarar a relação de forma clara no próprio vídeo e na descrição, antes ou junto da recomendação, e usar disclosure coerente com a plataforma e regras aplicáveis. Informar que o 2ex-lab pode receber comissão sem custo adicional quando essa for a condição real. Se não houver comissão, não insinuar que há.
+
+Produtos próprios, materiais educativos ou serviços podem ser apresentados apenas com escopo, autoria, preço, condições, limitações e público claramente descritos. Não vender materiais como tratamento, diagnóstico, terapia ou substituto de acompanhamento profissional. Não coletar dados sensíveis desnecessários para comercialização.
+
+### Fluxo de produção
+
+A terceira esteira segue os mesmos controles da D-021: pacote editorial preparado; produção no Gemini Notebook/NotebookLM ou ferramenta gratuita já aprovada; avaliação humana inicial com vídeo Privado; otimização posterior de metadados com vidIQ; conferência final; autorização explícita antes de publicar ou agendar. A ferramenta de produção não substitui a avaliação do produto nem a checagem das alegações.
+
+A frequência é subordinada à qualidade e à capacidade operacional. A esteira não deve deslocar a prioridade das descobertas científicas nem exigir compras, novas assinaturas, contas pagas ou produção contínua. Não há quota fixa de reviews.
