@@ -93,7 +93,7 @@ O pacote contém somente metadados bibliográficos, identificadores, links, prov
 
 A documentação e o sincronizador local da API oficial Gemini Notebook (PR #60) permanecem como histórico técnico; OAuth, sincronização por API e ingestão automatizada não fazem parte do fluxo atual. Para NotebookLM, usar somente artigos já publicados no domínio do 2ex-lab e o pacote autoral do episódio; DOI e links externos citados nesses artigos são referências para verificação humana, não fontes para importação direta.
 
-**Fluxo operacional vigente — D-025 (2026-12-13):** pacote editorial → NotebookLM para áudio/narração → BiepBop para MP4 → revisão humana integral → vidIQ para rascunho e publicação no YouTube após aprovação explícita no chat. Artigo relacionado é opcional. Não usar ferramentas pagas nem consumir créditos em ações de metadados sem autorização.
+**Fluxo operacional vigente — D-025 (2026-12-13):** pacote editorial → NotebookLM para áudio/narração → BiepBop para MP4 → revisão humana integral → vidIQ para rascunho em Não listado (`unlisted`) e publicação no YouTube após aprovação explícita no chat. Não listado é o padrão permanente; Público exige autorização explícita posterior e Privado só é usado quando solicitado. Artigo relacionado é opcional. Não usar ferramentas pagas nem consumir créditos em ações de metadados sem autorização.
 
 ## Princípio editorial permanente — paralelo ciência e tecnologia (D-012)
 
