@@ -74,3 +74,13 @@ Não introduzir novas cores primárias. Tons neutros são derivados funcionais e
 ## 8. Critério de mudança
 
 Qualquer alteração de cor, tipografia, largura, escala ou componente deve respeitar este documento. Melhorias de UX podem ajustar a implementação, mas não podem alterar silenciosamente a identidade aprovada.
+
+
+## 9. Símbolo oficial da marca
+
+- Símbolo geométrico em degradê ciano–verde, fornecido pelo fundador, com fundo transparente.
+- Arquivo canônico: `public/logo-2ex-lab.svg`; usar no cabeçalho e rodapé compartilhados.
+- Favicon: `public/favicon.svg`, derivado do mesmo símbolo e sem placa/fundo branco.
+- Manter proporção quadrada e dimensionamento responsivo. Não adicionar fundo branco nem distorcer o símbolo.
+- O link da marca mantém nome acessível “2ex-lab — página inicial”; a imagem usa `alt=""` por ser decorativa dentro desse link.
+- O símbolo substitui o wordmark textual no cabeçalho e rodapé; o nome “2ex-lab” permanece em títulos, metadados e conteúdo textual quando necessário.
