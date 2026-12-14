@@ -41,9 +41,25 @@ class EditorialPackageTests(unittest.TestCase):
                          "PMID: 12345", "PMCID: PMC9876", "CC BY 4.0",
                          "https://pubmed.ncbi.nlm.nih.gov/12345/",
                          "SEO/GEO para YouTube", "Thumbnail e embalagem visual",
-                         "Pacote Gemini Notebook", "D-013", "D-021", "visibilidade Privado",
+                         "Fluxo NotebookLM", "BiepBop", "D-013", "D-025", "aprovação explícita no chat",
                          "Autorização de publicação:** Não concedida"):
             self.assertIn(expected, package)
+
+    def test_video_only_package_does_not_require_an_article(self):
+        package = render_package([RECORD], {
+            "title": "Paradoxo da dupla excepcionalidade",
+            "question": "Por que altas habilidades podem coexistir com dificuldades?",
+            "audience": "Pessoas 2e, familiares e educadores",
+            "pillar": "Ciência e neurodiversidade",
+            "promise": "Explicar a coexistência sem simplificar os perfis",
+            "formats": "vídeo",
+        }, "paradoxo-2e")
+        self.assertIn("Entregável artigo — não previsto para esta pauta", package)
+        self.assertIn("vídeo pode ser preparado", package)
+        self.assertIn("NotebookLM", package)
+        self.assertIn("BiepBop", package)
+        self.assertIn("vidIQ", package)
+        self.assertIn("aprovação explícita", package)
 
     def test_package_does_not_copy_abstract_or_full_text(self):
         raw = dict(RECORD, abstract="PRIVATE ABSTRACT MUST NOT APPEAR")
@@ -136,8 +152,8 @@ class EditorialPackageTests(unittest.TestCase):
                 "https://pubmed.ncbi.nlm.nih.gov/42878111/",
                 "Não verificada; não presumir permissão de reprodução",
                 "2026-10-15", "2026-11", "Different publication-date conventions", "D-014", "SEO/GEO para YouTube",
-                "Pacote Gemini Notebook", "Thumbnail e embalagem visual",
-                "Adicionar manualmente pela interface", "visibilidade Privado", "vidIQ", "D-021",
+                "Fluxo NotebookLM", "BiepBop", "Thumbnail e embalagem visual",
+                "Adicionar manualmente", "aprovação explícita", "vidIQ", "D-025",
                 "Autorização de publicação:** Não concedida",
             ):
                 self.assertIn(expected, package)
