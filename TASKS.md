@@ -22,10 +22,10 @@
 - [x] Registrar preferência visual: minimalismo deliberado, conteúdo protagonista; waveform opcional; não inserir elementos apenas para preencher a tela.
 - [x] Reconstituir o pacote video-first em `data/editorial-packages/video-paradoxo-dupla-excepcionalidade.md`, usando os três artigos 2ex-lab já publicados e revisados como fontes autorizadas do NotebookLM; nenhum artigo único é requisito.
 - [ ] Conferir a correspondência entre afirmações específicas da narração e o pacote/dossiê; corrigir somente se houver divergência factual identificada.
-- [ ] Importar o MP4 aprovado no vidIQ pelo seletor de arquivos e concluir o processamento do upload.
-- [ ] Preparar rascunho YouTube no vidIQ com título, descrição, tags, categoria e visibilidade pública (conforme intenção de publicação), sem criar artigo ou link fictício.
+- [x] Importar o MP4 aprovado no vidIQ pelo seletor de arquivos e concluir o processamento do upload (uploadId `5b0ae8bb-c467-41fe-bcb4-2a74d8851861`; estado `ready`).
+- [x] Preparar rascunho YouTube no vidIQ com título, descrição, tags e visibilidade **Não listado (`unlisted`)**; rascunho salvo e pronto, ainda não publicado.
 - [ ] Apresentar o vídeo e a versão exata dos metadados no chat para aprovação explícita.
-- [ ] Após aprovação da versão final, publicar pelo vidIQ e confirmar o link público/estado de entrega.
+- [ ] Após aprovação da versão final, publicar pelo vidIQ como Não listado e confirmar o link/estado de entrega.
 - [ ] Se o upload do vídeo de 24 min for recusado por elegibilidade, verificar a condição de canal verificado para vídeos acima de 15 min; não editar a duração para contornar o requisito.
 
 **Limite de custo:** não usar atualização de metadados de vídeo já existente via vidIQ sem autorização, pois a ação consome 5 créditos. O fluxo de novo rascunho/publicação YouTube é o caminho gratuito.
