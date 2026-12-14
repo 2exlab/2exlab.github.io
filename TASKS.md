@@ -211,3 +211,9 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] Preparar quatro artigos internos, cinco dossiês científicos (incluindo fonte conceitual contextual), quatro pacotes editoriais na branch `editorial/research-drafts-ai-2e-adhd-autism-2026-12-11`; artigos mantidos em `editorialStatus: in-review`, sem rotas públicas. PR #68 draft; build anterior #578 aprovado e validação do HEAD atualizado pendente.
 - [ ] Revisão humana do fundador e aprovação editorial individual dos quatro artigos antes de alterar o status para `approved` ou `published`; D-022 registra delegação condicional, sem revogar D-002.
 - [ ] Após a revisão, integrar os artigos aprovados e executar o fluxo de publicação manual; não executar deploy sem autorização explícita e validação final.
+
+
+### P1 — Biblioteca de pacotes de áudio Gemini Notebook (2026-12-14)
+- [x] Criar inventário documental inicial em `docs/audio-editorial-library.md`, separando os dois pacotes de áudio identificados dos materiais históricos e dos pacotes de vídeo.
+- [ ] Recuperar os textos integrais originais dos dois pacotes e completar as fichas sem reconstruir prompts por suposição.
+- [ ] Revisar a biblioteca e integrar a documentação após validação humana; nenhuma publicação ou alteração pública está autorizada por esta tarefa.
