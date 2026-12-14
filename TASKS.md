@@ -218,3 +218,11 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] Preparar quatro artigos internos, cinco dossiês científicos (incluindo fonte conceitual contextual), quatro pacotes editoriais na branch `editorial/research-drafts-ai-2e-adhd-autism-2026-12-11`; artigos mantidos em `editorialStatus: in-review`, sem rotas públicas. PR #68 draft; build anterior #578 aprovado e validação do HEAD atualizado pendente.
 - [ ] Revisão humana do fundador e aprovação editorial individual dos quatro artigos antes de alterar o status para `approved` ou `published`; D-022 registra delegação condicional, sem revogar D-002.
 - [ ] Após a revisão, integrar os artigos aprovados e executar o fluxo de publicação manual; não executar deploy sem autorização explícita e validação final.
+
+
+### P1 — Consolidar operação exclusiva do YouTube (D-025)
+- [x] Criar docs/youtube/ com regras editoriais/visuais, fluxo, modelo de pacote e registro por vídeo.
+- [x] Corrigir a regra visual para audiocast minimalista e a responsabilidade do vidIQ por metadados/tags e upload após aprovação humana do vídeo.
+- [ ] Revisão humana do fundador da documentação no PR antes de integrar à main.
+- [ ] No próximo vídeo, validar o fluxo real do vidIQ: aprovação do arquivo, metadados, upload privado, conferência de visibilidade e registro do URL.
+- [ ] Só publicar/agendar após autorização explícita específica para a versão final.
