@@ -41,7 +41,7 @@ class EditorialPackageTests(unittest.TestCase):
                          "PMID: 12345", "PMCID: PMC9876", "CC BY 4.0",
                          "https://pubmed.ncbi.nlm.nih.gov/12345/",
                          "SEO/GEO para YouTube", "Thumbnail e embalagem visual",
-                         "Fluxo NotebookLM", "BiepBop", "D-013", "D-025", "aprovação explícita no chat",
+                         "Fluxo NotebookLM", "BiepBop", "D-013", "D-025", "aprovação explícita autoriza publicação via vidIQ",
                          "Autorização de publicação:** Não concedida"):
             self.assertIn(expected, package)
 
