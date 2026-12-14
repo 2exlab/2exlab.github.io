@@ -191,7 +191,7 @@ Pendente de leitura comparativa. Não contar registros duplicados como estudos i
 
 ### Fluxo NotebookLM → BiepBop → vidIQ — D-025
 - Incluir neste Markdown um manifesto de fontes com metadados, DOI/PMID/PMCID, URLs originais, proveniência e estado de licença verificada.
-- Adicionar manualmente este pacote ao NotebookLM para gerar áudio/narração. Artigo do site é opcional. Os links de publicações de terceiros são referências para leitura e verificação humana; não importar abstracts/resumos, PDFs ou textos integrais de terceiros.
+- Adicionar manualmente este pacote ao NotebookLM para gerar áudio/narração. Artigo do site é opcional para a pauta, mas as fontes de entrada do NotebookLM devem ser artigos já publicados no domínio do 2ex-lab. DOI e links externos citados nesses artigos são referências para leitura/verificação humana, não fontes para importação direta. Não importar abstracts/resumos, PDFs ou textos integrais de terceiros.
 - Não configurar OAuth, sincronização por API ou automação de ingestão neste fluxo. Não usar ferramentas pagas nem fornecer dados de pagamento; investimento permanece zero.
 - Prompt de produção: usar o pacote editorial e fontes permitidas; distinguir achados verificados, interpretação editorial, lacunas e limites; não inventar dados, citações, imagens ou depoimentos.
 - A duração e o formato do vídeo devem decorrer da pauta; não limitar a Shorts nem alongar artificialmente. Preservar a direção de arte aprovada pelo 2ex-lab.
