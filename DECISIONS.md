@@ -149,3 +149,31 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Recursos e monetização:** biblioteca reúne funções de acessibilidade documentadas oficialmente, sem comissão, e recomendações ligadas a artigos publicados e avaliadas editorialmente. Links afiliados exigem disclosure claro, finalidade, público, limitações, acessibilidade, privacidade, custo, alternativas e data de verificação. Não aceitar inserções pagas.
 - **Produtos e serviços próprios:** guias e produtos digitais dependem de validação de demanda; serviços dependem de escopo, qualificação, preço e condições claramente definidos antes de oferta pública. Não fazer promessas clínicas.
 - **Referências:** docs/distribution-measurement.md, docs/reader-privacy-and-participation.md e docs/monetization.md.
+
+
+### D-024 — Terceira esteira audiovisual: tecnologia, acessibilidade e reviews responsáveis
+
+- **Data:** 2026-12-14.
+- **Estado:** aprovada pelo fundador e integrada à documentação operacional do projeto via PR #84.
+- **Decisão:** além da esteira principal de descobertas científicas e da coleção evergreen **O QUE É? — Glossário 2e & Neurodiversidade**, o canal poderá operar uma terceira esteira audiovisual de descoberta, análise crítica e review de produtos, serviços e soluções de IA, acessibilidade, design universal, UX inclusiva e tecnologias assistivas.
+- **Posicionamento:** a esteira deve partir de necessidades reais de pessoas 2e e neurodivergentes e permanecer na interseção entre ciência, tecnologia, saúde, acessibilidade e experiência humana. Não transformar o 2ex-lab em canal genérico de tecnologia ou vitrine promocional. Nome de trabalho da playlist: **Tecnologia que inclui**.
+- **Métodos de avaliação:** distinguir explicitamente teste prático, análise documental e demonstração do fornecedor. Registrar versão, plano, dispositivo, idioma, tarefas e data quando testado. Nunca inventar experiência, métricas ou funcionalidades; se não houver acesso gratuito, não comprar nem assumir trial com cobrança.
+- **Critérios mínimos:** necessidade e público; acessibilidade e UX; compatibilidade; privacidade e segurança/LGPD; dados e uso de IA; custo total e limites do plano gratuito; evidências; riscos; limitações; alternativas gratuitas/não digitais; data da verificação.
+- **Limites de saúde:** não diagnosticar, prescrever ou tratar; não converter depoimentos, usabilidade ou demonstrações em evidência de eficácia clínica. Distinguir utilidade percebida, usabilidade, desempenho técnico, impacto funcional e eficácia clínica.
+- **Monetização:** afiliados e produtos/serviços próprios são permitidos somente quando pertinentes e úteis, com disclosure claro no vídeo e na descrição, sem custo adicional para o público quando aplicável. Comissão, produto recebido ou parceria não podem influenciar pauta, nota, conclusão, ranking ou omissão de limitações. Não aceitar pagamento por review positivo, patrocínio ou publieditorial nesta fase. Produtos próprios exigem escopo, preço, condições e limites transparentes e não podem prometer resultados clínicos.
+- **Restrições:** investimento financeiro zero; não comprar produtos, ativar assinaturas, cadastrar cartão, assumir trials com renovação ou criar novas integrações sem autorização expressa. Não recomendar compra como requisito para inclusão ou autonomia.
+- **Operação:** seguir D-021 (pacote editorial, produção, avaliação humana privada, otimização posterior, conferência e autorização explícita para publicar). A nova esteira é complementar e não desloca a prioridade da pesquisa científica; não há quota fixa de reviews.
+- **Referências:** seção 14 de docs/audiovisual-editorial.md e seção 7 de docs/monetization.md.
+
+
+### D-025 — Audiocast minimalista e fluxo de upload pelo vidIQ
+
+- **Data:** 2026-12-14.
+- **Estado:** aprovada pelo fundador para registro documental.
+- **Decisão visual:** o formato padrão dos vídeos do canal é audiocast minimalista, com áudio/narração como protagonista e acompanhamento visual discreto. Os vídeos recentes enviados e avaliados pelo fundador são a referência concreta. Não adotar por padrão slides densos, B-roll, infográficos ou animações constantes.
+- **Duração:** vídeos principais devem ter menos de 15 minutos, com margem de segurança.
+- **Fluxo:** pacote editorial e científico → Gemini Notebook/NotebookLM → aprovação humana do vídeo completo → vidIQ para preparar/taguear metadados e realizar o upload ao YouTube em modo **Privado** → conferência do upload e metadados → autorização explícita para publicar ou agendar.
+- **Limite de autorização:** aprovação do vídeo significa autorização para avançar com metadados e upload privado; não significa autorização para publicação pública ou agendamento. Cada versão de metadados deve ser conferida antes do envio; a publicação exige aprovação explícita posterior.
+- **Precedência:** D-025 substitui as partes conflitantes da D-021 e de documentos anteriores que determinem upload manual pelo YouTube Studio, afirmem que vidIQ não faz upload ou estabeleçam outra direção visual padrão. Os registros antigos permanecem como histórico, não como procedimento vigente.
+- **Documentação canônica:** docs/youtube/README.md, EDITORIAL_RULES.md, WORKFLOW.md, EPISODE_PACKAGE_TEMPLATE.md e VIDEO_LOG_TEMPLATE.md.
+- **Restrições preservadas:** investimento financeiro zero, sem OAuth/API própria ou automação fora do fluxo suportado pelo vidIQ, sem publicação sem autorização explícita, revisão humana obrigatória e direitos/privacidade respeitados.

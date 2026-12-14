@@ -498,3 +498,8 @@ A participação de leitores começa por links mailto e RSS, sem comentários, c
 A biblioteca de recursos pode reunir funções de acessibilidade documentadas oficialmente, sem comissão, e recomendações ligadas a conteúdos publicados e avaliadas editorialmente. Links afiliados devem ter disclosure claro, alternativas, limitações, custo, privacidade e data de verificação. Não aceitar inserções pagas. Produtos próprios e serviços só podem ser ofertados após validação de demanda, escopo, condições e credenciais reais, sem promessas clínicas.
 
 Referências operacionais: docs/distribution-measurement.md, docs/reader-privacy-and-participation.md e docs/monetization.md.
+
+
+## 19. OPERAÇÃO EXCLUSIVA DO YOUTUBE — D-025
+
+A documentação operacional exclusiva do canal está em docs/youtube/. Para qualquer tarefa de vídeo, consultar README.md, EDITORIAL_RULES.md e WORKFLOW.md nessa pasta, além das regras científicas gerais. O formato vigente é audiocast minimalista, tendo como referência os vídeos recentes avaliados pelo fundador. Após aprovação humana do vídeo, o vidIQ prepara/tagueia os metadados e executa o upload para o YouTube, inicialmente como **Privado**. Publicação pública ou agendamento requer autorização explícita posterior. Esta regra específica substitui instruções antigas conflitantes sobre upload manual pelo YouTube Studio.

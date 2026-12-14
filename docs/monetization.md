@@ -70,3 +70,22 @@ Não basta esconder a informação em uma página genérica de política. Em red
 A triagem de redes de afiliados e condições de elegibilidade está em docs/affiliate-programs-research.md. Nenhuma inscrição foi feita; a candidatura fica condicionada a tráfego, adequação dos programas e verificação dos dados de pagamento.
 
 Esta política é editorial e operacional, não substitui orientação contábil ou jurídica. O responsável deve verificar obrigações fiscais e termos dos programas de afiliados antes de receber pagamentos ou comissões.
+
+
+## 7. Reviews, demonstrações e recomendações audiovisuais
+
+A terceira esteira audiovisual pode gerar monetização contextual por afiliados e, futuramente, por materiais ou serviços próprios, sob as seguintes condições:
+
+- O vídeo existe para ajudar o público a compreender uma necessidade e avaliar alternativas; não para servir de anúncio disfarçado.
+- A pauta e a conclusão são definidas antes de considerar comissão. A existência de programa de afiliados não é critério suficiente para selecionar um produto.
+- O review informa se houve teste prático, análise documental ou demonstração do fornecedor. Não alegar uso, teste, comparação ou resultado que não ocorreu.
+- Descrever público e contexto adequados, limitações, acessibilidade, privacidade, segurança, custo total, dependências e alternativas gratuitas/não digitais.
+- Link afiliado deve ser identificado claramente no vídeo e na descrição. A divulgação deve aparecer perto da recomendação, em linguagem simples; não basta uma política genérica ou uma hashtag escondida.
+- Não aceitar dinheiro, comissão adicional, brinde ou acesso privilegiado em troca de avaliação positiva, nota, posição ou omissão de problemas. Produto recebido ou acesso concedido deve ser declarado.
+- Não apresentar ferramenta como tratamento, diagnóstico ou solução clínica; separar usabilidade, utilidade percebida, desempenho técnico, impacto funcional e eficácia clínica.
+- Não promover soluções que exijam exposição desnecessária de dados sensíveis, nem minimizar riscos de IA, privacidade ou segurança.
+- Não recomendar compra como condição para inclusão, aprendizagem, autonomia ou bem-estar. Sempre que viável, indicar alternativas gratuitas, acessíveis ou já disponíveis.
+- Manter investimento financeiro zero: não comprar produtos, assinar planos, iniciar testes com renovação automática ou cadastrar cartão para produzir reviews sem autorização expressa.
+- Materiais e serviços próprios precisam de escopo, preço, condições, limitações e público definidos; não podem se apresentar como serviço clínico nem explorar vulnerabilidade do público.
+
+A independência editorial prevalece sobre qualquer oportunidade de receita. Uma conclusão desfavorável ou a decisão de não recomendar é válida mesmo quando exista link afiliado.

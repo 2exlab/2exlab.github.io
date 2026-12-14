@@ -4,6 +4,13 @@
 
 ## Próximas ações
 
+### P1 — Terceira esteira audiovisual: tecnologia, acessibilidade e reviews responsáveis (D-024)
+- [x] Registrar a diretriz editorial proposta em branch isolada: descoberta e avaliação crítica de IA, tecnologias assistivas, acessibilidade, design universal e UX inclusiva, subordinadas à missão científica do 2ex-lab.
+- [x] Definir matriz mínima de avaliação, distinção entre teste prático/análise documental/demonstração do fornecedor, disclosure comercial, independência editorial e restrição de investimento zero.
+- [x] Revisão humana do fundador e aprovação do PR documental; integração à main autorizada.
+- [ ] Antes do primeiro episódio, selecionar uma necessidade concreta, verificar acesso gratuito e fontes independentes, preencher a matriz de avaliação e preparar pacote editorial; não comprar nem iniciar trial com cobrança.
+- [ ] Validar no primeiro vídeo se a demonstração, as ressalvas, o disclosure e as alternativas estão claros; manter privado até revisão e autorização explícita.
+
 ### P0 — Publicação científica aprovada (2026-12-11)
 - [x] Concluir revisão humana e aprovação editorial individual dos seis artigos preparados nesta rodada.
 - [x] Integrar os quatro artigos de IA × 2e, coexistência autismo/TDAH, escala brasileira AH/SD + TDAH e processamento sensorial AH/SD + TDAH pelo PR #68.
@@ -211,3 +218,11 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] Preparar quatro artigos internos, cinco dossiês científicos (incluindo fonte conceitual contextual), quatro pacotes editoriais na branch `editorial/research-drafts-ai-2e-adhd-autism-2026-12-11`; artigos mantidos em `editorialStatus: in-review`, sem rotas públicas. PR #68 draft; build anterior #578 aprovado e validação do HEAD atualizado pendente.
 - [ ] Revisão humana do fundador e aprovação editorial individual dos quatro artigos antes de alterar o status para `approved` ou `published`; D-022 registra delegação condicional, sem revogar D-002.
 - [ ] Após a revisão, integrar os artigos aprovados e executar o fluxo de publicação manual; não executar deploy sem autorização explícita e validação final.
+
+
+### P1 — Consolidar operação exclusiva do YouTube (D-025)
+- [x] Criar docs/youtube/ com regras editoriais/visuais, fluxo, modelo de pacote e registro por vídeo.
+- [x] Corrigir a regra visual para audiocast minimalista e a responsabilidade do vidIQ por metadados/tags e upload após aprovação humana do vídeo.
+- [ ] Revisão humana do fundador da documentação no PR antes de integrar à main.
+- [ ] No próximo vídeo, validar o fluxo real do vidIQ: aprovação do arquivo, metadados, upload privado, conferência de visibilidade e registro do URL.
+- [ ] Só publicar/agendar após autorização explícita específica para a versão final.

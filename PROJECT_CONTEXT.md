@@ -112,3 +112,13 @@ O canal YouTube @2exlab foi identificado pelo vidIQ com zero inscritos, zero vis
 
 Normas: docs/distribution-measurement.md, docs/reader-privacy-and-participation.md, docs/monetization.md e D-023 em DECISIONS.md.
 A biblioteca /recursos/ também reúne uma seleção inicial, sem comissão, de recursos de acessibilidade documentados oficialmente: Reading mode no Android, recursos de acessibilidade do Windows 11 e Falar Conteúdo da Tela/Seleção no iPhone. Requisitos, limitações e lacunas de privacidade estão registrados em docs/resource-evaluation.md; não há alegação de testes práticos ou eficácia clínica.
+
+
+## YouTube — regra operacional vigente (D-025, 2026-12-14)
+
+- Pasta canônica exclusiva: docs/youtube/ (README, regras editoriais/visuais, fluxo, modelo de pacote e registro por vídeo).
+- Formato visual: audiocast minimalista, com o áudio como protagonista e os vídeos recentes avaliados pelo fundador como referência. Evitar excesso de animação, B-roll, slides e infográficos sem justificativa editorial.
+- Duração dos vídeos principais: sempre inferior a 15 minutos, com margem de segurança.
+- Fluxo: pacote científico/editorial → Gemini Notebook/NotebookLM → aprovação humana do arquivo → vidIQ para metadados/tags e upload ao YouTube em modo Privado → conferência do upload/metadados → autorização explícita para publicar ou agendar.
+- A aprovação do vídeo autoriza avançar para preparação/upload privado; não autoriza publicação pública.
+- docs/youtube/ prevalece sobre instruções antigas conflitantes de upload manual pelo YouTube Studio. Investimento zero e revisão humana permanecem obrigatórios.

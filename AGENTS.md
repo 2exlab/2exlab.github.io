@@ -55,8 +55,9 @@ Se uma instrução do usuário entrar em conflito com uma restrição de seguran
 - Pesquise e verifique as publicações originais antes de roteirizar. Diferencie achados, interpretação, hipótese, experiência e tendência.
 - A esteira prepara o pacote completo. A inclusão no Gemini Notebook é manual: adicionar o pacote editorial e, quando pertinente, o artigo autoral do 2ex-lab. Links de terceiros servem à leitura e verificação humana; não importar páginas, abstracts/resumos, PDFs ou textos integrais de terceiros como fontes (D-014).
 - Não configurar OAuth, sincronização por API ou automação de ingestão no fluxo atual. A documentação/sincronizador de API anteriores permanecem como histórico técnico, não como procedimento ativo.
-- O Gemini Notebook gera o vídeo. Enviar manualmente pelo YouTube Studio com visibilidade **Privado**, sem agendamento. Fazer avaliação humana inicial; somente depois usar vidIQ para SEO/GEO e metadados, sempre subordinado ao pacote editorial.
-- Manter o vídeo privado até autorização explícita do fundador para publicar ou agendar. vidIQ não gera nem envia o vídeo. Não usar Vercel ou serviços pagos; investimento financeiro permanece zero.
+- O formato visual vigente do canal é audiocast minimalista, conforme os vídeos de referência avaliados pelo fundador e D-025.
+- Após aprovação humana do arquivo audiovisual, usar vidIQ para preparar/taguear metadados e realizar o upload para o YouTube, com visibilidade inicial **Privado**. Publicação pública ou agendamento exige autorização explícita posterior.
+- O procedimento canônico, modelos e registros estão em docs/youtube/. Essa pasta prevalece sobre instruções antigas conflitantes de upload manual pelo YouTube Studio. Não presumir conclusão sem confirmação da ferramenta; investimento financeiro permanece zero.
 - Revisar separadamente roteiro, áudio, vídeo, thumbnail, descrição e legendas. A aprovação de um artigo não aprova automaticamente seus derivados.
 
 ## Esteira científica

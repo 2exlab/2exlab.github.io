@@ -1,3 +1,19 @@
+
+## 2026-12-14 — D-025: manual exclusivo do YouTube, audiocast e upload via vidIQ
+
+- Criada a pasta docs/youtube/ com README, regras editoriais/visuais, fluxo operacional, modelo de pacote por episódio e modelo de registro por vídeo.
+- Definido audiocast minimalista como formato padrão, usando os vídeos recentes avaliados pelo fundador como referência e mantendo narração como protagonista.
+- Corrigido o fluxo: após aprovação humana do vídeo, vidIQ prepara/tagueia metadados e executa o upload ao YouTube em modo Privado; publicação/agendamento exige autorização explícita posterior.
+- D-025 prevalece sobre instruções antigas conflitantes de upload manual pelo YouTube Studio e sobre a direção visual genérica anterior.
+- Documentação aprovada para integração; nenhuma publicação pública ou alteração do site foi realizada.
+
+## 2026-12-14 — Proposta documental D-024: terceira esteira audiovisual de tecnologia e acessibilidade
+
+- Registrada em branch isolada a diretriz para uma terceira esteira complementar: descobertas e reviews críticos de produtos/serviços de IA, acessibilidade, design universal, UX inclusiva e tecnologias assistivas.
+- Incluídos critérios de avaliação verificável, distinção entre teste prático e análise documental, privacidade/LGPD, acessibilidade, custo total, alternativas, limites clínicos e transparência comercial.
+- Reforçados independência editorial, disclosure de afiliados, proibição de reviews pagos positivos e investimento financeiro zero.
+- Alteração documental aprovada pelo fundador e integrada à documentação operacional; não houve produção, compra, parceria, publicação ou alteração no site.
+
 ## 2026-12-11 — PR #76 integrado: distribuição, privacidade e participação (D-023)
 
 - PR #76 integrado à `main` por squash no commit `190480c7d283ff29f4d4e63933948612d9a403d2`.
