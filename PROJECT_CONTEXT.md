@@ -75,22 +75,25 @@ Esses pontos são registros históricos de decisões/intenção, não prova do e
 Atualize este arquivo somente quando houver mudança duradoura no objetivo, arquitetura, restrições ou contexto operacional. Registre decisões com data em DECISIONS.md e progresso em TASKS.md/CHANGELOG.md.
 
 
-## Produção audiovisual — diretriz vigente (2026-12-03)
+## Produção audiovisual — fluxo vigente (D-025, 2026-12-13)
 
-A produção audiovisual é uma frente editorial própria, submetida ao rigor científico e aos pilares D-008. Cada peça parte de pergunta central, público definido, promessa editorial honesta e dossiê de evidências; deve acrescentar valor narrativo e visual, sem ser mera leitura de artigo ou reação a tendências. Formato e duração são escolhidos caso a caso. A identidade deve ser moderna, minimalista e sofisticada, com infográficos verificáveis e acessibilidade planejada desde o roteiro. NotebookLM/Video Overview é opção de apoio, não padrão obrigatório nem fonte de autoridade. Primeiro validar um episódio principal; Shorts são derivados apenas quando autônomos; podcast/Spotify fica para etapa posterior. Toda peça exige revisão humana própria e autorização explícita antes de publicar/agendar. Investimento financeiro permanece zero. Norma detalhada: [docs/audiovisual-editorial.md](docs/audiovisual-editorial.md).
+A produção audiovisual é uma frente editorial própria e não depende de artigo publicado no site. Cada vídeo exige pauta, pergunta central, público, promessa honesta, dossiê/pacote rastreável, fontes verificadas, roteiro/narração e revisão humana. O artigo é opcional e só é associado quando existir e tiver relação direta.
 
+**Fluxo operacional:** pacote editorial e evidências → NotebookLM para áudio/narração → BiepBop para transformar a narração em MP4 → revisão integral do vídeo pelo fundador → vidIQ prepara o rascunho de YouTube com título, descrição, tags e privacidade → apresentação da versão exata no chat → publicação pelo vidIQ somente após aprovação explícita dessa versão. O canal `@2exlab` está conectado ao vidIQ e `canPublish=true` foi confirmado em 2026-12-13. Upload, criação de rascunho e publicação YouTube estão disponíveis sem créditos vidIQ; ações de atualização de vídeos já existentes podem consumir créditos e não devem ser usadas sem autorização específica.
 
-## Esteira científica compartilhada — D-011; fluxo audiovisual específico — D-021
+O minimalismo editorial é a linguagem preferencial: conteúdo protagonista, poucos elementos intencionais, áreas negativas, ritmo confortável e acessibilidade. A ausência de imagens/infográficos não é falha automática; cada elemento deve contribuir para compreensão. Waveform é opcional. Vídeos longos são permitidos quando a pauta exigir; acima de 15 minutos, verificar elegibilidade do canal no YouTube.
 
-A esteira de descoberta e normalização (OpenAlex, Crossref, PubMed e Europe PMC), seleção editorial, dossiês e geração de pacote Markdown compartilhado para artigos e vídeos está integrada à `main` pelas Fases A–D (PRs #46, #49 e #50). Os adaptadores PubMed e Europe PMC foram validados em smoke test real e habilitados na configuração; a descoberta agendada seguinte deve confirmar seu comportamento conjunto em uma execução completa.
+A D-014 permanece integralmente vigente: metadados, links e licenças verificadas; sem copiar abstracts/resumos ou textos integrais de terceiros. Revisão humana e autorização explícita da versão final de publicação são obrigatórias. Norma detalhada: [docs/audiovisual-editorial.md](docs/audiovisual-editorial.md) e seção 11.10 de [docs/editorial-multiformat-pipeline.md](docs/editorial-multiformat-pipeline.md).
+
+## Esteira científica compartilhada — D-011; fluxo audiovisual específico — D-025
+
+A esteira de descoberta e normalização (OpenAlex, Crossref, PubMed e Europe PMC), seleção editorial, dossiês e geração de pacote Markdown compartilhado para artigos e vídeos está integrada à `main` pelas Fases A–D (PRs #46, #49 e #50). O mesmo dossiê pode alimentar mais de um formato, mas não exige que um artigo seja produzido ou publicado para que o vídeo exista.
 
 O pacote contém somente metadados bibliográficos, identificadores, links, proveniência e informações de acesso/licença quando verificadas. Não inclui abstracts/resumos nem textos integrais de terceiros (D-014). A leitura das publicações originais e a síntese autoral continuam obrigatórias e humanas.
 
-A documentação e o sincronizador local da API oficial Gemini Notebook (PR #60) permanecem no repositório como histórico técnico, mas **OAuth, sincronização por API e ingestão automatizada não fazem parte do fluxo audiovisual vigente**. Não configurar nem executar essa integração sem nova decisão expressa do fundador.
+A documentação e o sincronizador local da API oficial Gemini Notebook (PR #60) permanecem como histórico técnico; OAuth, sincronização por API e ingestão automatizada não fazem parte do fluxo atual.
 
-**Fluxo operacional vigente — D-021 (2026-12-06):** a esteira editorial prepara o pacote completo; o fundador gera o vídeo diretamente no Gemini Notebook, inclusive vídeos longos/documentários quando a pauta exigir; a direção de arte aprovada pelo 2ex-lab deve ser preservada; o upload é manual pelo YouTube Studio com visibilidade **Privado**, sem agendamento; após a avaliação humana inicial, vidIQ é usado para otimizar título, descrição, tags, palavras-chave e metadados, sempre subordinado ao pacote editorial e às fontes. O vídeo permanece privado até autorização explícita para publicação ou agendamento. vidIQ não gera nem envia o vídeo.
-
-Não há upload automatizado, Vercel ou nova integração neste fluxo. Investimento financeiro permanece zero e D-014 continua proibindo copiar abstracts/resumos e textos integrais de terceiros. Nenhum vídeo é publicado sem revisão humana e autorização explícita.
+**Fluxo operacional vigente — D-025 (2026-12-13):** pacote editorial → NotebookLM para áudio/narração → BiepBop para MP4 → revisão humana integral → vidIQ para rascunho e publicação no YouTube após aprovação explícita no chat. Artigo relacionado é opcional. Não usar ferramentas pagas nem consumir créditos em ações de metadados sem autorização.
 
 ## Princípio editorial permanente — paralelo ciência e tecnologia (D-012)
 
@@ -108,7 +111,7 @@ A estratégia vigente prioriza descoberta orgânica, RSS e canais editoriais ati
 
 A propriedade GA4 existe (G-GG6S038SX0), mas sua tag não está instalada no site publicado; PR #31 permanece draft. Não ativar rastreamento sem avaliação específica de privacidade e consentimento. Usar Search Console, YouTube Studio e GitHub Traffic como fontes agregadas.
 
-O canal YouTube @2exlab foi identificado pelo vidIQ com zero inscritos, zero visualizações acumuladas e zero vídeos na consulta de 11/12/2026. O RSS, sitemap e robots já existem. A biblioteca de recursos, página de participação e nota de privacidade foram integradas à `main` pelo PR #76 em 11/12/2026; o build da branch principal passou, mas o deploy manual ainda não foi executado. Participação inicial é por e-mail e RSS, sem comentários ou formulários públicos.
+O canal YouTube @2exlab foi consultado pelo vidIQ em 13/12/2026: 0 inscritos, 0 visualizações acumuladas e 1 vídeo público informado no perfil do canal. A conta está conectada ao vidIQ e apta a publicar (`canPublish=true`). O RSS, sitemap e robots já existem. A biblioteca de recursos, página de participação e nota de privacidade foram integradas à `main` pelo PR #76 em 11/12/2026; o build da branch principal passou, mas o deploy manual ainda não foi executado. Participação inicial é por e-mail e RSS, sem comentários ou formulários públicos.
 
 Normas: docs/distribution-measurement.md, docs/reader-privacy-and-participation.md, docs/monetization.md e D-023 em DECISIONS.md.
 A biblioteca /recursos/ também reúne uma seleção inicial, sem comissão, de recursos de acessibilidade documentados oficialmente: Reading mode no Android, recursos de acessibilidade do Windows 11 e Falar Conteúdo da Tela/Seleção no iPhone. Requisitos, limitações e lacunas de privacidade estão registrados em docs/resource-evaluation.md; não há alegação de testes práticos ou eficácia clínica.
