@@ -164,3 +164,16 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Restrições:** investimento financeiro zero; não comprar produtos, ativar assinaturas, cadastrar cartão, assumir trials com renovação ou criar novas integrações sem autorização expressa. Não recomendar compra como requisito para inclusão ou autonomia.
 - **Operação:** seguir D-021 (pacote editorial, produção, avaliação humana privada, otimização posterior, conferência e autorização explícita para publicar). A nova esteira é complementar e não desloca a prioridade da pesquisa científica; não há quota fixa de reviews.
 - **Referências:** seção 14 de docs/audiovisual-editorial.md e seção 7 de docs/monetization.md.
+
+
+### D-025 — Audiocast minimalista e fluxo de upload pelo vidIQ
+
+- **Data:** 2026-12-14.
+- **Estado:** aprovada pelo fundador para registro documental.
+- **Decisão visual:** o formato padrão dos vídeos do canal é audiocast minimalista, com áudio/narração como protagonista e acompanhamento visual discreto. Os vídeos recentes enviados e avaliados pelo fundador são a referência concreta. Não adotar por padrão slides densos, B-roll, infográficos ou animações constantes.
+- **Duração:** vídeos principais devem ter menos de 15 minutos, com margem de segurança.
+- **Fluxo:** pacote editorial e científico → Gemini Notebook/NotebookLM → aprovação humana do vídeo completo → vidIQ para preparar/taguear metadados e realizar o upload ao YouTube em modo **Privado** → conferência do upload e metadados → autorização explícita para publicar ou agendar.
+- **Limite de autorização:** aprovação do vídeo significa autorização para avançar com metadados e upload privado; não significa autorização para publicação pública ou agendamento. Cada versão de metadados deve ser conferida antes do envio; a publicação exige aprovação explícita posterior.
+- **Precedência:** D-025 substitui as partes conflitantes da D-021 e de documentos anteriores que determinem upload manual pelo YouTube Studio, afirmem que vidIQ não faz upload ou estabeleçam outra direção visual padrão. Os registros antigos permanecem como histórico, não como procedimento vigente.
+- **Documentação canônica:** docs/youtube/README.md, EDITORIAL_RULES.md, WORKFLOW.md, EPISODE_PACKAGE_TEMPLATE.md e VIDEO_LOG_TEMPLATE.md.
+- **Restrições preservadas:** investimento financeiro zero, sem OAuth/API própria ou automação fora do fluxo suportado pelo vidIQ, sem publicação sem autorização explícita, revisão humana obrigatória e direitos/privacidade respeitados.
