@@ -24,6 +24,9 @@ O fundador assiste ao arquivo completo e confere fidelidade científica, narraç
 Após aprovação do vídeo:
 - Usar vidIQ para preparar/otimizar título, descrição, tags e demais metadados disponíveis.
 - Manter afirmações e promessa dentro do que o pacote e as fontes sustentam.
+- Incluir obrigatoriamente na descrição o link para o QR Code Pix na página Sobre: https://2exlab.github.io/sobre/#apoie. Usar chamada discreta e informar que o apoio é voluntário.
+- O QR Code não é uma imagem incorporável à descrição do YouTube; a descrição deve conter o link para a página do site que exibe o código e permite copiar a chave Pix.
+- Conferir se o link está correto e acessível antes de aprovar os metadados.
 - Apresentar os metadados finais ao fundador para conferência/aprovação.
 - Importar o arquivo e executar upload para o canal autorizado pelo fluxo de publicação do vidIQ.
 - Configurar visibilidade inicial como **Privado**; não agendar nesta etapa.
