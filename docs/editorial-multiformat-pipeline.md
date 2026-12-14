@@ -366,3 +366,8 @@ Esta seção substitui a ordem operacional da seção 11.8. Preserva-se o histó
 **Limites operacionais:** investimento financeiro zero; usar somente recursos gratuitos já disponíveis; não configurar OAuth, sincronização por API, upload automatizado, Vercel ou novas integrações para este fluxo. Não copiar conteúdo científico protegido para o NotebookLM. Se a ferramenta não preservar a direção de arte ou não produzir qualidade suficiente, ajustar o pacote ou regenerar; não alterar a identidade do projeto para acomodar a ferramenta.
 
 **Responsabilidades:** a esteira editorial pesquisa, estrutura e define limites; o fundador gera, envia como privado e avalia; vidIQ otimiza metadados após a avaliação inicial; o fundador confere a versão final e autoriza ou não a publicação.
+
+
+## 12. Precedência operacional do YouTube — D-025 (2026-12-14)
+
+As seções anteriores registram o histórico de decisões de distribuição. Para a execução vigente do canal, consultar docs/youtube/. O formato é audiocast minimalista. Após aprovação humana do vídeo, vidIQ é responsável pela preparação/tagueamento de metadados e pelo upload ao YouTube, inicialmente como Privado. O YouTube Studio pode ser usado para conferência, mas não é o método padrão de upload nesta regra. A publicação pública ou o agendamento depende de autorização explícita posterior. Esta seção substitui qualquer instrução anterior conflitante sobre quem realiza o upload ou sobre o formato visual padrão.
