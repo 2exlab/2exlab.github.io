@@ -20,7 +20,8 @@
 - [x] Aprovar a mudança de fluxo: pacote editorial → NotebookLM (áudio/narração) → BiepBop (MP4) → revisão humana → rascunho vidIQ → aprovação exata no chat → publicação vidIQ.
 - [x] Confirmar pelo vidIQ que o canal `@2exlab` está conectado e apto a publicar em 2026-12-13.
 - [x] Registrar preferência visual: minimalismo deliberado, conteúdo protagonista; waveform opcional; não inserir elementos apenas para preencher a tela.
-- [ ] Localizar/conferir o pacote e o dossiê de evidências específicos do vídeo “O Paradoxo da Dupla Excepcionalidade”; confirmar que as afirmações do vídeo têm fontes rastreáveis e ressalvas proporcionais.
+- [x] Reconstituir o pacote video-first em `data/editorial-packages/video-paradoxo-dupla-excepcionalidade.md`, usando os três artigos 2ex-lab já publicados e revisados como fontes autorizadas do NotebookLM; nenhum artigo único é requisito.
+- [ ] Conferir a correspondência entre afirmações específicas da narração e o pacote/dossiê; corrigir somente se houver divergência factual identificada.
 - [ ] Importar o MP4 aprovado no vidIQ pelo seletor de arquivos e concluir o processamento do upload.
 - [ ] Preparar rascunho YouTube no vidIQ com título, descrição, tags, categoria e visibilidade pública (conforme intenção de publicação), sem criar artigo ou link fictício.
 - [ ] Apresentar o vídeo e a versão exata dos metadados no chat para aprovação explícita.
