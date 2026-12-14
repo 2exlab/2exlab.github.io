@@ -226,3 +226,10 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [ ] Revisão humana do fundador da documentação no PR antes de integrar à main.
 - [ ] No próximo vídeo, validar o fluxo real do vidIQ: aprovação do arquivo, metadados, upload privado, conferência de visibilidade e registro do URL.
 - [ ] Só publicar/agendar após autorização explícita específica para a versão final.
+
+
+### P1 — Apoio voluntário nas descrições do YouTube (D-026)
+- [x] Confirmar que a página Sobre já exibe o QR Code Pix e oferece cópia do código.
+- [x] Definir link canônico para a descrição: https://2exlab.github.io/sobre/#apoie.
+- [ ] Integrar a regra documental após revisão do PR.
+- [ ] Aplicar e conferir o link na descrição do próximo vídeo, antes de qualquer autorização de publicação.
