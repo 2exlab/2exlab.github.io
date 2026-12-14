@@ -59,6 +59,7 @@ class EditorialPackageTests(unittest.TestCase):
         self.assertIn("NotebookLM", package)
         self.assertIn("BiepBop", package)
         self.assertIn("vidIQ", package)
+        self.assertIn("artigos já publicados no domínio do 2ex-lab", package)
         self.assertIn("aprovação explícita", package)
 
     def test_package_does_not_copy_abstract_or_full_text(self):
