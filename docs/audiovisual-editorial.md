@@ -131,7 +131,7 @@ Antes de iniciar a geração/edição, o pacote deve conter:
 - pergunta central, público, pilar editorial e promessa;
 - dossiê científico verificado;
 - estrutura narrativa e roteiro;
-- plano visual/storyboard com fontes dos dados e imagens;
+- plano visual ou decisão justificada por linguagem minimalista (inclusive sem ilustrações), com fontes para quaisquer dados/imagens utilizados;
 - decisão justificada de formato e ferramenta;
 - plano de legendas e acessibilidade;
 - checklist de revisão humana.
@@ -140,25 +140,25 @@ Antes de publicar, exigir revisão da peça final, metadados e autorização exp
 
 ## 12. Primeiro ciclo
 
-O primeiro ciclo deve validar um único episódio principal do início ao fim antes de ampliar a frequência ou derivar formatos. A pauta do Episódio 01 não está automaticamente definida por listas históricas: deve ser escolhida após triagem editorial e pesquisa atualizada. O processo começa pelo dossiê e pela pergunta central, não pela geração automática de áudio ou vídeo.
+O episódio piloto principal do primeiro ciclo é “O Paradoxo da Dupla Excepcionalidade”. O fundador ouviu o vídeo completo e aprovou o conteúdo em 13/12/2026; permanecem como etapas separadas a preparação dos metadados, a aprovação da versão final no chat e a publicação via vidIQ. Não escalar para Shorts ou outras plataformas antes de validar o ciclo completo de publicação e acompanhamento. Os próximos episódios começam pelo dossiê e pela pergunta central, não pela geração automática de áudio ou vídeo.
 
 ## 13. Direção de arte e consistência visual — 2ex-lab
 
-A identidade audiovisual deve manter continuidade entre cenas, episódios, thumbnails e materiais derivados. A referência visual enviada pelo fundador em 2026-12-03 é a referência-mestra para o estilo das imagens; não criar estilos concorrentes a cada cena.
+A identidade audiovisual deve manter continuidade entre cenas, episódios, thumbnails e materiais derivados. A referência visual enviada pelo fundador em 2026-12-03 é a referência-mestra para o estilo das imagens; não criar estilos concorrentes a cada cena. O minimalismo deliberado é a linguagem preferencial: áudio/narração, tipografia pontual e waveform podem ser suficientes. Não existe obrigação de ilustrar cada fala, inserir B-roll ou preencher áreas negativas.
 
 ### Sistema visual-base confirmado
 - Linguagem: editorial científica, moderna, minimalista e sofisticada; acolhedora, humana e não infantilizada.
 - Paleta de trabalho: azul-marinho profundo como base, azul-petróleo como cor secundária e âmbar como acento. Usar tons neutros para respiro e leitura; não introduzir cores saturadas adicionais sem função informativa.
 - Tipografia: sans-serif editorial de alta legibilidade, hierarquia estável entre título, subtítulo, rótulos e fontes; evitar fontes decorativas e texto excessivo dentro da imagem.
 - Composição: uma ideia central por quadro; áreas negativas generosas; alinhamento e margens consistentes; elementos informativos com hierarquia clara.
-- Elementos científicos: diagramas, esquemas, linhas do tempo e infográficos limpos; dados só podem aparecer quando rastreáveis a fonte, população, período e unidade.
-- Ilustração: preservar a gramática visual da imagem de referência (tratamento dos contornos, geometria, textura e proporções) em todas as imagens do episódio. Não misturar fotografia genérica, 3D, cartoon e ilustração editorial no mesmo conjunto sem justificativa narrativa.
+- Elementos científicos (opcionais): diagramas, esquemas, linhas do tempo e infográficos limpos somente quando esclarecem uma relação ou dado; não são obrigatórios. Dados só podem aparecer quando rastreáveis a fonte, população, período e unidade.
+- Ilustração (quando houver): preservar a gramática visual da imagem de referência (tratamento dos contornos, geometria, textura e proporções). Ilustrações não são obrigatórias. Não misturar fotografia genérica, 3D, cartoon e ilustração editorial no mesmo conjunto sem justificativa narrativa.
 - Tom emocional: empático, respeitoso e adulto; representar pessoas neurodivergentes com dignidade, diversidade e agência, sem clichês visuais, patologização ou imagens que sugiram diagnóstico.
 
 ### Regras de continuidade
 1. Reutilizar a mesma paleta, família tipográfica, espessura de contorno, linguagem de formas, tratamento de luz/textura e escala de elementos em todos os quadros.
 2. Manter personagens/figuras, quando existirem, com aparência, proporções e tratamento consistentes entre cenas; não gerar uma pessoa diferente a cada imagem para representar a mesma ideia.
-3. Preferir metáforas visuais e diagramas a B-roll genérico quando a cena explicar conceitos abstratos.
+3. Quando uma cena exigir explicação visual, preferir metáforas visuais ou diagramas precisos a B-roll genérico; se a narração já explicar adequadamente o conceito, não adicionar imagem apenas para preencher a tela.
 4. Distinguir visualmente ilustração conceitual de fotografia documental e de evidência científica; nunca fazer ilustração parecer imagem de estudo ou dado observado.
 5. Não inserir números, gráficos, citações, logos ou interfaces fictícias. Fontes e ressalvas devem permanecer legíveis e verificáveis.
 6. Usar 16:9 (1920×1080 no master do episódio) para o vídeo principal; preservar área segura para legendas e leitura em telas pequenas.
@@ -168,6 +168,6 @@ A identidade audiovisual deve manter continuidade entre cenas, episódios, thumb
 A paleta nominal e a linguagem editorial acima estão confirmadas. Os códigos HEX, a espessura exata dos traços, a geometria específica, a textura e a tipografia da imagem de referência só devem ser registrados após a imagem original ser incorporada ao pacote de produção ou reanexada para inspeção. Até essa extração, não inventar valores nem alegar reprodução pixel a pixel. A referência do fundador prevalece sobre escolhas genéricas de prompts.
 
 ### Bloco-base para prompts visuais
-Manter a identidade visual do 2ex-lab: ilustração editorial científica minimalista e sofisticada, paleta azul-marinho profundo + azul-petróleo + âmbar, tipografia limpa e legível, composição arejada, uma ideia por quadro, metáforas visuais precisas, tom acolhedor e adulto. Reproduzir a mesma gramática de contornos, formas, textura e proporções da imagem-mestra do episódio. Não acrescentar texto, números, gráficos ou símbolos não fornecidos; não usar clichês de neurodivergência, imagens genéricas de banco, estética infantil, 3D ou estilos mistos.
+Manter a identidade editorial minimalista do 2ex-lab: paleta azul-marinho profundo + azul-petróleo + âmbar, tipografia limpa e legível, composição arejada, uma ideia por quadro e tom acolhedor/adulto. A imagem-mestra orienta qualquer ilustração que seja realmente necessária; ela não obriga a incluir ilustrações em todas as cenas. Não acrescentar texto, números, gráficos ou símbolos não fornecidos; não usar clichês de neurodivergência, imagens genéricas de banco, estética infantil, 3D ou estilos mistos. Deixar a narração e o conteúdo ocuparem o primeiro plano.
 
 Aplicar este guia em docs/audiovisual-editorial.md e no pacote específico de cada episódio. A direção de arte não substitui revisão científica, direitos de uso nem aprovação humana.
