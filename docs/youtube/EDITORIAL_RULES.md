@@ -1,6 +1,6 @@
 # Regras editoriais e visuais — YouTube 2ex-lab
 
-**Regra vigente:** D-025 (2026-12-14).
+**Regra vigente:** D-028 (2026-12-15), que preserva o princípio de audiocast da D-025.
 
 ## Formato
 O formato padrão do canal é o **audiocast**. A narração e a experiência de escuta são o centro do episódio; a imagem oferece acompanhamento visual, contexto e identidade, sem disputar atenção com o conteúdo falado.
@@ -25,9 +25,18 @@ Os vídeos recentemente avaliados pelo fundador são a referência concreta. Se 
 - Cada episódio parte de pergunta, público, necessidade e promessa editorial explícitos.
 - Distinguir resultados, interpretações, hipóteses, relatos e opiniões.
 - Roteiro natural para narração; evitar leitura acadêmica literal, repetições e introduções longas.
-- Vídeos principais sempre abaixo de 15 minutos, com margem de segurança. Não mirar 15 minutos nem alongar artificialmente.
+- Preferir 10–12 minutos quando a pauta permitir; teto interno de 13min30s, sempre abaixo de 15 minutos. Não mirar 15 minutos nem alongar artificialmente.
 - Conectar ciência e tecnologia quando pertinente; não forçar recomendações de ferramentas.
 - Aplicar D-014: não copiar abstracts/resumos, PDFs ou textos integrais protegidos de terceiros para a produção.
+
+## Produção e ferramentas — D-028
+
+- NotebookLM/Gemini Notebook: gerar e exportar áudio/narração a partir do pacote editorial; Video Overview não é obrigatório.
+- BiepBop: receber o áudio e renderizar um único MP4, preservando o preset e a composição aprovados.
+- Revisar integralmente o MP4 antes de qualquer importação ou envio.
+- vidIQ: importar o MP4 para a biblioteca; criar rascunho YouTube com mídia, título, descrição, tags e visibilidade Privado; apresentar o rascunho ao fundador; iniciar o envio somente após aprovação explícita.
+- A importação do MP4 na biblioteca vidIQ não é o upload para o YouTube. A primeira transferência real ainda deve ser validada.
+- YouTube Studio é contingência manual, não fluxo padrão. Se vidIQ falhar, interromper e registrar o erro.
 
 ## Acessibilidade
 - Revisar precisão, sincronização e legibilidade das legendas.
