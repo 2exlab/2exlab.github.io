@@ -374,7 +374,7 @@ As seções anteriores registram o histórico de decisões de distribuição. Pa
 
 ### 11.10 Fluxo audiovisual vigente — NotebookLM, BiepBop e vidIQ (D-028, 15/12/2026)
 
-Esta seção substitui, para a execução atual, os procedimentos históricos incompatíveis das seções 11.8 e 11.9. O histórico permanece para rastreabilidade.
+Esta seção substitui, para a execução atual, os procedimentos históricos incompatíveis das seções 11.8 e 11.9. O histórico permanece para rastreabilidade. O vídeo é uma unidade editorial própria: não depende obrigatoriamente de artigo publicado no site. Cada episódio exige pauta, pacote/dossiê de evidências e fontes rastreáveis; um artigo autoral do 2ex-lab pode ser fonte quando pertinente, mas não deve ser criado apenas para justificar o vídeo.
 
 1. **Pacote editorial:** a esteira prepara pergunta central, público, promessa, dossiê, roteiro, links/DOIs, limitações, direção visual, acessibilidade e metadados preliminares. D-014 permanece: não importar abstracts/resumos, PDFs ou textos integrais de terceiros no NotebookLM.
 2. **Áudio:** adicionar manualmente o pacote editorial ao NotebookLM/Gemini Notebook e gerar/exportar somente a narração/áudio. Video Overview não é etapa obrigatória.
