@@ -6,7 +6,7 @@
 
 ## Comece por aqui
 - [Comece por aqui](https://2exlab.github.io/comece-por-aqui/): introdução em linguagem simples para quem está chegando ao tema.
-- [O que é dupla excepcionalidade](https://2exlab.github.io/pesquisas/conceitos-dupla-excepcionalidade-mascaramento/)
+- [O que é dupla excepcionalidade](https://2exlab.github.io/pesquisas/dupla-excepcionalidade-identificacao-e-mascaramento/)
 - [Autismo e TDAH podem coexistir?](https://2exlab.github.io/pesquisas/coocorrencia-autismo-tdah-estimativas-e-diagnostico/)
 - [IA na educação de estudantes 2e](https://2exlab.github.io/pesquisas/inteligencia-artificial-educacao-estudantes-2e-evidencias/)
 
