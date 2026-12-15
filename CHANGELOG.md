@@ -7,6 +7,7 @@
 - PR #87 encerrado como obsoleto, substituído pela logo SVG transparente integrada no PR #88 e refinada no PR #89.
 - PR #92 integrado à main; o workflow de deploy #114 concluiu build e deploy com sucesso. A verificação HTTP independente das rotas públicas ainda não foi confirmada nesta auditoria.
 - Consulta vidIQ de 15/12/2026: canal @2exlab com 0 inscritos, 30 visualizações e 2 vídeos públicos. A inspeção detalhada das playlists não foi concluída: a busca de playlists exigia 5 créditos e a conta tinha 3 disponíveis; nenhum crédito foi gasto.
+- PR #93 aberto em draft para revisão e CI; não integrado. PR #82, #83, #86 e #78 permanecem em estados separados para reconciliação/revisão.
 - Nenhum vídeo foi enviado, publicado, agendado ou alterado nesta auditoria. A revisão e organização real da playlist evergreen permanecem pendentes de inspeção da lista de vídeos/playlists.
 
 
