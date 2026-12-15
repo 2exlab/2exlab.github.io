@@ -48,18 +48,16 @@ Ao concluir uma sessão, atualize TASKS.md e CHANGELOG.md se houver mudança rel
 
 Se uma instrução do usuário entrar em conflito com uma restrição de segurança, custo, privacidade ou integridade científica, explique o conflito e proponha a alternativa segura de menor fricção.
 
-## Produção audiovisual — fluxo vigente D-021
+## Produção audiovisual — fluxo vigente D-028
 
-- Siga `docs/audiovisual-editorial.md` e `docs/editorial-multiformat-pipeline.md` para pauta, pesquisa, roteiro, direção de arte, acessibilidade e distribuição.
-- Trate vídeo como formato editorial próprio, com pergunta central, público, promessa, narrativa autoral e valor próprio. Formato e duração devem decorrer da pauta; vídeos principais longos/documentários são permitidos, sem alongamento artificial.
-- Pesquise e verifique as publicações originais antes de roteirizar. Diferencie achados, interpretação, hipótese, experiência e tendência.
-- A esteira prepara o pacote completo. A inclusão no Gemini Notebook é manual: adicionar o pacote editorial e, quando pertinente, o artigo autoral do 2ex-lab. Links de terceiros servem à leitura e verificação humana; não importar páginas, abstracts/resumos, PDFs ou textos integrais de terceiros como fontes (D-014).
-- Não configurar OAuth, sincronização por API ou automação de ingestão no fluxo atual. A documentação/sincronizador de API anteriores permanecem como histórico técnico, não como procedimento ativo.
-- O formato visual vigente do canal é audiocast minimalista, conforme os vídeos de referência avaliados pelo fundador e D-025.
-- Após aprovação humana do arquivo audiovisual, usar vidIQ para preparar/taguear metadados e realizar o upload para o YouTube, com visibilidade inicial **Privado**. Publicação pública ou agendamento exige autorização explícita posterior.
-- O procedimento canônico, modelos e registros estão em docs/youtube/. Essa pasta prevalece sobre instruções antigas conflitantes de upload manual pelo YouTube Studio. Não presumir conclusão sem confirmação da ferramenta; investimento financeiro permanece zero.
-- Revisar separadamente roteiro, áudio, vídeo, thumbnail, descrição e legendas. A aprovação de um artigo não aprova automaticamente seus derivados.
-
+- Siga `docs/audiovisual-editorial.md` e a documentação canônica em `docs/youtube/`.
+- O pacote científico/editorial é preparado pela esteira. A inclusão no NotebookLM é manual e serve à geração de narração/áudio; links de terceiros são referências para leitura humana, não fontes a importar. Não importar abstracts/resumos, PDFs ou textos integrais de terceiros (D-014).
+- O BiepBop recebe o áudio e gera um único MP4. Preservar o preset e a composição aprovados; não alterar templates ou renderizações HyperFrames já validadas sem pedido específico.
+- Preferir 10–12 minutos quando a pauta permitir; teto interno de 13min30s e sempre abaixo de 15 minutos, sem alongamento artificial.
+- Revisão humana integral do MP4 é obrigatória. Conferir fidelidade científica, áudio, ritmo, sincronização, duração, legibilidade móvel, legendas, direitos, privacidade e disclosures.
+- Após aprovação explícita do vídeo para upload, importar o MP4 no vidIQ, criar um rascunho YouTube com visibilidade **Privado**, apresentar metadados ao fundador e somente iniciar o envio após aprovação do rascunho. A conta @2exlab está conectada e tem `canPublish=true`; o primeiro ciclo real ainda precisa ser validado.
+- Não confundir importação do MP4 para a biblioteca vidIQ com envio ao YouTube. Se o fluxo falhar, parar e registrar; YouTube Studio é contingência manual, não padrão.
+- Publicação pública/agendamento exige autorização explícita e específica posterior. Não presumir conclusão sem confirmação da ferramenta; investimento financeiro permanece zero.
 ## Esteira científica
 
 A esteira automatiza descoberta, deduplicação, metadados, dossiês e preparação de pacotes reutilizáveis por artigo e vídeo. Ela não valida conclusões científicas nem publica conteúdo. Manter checkpoints humanos, links rastreáveis, proveniência e licenças verificadas. Não exigir que o fundador pesquise, copie e organize manualmente múltiplas fontes.
