@@ -247,4 +247,5 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 ### P1 — Ajustes de cabeçalho e acessibilidade (2026-12-15)
 - [x] Ajustar a logo do cabeçalho para 40 × 40 px, equivalente à altura do botão Acessibilidade.
 - [x] Fechar o painel de acessibilidade ao clicar fora ou pressionar Escape, devolvendo o foco ao controle de abertura no fechamento por teclado.
+- [x] Ajustar o enquadramento do favicon oficial para ampliar a área ocupada pelo símbolo em tamanhos pequenos, preservando desenho, cores e transparência.
 - [ ] Validar build e comportamento responsivo no PR antes de integrar/publicar.
