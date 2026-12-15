@@ -4,6 +4,13 @@
 
 ## Próximas ações
 
+### P1 — Organização das playlists do YouTube (15/12/2026)
+- [x] Definir a separação editorial entre Descobertas científicas, O QUE É? — Glossário 2e & Neurodiversidade e Tecnologia que inclui em `docs/youtube/PLAYLISTS.md`.
+- [x] Confirmar o canal conectado @2exlab: 0 inscritos, 30 visualizações e 2 vídeos públicos na consulta vidIQ de 15/12/2026.
+- [ ] Inspecionar a lista exata dos vídeos e a associação atual às playlists. A busca de playlists exigia 5 créditos e havia 3 disponíveis; não consumir créditos adicionais nem presumir a composição.
+- [ ] Após inspeção, propor a associação de cada vídeo existente à playlist adequada; não editar/criar/reordenar playlists públicas sem autorização específica.
+
+
 ### P1 — GEO e linguagem simples (2026-12-15)
 - [x] Preparar plano de GEO + linguagem simples (llms.txt, página "Comece por aqui", apoio Pix discreto) a partir da medição de 15/12/2026: Search Console com 0 cliques/0 impressões e sitemap reenviado aguardando leitura do Google.
 - [x] Revisão humana do fundador e aprovação de merge em 15/12/2026, sem deploy.
