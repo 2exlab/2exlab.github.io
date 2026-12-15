@@ -96,10 +96,11 @@ Não confiar cegamente em legendas automáticas, transcrições ou narração ge
 - Não ativar assinaturas, APIs pagas, serviços externos ou integrações não oficiais sem autorização expressa.
 - IA pode auxiliar pesquisa, organização, storyboard, roteiro, imagens de apoio e edição; toda saída deve ser verificada.
 - Não inserir dados pessoais, material confidencial ou conteúdo sem direito de uso em ferramentas externas.
-- Gemini Notebook é a ferramenta de geração audiovisual no fluxo vigente D-021. Embora exista documentação histórica de API/sincronizador, OAuth e ingestão por API não fazem parte do procedimento operacional atual; não configurar nem executar essa integração sem nova decisão expressa. A inclusão do pacote é manual pela interface. Não enviar artigos de terceiros como fontes diretas; preservar D-014.
-- Video Overview/Audio Overview não é formato obrigatório nem substitui roteiro, verificação das fontes e revisão humana. A API ainda não gera artefatos/Video Overview; essa etapa permanece na interface e deve ser revisada.
+- NotebookLM/Gemini Notebook é usado para gerar áudio/narração a partir do pacote editorial; a inclusão do pacote é manual. Não importar abstracts/resumos, PDFs ou textos integrais de terceiros; os links externos servem à leitura humana e verificação das fontes (D-014).
+- BiepBop recebe o áudio e gera um único MP4. A ferramenta é de montagem/renderização, não fonte científica. Preservar o preset e a composição aprovados; não alterar templates BiepBop ou renderizações HyperFrames já validadas sem pedido específico.
+- Video Overview não é etapa obrigatória nem substitui roteiro, verificação das fontes e revisão humana.
 - Não assumir sincronização automática do site nem disponibilidade permanente de funcionalidades de ferramentas externas.
-- **Fluxo operacional vigente (D-021):** gerar vídeos, inclusive documentários e vídeos longos quando a pauta exigir, diretamente no Gemini Notebook; preservar a direção de arte aprovada; enviar manualmente pelo YouTube Studio como Privado para avaliação; somente após a avaliação inicial usar vidIQ para otimizar metadados e links; manter privado até autorização explícita. Não configurar OAuth, sincronização por API ou upload automatizado neste fluxo.
+- **Fluxo operacional vigente (D-028):** pacote científico/editorial → áudio no NotebookLM → MP4 único no BiepBop → revisão humana integral → importação do MP4 no vidIQ → rascunho YouTube Privado → aprovação explícita do rascunho → envio e conferência. A conta @2exlab está conectada e com `canPublish=true`, mas a primeira transferência real do MP4 ainda precisa ser validada. YouTube Studio é contingência manual, não padrão. Publicação pública/agendamento exige autorização explícita posterior. Não configurar OAuth/API própria ou automação de ingestão.
 
 ## 9. Revisão humana e autorização de publicação
 
@@ -240,11 +241,11 @@ Produtos próprios, materiais educativos ou serviços podem ser apresentados ape
 
 ### Fluxo de produção
 
-A terceira esteira segue os mesmos controles da D-021: pacote editorial preparado; produção no Gemini Notebook/NotebookLM ou ferramenta gratuita já aprovada; avaliação humana inicial com vídeo Privado; otimização posterior de metadados com vidIQ; conferência final; autorização explícita antes de publicar ou agendar. A ferramenta de produção não substitui a avaliação do produto nem a checagem das alegações.
+A terceira esteira segue os controles de D-028: pacote editorial preparado; áudio no NotebookLM; MP4 no BiepBop; avaliação humana integral; importação e rascunho YouTube Privado no vidIQ; envio somente após aprovação explícita do rascunho; conferência final; autorização posterior para publicar ou agendar. A ferramenta de produção não substitui a avaliação do produto nem a checagem das alegações.
 
 A frequência é subordinada à qualidade e à capacidade operacional. A esteira não deve deslocar a prioridade das descobertas científicas nem exigir compras, novas assinaturas, contas pagas ou produção contínua. Não há quota fixa de reviews.
 
 
-## 15. Formato vigente do canal YouTube — audiocast minimalista (D-025)
+## 15. Formato e produção vigentes do canal YouTube — audiocast visual (D-028)
 
-O formato padrão dos vídeos do canal é audiocast: a narração conduz e o visual acompanha discretamente. Usar os vídeos recentes enviados e avaliados pelo fundador como referência concreta. Priorizar composição estável, poucos elementos, tipografia legível e identidade editorial consistente. Evitar slides densos, B-roll genérico, infográficos decorativos, transições e animações constantes. Não alterar templates ou direção visual aprovados sem necessidade e autorização. Os episódios principais devem permanecer abaixo de 15 minutos, com margem de segurança. Regras detalhadas e modelos: docs/youtube/EDITORIAL_RULES.md e docs/youtube/WORKFLOW.md.
+A narração é protagonista; a visualização acompanha o áudio sem competir. O fluxo padrão é NotebookLM para áudio/narração e BiepBop para um único MP4. Manter a composição/preset BiepBop aprovados e preservar renderizações HyperFrames já validadas, sem alterações não solicitadas. Preferência de duração: 10–12 minutos quando a pauta permitir; teto interno de 13min30s e sempre abaixo de 15 minutos. Revisar integralmente o MP4 antes de importar no vidIQ. O envio ao YouTube começa somente após aprovação do rascunho privado. Publicação pública ou agendamento exige autorização específica posterior. Regras e modelos: docs/youtube/EDITORIAL_RULES.md, docs/youtube/WORKFLOW.md e docs/youtube/PLAYLISTS.md.
