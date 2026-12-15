@@ -200,3 +200,20 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Arquivos canônicos:** `public/logo-2ex-lab.svg`, `public/favicon.svg` e regras em `docs/design-system.md`.
 - **Escala aprovada:** símbolo em 68 × 68 px no desktop e 60 × 60 px no celular, alinhado verticalmente à linha do menu.
 - **Limites:** não alterar o restante da paleta, tipografia, navegação ou identidade audiovisual; deploy autorizado explicitamente pelo fundador em 2026-12-14.
+
+
+### D-028 — Fluxo audiovisual NotebookLM → BiepBop → vidIQ
+
+- **Data:** 2026-12-15 (consolidação do fluxo aprovado pelo fundador em 2026-12-13).
+- **Estado:** aprovado operacionalmente; a primeira transferência/upload completo de um MP4 BiepBop pelo fluxo vidIQ ainda precisa ser validada em execução real.
+- **Decisão:** NotebookLM/Gemini Notebook produz a narração/áudio a partir do pacote editorial científico do 2ex-lab. BiepBop recebe esse áudio e gera um único MP4 final. O formato é audiocast visual: a narração é protagonista e a visualização acompanha sem competir. Video Overview não é etapa obrigatória.
+- **Duração:** preferir aproximadamente 10–12 minutos quando a pauta permitir; limite interno de 13min30s, sempre abaixo de 15 minutos. Não alongar artificialmente nem cortar conteúdo necessário apenas para atingir uma meta.
+- **Preservação visual:** manter o preset/arranjo BiepBop aprovado e a composição audiovisual validada. Não alterar template, render, composição ou arte HyperFrames previamente validada sem solicitação específica.
+- **Sequência:** (1) pesquisa, dossiê e pacote editorial verificável; (2) inclusão manual do pacote no NotebookLM, sem importar abstracts/resumos, PDFs ou textos integrais de terceiros (D-014); (3) geração e exportação do áudio; (4) importação do áudio no BiepBop e render de um único MP4; (5) revisão humana integral do MP4; (6) após aprovação explícita do vídeo para upload, importar o MP4 no vidIQ com `vidiq_video_upload`; (7) criar rascunho YouTube com `vidiq_social_post_draft_create`, título, descrição, tags, mídia e visibilidade **Privado**; (8) apresentar o rascunho ao fundador e só então iniciar o envio pelo `vidiq_social_post_publish`; (9) confirmar status, URL e visibilidade.
+- **Capacidade vidIQ verificada:** a conta @2exlab está ativa e com `canPublish=true`. Importação e criação de rascunho não cobram créditos; publicação YouTube também não consome créditos vidIQ segundo a ferramenta disponível. Isso não comprova que um MP4 específico já tenha sido transferido ou publicado: o primeiro ciclo real permanece pendente.
+- **Publicação:** o primeiro envio deve permanecer Privado. A aprovação do vídeo e do rascunho privado não autoriza torná-lo público nem agendá-lo. Qualquer publicação pública/agendamento exige autorização explícita, específica e posterior.
+- **Contingência:** se a importação, o rascunho ou a publicação pelo vidIQ falhar, interromper e registrar o erro. YouTube Studio é contingência manual, não o fluxo padrão, e não deve ser acionado sem autorização específica.
+- **Restrições:** investimento financeiro zero; sem OAuth/API própria, ferramentas pagas, cartão ou trial; sem publicação sem autorização; revisão humana obrigatória; D-014 e direitos/privacidade respeitados.
+- **Precedência:** D-028 atualiza a execução audiovisual de D-021 e complementa D-025. D-025 continua válido quanto ao princípio de audiocast e ao limite inferior a 15 minutos; instruções antigas que mandam gerar vídeo no NotebookLM ou fazer upload manual pelo YouTube Studio ficam como histórico.
+- **Referências:** docs/youtube/README.md, EDITORIAL_RULES.md, WORKFLOW.md, EPISODE_PACKAGE_TEMPLATE.md, VIDEO_LOG_TEMPLATE.md e PLAYLISTS.md.
+
