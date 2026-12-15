@@ -5,6 +5,7 @@ pubDate: 2026-12-11
 authors:
   - "2ex-lab"
 category: "autismo"
+secondaryCategories: ["altas-habilidades-superdotacao"]
 tags:
   - "autismo"
   - "dupla-excepcionalidade"

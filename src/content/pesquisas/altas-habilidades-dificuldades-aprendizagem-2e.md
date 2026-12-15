@@ -5,6 +5,7 @@ pubDate: "2026-12-03"
 authors:
   - "2ex-lab"
 category: "dupla-excepcionalidade-2e"
+secondaryCategories: ["altas-habilidades-superdotacao"]
 tags:
   - "dupla-excepcionalidade"
   - "altas-habilidades"

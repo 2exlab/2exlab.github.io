@@ -5,6 +5,7 @@ pubDate: 2026-12-11
 authors:
   - "2ex-lab"
 category: "dupla-excepcionalidade-2e"
+secondaryCategories: ["tecnologia-assistiva-e-ia-de-suporte"]
 tags:
   - "dupla-excepcionalidade"
   - "inteligencia-artificial"
@@ -115,6 +116,12 @@ Essas limitações significam que os dois estudos identificados não devem ser i
 A pesquisa sobre IA aplicada à educação de estudantes 2e existe, mas ainda é muito pequena para sustentar promessas amplas de personalização ou eficácia. Os estudos encontrados apontam possibilidades de tutoria híbrida e de ensaio pedagógico com perfis sintéticos, mas não demonstram que a IA, por si só, melhore resultados de aprendizagem de forma generalizável.
 
 Para o 2ex-lab, a principal conclusão é metodológica: tecnologia deve ser avaliada a partir das necessidades reais, da qualidade da evidência, da privacidade, da acessibilidade e da autonomia das pessoas. No caso da 2e, pesquisas futuras precisam testar se sistemas conseguem reconhecer perfis heterogêneos sem reduzir a pessoa ao desempenho que um algoritmo consegue observar.
+
+## Assista à conversa
+
+Episódio do canal 2ex-lab sobre esta revisão:
+[IA na educação de estudantes 2e: o que a pesquisa realmente demonstra?](https://youtu.be/oiNVuz0Lrd8).
+A transcrição completa está nas legendas em português do vídeo.
 
 ## Referências
 
