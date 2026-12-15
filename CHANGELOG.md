@@ -301,3 +301,8 @@
 - Painel de acessibilidade fecha ao clicar fora; Escape também fecha o painel e devolve o foco ao summary.
 - Favicon ajustado com `viewBox` mais fechado para melhorar a leitura do símbolo em tamanhos pequenos, sem alterar desenho, degradê ou transparência.
 - Alteração isolada em branch para build, revisão e publicação autorizada.
+
+## 2026-12-15 — Validação do refinamento do cabeçalho
+- Build do HEAD do PR #89 aprovado no GitHub Actions #727: diagnósticos Astro/TypeScript, build Astro e validação de páginas e links internos concluídos com sucesso.
+- Fundador aprovou a prévia visual estática desktop/mobile.
+- A revisão interativa final no navegador permanece pendente; PR não integrado e site não publicado.
