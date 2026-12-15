@@ -31,19 +31,18 @@
 - [ ] Verificar por requisição externa as seis URLs públicas e o sitemap; a tentativa nesta sessão falhou por indisponibilidade de resolução DNS no ambiente, portanto a disponibilidade pública ainda não foi confirmada independentemente.
 - [ ] Executar nova descoberta real pelo workflow [Discover scientific literature](https://github.com/2exlab/2exlab.github.io/actions/workflows/discover-research.yml), selecionando `main` e clicando em **Run workflow**; o conector disponível não oferece `workflow_dispatch`.
  
-### P0 — Fluxo audiovisual Gemini Notebook → YouTube privado → vidIQ (D-021)
-**Estado operacional:** a avaliação do MP4/Short 001 foi adiada pelo fundador em 2026-12-09. Manter PR #63 como draft, sem integração, novo render, upload ou avaliação até nova solicitação. Preservar o artefato e os scripts HyperFrames já validados; nenhuma alteração audiovisual faz parte desta rodada.
-- [x] Registrar a sequência operacional aprovada: pacote da esteira editorial → geração no Gemini Notebook → envio manual pelo YouTube Studio como Privado → avaliação humana inicial → otimização vidIQ → conferência final → autorização explícita para publicação/agendamento.
-- [x] Alinhar os pacotes existentes de Lesecq e EP01 ao fluxo manual D-021 e à política D-014: fontes externas permanecem para leitura humana, sem ingestão de abstracts/textos integrais por terceiros.
-- [x] Alinhar o gerador `scripts/build_editorial_package.py` para que novos pacotes também instruam a inclusão manual no Gemini Notebook, sem ingestão de fontes de terceiros, e registrem upload privado, avaliação humana e vidIQ na ordem D-021.
-- [x] Alinhar `MASTER_PROMPT.md` e `AGENTS.md` ao fluxo vigente D-021, deixando a antiga sincronização por API explicitamente como histórico técnico.
-- [ ] Gerar o vídeo principal a partir do pacote editorial no Gemini Notebook; permitir documentários e vídeos longos quando a pauta exigir, sem duração artificial.
-- [ ] Preservar e conferir a direção de arte aprovada do 2ex-lab no vídeo gerado.
-- [ ] Enviar o vídeo manualmente pelo YouTube Studio com visibilidade Privado e obter o link para avaliação.
-- [ ] Realizar avaliação humana inicial do vídeo completo.
-- [ ] Após a avaliação inicial, otimizar título, descrição, tags, palavras-chave, metadados e links com vidIQ, respeitando o pacote editorial.
-- [ ] Incluir links de afiliados somente quando pertinentes, úteis e claramente identificados; conferir fontes e artigo de origem.
-- [ ] Revisar novamente metadados, links, disclosures e vídeo; solicitar autorização explícita antes de publicar ou agendar.
+### P0 — Fluxo audiovisual vigente: NotebookLM → BiepBop → vidIQ (D-028)
+
+- [x] Consolidar o fluxo aprovado: pacote editorial → áudio/narração no NotebookLM → MP4 único no BiepBop → revisão humana integral → vidIQ para rascunho e envio privado.
+- [x] Confirmar a conta @2exlab conectada ao vidIQ e com permissão `canPublish=true` (consulta de 15/12/2026).
+- [x] Verificar a semântica das ferramentas: `vidiq_video_upload` importa o MP4 para a biblioteca vidIQ; `vidiq_social_post_draft_create` cria o rascunho YouTube; `vidiq_social_post_publish` inicia o envio após aprovação do rascunho.
+- [ ] Executar o primeiro teste real de transferência de um MP4 BiepBop para a biblioteca vidIQ; não publicar nem alterar vídeo sem autorização específica.
+- [ ] Preparar rascunho YouTube com título, descrição, tags, link de apoio Pix e visibilidade Privado; apresentar a versão exata ao fundador.
+- [ ] Após aprovação explícita do rascunho, iniciar o envio e confirmar URL, canal e visibilidade Privado.
+- [ ] Só tornar público ou agendar após autorização explícita, específica e posterior.
+- [ ] Registrar o resultado do primeiro ciclo em `docs/youtube/VIDEO_LOG_TEMPLATE.md`.
+
+**Histórico:** os passos antigos de geração de vídeo no Gemini Notebook e upload padrão pelo YouTube Studio (D-021) foram substituídos por D-028. O pacote NotebookLM do Episódio 01 permanece como referência histórica; Video Overview não é etapa obrigatória.
 
 
 ### P0 — Esteira científica integrada ao NotebookLM (D-011)
@@ -231,18 +230,19 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [ ] Após a revisão, integrar os artigos aprovados e executar o fluxo de publicação manual; não executar deploy sem autorização explícita e validação final.
 
 
-### P1 — Consolidar operação exclusiva do YouTube (D-025)
+### P1 — Documentação canônica do YouTube (D-025/D-028)
 - [x] Criar docs/youtube/ com regras editoriais/visuais, fluxo, modelo de pacote e registro por vídeo.
-- [x] Corrigir a regra visual para audiocast minimalista e a responsabilidade do vidIQ por metadados/tags e upload após aprovação humana do vídeo.
-- [ ] Revisão humana do fundador da documentação no PR antes de integrar à main.
-- [ ] No próximo vídeo, validar o fluxo real do vidIQ: aprovação do arquivo, metadados, upload privado, conferência de visibilidade e registro do URL.
-- [ ] Só publicar/agendar após autorização explícita específica para a versão final.
+- [x] Atualizar o formato para audiocast visual, com áudio como protagonista e duração inferior a 15 minutos.
+- [x] Reconciliar o procedimento com NotebookLM para áudio, BiepBop para MP4 e vidIQ para rascunho/envio privado (D-028).
+- [x] Confirmar conexão YouTube do vidIQ com permissão de publicação.
+- [ ] Validar a primeira transferência real de MP4 e o envio privado pelo vidIQ; registrar evidências no log do vídeo.
+- [ ] Publicar/agendar somente após autorização explícita específica para a versão final.
 
 
 ### P1 — Apoio voluntário nas descrições do YouTube (D-026)
 - [x] Confirmar que a página Sobre já exibe o QR Code Pix e oferece cópia do código.
 - [x] Definir link canônico para a descrição: https://2exlab.github.io/sobre/#apoie.
-- [ ] Integrar a regra documental após revisão do PR.
+- [x] Integrar a regra documental pelo PR #85 à main (commit `d6185902e5ce9a48fcfab2cfdd99de3e038e4102`).
 - [ ] Aplicar e conferir o link na descrição do próximo vídeo, antes de qualquer autorização de publicação.
 
 
@@ -263,4 +263,5 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] Receber aprovação do fundador para a prévia visual estática desktop/mobile.
 - [x] Integrar o PR #89 à `main` por squash em 2026-12-15 (commit `bf3c971ba8c93276036499f91da7946381eb5f9c`).
 - [ ] Realizar revisão interativa final do comportamento no navegador; a prévia estática e o build não substituem teste funcional em ambiente executável.
-- [ ] Executar deploy manual somente após revisão final e autorização explícita específica; nenhuma publicação foi realizada nesta integração.
+- [x] O deploy posterior da main foi executado no workflow #114, incluindo as alterações integradas após o PR #89; build e deploy concluídos com sucesso.
+- [ ] Verificar externamente as rotas e realizar revisão interativa final em navegador/dispositivo móvel; o sucesso do workflow não substitui essas verificações.
