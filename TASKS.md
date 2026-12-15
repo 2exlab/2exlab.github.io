@@ -4,6 +4,16 @@
 
 ## Próximas ações
 
+### P1 — Reconciliação da fila de pull requests (15/12/2026)
+- [x] Encerrar PR #87 como obsoleto; a logo SVG e os refinamentos estão integrados pelos PRs #88 e #89.
+- [x] Abrir PR #93 em draft para reconciliar D-028, os modelos operacionais e a arquitetura de playlists; checks ainda não foram executados.
+- [ ] Reconciliar PR #82 com PR #93. PR #82 contém o pacote video-first “O Paradoxo da Dupla Excepcionalidade” e o fluxo NotebookLM → BiepBop → vidIQ; CI reporta sucesso, mas a branch está com conflitos em relação à main.
+- [ ] PR #83 permanece draft: a biblioteca de pacotes de áudio não está completa enquanto os textos integrais originais não forem recuperados.
+- [ ] PR #86 permanece draft: pacote do Episódio 02 sobre processamento sensorial exige revisão humana antes de qualquer geração.
+- [ ] PR #78 permanece draft: não alterar nem integrar mudanças de voz, template, render ou composição HyperFrames sem autorização específica; preservar exatamente o artefato já validado.
+- [ ] PRs Dependabot #79–#81: revisar mudanças e checks antes de qualquer merge.
+- [ ] PR #31 (GA4) permanece draft; não instalar rastreamento sem revisão de privacidade/consentimento.
+
 ### P1 — Organização das playlists do YouTube (15/12/2026)
 - [x] Definir a separação editorial entre Descobertas científicas, O QUE É? — Glossário 2e & Neurodiversidade e Tecnologia que inclui em `docs/youtube/PLAYLISTS.md`.
 - [x] Confirmar o canal conectado @2exlab: 0 inscritos, 30 visualizações e 2 vídeos públicos na consulta vidIQ de 15/12/2026.
