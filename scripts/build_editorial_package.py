@@ -189,7 +189,7 @@ Pendente de leitura comparativa. Não contar registros duplicados como estudos i
 - Importar o áudio no BiepBop e renderizar um único MP4, preservando o preset e a composição aprovados.
 - Preferir 10–12 minutos; teto interno 13min30s, sempre abaixo de 15 minutos.
 - Após revisão humana integral e aprovação explícita do MP4 para upload, importar o arquivo no vidIQ com `vidiq_video_upload` (essa etapa não envia ao YouTube).
-- Criar rascunho YouTube Privado com `vidiq_social_post_draft_create`, revisar título, descrição, tags e link Pix, e apresentar ao fundador.
+- Criar rascunho YouTube com **visibilidade Privado** usando `vidiq_social_post_draft_create`; revisar título, descrição, tags e link Pix, e apresentar ao fundador.
 - Somente após aprovação explícita do rascunho exato iniciar o envio com `vidiq_social_post_publish`; conferir URL e visibilidade. YouTube Studio é contingência manual, não padrão.
 - Não configurar OAuth/API própria nem ingestão automatizada de fontes de terceiros.
 - Saídas de IA são rascunhos e devem ser confrontadas com as publicações originais lidas pelo revisor humano.
