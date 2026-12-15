@@ -294,3 +294,9 @@
 - PR #88 integrado à `main` em 2026-12-14 (commit `03724d0a0e687ad660d123384aacc5fd7b7f99ef`).
 - Publicação executada em 2026-12-15 pelo workflow `Deploy 2ex-lab to GitHub Pages`, run [#49426751683](https://github.com/2exlab/2exlab.github.io/actions/runs/49426751683); jobs `build` e `deploy` concluídos com sucesso.
 - O gatilho `push` foi habilitado temporariamente apenas para cumprir a publicação autorizada e removido após o deploy. A publicação permanece exclusivamente manual.
+
+
+## 2026-12-15 — Refinamento do cabeçalho e do painel de acessibilidade
+- Logo do cabeçalho ajustada para 40 × 40 px, alinhada à altura mínima do botão Acessibilidade; logo do rodapé preservada.
+- Painel de acessibilidade fecha ao clicar fora; Escape também fecha o painel e devolve o foco ao summary.
+- Alteração isolada em branch para build, revisão e publicação autorizada.
