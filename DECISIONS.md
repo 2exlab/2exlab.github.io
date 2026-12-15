@@ -195,7 +195,7 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Data:** 2026-12-14.
 - **Estado:** aprovada pelo fundador, integrada pelo PR #88 e publicada no GitHub Pages em 2026-12-15 (Actions run #112, jobs `build` e `deploy` concluídos com sucesso).
 - **Decisão:** substituir o wordmark textual no cabeçalho e rodapé pelo símbolo oficial enviado pelo fundador, com fundo transparente para adaptação aos temas de leitura.
-- **Favicon:** utilizar o mesmo símbolo, também sem fundo branco.
+- **Favicon:** utilizar o mesmo símbolo, também sem fundo branco; o SVG pode usar enquadramento mais fechado para maximizar a área útil em tamanhos pequenos, sem modificar a identidade gráfica.
 - **Acessibilidade:** preservar o nome acessível do link para a página inicial; a imagem interna é decorativa e recebe `alt=""`.
 - **Arquivos canônicos:** `public/logo-2ex-lab.svg`, `public/favicon.svg` e regras em `docs/design-system.md`.
 - **Escala aprovada:** símbolo em 68 × 68 px no desktop e 60 × 60 px no celular, alinhado verticalmente à linha do menu.

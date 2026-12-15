@@ -242,3 +242,13 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] Validar build do PR (GitHub Actions #714), conferir favicon, cabeçalho/rodapé nos três temas e revisar responsividade visual com o fundador.
 - [x] Integrar PR #88 à `main` após autorização explícita (commit `03724d0a0e687ad660d123384aacc5fd7b7f99ef`).
 - [x] Confirmar build e deploy do GitHub Pages no run #112 (15/12/2026); jobs `build` e `deploy` concluídos com sucesso. Gatilho `push` temporário removido após a publicação; deploy voltou a ser exclusivamente manual.
+
+
+### P1 — Ajustes de cabeçalho e acessibilidade (2026-12-15)
+- [x] Ajustar a logo do cabeçalho para 40 × 40 px, equivalente à altura do botão Acessibilidade.
+- [x] Fechar o painel de acessibilidade ao clicar fora ou pressionar Escape, devolvendo o foco ao controle de abertura no fechamento por teclado.
+- [x] Ajustar o enquadramento do favicon oficial para ampliar a área ocupada pelo símbolo em tamanhos pequenos, preservando desenho, cores e transparência.
+- [x] Validar o build do HEAD do PR #89: GitHub Actions #727, incluindo diagnósticos Astro/TypeScript, build Astro e validação de páginas/links internos.
+- [x] Receber aprovação do fundador para a prévia visual estática desktop/mobile.
+- [ ] Realizar revisão final do comportamento no navegador antes de integrar; a prévia aprovada não substitui teste interativo em ambiente executável.
+- [ ] Integrar o PR #89 somente após autorização explícita; publicação permanece separada e depende de autorização própria.
