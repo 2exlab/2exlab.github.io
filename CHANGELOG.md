@@ -299,4 +299,5 @@
 ## 2026-12-15 — Refinamento do cabeçalho e do painel de acessibilidade
 - Logo do cabeçalho ajustada para 40 × 40 px, alinhada à altura mínima do botão Acessibilidade; logo do rodapé preservada.
 - Painel de acessibilidade fecha ao clicar fora; Escape também fecha o painel e devolve o foco ao summary.
+- Favicon ajustado com `viewBox` mais fechado para melhorar a leitura do símbolo em tamanhos pequenos, sem alterar desenho, degradê ou transparência.
 - Alteração isolada em branch para build, revisão e publicação autorizada.
