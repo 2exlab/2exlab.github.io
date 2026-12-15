@@ -1,9 +1,7 @@
 name: Deploy 2ex-lab to GitHub Pages
 
 on:
-  # Disparo pontual para publicar a identidade visual aprovada; será revertido após o deploy.
-  push:
-    branches: [main]
+  # Publicação automática suspensa; deploy somente por acionamento manual.
   workflow_dispatch:
 
 permissions:
