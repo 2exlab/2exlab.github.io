@@ -44,7 +44,7 @@ export const GET: APIRoute = async () => {
     { path: 'participar/' },
     { path: 'privacidade/' },
     ...[...categoryCounts.entries()]
-      .filter(([slug, count]) => count >= 1 && researchCategories.some((category) => category.slug === slug))
+      .filter(([slug, count]) => count >= 2 && researchCategories.some((category) => category.slug === slug))
       .map(([slug]) => ({ path: `categorias/${slug}/`, lastmod: categoryDates.get(slug) })),
     ...articles.map((article) => ({
       path: `pesquisas/${article.id}/`,
