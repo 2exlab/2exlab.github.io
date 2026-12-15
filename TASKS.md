@@ -14,7 +14,8 @@
 ### P1 — GEO e linguagem simples (2026-12-15)
 - [x] Preparar plano de GEO + linguagem simples (llms.txt, página "Comece por aqui", apoio Pix discreto) a partir da medição de 15/12/2026: Search Console com 0 cliques/0 impressões e sitemap reenviado aguardando leitura do Google.
 - [x] Revisão humana do fundador e aprovação de merge em 15/12/2026, sem deploy.
-- [ ] Após deploy autorizado, conferir `/llms.txt` e `/comece-por-aqui/` no ar e acompanhar impressões no Search Console.
+- [x] Deploy da main executado no workflow #114 em 15/12/2026; jobs `build` e `deploy` concluídos com sucesso.
+- [ ] Conferir externamente `/llms.txt` e `/comece-por-aqui/` e acompanhar impressões no Search Console; a verificação HTTP independente ainda não foi confirmada.
 
 ### P1 — Temas secundários e sincronia site × YouTube (quinta 17/12/2026)
 - [x] Preparar em branch e PR draft o campo opcional `secondaryCategories`, preenchendo TDAH, Tecnologias assistivas/IA e Altas habilidades sem texto novo (temas vazios de 11 para 8) e adicionando o bloco "Assista à conversa" aos artigos de autismo/TDAH e IA × 2e.
