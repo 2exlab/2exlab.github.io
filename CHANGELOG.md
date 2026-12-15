@@ -1,3 +1,14 @@
+## 2026-12-15 — Reconciliação audiovisual D-028 e auditoria operacional
+
+- Consolidado o fluxo efetivamente aprovado: NotebookLM para áudio/narração → BiepBop para MP4 único → revisão humana integral → vidIQ para importação do MP4, rascunho YouTube Privado e envio após aprovação do rascunho.
+- Confirmada a conexão do canal @2exlab no vidIQ com `canPublish=true`; a primeira transferência real do MP4 e o primeiro envio privado ainda não foram testados. Não confundir importação na biblioteca vidIQ com upload ao YouTube.
+- Registrada a preferência de 10–12 minutos e teto interno de 13min30s, sempre abaixo de 15 minutos; preservação dos templates BiepBop e HyperFrames já aprovados.
+- PR #85 (D-026) integrado: o link de apoio Pix está documentado como obrigatório nas descrições futuras; nenhuma descrição existente foi alterada.
+- PR #87 encerrado como obsoleto, substituído pela logo SVG transparente integrada no PR #88 e refinada no PR #89.
+- PR #92 integrado à main; o workflow de deploy #114 concluiu build e deploy com sucesso. A verificação HTTP independente das rotas públicas ainda não foi confirmada nesta auditoria.
+- Consulta vidIQ de 15/12/2026: canal @2exlab com 0 inscritos, 30 visualizações e 2 vídeos públicos. A inspeção detalhada das playlists não foi concluída: a busca de playlists exigia 5 créditos e a conta tinha 3 disponíveis; nenhum crédito foi gasto.
+- Nenhum vídeo foi enviado, publicado, agendado ou alterado nesta auditoria. A revisão e organização real da playlist evergreen permanecem pendentes de inspeção da lista de vídeos/playlists.
+
 
 
 ## 2026-12-15 — GEO e linguagem simples
