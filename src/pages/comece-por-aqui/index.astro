@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL;
+const faq = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'O que é dupla excepcionalidade (2e)?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'É quando uma pessoa tem altas habilidades ou superdotação e, ao mesmo tempo, uma condição como autismo, TDAH ou dislexia. Uma característica pode esconder a outra, e é por isso que muitas pessoas 2e passam anos sem ser identificadas.'
+      }
+    },
+    {
+      '@type': 'Question',
+      name: 'Autismo e TDAH podem estar juntos na mesma pessoa?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Sim. Pesquisas mostram que as duas condições coexistem em parte das pessoas. Os percentuais variam conforme o método do estudo, e triagem não é o mesmo que diagnóstico.'
+      }
+    },
+    {
+      '@type': 'Question',
+      name: 'Quem tem altas habilidades precisa de apoio?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Pode precisar. Altas habilidades não eliminam dificuldades associadas a outra condição, e o desempenho alto em uma área pode mascarar a necessidade de suporte em outra.'
+      }
+    }
+  ]
+};
+---
+<BaseLayout title="Comece por aqui | 2ex-lab" description="Introdução em linguagem simples à dupla excepcionalidade (2e): o que é, perguntas frequentes e por onde começar a ler no 2ex-lab.">
+<script type="application/ld+json" set:html={JSON.stringify(faq)} />
+<main id="main-content" class="shell page"><p class="eyebrow">COMECE POR AQUI</p><h1>Dupla excepcionalidade, <em>sem complicação.</em></h1>
+<section><h2>Em uma frase</h2><p>Algumas pessoas têm altas habilidades ou superdotação e, ao mesmo tempo, uma condição como autismo, TDAH ou dislexia. Isso se chama <strong>dupla excepcionalidade</strong>, ou <strong>2e</strong>. Uma característica pode esconder a outra: o talento compensa a dificuldade, e a dificuldade esconde o talento. Por isso, muita gente 2e passa anos sem ser identificada.</p><p>O 2ex-lab traduz pesquisas científicas sobre esse tema para uma linguagem acessível, sempre mostrando as fontes e os limites do que a ciência sabe — e do que ainda não sabe.</p></section>
+<section><h2>Três perguntas que todo mundo faz</h2>
+<h3>Autismo e TDAH podem estar juntos?</h3><p>Sim. As duas condições coexistem em parte das pessoas, e os números mudam conforme o método de cada estudo. Um cuidado importante: triagem não é diagnóstico. <a href={`${base}pesquisas/coocorrencia-autismo-tdah-estimativas-e-diagnostico/`}>Leia a pesquisa completa →</a></p>
+<h3>Quem tem altas habilidades precisa de apoio?</h3><p>Pode precisar. Ir muito bem em uma área não elimina dificuldades em outra, e é justamente essa combinação que costuma atrasar a identificação. <a href={`${base}pesquisas/dupla-excepcionalidade-identificacao-e-mascaramento/`}>Entenda o conceito e o mascaramento →</a></p>
+<h3>Inteligência artificial ajuda estudantes 2e?</h3><p>A pesquisa ainda é inicial: há poucos estudos com estudantes reais, e eles não permitem concluir que a IA, em geral, melhora resultados. <a href={`${base}pesquisas/inteligencia-artificial-educacao-estudantes-2e-evidencias/`}>Veja o que a evidência realmente demonstra →</a></p></section>
+<section><h2>Para quem é este site</h2><p>Para famílias, educadores, profissionais e qualquer pessoa curiosa — típica ou neurodivergente — que queira entender o tema com base em ciência, sem sensacionalismo. O 2ex-lab não faz diagnóstico, não indica tratamento e não substitui avaliação profissional.</p></section>
+<section><h2>Leia a seguir</h2><ol><li><a href={`${base}pesquisas/dupla-excepcionalidade-identificacao-e-mascaramento/`}>Conceitos de dupla excepcionalidade e mascaramento</a></li><li><a href={`${base}pesquisas/coocorrencia-autismo-tdah-estimativas-e-diagnostico/`}>Autismo e TDAH: estimativas e diagnóstico</a></li><li><a href={`${base}pesquisas/`}>Todas as pesquisas publicadas</a></li></ol></section>
+<section><h2>Apoie se puder</h2><p>Este conteúdo é gratuito e independente. Se ele te ajudou, considere apoiar a continuidade do 2ex-lab pelo Pix. O apoio é voluntário e não influencia conclusões nem decisões editoriais. <a href={`${base}sobre/#apoie`}>Apoiar o 2ex-lab →</a></p></section>
+</main></BaseLayout>
+<style>
+.page{min-height:75vh;max-width:820px}h1{font:800 clamp(40px,6vw,68px)/1.08 Inter;letter-spacing:-.07em;margin:20px 0 45px}h1 em{color:var(--accent);font-style:normal}section{padding:25px 0;border-top:1px solid var(--line)}h2{font:700 23px Inter}h3{font:700 17px Inter;margin:26px 0 6px}p,li{color:var(--muted);font-size:15px;line-height:1.9}a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}ol{padding-left:22px}
+</style>

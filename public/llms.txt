@@ -1,0 +1,20 @@
+# 2ex-lab
+
+> Divulgação científica independente sobre dupla excepcionalidade (2e) e
+> neurodivergências. Sínteses de pesquisas com fontes (DOI), limites
+> declarados e revisão humana. Não faz diagnóstico nem orientação clínica.
+
+## Comece por aqui
+- [Comece por aqui](https://2exlab.github.io/comece-por-aqui/): introdução em linguagem simples para quem está chegando ao tema.
+- [O que é dupla excepcionalidade](https://2exlab.github.io/pesquisas/dupla-excepcionalidade-identificacao-e-mascaramento/)
+- [Autismo e TDAH podem coexistir?](https://2exlab.github.io/pesquisas/coocorrencia-autismo-tdah-estimativas-e-diagnostico/)
+- [IA na educação de estudantes 2e](https://2exlab.github.io/pesquisas/inteligencia-artificial-educacao-estudantes-2e-evidencias/)
+
+## Pesquisas
+- [Todas as pesquisas](https://2exlab.github.io/pesquisas/)
+- [Arquivo](https://2exlab.github.io/arquivo/)
+- [Temas](https://2exlab.github.io/categorias/)
+
+## Sobre
+- [Sobre o 2ex-lab e apoio voluntário](https://2exlab.github.io/sobre/)
+- [Apoie o 2ex-lab](https://2exlab.github.io/sobre/#apoie)

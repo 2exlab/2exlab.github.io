@@ -34,6 +34,7 @@ const path = Astro.url.pathname;
     <header class="site-header"><div class="header-inner">
       <a class="brand" href={base} aria-label="2ex-lab — página inicial"><img class="brand-mark" src={`${base}logo-2ex-lab.svg`} alt="" width="40" height="40" decoding="async" /></a>
       <nav aria-label="Navegação principal">
+        <a href={`${base}comece-por-aqui/`} aria-current={path.startsWith('/comece-por-aqui/') ? 'page' : undefined}>Comece por aqui</a>
         <a href={`${base}pesquisas/`} aria-current={path.startsWith('/pesquisas/') ? 'page' : undefined}>Pesquisas</a>
         <a href={`${base}arquivo/`} aria-current={path.startsWith('/arquivo/') ? 'page' : undefined}>Arquivo</a>
         <a href={`${base}categorias/`} aria-current={path.startsWith('/categorias/') ? 'page' : undefined}>Temas</a>
