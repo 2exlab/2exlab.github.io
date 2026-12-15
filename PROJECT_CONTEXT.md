@@ -77,7 +77,7 @@ Atualize este arquivo somente quando houver mudança duradoura no objetivo, arqu
 
 ## Produção audiovisual — diretriz vigente (2026-12-03)
 
-A produção audiovisual é uma frente editorial própria, submetida ao rigor científico e aos pilares D-008. Cada peça parte de pergunta central, público definido, promessa editorial honesta e dossiê de evidências; deve acrescentar valor narrativo e visual, sem ser mera leitura de artigo ou reação a tendências. Formato e duração são escolhidos caso a caso. A identidade deve ser moderna, minimalista e sofisticada, com infográficos verificáveis e acessibilidade planejada desde o roteiro. NotebookLM/Video Overview é opção de apoio, não padrão obrigatório nem fonte de autoridade. Primeiro validar um episódio principal; Shorts são derivados apenas quando autônomos; podcast/Spotify fica para etapa posterior. Toda peça exige revisão humana própria e autorização explícita antes de publicar/agendar. Investimento financeiro permanece zero. Norma detalhada: [docs/audiovisual-editorial.md](docs/audiovisual-editorial.md).
+A produção audiovisual é uma frente editorial própria, submetida ao rigor científico e aos pilares D-008. Cada episódio parte de pergunta central, público, promessa editorial honesta e dossiê verificado. Fluxo vigente D-028: pacote editorial → áudio/narração no NotebookLM → MP4 único no BiepBop → revisão humana integral → importação do MP4 no vidIQ → rascunho YouTube Privado → aprovação explícita do rascunho → envio e conferência. Preferência de duração: 10–12 minutos; teto interno de 13min30s, sempre abaixo de 15 minutos. Preservar o audiocast visual e os templates aprovados; não alterar HyperFrames já validado. Nenhuma publicação pública ou agendamento sem autorização específica. Investimento zero. Norma: [docs/audiovisual-editorial.md](docs/audiovisual-editorial.md) e [docs/youtube/WORKFLOW.md](docs/youtube/WORKFLOW.md).
 
 
 ## Esteira científica compartilhada — D-011; fluxo audiovisual específico — D-021
@@ -88,9 +88,7 @@ O pacote contém somente metadados bibliográficos, identificadores, links, prov
 
 A documentação e o sincronizador local da API oficial Gemini Notebook (PR #60) permanecem no repositório como histórico técnico, mas **OAuth, sincronização por API e ingestão automatizada não fazem parte do fluxo audiovisual vigente**. Não configurar nem executar essa integração sem nova decisão expressa do fundador.
 
-**Fluxo operacional vigente — D-021 (2026-12-06):** a esteira editorial prepara o pacote completo; o fundador gera o vídeo diretamente no Gemini Notebook, inclusive vídeos longos/documentários quando a pauta exigir; a direção de arte aprovada pelo 2ex-lab deve ser preservada; o upload é manual pelo YouTube Studio com visibilidade **Privado**, sem agendamento; após a avaliação humana inicial, vidIQ é usado para otimizar título, descrição, tags, palavras-chave e metadados, sempre subordinado ao pacote editorial e às fontes. O vídeo permanece privado até autorização explícita para publicação ou agendamento. vidIQ não gera nem envia o vídeo.
-
-Não há upload automatizado, Vercel ou nova integração neste fluxo. Investimento financeiro permanece zero e D-014 continua proibindo copiar abstracts/resumos e textos integrais de terceiros. Nenhum vídeo é publicado sem revisão humana e autorização explícita.
+**Fluxo operacional vigente — D-028 (2026-12-15):** NotebookLM gera o áudio/narração; BiepBop gera um único MP4 a partir desse áudio; o fundador revisa integralmente o arquivo; após aprovação, o MP4 é importado no vidIQ, um rascunho YouTube Privado é preparado e apresentado para aprovação; somente então o envio é iniciado. A conta @2exlab está conectada e autorizada a publicar, mas o primeiro ciclo MP4→vidIQ→YouTube ainda não foi executado/validado. Não confundir importação na biblioteca vidIQ com upload ao YouTube. YouTube Studio é contingência manual. Publicação pública/agendamento depende de autorização explícita posterior. Investimento zero e D-014 permanecem obrigatórios.
 
 ## Princípio editorial permanente — paralelo ciência e tecnologia (D-012)
 
@@ -114,11 +112,12 @@ Normas: docs/distribution-measurement.md, docs/reader-privacy-and-participation.
 A biblioteca /recursos/ também reúne uma seleção inicial, sem comissão, de recursos de acessibilidade documentados oficialmente: Reading mode no Android, recursos de acessibilidade do Windows 11 e Falar Conteúdo da Tela/Seleção no iPhone. Requisitos, limitações e lacunas de privacidade estão registrados em docs/resource-evaluation.md; não há alegação de testes práticos ou eficácia clínica.
 
 
-## YouTube — regra operacional vigente (D-025, 2026-12-14)
+## YouTube — regra operacional vigente (D-028, 2026-12-15)
 
 - Pasta canônica exclusiva: docs/youtube/ (README, regras editoriais/visuais, fluxo, modelo de pacote e registro por vídeo).
 - Formato visual: audiocast minimalista, com o áudio como protagonista e os vídeos recentes avaliados pelo fundador como referência. Evitar excesso de animação, B-roll, slides e infográficos sem justificativa editorial.
 - Duração dos vídeos principais: sempre inferior a 15 minutos, com margem de segurança.
-- Fluxo: pacote científico/editorial → Gemini Notebook/NotebookLM → aprovação humana do arquivo → vidIQ para metadados/tags e upload ao YouTube em modo Privado → conferência do upload/metadados → autorização explícita para publicar ou agendar.
-- A aprovação do vídeo autoriza avançar para preparação/upload privado; não autoriza publicação pública.
-- docs/youtube/ prevalece sobre instruções antigas conflitantes de upload manual pelo YouTube Studio. Investimento zero e revisão humana permanecem obrigatórios.
+- Fluxo: pacote editorial → áudio no NotebookLM → MP4 único no BiepBop → revisão integral → importação no vidIQ → rascunho YouTube Privado → aprovação explícita do rascunho → envio → conferência de URL e visibilidade.
+- Duração preferida de 10–12 minutos, teto interno de 13min30s, sempre abaixo de 15 minutos.
+- A conta @2exlab está conectada ao vidIQ com `canPublish=true`; o primeiro envio real do MP4 ainda precisa ser testado. YouTube Studio é contingência, não método padrão.
+- Aprovação do vídeo e do rascunho privado não autorizam publicação pública/agendamento. Investimento zero e revisão humana permanecem obrigatórios.
