@@ -1,4 +1,12 @@
 
+
+## 2026-12-15 — GEO e linguagem simples (rascunho para revisão)
+
+- Adicionado `public/llms.txt` com resumo do projeto e links de entrada para leitores e sistemas de IA.
+- Nova página `/comece-por-aqui/` em linguagem simples para quem está chegando ao tema da dupla excepcionalidade, com três perguntas frequentes e links para os textos completos.
+- Link "Comece por aqui" na navegação principal e rota incluída no sitemap.
+- Sem analytics novo e sem alteração nos artigos; o bloco de apoio Pix ao fim dos artigos já existia e foi mantido.
+- Alteração em PR rascunho; integração e deploy dependem de revisão e autorização do fundador.
 ## 2026-12-14 — D-025: manual exclusivo do YouTube, audiocast e upload via vidIQ
 
 - Criada a pasta docs/youtube/ com README, regras editoriais/visuais, fluxo operacional, modelo de pacote por episódio e modelo de registro por vídeo.

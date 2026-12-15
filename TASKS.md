@@ -4,6 +4,11 @@
 
 ## Próximas ações
 
+### P1 — GEO e linguagem simples (2026-12-15)
+- [x] Preparar plano de GEO + linguagem simples (llms.txt, página "Comece por aqui", apoio Pix discreto) a partir da medição de 15/12/2026: Search Console com 0 cliques/0 impressões e sitemap reenviado aguardando leitura do Google.
+- [ ] Revisão humana do fundador do texto da página `/comece-por-aqui/` antes de qualquer integração/deploy.
+- [ ] Após integração e deploy autorizados, conferir `/llms.txt` e `/comece-por-aqui/` no ar e acompanhar impressões no Search Console.
+
 ### P1 — Terceira esteira audiovisual: tecnologia, acessibilidade e reviews responsáveis (D-024)
 - [x] Registrar a diretriz editorial proposta em branch isolada: descoberta e avaliação crítica de IA, tecnologias assistivas, acessibilidade, design universal e UX inclusiva, subordinadas à missão científica do 2ex-lab.
 - [x] Definir matriz mínima de avaliação, distinção entre teste prático/análise documental/demonstração do fornecedor, disclosure comercial, independência editorial e restrição de investimento zero.
