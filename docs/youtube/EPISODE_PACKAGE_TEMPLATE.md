@@ -4,7 +4,7 @@
 
 ## Identificação
 - ID interno:
-- Esteira: descobertas científicas / O QUE É? / tecnologia e acessibilidade
+- Esteira: descobertas científicas / O QUE É? (evergreen) / Tecnologia que inclui
 - Título de trabalho:
 - Artigo de origem e URL (se aplicável):
 - Data e versão:
@@ -15,7 +15,7 @@
 - Necessidade:
 - Promessa editorial:
 - O que não pretende demonstrar:
-- Duração-alvo (sempre inferior a 15 minutos):
+- Duração-alvo: preferir 10–12 min; teto interno 13min30s; sempre abaixo de 15 min.
 
 ## Dossiê e evidências
 | Afirmação | Fonte verificável (URL/DOI) | Tipo de evidência | Limitações |
@@ -26,6 +26,8 @@
 - Fontes institucionais:
 - Lacunas/incertezas:
 - Data da verificação:
+- Direitos/licenças verificados:
+- D-014: não copiar abstracts/resumos ou textos integrais de terceiros.
 
 ## Roteiro falado
 - Abertura:
@@ -34,21 +36,23 @@
 - Síntese:
 - Encerramento:
 
-## Direção visual — audiocast minimalista
+## Direção visual — audiocast visual
 - Vídeos de referência:
+- Preset/template BiepBop aprovado:
 - Composição:
 - Elementos permitidos:
 - Elementos a evitar:
 - Texto na tela:
 - Acessibilidade/legibilidade móvel:
+- Preservar HyperFrames já validado? sim/não; detalhes:
 
 ## Instruções de produção
-- Ferramenta:
-- Fontes permitidas para Gemini Notebook/NotebookLM:
+- NotebookLM: gerar áudio/narração usando apenas o pacote autoral:
+- BiepBop: importar áudio e gerar um único MP4:
 - Voz/narração:
-- Instruções visuais:
 - Duração/ritmo:
 - Restrições científicas/editoriais:
+- Exportação MP4 e versão:
 
 ## Metadados preliminares
 - Título:
@@ -63,12 +67,33 @@
 ## Revisão humana
 - [ ] Fontes e roteiro conferidos
 - [ ] Áudio/narração conferidos
-- [ ] Vídeo completo conferido
-- [ ] Audiocast minimalista confirmado
-- [ ] Duração inferior a 15 minutos
+- [ ] Vídeo MP4 completo conferido
+- [ ] Audiocast visual confirmado
+- [ ] Duração dentro do limite
 - [ ] Legendas/acessibilidade conferidas
 - [ ] Direitos/créditos/privacidade conferidos
-- [ ] Metadados conferidos
-- Aprovação do vídeo para upload:
+- [ ] Metadados preliminares conferidos
+- Aprovação do MP4 para upload:
 - Data:
 - Pendências:
+
+## vidIQ — rascunho e envio
+- MP4 importado para biblioteca vidIQ (uploadId):
+- Rascunho YouTube (postId/revision):
+- Canal confirmado (@2exlab):
+- Título/descrição/tags conferidos:
+- Link Pix conferido:
+- Visibilidade inicial Privado:
+- Aprovação explícita do rascunho:
+- Envio iniciado:
+- URL/ID YouTube confirmado:
+- Visibilidade confirmada:
+- Data/hora:
+- Erros/pendências:
+
+## Publicação
+- Estado: privado / agendado / público / cancelado / desconhecido
+- Autorização explícita para publicação/agendamento:
+- Escopo da autorização:
+- Data/hora autorizada:
+- URL pública confirmada:
