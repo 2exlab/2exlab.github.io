@@ -10,6 +10,7 @@ const articles = defineCollection({
     updatedDate: z.coerce.date().optional(),
     authors: z.array(z.string()).default([]),
     category: z.string().min(2),
+    secondaryCategories: z.array(z.string().min(2)).default([]),
     tags: z.array(z.string()).default([]),
     sourceType: z.enum(['original-study', 'systematic-review', 'meta-analysis', 'review', 'dataset', 'preprint', 'report']),
     evidenceStatus: z.enum(['peer-reviewed', 'preprint', 'official-report', 'evidence-uncertain']),

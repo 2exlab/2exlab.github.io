@@ -5,6 +5,7 @@ pubDate: 2026-12-11
 authors:
   - "2ex-lab"
 category: "autismo"
+secondaryCategories: ["tdah"]
 tags:
   - "autismo"
   - "tdah"
@@ -113,6 +114,12 @@ Autismo e TDAH podem coexistir, mas as estimativas sobre essa combinação depen
 A revisão de 2026 oferece uma síntese útil dessa heterogeneidade, mas é uma revisão narrativa estruturada, não uma meta-análise ou revisão sistemática. O estudo EPINED ilustra a importância de distinguir sintomas identificados em triagem de diagnósticos confirmados, sem transformar seus resultados regionais em estimativas universais.
 
 Para o 2ex-lab, a mensagem central é metodológica: reconhecer possíveis sobreposições exige avaliar cada condição com precisão, considerar o funcionamento da pessoa em diferentes contextos e manter explícitos os limites dos instrumentos e das evidências.
+
+## Assista à conversa
+
+Episódio do canal 2ex-lab sobre esta revisão:
+[Autismo e TDAH: interpretar a coexistência sem confundir triagem e diagnóstico](https://youtu.be/ACTU9UJq788).
+A transcrição completa está nas legendas em português do vídeo.
 
 ## Referências
 

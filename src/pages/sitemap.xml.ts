@@ -18,11 +18,12 @@ export const GET: APIRoute = async () => {
   const tagDates = new Map<string, Date>();
 
   for (const article of articles) {
-    const category = article.data.category;
-    categoryCounts.set(category, (categoryCounts.get(category) ?? 0) + 1);
     const articleDate = article.data.updatedDate ?? article.data.pubDate;
-    if (!categoryDates.has(category) || categoryDates.get(category)!.valueOf() < articleDate.valueOf()) {
-      categoryDates.set(category, articleDate);
+    for (const category of [article.data.category, ...(article.data.secondaryCategories ?? [])]) {
+      categoryCounts.set(category, (categoryCounts.get(category) ?? 0) + 1);
+      if (!categoryDates.has(category) || categoryDates.get(category)!.valueOf() < articleDate.valueOf()) {
+        categoryDates.set(category, articleDate);
+      }
     }
     for (const tag of article.data.tags) {
       tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1);

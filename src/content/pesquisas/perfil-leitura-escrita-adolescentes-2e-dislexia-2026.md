@@ -5,6 +5,7 @@ pubDate: 2026-12-11
 authors:
   - "2ex-lab"
 category: "dislexia-e-aprendizagem"
+secondaryCategories: ["altas-habilidades-superdotacao"]
 tags:
   - "dupla-excepcionalidade"
   - "altas-habilidades"

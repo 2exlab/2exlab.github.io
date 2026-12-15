@@ -10,7 +10,7 @@ export function getStaticPaths() {
 }
 const { slug } = Astro.params;
 const { title } = Astro.props;
-const articles = await getCollection('articles', ({data}) => data.editorialStatus === 'published' && data.category === slug);
+const articles = await getCollection('articles', ({data}) => data.editorialStatus === 'published' && (data.category === slug || data.secondaryCategories.includes(slug ?? '')));
 const robots = articles.length >= 2 ? 'index,follow,max-image-preview:large' : 'noindex,follow';
 ---
 <BaseLayout title={`${title} | 2ex-lab`} description={`Pesquisas e sínteses científicas sobre ${title}, dupla excepcionalidade e neurodivergências.`} robots={robots}>

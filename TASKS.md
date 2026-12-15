@@ -4,6 +4,12 @@
 
 ## Próximas ações
 
+### P1 — Temas secundários e sincronia site × YouTube (quinta 17/12/2026)
+- [x] Preparar em branch e PR draft o campo opcional `secondaryCategories`, preenchendo TDAH, Tecnologias assistivas/IA e Altas habilidades sem texto novo (temas vazios de 11 para 8) e adicionando o bloco "Assista à conversa" aos artigos de autismo/TDAH e IA × 2e.
+- [x] Manter os 8 temas restantes visíveis "em expansão editorial" nesta mudança (menor alteração, reversível; ocultar seria mudança separada).
+- [ ] Revisão humana do fundador e aprovação do PR; merge somente com autorização explícita.
+- [ ] Conferir build/check do PR e, após eventual merge, executar deploy somente com autorização específica. Build/check locais não foram executados nesta preparação.
+
 ### P1 — Terceira esteira audiovisual: tecnologia, acessibilidade e reviews responsáveis (D-024)
 - [x] Registrar a diretriz editorial proposta em branch isolada: descoberta e avaliação crítica de IA, tecnologias assistivas, acessibilidade, design universal e UX inclusiva, subordinadas à missão científica do 2ex-lab.
 - [x] Definir matriz mínima de avaliação, distinção entre teste prático/análise documental/demonstração do fornecedor, disclosure comercial, independência editorial e restrição de investimento zero.
