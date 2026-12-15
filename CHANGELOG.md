@@ -292,4 +292,5 @@
 - Sistema de design e arquivos operacionais atualizados.
 - Build do PR aprovado (GitHub Actions #714); escala final aprovada pelo fundador: 68 × 68 px no desktop e 60 × 60 px no celular.
 - PR #88 integrado à `main` em 2026-12-14 (commit `03724d0a0e687ad660d123384aacc5fd7b7f99ef`).
-- Build da `main` acionado automaticamente; verificação da propagação no GitHub Pages permanece pendente na conferência operacional.
+- Publicação executada em 2026-12-15 pelo workflow `Deploy 2ex-lab to GitHub Pages`, run [#49426751683](https://github.com/2exlab/2exlab.github.io/actions/runs/49426751683); jobs `build` e `deploy` concluídos com sucesso.
+- O gatilho `push` foi habilitado temporariamente apenas para cumprir a publicação autorizada e removido após o deploy. A publicação permanece exclusivamente manual.
