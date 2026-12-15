@@ -248,7 +248,8 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] Ajustar a logo do cabeçalho para 40 × 40 px, equivalente à altura do botão Acessibilidade.
 - [x] Fechar o painel de acessibilidade ao clicar fora ou pressionar Escape, devolvendo o foco ao controle de abertura no fechamento por teclado.
 - [x] Ajustar o enquadramento do favicon oficial para ampliar a área ocupada pelo símbolo em tamanhos pequenos, preservando desenho, cores e transparência.
-- [x] Validar o build do HEAD do PR #89: GitHub Actions #727, incluindo diagnósticos Astro/TypeScript, build Astro e validação de páginas/links internos.
+- [x] Validar o build do HEAD do PR #89: GitHub Actions #729, incluindo diagnósticos Astro/TypeScript, build Astro e validação de páginas/links internos.
 - [x] Receber aprovação do fundador para a prévia visual estática desktop/mobile.
-- [ ] Realizar revisão final do comportamento no navegador antes de integrar; a prévia aprovada não substitui teste interativo em ambiente executável.
-- [ ] Integrar o PR #89 somente após autorização explícita; publicação permanece separada e depende de autorização própria.
+- [x] Integrar o PR #89 à `main` por squash em 2026-12-15 (commit `bf3c971ba8c93276036499f91da7946381eb5f9c`).
+- [ ] Realizar revisão interativa final do comportamento no navegador; a prévia estática e o build não substituem teste funcional em ambiente executável.
+- [ ] Executar deploy manual somente após revisão final e autorização explícita específica; nenhuma publicação foi realizada nesta integração.
