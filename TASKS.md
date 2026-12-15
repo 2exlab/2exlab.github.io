@@ -241,4 +241,4 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] Registrar uso, acessibilidade e arquivos canônicos no sistema de design e DECISIONS.md.
 - [x] Validar build do PR (GitHub Actions #714), conferir favicon, cabeçalho/rodapé nos três temas e revisar responsividade visual com o fundador.
 - [x] Integrar PR #88 à `main` após autorização explícita (commit `03724d0a0e687ad660d123384aacc5fd7b7f99ef`).
-- [ ] Confirmar conclusão do build da `main` e propagação no GitHub Pages; conferir logo e favicon publicados.
+- [x] Confirmar build e deploy do GitHub Pages no run #112 (15/12/2026); jobs `build` e `deploy` concluídos com sucesso. Gatilho `push` temporário removido após a publicação; deploy voltou a ser exclusivamente manual.
