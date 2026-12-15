@@ -8,7 +8,8 @@
 - [x] Encerrar PR #87 como obsoleto; a logo SVG e os refinamentos estão integrados pelos PRs #88 e #89.
 - [x] Abrir PR #93 em draft para reconciliar D-028, os modelos operacionais e a arquitetura de playlists.
 - [x] Corrigir a falha inicial dos testes: o gerador não explicitava a expressão `visibilidade Privado` esperada pelo contrato; correção registrada no commit `7b596f88`.
-- [ ] Reexecutar CI após a correção; a PR permanece draft e não há confirmação de checks verdes no HEAD atual.
+- [x] CI no HEAD `3d7f3829`: testes científicos/editoriais e build do site concluídos com sucesso (workflows #103 e #746).
+- [ ] Manter PR #93 em draft até reconciliar a sobreposição com PR #82; não integrar antes da revisão humana.
 - [ ] Reconciliar PR #82 com PR #93. PR #82 contém o pacote video-first “O Paradoxo da Dupla Excepcionalidade” e o fluxo NotebookLM → BiepBop → vidIQ; CI reporta sucesso, mas a branch está com conflitos em relação à main.
 - [ ] PR #83 permanece draft: a biblioteca de pacotes de áudio não está completa enquanto os textos integrais originais não forem recuperados.
 - [ ] PR #86 permanece draft: pacote do Episódio 02 sobre processamento sensorial exige revisão humana antes de qualquer geração.
