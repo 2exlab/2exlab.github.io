@@ -1,10 +1,10 @@
 # 2ex-lab | Episódio 01 — Duas excepcionalidades, uma pessoa
-> **Registro histórico:** este pacote foi preparado para o fluxo anterior de Video Overview no NotebookLM. O procedimento operacional atual é NotebookLM para áudio/narração → BiepBop para MP4 → revisão integral → vidIQ para rascunho e envio privado (D-028). Não usar as instruções antigas de Video Overview ou YouTube Studio como fluxo vigente.
+> **Registro histórico/experimental:** este pacote foi preparado para um fluxo anterior centrado no NotebookLM/Video Overview e **não** é o procedimento de produção canônico. O fluxo vigente é o de `docs/youtube/` (D-028, reescrita em 15/12/2026): produção no padrão aprovado A1+B4, upload Privado pelo YouTube Studio e publicação/agendamento só após revisão e autorização explícita da versão exata; NotebookLM/Gemini Notebook é apenas apoio opcional de pesquisa/roteiro. O dossiê e o roteiro abaixo permanecem como registro histórico reutilizável como pauta/pacote, mediante reverificação das fontes; as instruções de geração abaixo são históricas.
 
 ## Pacote único de fontes e instruções para NotebookLM
 
 **Versão:** 1.0 — 03/12/2026  
-**Uso:** fonte editorial de produção no NotebookLM. Este documento organiza o contexto e orienta a geração; não substitui a leitura das fontes científicas originais nem a revisão humana.  
+**Uso (histórico):** pacote editorial de preparação; não substitui a leitura das fontes científicas originais nem a revisão humana, e não define o fluxo de produção vigente (ver nota acima).  
 **Canal previsto:** YouTube. **Idioma:** português brasileiro. **Custo:** R$ 0.  
 **Estado:** material de preparação; não aprovado para publicação.
 
@@ -122,7 +122,7 @@ A referência-mestra é a imagem enviada pelo fundador em 03/12/2026. Reproduzir
 
 Não usar imagens de adoção nem B-roll de famílias sem relação com o argumento. Criar um diagrama conceitual de um único sistema/pessoa, mostrando a coexistência entre “capacidades” e “dificuldades/necessidades de apoio”. A interseção pode receber o acento âmbar; usar azul-marinho e azul-petróleo na estrutura. Não dividir em duas pessoas nem sugerir que uma dimensão anula a outra. Não usar números nesta cena.
 
-## 7. Prompt para o Video Overview do NotebookLM
+## 7. Prompt para o Video Overview do NotebookLM (histórico/experimental)
 
 Crie um vídeo explicativo em português brasileiro, com tom de documentário científico acessível, rigoroso e humano, sobre “Duas excepcionalidades, uma pessoa: como altas habilidades e dificuldades podem coexistir”.
 
@@ -134,11 +134,11 @@ Siga uma direção de arte única: ilustração editorial científica minimalist
 
 A narração deve ser calma, clara, com pausas entre ideias. O vídeo deve preservar contexto e ressalvas, evitando simplificações e ritmo excessivamente acelerado. Encerrar com a ideia de reconhecer simultaneamente capacidades e necessidades de apoio. Não incluir chamada comercial nem pedido de compra.
 
-### Procedimento operacional vigente — D-021
+### Procedimento histórico — D-021 (substituído pela D-028 reescrita em 15/12/2026)
 
-A inclusão do pacote deve ser manual pela interface do Gemini Notebook; não configurar OAuth, sincronização por API ou automação de ingestão neste fluxo. Após gerar e exportar o vídeo, enviar manualmente pelo YouTube Studio como **Privado**, sem agendamento, para avaliação humana. Somente após a avaliação inicial usar vidIQ para otimizar metadados, sempre subordinado ao pacote editorial e às fontes. Manter privado até autorização explícita do fundador para publicar ou agendar.
+Registro do procedimento da época, mantido para rastreabilidade; não usar como fluxo vigente. O procedimento atual está em `docs/youtube/WORKFLOW.md`.
 
-## 8. Checklist de revisão após a geração
+## 8. Checklist de revisão (registro histórico; aplicar o checklist vigente de `docs/youtube/`)
 
 - [ ] O vídeo responde à pergunta central e não apresenta a 2e como perfil único?
 - [ ] Os conceitos de mascaramento, compensação e identificação tardia estão diferenciados?

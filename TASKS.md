@@ -9,39 +9,40 @@
 - [x] Abrir PR #93 em draft para reconciliar D-028, os modelos operacionais e a arquitetura de playlists.
 - [x] Corrigir a falha inicial dos testes: o gerador não explicitava a expressão `visibilidade Privado` esperada pelo contrato; correção registrada no commit `7b596f88`.
 - [x] CI no HEAD `3d7f3829`: testes científicos/editoriais e build do site concluídos com sucesso (workflows #103 e #746).
-- [ ] Manter PR #93 em draft até reconciliar a sobreposição com PR #82; não integrar antes da revisão humana.
-- [ ] Reconciliar PR #82 com PR #93. PR #82 contém o pacote video-first “O Paradoxo da Dupla Excepcionalidade” e o fluxo NotebookLM → BiepBop → vidIQ; CI reporta sucesso, mas a branch está com conflitos em relação à main.
+- [x] Auditoria de 15/12/2026 constatou que o fluxo canonizado na PR #93 (NotebookLM → BiepBop → vidIQ como importador/publicador) não corresponde ao fluxo real aprovado/executado em 14–15/12/2026; fundador aprovou a reconciliação documental para o fluxo verificado (D-028 reescrita).
+- [ ] Revisão e aprovação do fundador desta PR reconciliada; manter em draft e não integrar antes dessa revisão. Conferir na revisão se `docs/youtube/`, gerador e testes estão alinhados à D-028 (sem exigir strings de ferramenta não comprovada).
+- [ ] PR #82: não integrar como está (conflito com a main, segunda "D-025" e fluxo não verificado). O aproveitável — vídeo independente de artigo — foi incorporado à D-028; resta decidir a duração/formato do pacote “O Paradoxo da Dupla Excepcionalidade” e fechar a PR #82 como substituída após essa decisão.
 - [ ] PR #83 permanece draft: a biblioteca de pacotes de áudio não está completa enquanto os textos integrais originais não forem recuperados.
 - [ ] PR #86 permanece draft: pacote do Episódio 02 sobre processamento sensorial exige revisão humana antes de qualquer geração.
 - [ ] PR #78 permanece draft: não alterar nem integrar mudanças de voz, template, render ou composição HyperFrames sem autorização específica; preservar exatamente o artefato já validado.
 - [ ] PRs Dependabot #79–#81: revisar mudanças e checks antes de qualquer merge.
 - [ ] PR #31 (GA4) permanece draft; não instalar rastreamento sem revisão de privacidade/consentimento.
 
-### P1 — Organização das playlists do YouTube (15/12/2026)
-- [x] Definir a separação editorial entre Descobertas científicas, O QUE É? — Glossário 2e & Neurodiversidade e Tecnologia que inclui em `docs/youtube/PLAYLISTS.md`.
-- [x] Confirmar o canal conectado @2exlab: 0 inscritos, 30 visualizações e 2 vídeos públicos na consulta vidIQ de 15/12/2026.
-- [ ] Inspecionar a lista exata dos vídeos e a associação atual às playlists. A busca de playlists exigia 5 créditos e havia 3 disponíveis; não consumir créditos adicionais nem presumir a composição.
-- [ ] Após inspeção, propor a associação de cada vídeo existente à playlist adequada; não editar/criar/reordenar playlists públicas sem autorização específica.
+### P1 — Playlists do YouTube verificadas (14–15/12/2026)
+- [x] Três playlists públicas criadas e verificadas em 14/12/2026: Descobertas científicas — https://www.youtube.com/playlist?list=PLEEzynsBjVkg (episódio Autismo e TDAH agendado); Tecnologia que inclui — https://www.youtube.com/playlist?list=PLYcNs-mVkMqU (IA v2 pública); O QUE É? — Glossário 2e & Neurodiversidade — https://www.youtube.com/playlist?list=PLAru4_QDo1j4 (pública, vazia, estreia prevista para jan/2027).
+- [x] Estado verificado do canal: IA v2 pública (https://youtu.be/oiNVuz0Lrd8), Short da IA público, episódio Autismo e TDAH (https://youtu.be/ACTU9UJq788) e seu Short agendados para 17/12/2026 às 19h (UTC-3). Métricas de inscritos/visualizações sem fonte verificável não são registradas.
+- [ ] Não editar/criar/reordenar playlists públicas sem autorização específica do fundador.
 
 
 ### P1 — GEO e linguagem simples (2026-12-15)
 - [x] Preparar plano de GEO + linguagem simples (llms.txt, página "Comece por aqui", apoio Pix discreto) a partir da medição de 15/12/2026: Search Console com 0 cliques/0 impressões e sitemap reenviado aguardando leitura do Google.
 - [x] Revisão humana do fundador e aprovação de merge em 15/12/2026, sem deploy.
 - [x] Deploy da main executado no workflow #114 em 15/12/2026; jobs `build` e `deploy` concluídos com sucesso.
-- [ ] Conferir externamente `/llms.txt` e `/comece-por-aqui/` e acompanhar impressões no Search Console; a verificação HTTP independente ainda não foi confirmada.
+- [x] Verificação ao vivo em 15/12/2026, após o deploy #114: `/llms.txt`, `/comece-por-aqui/` e a página do tema TDAH conferidos no ar.
+- [ ] Conferir o Search Console em 22/12/2026 (sitemap reenviado em 15/12/2026, aguardando leitura do Google; não reenviar repetidamente) e acompanhar impressões.
 
 ### P1 — Temas secundários e sincronia site × YouTube (quinta 17/12/2026)
 - [x] Preparar em branch e PR draft o campo opcional `secondaryCategories`, preenchendo TDAH, Tecnologias assistivas/IA e Altas habilidades sem texto novo (temas vazios de 11 para 8) e adicionando o bloco "Assista à conversa" aos artigos de autismo/TDAH e IA × 2e.
 - [x] Manter os 8 temas restantes visíveis "em expansão editorial" nesta mudança (menor alteração, reversível; ocultar seria mudança separada).
-- [ ] Revisão humana do fundador e aprovação do PR; merge somente com autorização explícita.
-- [ ] Conferir build/check do PR e, após eventual merge, executar deploy somente com autorização específica. Build/check locais não foram executados nesta preparação.
+- [x] Revisão e aprovação do fundador em 15/12/2026; PRs #90 e #92 integrados à main.
+- [x] Deploy #114 executado em 15/12/2026 e verificado ao vivo, incluindo a página do tema TDAH listando o artigo de autismo/TDAH.
 
 ### P1 — Terceira esteira audiovisual: tecnologia, acessibilidade e reviews responsáveis (D-024)
 - [x] Registrar a diretriz editorial proposta em branch isolada: descoberta e avaliação crítica de IA, tecnologias assistivas, acessibilidade, design universal e UX inclusiva, subordinadas à missão científica do 2ex-lab.
 - [x] Definir matriz mínima de avaliação, distinção entre teste prático/análise documental/demonstração do fornecedor, disclosure comercial, independência editorial e restrição de investimento zero.
 - [x] Revisão humana do fundador e aprovação do PR documental; integração à main autorizada.
-- [ ] Antes do primeiro episódio, selecionar uma necessidade concreta, verificar acesso gratuito e fontes independentes, preencher a matriz de avaliação e preparar pacote editorial; não comprar nem iniciar trial com cobrança.
-- [ ] Validar no primeiro vídeo se a demonstração, as ressalvas, o disclosure e as alternativas estão claros; manter privado até revisão e autorização explícita.
+- [ ] Antes do primeiro episódio de review, selecionar uma necessidade concreta, verificar acesso gratuito e fontes independentes, preencher a matriz de avaliação e preparar pacote editorial; não comprar nem iniciar trial com cobrança.
+- [ ] Validar no primeiro vídeo de review se a demonstração, as ressalvas, o disclosure e as alternativas estão claros; seguir a D-028 (upload inicial Privado pelo YouTube Studio, publicação só com autorização explícita).
 
 ### P0 — Publicação científica aprovada (2026-12-11)
 - [x] Concluir revisão humana e aprovação editorial individual dos seis artigos preparados nesta rodada.
@@ -49,21 +50,21 @@
 - [x] Integrar o artigo sobre leitura e escrita na adolescência com altas habilidades e dislexia pelo PR #71.
 - [x] Integrar o artigo sobre experiências escolares de adultos autistas com altas habilidades pelo PR #72.
 - [x] Executar o workflow manual de deploy do GitHub Pages no commit `931a12e3753b4284c8cf1009dad0a525f7fe5ba9`; build e deploy concluídos com sucesso na execução [#48810812433](https://github.com/2exlab/2exlab.github.io/actions/runs/48810812433), incluindo validação das páginas/links internos e submissão do sitemap ao IndexNow.
-- [ ] Verificar por requisição externa as seis URLs públicas e o sitemap; a tentativa nesta sessão falhou por indisponibilidade de resolução DNS no ambiente, portanto a disponibilidade pública ainda não foi confirmada independentemente.
+- [x] Verificação externa pendente desde 11/12/2026 superada pelos deploys posteriores; em 15/12/2026 o deploy #114 foi verificado ao vivo (/llms.txt, /comece-por-aqui/, tema TDAH). Sem afirmação de verificação individual das seis URLs de 11/12.
 - [ ] Executar nova descoberta real pelo workflow [Discover scientific literature](https://github.com/2exlab/2exlab.github.io/actions/workflows/discover-research.yml), selecionando `main` e clicando em **Run workflow**; o conector disponível não oferece `workflow_dispatch`.
  
-### P0 — Fluxo audiovisual vigente: NotebookLM → BiepBop → vidIQ (D-028)
+### P0 — Fluxo audiovisual verificado (D-028, reconciliado em 15/12/2026)
 
-- [x] Consolidar o fluxo aprovado: pacote editorial → áudio/narração no NotebookLM → MP4 único no BiepBop → revisão humana integral → vidIQ para rascunho e envio privado.
-- [x] Confirmar a conta @2exlab conectada ao vidIQ e com permissão `canPublish=true` (consulta de 15/12/2026).
-- [x] Verificar a semântica das ferramentas: `vidiq_video_upload` importa o MP4 para a biblioteca vidIQ; `vidiq_social_post_draft_create` cria o rascunho YouTube; `vidiq_social_post_publish` inicia o envio após aprovação do rascunho.
-- [ ] Executar o primeiro teste real de transferência de um MP4 BiepBop para a biblioteca vidIQ; não publicar nem alterar vídeo sem autorização específica.
-- [ ] Preparar rascunho YouTube com título, descrição, tags, link de apoio Pix e visibilidade Privado; apresentar a versão exata ao fundador.
-- [ ] Após aprovação explícita do rascunho, iniciar o envio e confirmar URL, canal e visibilidade Privado.
-- [ ] Só tornar público ou agendar após autorização explícita, específica e posterior.
-- [ ] Registrar o resultado do primeiro ciclo em `docs/youtube/VIDEO_LOG_TEMPLATE.md`.
+- [x] Fluxo real aprovado/executado em 14–15/12/2026 registrado na D-028: pauta e pacote/dossiê com fontes verificadas (artigo opcional) → produção no padrão A1+B4 (vozes quentes/lentas, espectro em camadas reativo, fundo preto, "2ex-lab" e título no topo, 2560×1440, legendas SRT separadas revisadas, pronúncia "two ex lab", áudio em torno de -14 LUFS, abaixo de 15 minutos) + 1 Short derivado por episódio → revisão humana integral → upload inicial Privado pelo YouTube Studio → publicação/agendamento só com autorização explícita do fundador para a versão exata.
+- [x] Papéis corrigidos: vidIQ = pesquisa, SEO, títulos, metadados e analytics (upload/publicação pelo vidIQ não comprovado); NotebookLM/Gemini Notebook = apoio opcional de roteiro/pesquisa; BiepBop = experimental, não obrigatório nem validado.
+- [x] IA v2 pública (https://youtu.be/oiNVuz0Lrd8) e Short da IA público; episódio Autismo e TDAH (https://youtu.be/ACTU9UJq788) e seu Short agendados para 17/12/2026 às 19h (UTC-3), com legendas em português, tags e linha de apoio Pix (D-026).
+- [ ] Estreia de 17/12/2026 às 19h (UTC-3): conferir episódio + Short no ar e na playlist Descobertas científicas.
+- [ ] Verificação avançada do YouTube pendente (sem pressão sobre o fundador); enquanto pendente, comentário fixado, links clicáveis e vídeo relacionado do Short ficam bloqueados.
+- [ ] Somente se o fundador quiser: teste controlado futuro da capacidade alegada de publicação pelo vidIQ (vídeo de teste Privado, custo em créditos registrado) antes de qualquer mudança de procedimento. Até lá, YouTube Studio é o procedimento de upload e agendamento.
+- [ ] Decidir duração/formato do pacote “O Paradoxo da Dupla Excepcionalidade” (origem PR #82) dentro do limite abaixo de 15 minutos da D-028.
+- [ ] Em cada episódio: retirar do ar = tornar Privado, nunca excluir; comentários só com aprovação do fundador; registrar o ciclo em `docs/youtube/VIDEO_LOG_TEMPLATE.md`.
 
-**Histórico:** os passos antigos de geração de vídeo no Gemini Notebook e upload padrão pelo YouTube Studio (D-021) foram substituídos por D-028. O pacote NotebookLM do Episódio 01 permanece como referência histórica; Video Overview não é etapa obrigatória.
+**Histórico:** D-021 e as partes da D-025 que presumiam upload pelo vidIQ ficam como histórico com nota de substituição (D-028). O pacote NotebookLM do Episódio 01 é referência histórica; Video Overview não é etapa obrigatória.
 
 
 ### P0 — Esteira científica integrada ao NotebookLM (D-011)
@@ -84,9 +85,9 @@
 - [x] Executar o ponto de entrada real do gerador com os metadados selecionados de Lesecq; validar DOI/PMID/PMCID, proveniência, links, licença não verificada, conflito entre datas, ausência de conteúdo protegido e portões de publicação. Teste de integração aprovado na suíte de 39 testes e build do PR #60: [execução #47259879103](https://github.com/2exlab/2exlab.github.io/actions/runs/47259879103).
 - [x] Corrigir o gerador para preservar conflitos bibliográficos no pacote; o conflito entre publicação online (2026-10-15) e fascículo (2026-11) não pode desaparecer.
 - [x] Implementar o sincronizador local para a API oficial Gemini Notebook: envia apenas o pacote autoral e o artigo próprio do 2ex-lab; dry-run por padrão; sem token em GitHub Actions; D-014 preservada (PR #60).
-- [x] Não executar a configuração OAuth nem a sincronização por API no fluxo audiovisual atual; substituídas pelo procedimento manual D-021.
-- [x] Registrar que a geração do vídeo ocorre diretamente na interface do Gemini Notebook, conforme D-021; a geração real permanece na tarefa P0 específica acima.
-- [x] Registrar revisão humana e autorização explícita como portões obrigatórios; execução de cada episódio permanece na tarefa P0 D-021.
+- [x] Não executar a configuração OAuth nem a sincronização por API no fluxo audiovisual atual (D-028); NotebookLM é apenas apoio opcional de roteiro/pesquisa.
+- [x] Registro histórico: à época da D-021, previa-se gerar o vídeo na interface do Gemini Notebook; substituído pela produção no padrão A1+B4 da D-028.
+- [x] Registrar revisão humana e autorização explícita como portões obrigatórios; execução de cada episódio permanece na tarefa P0 da D-028 acima.
 - [x] Garantir que o mesmo conjunto de dossiês e fontes alimente artigo e vídeo por meio de um pacote Markdown único, sem duplicar a pesquisa.
 - [x] Manter revisão humana e autorização explícita antes de qualquer publicação; o pacote e o workflow não publicam nem agendam conteúdo.
 
@@ -126,7 +127,7 @@
 ### P1 — SEO e indexação
 - [x] Confirmar no código canonical, metadados sociais, robots, sitemap e RSS.
 - [x] Conferir a lógica de inclusão de artigos publicados e URLs canônicas no sitemap.
-- [ ] Consultar cobertura/indexação no Google Search Console e Bing Webmaster Tools.
+- [ ] Conferir cobertura/indexação no Search Console em 22/12/2026 (sitemap reenviado em 15/12/2026, aguardando leitura); Bing Webmaster Tools sem data definida.
 
 ### P1 — Higiene de pull requests e governança
 - [x] Encerrar PRs #23 e #24 como supersedidos: as regras de tendências, metadados e revisão humana já estão na `main`.
@@ -147,7 +148,7 @@
 
 ### P1 — Distribuição, monetização ética e participação (D-023, 2026-12-11)
 
-- [x] Recuperar o estado do Search Console, GA4 e YouTube: 0 cliques/impressões GSC nos últimos 28 dias; URLs prioritárias desconhecidas pelo Google; GA4 configurado administrativamente, mas sem tag no site; canal YouTube @2exlab sem vídeos/inscritos/visualizações na consulta.
+- [x] Recuperar o estado do Search Console, GA4 e YouTube em 11/12/2026: 0 cliques/impressões GSC nos últimos 28 dias; URLs prioritárias desconhecidas pelo Google; GA4 configurado administrativamente, mas sem tag no site; canal @2exlab ainda sem vídeos públicos naquela data (fotografia histórica, superada em 14–15/12/2026).
 - [x] Manter PR #31 (GA4) em draft; não instalar rastreamento sem revisão de privacidade/consentimento.
 - [x] Criar biblioteca /recursos/ com recursos de acessibilidade documentados oficialmente, sem comissão, e espaço dinâmico para recomendações ligadas a artigos publicados; ampliar schema para registrar adequação, acessibilidade, privacidade, custo, limitações e evidência.
 - [x] Pesquisar três conjuntos de recursos gratuitos/nativos (Android Reading mode, Windows 11 Accessibility, iPhone Speak Screen/Selection), registrar requisitos, limites e privacidade em docs/resource-evaluation.md; não atribuir eficácia clínica nem declarar testes práticos não realizados.
@@ -156,15 +157,16 @@
 - [x] Adicionar CTA de participação, compartilhamento Bluesky e cópia de link nos artigos; adicionar links institucionais e novas rotas ao sitemap.
 - [x] Registrar baseline e rotina mínima em docs/distribution-measurement.md; atualizar política de monetização e padrão Evergreen.
 - [x] CI do PR validado na execução #633 (commit 63125cad): testes offline, Astro/TypeScript, build e validação de páginas/links internos concluídos com sucesso.
-- [x] Integrar PR #76 por squash em 2026-12-11 (merge commit `190480c7d283ff29f4d4e63933948612d9a403d2`); build da `main` aprovado na execução [#48840990398](https://github.com/2exlab/2exlab.github.io/actions/runs/48840990398). Deploy manual não executado.
-- [ ] Revisão humana final do conteúdo, leitura em dispositivo móvel e navegação por teclado/contraste antes do próximo deploy manual.
-- [ ] Conferir no Search Console se https://2exlab.github.io/sitemap.xml já está submetido/processado; se não, submeter uma única vez e acompanhar o estado.
-- [ ] Reinspecionar homepage, páginas centrais e artigos prioritários após o Google processar o sitemap.
+- [x] Integrar PR #76 por squash em 2026-12-11 (merge commit `190480c7d283ff29f4d4e63933948612d9a403d2`); build da `main` aprovado na execução [#48840990398](https://github.com/2exlab/2exlab.github.io/actions/runs/48840990398). O deploy posterior da main foi executado no workflow #114 em 15/12/2026 e verificado ao vivo.
+- [ ] Revisão interativa final do conteúdo, leitura em dispositivo móvel e navegação por teclado/contraste (deploy #114 já executado e verificado ao vivo em 15/12/2026; esta revisão não bloqueia retroativamente aquele deploy).
+- [x] Sitemap reenviado ao Search Console em 15/12/2026 (status ainda “couldn't fetch” minutos depois; Google ainda não havia lido).
+- [ ] Conferir o Search Console em 22/12/2026; não reenviar o sitemap repetidamente.
+- [ ] Reinspecionar homepage, páginas centrais e artigos prioritários após a conferência de 22/12/2026 e o processamento do sitemap pelo Google.
 - [x] Pesquisar programas de afiliados compatíveis com Brasil: Awin (inscrição publisher gratuita, programas individuais sujeitos a aprovação), Amazon Associados (três vendas qualificadas em 180 dias; adiar candidatura) e Hotmart (cadastro gratuito, seleção de produtos exige diligência reforçada). Relatório em docs/affiliate-programs-research.md; nenhuma conta ou dado financeiro foi enviado.
 - [ ] Após indexação e sinais iniciais de audiência, reavaliar a candidatura à Awin e programas específicos; não aderir a produtos genéricos.
 - [ ] Selecionar os primeiros recursos apenas após avaliação individual de utilidade, evidência, acessibilidade, privacidade, custo e alternativas; não inventar recomendações ou links comissionados.
 - [ ] Validar demanda antes de desenvolver produtos digitais próprios ou publicar ofertas de serviços; manter serviços clínicos fora do escopo.
-- [ ] Atualizar o baseline mensal após surgirem dados orgânicos e vídeos públicos; nenhuma publicação audiovisual sem seguir D-021.
+- [ ] Atualizar o baseline mensal após surgirem dados orgânicos; vídeos públicos/agendados já existem (14–15/12/2026) e nenhuma publicação audiovisual ocorre sem seguir a D-028.
 
 ## Bloqueios e dependências
 - Qualquer mudança com custo depende de autorização expressa.
@@ -192,15 +194,9 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [ ] Reavaliar antispam e verificação de arquivos caso o site passe a aceitar dados ou uploads de visitantes.
 
 
-### P2 — Diretriz e primeiro ciclo audiovisual (D-010)
+### P2 — Diretriz e primeiro ciclo audiovisual (D-010, histórico)
 - [x] Registrar diretriz audiovisual integrada à D-008, com pesquisa, narrativa, linguagem visual, acessibilidade, ferramentas e revisão humana.
-- [ ] Escolher a pauta do Episódio 01 após triagem editorial e pesquisa científica atualizada.
-- [ ] Montar dossiê de evidências e definir pergunta central, público, promessa e arco narrativo.
-- [ ] Preparar roteiro autoral e plano visual/storyboard com fontes verificáveis.
-- [ ] Escolher formato e ferramenta após avaliar adequação, custo zero, privacidade e exportação; não presumir Video Overview como padrão.
-- [ ] Revisar roteiro, peça audiovisual, legendas, thumbnail e descrição; registrar revisão humana.
-- [ ] Obter autorização explícita do fundador antes de publicar ou agendar o episódio no YouTube.
-- [ ] Avaliar esforço, qualidade e dados disponíveis após o primeiro episódio antes de derivar Shorts ou iniciar podcast/Spotify.
+- [x] Fila inicial do primeiro ciclo superada pela operação real de 14–15/12/2026 (IA v2 pública + Short; Autismo e TDAH + Short agendados) sob a D-028; os passos genéricos de pauta/dossiê/roteiro/revisão/autorização valem por episódio na tarefa P0 da D-028. Podcast/Spotify não iniciado.
 
 ### P0 — Aplicação editorial do princípio ciência ↔ tecnologia (D-012)
 
@@ -214,18 +210,15 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] Definir a direção de arte-base: azul-marinho profundo, azul-petróleo, âmbar; estética editorial científica minimalista e sofisticada; continuidade visual baseada na imagem-mestra do fundador.
 - [x] Registrar regras de consistência visual e acessibilidade em docs/audiovisual-editorial.md.
 - [x] Registrar o estado de continuidade conhecido da versão de trabalho (2min19s, 1920×1080, narração em português; registro histórico, artefato não revalidado neste ambiente) em docs/video-ep01-production.md.
-- [ ] Reinspecionar o arquivo MP4 atual e substituir o B-roll inadequado no trecho aproximado 01:01–01:13 por diagrama conceitual fiel ao tema 2e.
+- [x] Item do artefato antigo do Episódio 01 superado pelo padrão aprovado A1+B4 (fundo preto, espectro em camadas) da D-028; não retomar o MP4 antigo sem pedido do fundador.
 - [x] Confirmar a fonte e o contexto dos percentuais 60% e 7%: Maki et al. (2026), proporção de estudos revisados, não prevalência populacional. Sincronização final de fala/imagem/legenda permanece pendente.
 - [ ] Extrair códigos HEX e características exatas de traço, geometria, textura e tipografia da imagem-mestra quando o arquivo estiver disponível no pacote de produção.
-- [ ] Revisar novamente vídeo completo, áudio, legendas, créditos, descrição e thumbnail; registrar revisão humana.
-- [ ] Obter aprovação explícita do fundador antes de publicar/agendar no YouTube.
+- [x] Revisão/aprovação daquele artefato antigo superadas; revisão humana e autorização explícita valem por episódio na D-028.
 
 ### P1 — NotebookLM: Episódio 01
 - [x] Consolidar em um único pacote Markdown a pauta, dossiê de evidências, roteiro falado inicial, direção de arte e prompt do Video Overview: docs/notebooklm-ep01-source-pack.md.
 - [x] Incluir quatro revisões científicas com DOI/URLs e limites de generalização; contextualizar os percentuais 60% e 7% como proporções de estudos da revisão de Maki et al. (2026).
-- [ ] Fundador importar as quatro fontes científicas e o pacote editorial no notebook 2ex-lab | Produção YouTube.
-- [ ] Gerar Video Overview no NotebookLM e trazer o resultado para revisão de conteúdo, imagens, áudio e legendas.
-- [ ] Corrigir discrepâncias e obter aprovação explícita antes de qualquer publicação.
+- [x] Fila histórica encerrada: NotebookLM é apoio opcional de roteiro/pesquisa e Video Overview não é etapa do fluxo (D-028); não importar fontes nem gerar vídeo por esse caminho sem pedido específico do fundador.
 
 
 ### P0 — Integridade dos metadados da descoberta (2026-12-09)
@@ -247,24 +240,23 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] Avaliar estudo psicométrico brasileiro de Ogeda & Omote (2026), DOI 10.1590/1980-54702026v32e0084; registrar limites de amostra regional, ausência de normas nacionais e impossibilidade de uso diagnóstico isolado.
 - [x] Avaliar estudo Johnson-Constantin et al. (2026), DOI 10.1177/00169862261448142, sobre altas habilidades, TDAH e processamento sensorial; registrar que o estudo excluiu TEA, usou relatos parentais e encontrou interação específica em registro sensorial.
 - [x] Preparar quatro artigos internos, cinco dossiês científicos (incluindo fonte conceitual contextual), quatro pacotes editoriais na branch `editorial/research-drafts-ai-2e-adhd-autism-2026-12-11`; artigos mantidos em `editorialStatus: in-review`, sem rotas públicas. PR #68 draft; build anterior #578 aprovado e validação do HEAD atualizado pendente.
-- [ ] Revisão humana do fundador e aprovação editorial individual dos quatro artigos antes de alterar o status para `approved` ou `published`; D-022 registra delegação condicional, sem revogar D-002.
-- [ ] Após a revisão, integrar os artigos aprovados e executar o fluxo de publicação manual; não executar deploy sem autorização explícita e validação final.
+- [x] Revisão humana e aprovação editorial dos artigos concluídas em 11/12/2026, com integração (PRs #68, #71 e #72) e deploy executados; itens superados. D-022 registra delegação condicional, sem revogar D-002.
 
 
-### P1 — Documentação canônica do YouTube (D-025/D-028)
+### P1 — Documentação canônica do YouTube (D-028)
 - [x] Criar docs/youtube/ com regras editoriais/visuais, fluxo, modelo de pacote e registro por vídeo.
-- [x] Atualizar o formato para audiocast visual, com áudio como protagonista e duração inferior a 15 minutos.
-- [x] Reconciliar o procedimento com NotebookLM para áudio, BiepBop para MP4 e vidIQ para rascunho/envio privado (D-028).
-- [x] Confirmar conexão YouTube do vidIQ com permissão de publicação.
-- [ ] Validar a primeira transferência real de MP4 e o envio privado pelo vidIQ; registrar evidências no log do vídeo.
-- [ ] Publicar/agendar somente após autorização explícita específica para a versão final.
+- [x] Atualizar o formato para audiocast minimalista no padrão A1+B4, com áudio como protagonista e duração inferior a 15 minutos.
+- [x] Reconciliar a documentação com o fluxo verificado (D-028, 15/12/2026): produção A1+B4 + Short, upload inicial Privado e agendamento pelo YouTube Studio, vidIQ como pesquisa/SEO/metadados/analytics.
+- [ ] Conferir na revisão desta PR se docs/youtube/ (incluindo PLAYLISTS.md com os IDs/links reais verificados em 14/12/2026), gerador de pacotes e testes estão alinhados à D-028.
+- [ ] Publicar/agendar somente após autorização explícita específica para a versão exata.
 
 
 ### P1 — Apoio voluntário nas descrições do YouTube (D-026)
 - [x] Confirmar que a página Sobre já exibe o QR Code Pix e oferece cópia do código.
 - [x] Definir link canônico para a descrição: https://2exlab.github.io/sobre/#apoie.
 - [x] Integrar a regra documental pelo PR #85 à main (commit `d6185902e5ce9a48fcfab2cfdd99de3e038e4102`).
-- [ ] Aplicar e conferir o link na descrição do próximo vídeo, antes de qualquer autorização de publicação.
+- [x] Linha de apoio Pix aplicada no episódio Autismo e TDAH agendado para 17/12/2026.
+- [ ] Aplicar e conferir o link na descrição de cada novo vídeo/Short, antes de qualquer autorização de publicação.
 
 
 ### P1 — Identidade visual: símbolo oficial no site (D-027)
@@ -285,4 +277,5 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] Integrar o PR #89 à `main` por squash em 2026-12-15 (commit `bf3c971ba8c93276036499f91da7946381eb5f9c`).
 - [ ] Realizar revisão interativa final do comportamento no navegador; a prévia estática e o build não substituem teste funcional em ambiente executável.
 - [x] O deploy posterior da main foi executado no workflow #114, incluindo as alterações integradas após o PR #89; build e deploy concluídos com sucesso.
-- [ ] Verificar externamente as rotas e realizar revisão interativa final em navegador/dispositivo móvel; o sucesso do workflow não substitui essas verificações.
+- [x] Rotas verificadas ao vivo em 15/12/2026 após o deploy #114 (/llms.txt, /comece-por-aqui/, tema TDAH).
+- [ ] Revisão interativa final em navegador/dispositivo móvel; o sucesso do workflow não substitui essa verificação.

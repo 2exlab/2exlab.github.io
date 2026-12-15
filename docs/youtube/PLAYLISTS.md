@@ -1,8 +1,11 @@
 # Playlists editoriais — YouTube 2ex-lab
 
-**Estado:** arquitetura editorial aprovada; associação dos vídeos existentes e criação/edição das playlists no YouTube ainda não verificadas.
+**Estado verificado em 14/12/2026:** as três playlists abaixo existem e são públicas. Fluxo vigente: D-028 (reescrita em 15/12/2026). Cada episódio gera 1 vídeo principal + 1 Short derivado; a associação dos Shorts às playlists está **pendente de confirmação** (ver seção final).
 
 ## 1. Descobertas científicas
+
+- **Playlist:** https://www.youtube.com/playlist?list=PLEEzynsBjVkg (pública, verificada em 14/12/2026)
+- **Conteúdo verificado:** episódio "Autismo e TDAH" agendado para 17/12/2026 às 19h.
 
 **Função:** apresentar pesquisas, revisões, estudos e avanços recentes sobre dupla excepcionalidade, altas habilidades/superdotação e neurodivergências.
 
@@ -12,6 +15,8 @@
 
 ## 2. O QUE É? — Glossário 2e & Neurodiversidade
 
+- **Playlist:** https://www.youtube.com/playlist?list=PLAru4_QDo1j4 (pública, vazia, verificada em 14/12/2026; estreia prevista para jan/2027)
+
 **Função:** coleção evergreen para conceitos fundamentais e dúvidas recorrentes, com utilidade duradoura.
 
 - Critério de entrada: episódio explicativo e conceitual, com definição clara, distinções importantes, exemplos contextualizados e limites da evidência.
@@ -20,6 +25,9 @@
 - Evitar duplicar episódios: um vídeo só entra se acrescentar uma explicação própria e não repetir outro conceito sem necessidade.
 
 ## 3. Tecnologia que inclui
+
+- **Playlist:** https://www.youtube.com/playlist?list=PLYcNs-mVkMqU (pública, verificada em 14/12/2026)
+- **Conteúdo verificado:** episódio de IA v2 público — https://youtu.be/oiNVuz0Lrd8
 
 **Função:** descoberta e avaliação crítica de IA, tecnologias assistivas, acessibilidade, UX inclusiva e design universal.
 
@@ -34,14 +42,15 @@
 - Títulos e descrições devem refletir o conteúdo efetivo e incluir referências e disclosure quando aplicável.
 - O link de apoio voluntário via Pix deve aparecer nas descrições conforme D-026.
 - Nenhuma alteração em playlist, vídeo, título, descrição, visibilidade ou agendamento deve ser feita sem autorização explícita.
-- Não criar playlists vazias apenas para parecer que o canal tem mais conteúdo.
+- Não criar novas playlists vazias apenas para parecer que o canal tem mais conteúdo (a playlist do glossário acima já existe, pública e vazia, aguardando a estreia de jan/2027).
 
-## Estado de inspeção — 15/12/2026
+## Verificado × pendente — 14–15/12/2026
 
-- O canal conectado @2exlab foi identificado por vidIQ: 0 inscritos, 30 visualizações e 2 vídeos públicos.
-- A lista detalhada de vídeos/playlists não foi recuperada nesta auditoria: a busca de playlists do vidIQ exigia 5 créditos e a conta dispunha de 3; nenhum crédito foi gasto.
-- Portanto, nenhum vídeo foi associado, removido ou reordenado. A arquitetura acima é diretriz, não declaração de que as playlists já existam.
+**Verificado:**
+- As três playlists existem, são públicas e têm os IDs/links acima (conferência de 14/12/2026).
+- Descobertas científicas contém o episódio "Autismo e TDAH" agendado para 17/12/2026 às 19h; Tecnologia que inclui contém a IA v2 pública (https://youtu.be/oiNVuz0Lrd8); O QUE É? está pública e vazia, com estreia prevista para jan/2027.
 
-## Próxima ação segura
-
-Quando houver acesso gratuito à lista de uploads/playlists pelo vidIQ ou YouTube Studio, conferir título, conteúdo e playlist de cada vídeo; só então propor a associação exata. Não pedir ao fundador que copie listas manualmente se a integração permitir a leitura.
+**Pendente:**
+- Associação dos Shorts às playlists: pendente de confirmação.
+- Verificação avançada do YouTube: pendente; enquanto pendente, bloqueia comentário fixado, links clicáveis e vídeo relacionado do Short.
+- Métricas do canal não são registradas aqui sem fonte verificada na data.

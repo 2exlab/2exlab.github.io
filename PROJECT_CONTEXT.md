@@ -66,7 +66,7 @@ As conversas anteriores registraram:
 - Prioridade para auditoria de UX, acessibilidade, responsividade e publicação dos artigos.
 - Preferência por manter o site simples e predominantemente textual.
 - Remoção do player de áudio para reconsideração futura, por problemas de qualidade e integração.
-- Intenção de substituir o Buy Me a Coffee por apoio via QR Code Pix.
+- Intenção de substituir o Buy Me a Coffee por apoio via QR Code Pix (implementado depois; ver D-026).
 
 Esses pontos são registros históricos de decisões/intenção, não prova do estado atual do código. Verifique o repositório antes de implementar, reintroduzir ou remover qualquer funcionalidade.
 
@@ -75,9 +75,9 @@ Esses pontos são registros históricos de decisões/intenção, não prova do e
 Atualize este arquivo somente quando houver mudança duradoura no objetivo, arquitetura, restrições ou contexto operacional. Registre decisões com data em DECISIONS.md e progresso em TASKS.md/CHANGELOG.md.
 
 
-## Produção audiovisual — diretriz vigente (2026-12-03)
+## Produção audiovisual — diretriz vigente (D-028, 2026-12-15)
 
-A produção audiovisual é uma frente editorial própria, submetida ao rigor científico e aos pilares D-008. Cada episódio parte de pergunta central, público, promessa editorial honesta e dossiê verificado. Fluxo vigente D-028: pacote editorial → áudio/narração no NotebookLM → MP4 único no BiepBop → revisão humana integral → importação do MP4 no vidIQ → rascunho YouTube Privado → aprovação explícita do rascunho → envio e conferência. Preferência de duração: 10–12 minutos; teto interno de 13min30s, sempre abaixo de 15 minutos. Preservar o audiocast visual e os templates aprovados; não alterar HyperFrames já validado. Nenhuma publicação pública ou agendamento sem autorização específica. Investimento zero. Norma: [docs/audiovisual-editorial.md](docs/audiovisual-editorial.md) e [docs/youtube/WORKFLOW.md](docs/youtube/WORKFLOW.md).
+A produção audiovisual é uma frente editorial própria, submetida ao rigor científico e aos pilares D-008. Cada episódio parte de pergunta central, público, promessa editorial honesta e dossiê verificado, e é unidade editorial independente de artigo do site (artigo opcional; pauta, pacote/dossiê e fontes verificadas obrigatórios). Fluxo verificado em 14–15/12/2026 (D-028): pauta e pacote/dossiê → produção no padrão aprovado (vozes A1 quentes/lentas, espectro em camadas B4 reativo à narração, fundo preto, "2ex-lab" e título no topo — título longo em duas linhas —, 2560×1440, legendas SRT separadas revisadas, pronúncia "two ex lab", áudio em torno de -14 LUFS, vídeo principal abaixo de 15 minutos) + 1 Short derivado por episódio (1080×1920, legendas incorporadas curtas) → revisão humana integral → upload inicial Privado pelo YouTube Studio → publicação/agendamento somente após autorização explícita do fundador para a versão exata. NotebookLM/Gemini Notebook é apoio opcional de roteiro/pesquisa; BiepBop é experimental, não obrigatório nem validado; vidIQ é pesquisa, SEO, títulos, metadados e analytics, sem upload/publicação comprovados. Investimento zero. Norma: [docs/audiovisual-editorial.md](docs/audiovisual-editorial.md) e [docs/youtube/WORKFLOW.md](docs/youtube/WORKFLOW.md).
 
 
 ## Esteira científica compartilhada — D-011; fluxo audiovisual específico — D-028
@@ -88,7 +88,7 @@ O pacote contém somente metadados bibliográficos, identificadores, links, prov
 
 A documentação e o sincronizador local da API oficial Gemini Notebook (PR #60) permanecem no repositório como histórico técnico, mas **OAuth, sincronização por API e ingestão automatizada não fazem parte do fluxo audiovisual vigente**. Não configurar nem executar essa integração sem nova decisão expressa do fundador.
 
-**Fluxo operacional vigente — D-028 (2026-12-15):** NotebookLM gera o áudio/narração; BiepBop gera um único MP4 a partir desse áudio; o fundador revisa integralmente o arquivo; após aprovação, o MP4 é importado no vidIQ, um rascunho YouTube Privado é preparado e apresentado para aprovação; somente então o envio é iniciado. A conta @2exlab está conectada e autorizada a publicar, mas o primeiro ciclo MP4→vidIQ→YouTube ainda não foi executado/validado. Não confundir importação na biblioteca vidIQ com upload ao YouTube. YouTube Studio é contingência manual. Publicação pública/agendamento depende de autorização explícita posterior. Investimento zero e D-014 permanecem obrigatórios.
+**Fluxo operacional vigente — D-028 (2026-12-15, reconciliação aprovada pelo fundador):** produção no padrão A1+B4 descrito acima, revisão humana integral, upload inicial Privado pelo YouTube Studio e publicação/agendamento somente após autorização explícita para a versão exata. O YouTube Studio é o procedimento de upload e agendamento até outro método ser testado e comprovado. O vidIQ conectado apoia pesquisa, SEO, títulos, metadados e analytics; upload/publicação pelo vidIQ é capacidade alegada e não comprovada, pendente de teste controlado futuro se o fundador quiser. BiepBop permanece experimental e fora do fluxo obrigatório; NotebookLM/Gemini Notebook é apoio opcional de roteiro/pesquisa. Investimento zero e D-014 permanecem obrigatórios. Instruções antigas de fluxo (D-021 e partes revogadas da D-025) são histórico, não procedimento.
 
 ## Princípio editorial permanente — paralelo ciência e tecnologia (D-012)
 
@@ -106,7 +106,7 @@ A estratégia vigente prioriza descoberta orgânica, RSS e canais editoriais ati
 
 A propriedade GA4 existe (G-GG6S038SX0), mas sua tag não está instalada no site publicado; PR #31 permanece draft. Não ativar rastreamento sem avaliação específica de privacidade e consentimento. Usar Search Console, YouTube Studio e GitHub Traffic como fontes agregadas.
 
-Na consulta histórica de 11/12/2026, o canal @2exlab aparecia com zero inscritos, zero visualizações e zero vídeos. Atualização vidIQ de 15/12/2026: 0 inscritos, 30 visualizações acumuladas e 2 vídeos públicos. A existência e a associação das playlists ainda não foram verificadas nesta atualização. O RSS, sitemap e robots já existem. A biblioteca de recursos, página de participação e nota de privacidade foram integradas à `main` pelo PR #76 em 11/12/2026; o build da branch principal passou, mas o deploy manual ainda não foi executado. Participação inicial é por e-mail e RSS, sem comentários ou formulários públicos.
+Na consulta histórica de 11/12/2026, o canal @2exlab aparecia sem vídeos públicos (fotografia daquela data, superada). Estado verificado em 14–15/12/2026: vídeo IA v2 público (https://youtu.be/oiNVuz0Lrd8), Short da IA público, episódio Autismo e TDAH (https://youtu.be/ACTU9UJq788) e seu Short agendados para 17/12/2026 às 19h (UTC-3), e três playlists públicas criadas (ver seção YouTube abaixo). Métricas de inscritos/visualizações não são registradas aqui sem fonte verificável. O RSS, sitemap e robots já existem. A biblioteca de recursos, página de participação e nota de privacidade foram integradas à `main` pelo PR #76 em 11/12/2026. O deploy #114 foi executado em 15/12/2026 e verificado ao vivo (/llms.txt, /comece-por-aqui/ e página do tema TDAH). O sitemap foi reenviado ao Search Console em 15/12/2026, aguardando leitura do Google, com conferência prevista para 22/12/2026. Participação inicial é por e-mail e RSS, sem comentários ou formulários públicos.
 
 Normas: docs/distribution-measurement.md, docs/reader-privacy-and-participation.md, docs/monetization.md e D-023 em DECISIONS.md.
 A biblioteca /recursos/ também reúne uma seleção inicial, sem comissão, de recursos de acessibilidade documentados oficialmente: Reading mode no Android, recursos de acessibilidade do Windows 11 e Falar Conteúdo da Tela/Seleção no iPhone. Requisitos, limitações e lacunas de privacidade estão registrados em docs/resource-evaluation.md; não há alegação de testes práticos ou eficácia clínica.
@@ -114,10 +114,12 @@ A biblioteca /recursos/ também reúne uma seleção inicial, sem comissão, de 
 
 ## YouTube — regra operacional vigente (D-028, 2026-12-15)
 
-- Pasta canônica exclusiva: docs/youtube/ (README, regras editoriais/visuais, fluxo, modelo de pacote, registro por vídeo e arquitetura de playlists).
-- Formato visual: audiocast minimalista, com o áudio como protagonista e os vídeos recentes avaliados pelo fundador como referência. Evitar excesso de animação, B-roll, slides e infográficos sem justificativa editorial.
+- Pasta canônica exclusiva: docs/youtube/ (README, regras editoriais/visuais, fluxo, modelo de pacote, registro por vídeo e arquitetura de playlists), sempre alinhada à D-028.
+- Formato: audiocast minimalista no padrão aprovado — vozes A1 (quentes/lentas), espectro em camadas B4 reativo à narração, fundo preto, "2ex-lab" e título no topo (título longo em duas linhas), 2560×1440, legendas SRT separadas revisadas, pronúncia "two ex lab", áudio em torno de -14 LUFS. Evitar excesso de animação, B-roll, slides e infográficos sem justificativa editorial; não alterar identidade visual/presets aprovados.
 - Duração dos vídeos principais: sempre inferior a 15 minutos, com margem de segurança.
-- Fluxo: pacote editorial → áudio no NotebookLM → MP4 único no BiepBop → revisão integral → importação no vidIQ → rascunho YouTube Privado → aprovação explícita do rascunho → envio → conferência de URL e visibilidade.
-- Duração preferida de 10–12 minutos, teto interno de 13min30s, sempre abaixo de 15 minutos.
-- A conta @2exlab está conectada ao vidIQ com `canPublish=true`; o primeiro envio real do MP4 ainda precisa ser testado. YouTube Studio é contingência, não método padrão.
-- Aprovação do vídeo e do rascunho privado não autorizam publicação pública/agendamento. Investimento zero e revisão humana permanecem obrigatórios.
+- Cada episódio: 1 vídeo principal + 1 Short derivado (1080×1920, legendas incorporadas curtas), com autonomia editorial; o Short direciona ao site 2exlab.github.io e ao vídeo principal quando pertinente.
+- Fluxo verificado: pauta e pacote/dossiê com fontes verificadas (artigo do site opcional) → produção → revisão humana integral → upload inicial Privado pelo YouTube Studio → conferência no Studio → publicação/agendamento somente após autorização explícita do fundador para a versão exata. Retirar do ar = tornar Privado, nunca excluir. Comentários só com aprovação do fundador.
+- vidIQ: pesquisa, SEO, títulos, metadados e analytics. Upload/publicação pelo vidIQ não está comprovado e não é procedimento disponível. NotebookLM/Gemini Notebook: apoio opcional de roteiro/pesquisa. BiepBop: experimental, não obrigatório nem validado.
+- Playlists reais verificadas em 14/12/2026: Descobertas científicas — https://www.youtube.com/playlist?list=PLEEzynsBjVkg (episódio Autismo e TDAH agendado); Tecnologia que inclui — https://www.youtube.com/playlist?list=PLYcNs-mVkMqU (IA v2 pública); O QUE É? — Glossário 2e & Neurodiversidade — https://www.youtube.com/playlist?list=PLAru4_QDo1j4 (pública, vazia, estreia prevista para jan/2027).
+- A verificação avançada do YouTube está pendente (sem pressão sobre o fundador) e bloqueia comentário fixado, links clicáveis e vídeo relacionado do Short.
+- Descrições incluem o apoio Pix da D-026: "Apoie voluntariamente o 2ex-lab: https://2exlab.github.io/sobre/#apoie". Investimento zero e revisão humana permanecem obrigatórios.

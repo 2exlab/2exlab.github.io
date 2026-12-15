@@ -1,25 +1,26 @@
 # Fluxo operacional — YouTube 2ex-lab
 
-**Regra vigente:** D-028 (2026-12-15). Objetivo: fluxo simples, gratuito, rastreável e com mínima intervenção do fundador.
+**Regra vigente:** D-028 (reescrita em 2026-12-15), fluxo verificado em 14–15/12/2026. Objetivo: fluxo simples, gratuito, rastreável e com mínima intervenção do fundador. Instruções anteriores incompatíveis são históricas.
 
 ## 1. Preparação editorial
 - Selecionar uma das três esteiras: descobertas científicas, O QUE É? (evergreen) ou Tecnologia que inclui.
 - Definir pergunta, público, necessidade, promessa e duração-alvo.
 - Pesquisar fontes científicas/técnicas verificáveis; registrar afirmações, método, população, limitações e referências.
-- Confirmar artigo de origem publicado quando o episódio depender de artigo do site.
+- Vídeo independente de artigo: artigo do site é opcional; pauta, pacote/dossiê e fontes verificadas são obrigatórios.
 - Preparar pacote único com roteiro falado, fontes permitidas, direção visual, acessibilidade e metadados preliminares.
 - Aplicar D-014: links de terceiros servem à leitura humana; não importar abstracts/resumos, PDFs ou textos integrais de terceiros no NotebookLM.
 
-## 2. Áudio no NotebookLM
-- Inserir manualmente o pacote editorial autoral no NotebookLM/Gemini Notebook.
-- Gerar/exportar áudio ou narração. Video Overview não é etapa obrigatória.
-- Conferir se o áudio está completo, inteligível, sem cortes e fiel ao pacote. Não tratar a saída da IA como fonte científica.
+## 2. Roteiro e narração
+- NotebookLM/Gemini Notebook pode apoiar pesquisa/roteiro, de forma opcional; não é produtor canônico. Video Overview não é etapa obrigatória.
+- Aplicar D-014: não importar abstracts/resumos, PDFs ou textos integrais de terceiros em ferramentas de apoio.
+- Narração no padrão de vozes A1 (quentes/lentas), pronúncia "two ex lab"; conferir áudio completo, inteligível, sem cortes e fiel ao pacote. Não tratar saída de IA como fonte científica.
 
-## 3. MP4 no BiepBop
-- Importar o áudio aprovado no BiepBop.
-- Gerar um único MP4, preservando o preset, template e composição aprovados.
-- Não alterar renderizações HyperFrames já validadas nem redesenhar a composição sem solicitação específica.
+## 3. Produção no padrão aprovado
+- Audiocast minimalista: espectro em camadas B4 reativo à narração, fundo preto, "2ex-lab" e título no topo (título longo em duas linhas), 2560×1440.
+- Áudio em torno de -14 LUFS; legendas SRT separadas e revisadas.
 - Preferir 10–12 minutos quando a pauta permitir; teto interno de 13min30s, sempre abaixo de 15 minutos.
+- Derivar 1 Short por episódio (1080×1920, legendas incorporadas curtas), com autonomia editorial, direcionando ao site 2exlab.github.io e ao vídeo principal quando pertinente.
+- Não alterar identidade visual/presets aprovados nem renderizações já validadas sem solicitação específica.
 
 ## 4. Revisão humana integral
 O fundador revisa o MP4 completo e confere:
@@ -28,42 +29,38 @@ O fundador revisa o MP4 completo e confere:
 - duração e integridade do arquivo;
 - consistência visual, legibilidade móvel, contraste e legendas;
 - direitos autorais, créditos, privacidade, consentimento e disclosures;
-- link do artigo de origem e chamada voluntária de apoio Pix na descrição.
+- link do artigo, quando existir, e chamada voluntária de apoio Pix na descrição.
 
-**Gate:** sem aprovação explícita do MP4 final para upload, não iniciar importação no vidIQ.
+**Gate:** sem aprovação explícita do arquivo final para upload, não iniciar o envio.
 
-## 5. Importação e rascunho pelo vidIQ
-1. Confirmar canal @2exlab conectado e com permissão de publicação.
-2. Usar `vidiq_video_upload` para importar o MP4 à biblioteca vidIQ. Isso não envia o vídeo ao YouTube.
-3. Criar rascunho com `vidiq_social_post_draft_create`, destino YouTube e o ID da mídia importada.
-4. Preencher título, descrição, tags e `privacyStatus=private`.
-5. Incluir obrigatoriamente na descrição: “Apoie voluntariamente o 2ex-lab: https://2exlab.github.io/sobre/#apoie”.
-6. Conferir no rascunho o canal, mídia, título, descrição, tags, link Pix e visibilidade.
-7. Mostrar o rascunho exato ao fundador para aprovação.
+## 5. Metadados (vidIQ como apoio)
+- vidIQ: pesquisa, SEO, títulos, metadados e analytics, subordinados ao pacote editorial e às fontes.
+- Preparar título, descrição e tags; incluir obrigatoriamente na descrição (D-026): “Apoie voluntariamente o 2ex-lab: https://2exlab.github.io/sobre/#apoie”.
+- Mostrar os metadados exatos ao fundador para aprovação. A aprovação é específica para arquivo, metadados e visibilidade apresentados.
 
-A criação do rascunho não publica nem envia o vídeo. A aprovação deve ser específica para o MP4, metadados e visibilidade apresentados.
-
-## 6. Envio privado e conferência
-- Somente após aprovação explícita do rascunho exato, usar `vidiq_social_post_publish`.
+## 6. Upload Privado pelo YouTube Studio e conferência
+- Fazer o upload pelo YouTube Studio, inicialmente **Privado** (sem outro padrão de visibilidade inicial), com as legendas SRT separadas revisadas.
 - Se o YouTube exigir verificação adicional, interromper e aguardar a ação do fundador.
-- Confirmar status final, URL/ID real, canal, título, descrição, tags e visibilidade **Privado**.
-- Registrar o resultado em VIDEO_LOG_TEMPLATE.md.
-- Se houver erro, estado incerto ou falha, não repetir automaticamente nem criar upload duplicado; consultar o status do rascunho e registrar o impedimento.
+- Confirmar status final, URL/ID real, canal, título, descrição, tags, legendas, playlist e visibilidade **Privado**.
+- Registrar o resultado conforme VIDEO_LOG_TEMPLATE.md.
+- Se houver erro ou estado incerto, não repetir automaticamente nem criar upload duplicado; registrar o impedimento.
 
 ## 7. Publicação pública ou agendamento
-A aprovação para upload privado não autoriza tornar público nem agendar. Exigir autorização explícita, inequívoca e específica para o vídeo, a versão de metadados, a visibilidade e, se aplicável, a data/hora. Sem autorização, manter Privado.
+A aprovação para upload privado não autoriza tornar público nem agendar. Publicação/agendamento (pelo YouTube Studio) exige revisão e autorização explícita da versão exata: vídeo, metadados, visibilidade e, se aplicável, data/hora. Sem autorização, manter Privado. Retirar do ar significa tornar Privado, nunca excluir. Comentários no canal só com aprovação do fundador.
 
-## Contingência
-Se importação, rascunho ou envio pelo vidIQ falhar, interromper e registrar o erro. YouTube Studio pode ser usado apenas como contingência manual, após autorização específica; não é o fluxo padrão.
+## Capacidades alegadas e não comprovadas (histórico)
+- BiepBop foi documentado na versão anterior da D-028 como renderizador do MP4: é experimental, não obrigatório nem validado, e não integra o fluxo vigente.
+- Upload/publicação pelo vidIQ (`canPublish=true`, `vidiq_video_upload`, `vidiq_social_post_draft_create`, `vidiq_social_post_publish`) foi alegado na versão anterior da D-028, mas **não está comprovado**: o vidIQ conectado não executou upload/publicação em 14–15/12/2026. Só pode virar fluxo após teste controlado comprovado (rascunho Privado de vídeo de teste, custo registrado) e nova decisão. Até lá, YouTube Studio é o método de upload e agendamento.
 
 ## Responsabilidades
 | Parte | Responsabilidade |
 |---|---|
 | Esteira editorial 2ex-lab | Pesquisa, dossiê, pacote, roteiro, metadados preliminares e checagem. |
-| NotebookLM | Gerar áudio/narração a partir do pacote autoral. |
-| BiepBop | Montar/renderizar um único MP4 a partir do áudio, preservando o preset aprovado. |
-| Fundador | Revisar o MP4, aprovar o arquivo, conferir o rascunho e autorizar upload/publicação em gates separados. |
-| vidIQ | Importar o MP4, preparar o rascunho YouTube e executar o envio após aprovação explícita. |
+| NotebookLM/Gemini Notebook | Apoio opcional de pesquisa/roteiro. |
+| Produção 2ex-lab | Produzir vídeo principal e Short no padrão aprovado (A1+B4, legendas, -14 LUFS). |
+| Fundador | Revisar o arquivo, aprovar metadados e autorizar upload/publicação/agendamento em gates separados. |
+| vidIQ | Pesquisa, SEO, títulos, metadados e analytics. |
+| YouTube Studio | Upload Privado, conferência, publicação e agendamento autorizados. |
 | YouTube | Hospedar o vídeo e aplicar a visibilidade solicitada. |
 
 ## Restrições
