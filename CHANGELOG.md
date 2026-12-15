@@ -306,3 +306,9 @@
 - Build do HEAD do PR #89 aprovado no GitHub Actions #727: diagnósticos Astro/TypeScript, build Astro e validação de páginas e links internos concluídos com sucesso.
 - Fundador aprovou a prévia visual estática desktop/mobile.
 - A revisão interativa final no navegador permanece pendente; PR não integrado e site não publicado.
+
+## 2026-12-15 — Integração do PR #89
+- PR #89 integrado à `main` por squash após build do HEAD aprovado no GitHub Actions #729 e aprovação visual do fundador.
+- Commit de integração: `bf3c971ba8c93276036499f91da7946381eb5f9c`.
+- Revisão interativa final no navegador permanece pendente.
+- Nenhum deploy foi executado; publicação permanece manual e depende de autorização explícita.
