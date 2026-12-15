@@ -156,7 +156,8 @@ Pendente de leitura comparativa. Não contar registros duplicados como estudos i
 - **Arco narrativo:** abertura/pergunta → contexto → evidências → limites/divergências → implicações humanas → conclusão proporcional.
 - **Roteiro falado autoral:** Pendente. Não adaptar mecanicamente o artigo nem inventar falas, dados ou exemplos como se fossem evidência.
 - **Plano visual/storyboard:** Pendente de criação com dados e elementos visuais rastreáveis.
-- **Gemini Notebook:** usar como ferramenta de geração audiovisual. Inserir manualmente este pacote editorial e, quando pertinente, o artigo autoral do 2ex-lab. Não importar páginas, abstracts/resumos, PDFs ou textos integrais de terceiros como fontes do notebook; manter os links científicos deste pacote para leitura e verificação humana, conforme D-014 e D-021. Saídas geradas são rascunhos e devem ser verificadas contra as publicações originais lidas pelo revisor humano.
+- **NotebookLM/Gemini Notebook:** usar para gerar áudio/narração a partir deste pacote autoral, inserido manualmente. Não importar páginas, abstracts/resumos, PDFs ou textos integrais de terceiros; manter os links científicos deste pacote para leitura e verificação humana, conforme D-014 e D-028. A saída é rascunho e deve ser verificada contra as publicações originais lidas pelo revisor humano.
+- **BiepBop:** importar o áudio do NotebookLM e gerar um único MP4, preservando o preset/composição aprovados. Revisar integralmente o arquivo antes de qualquer upload.
 - **Acessibilidade:** legendas revisadas, contraste, legibilidade móvel, ritmo compreensível e descrição verbal de informação visual.
 
 ### Pacote SEO/GEO para YouTube — completar após leitura e decisão editorial
@@ -183,15 +184,15 @@ Pendente de leitura comparativa. Não contar registros duplicados como estudos i
 - Preferir diagramas a B-roll genérico; não usar estética infantil, 3D, clichês de neurodivergência ou imagens sem função narrativa.
 - Prever formato 16:9, área segura para legendas, ritmo confortável e descrição verbal de informação visual.
 
-### Pacote Gemini Notebook — fluxo vigente D-021
-- Incluir neste Markdown um manifesto de fontes com metadados, DOI/PMID/PMCID, URLs originais, proveniência e estado de licença verificada.
-- Adicionar manualmente pela interface do Gemini Notebook apenas este pacote editorial e, quando pertinente, o artigo autoral do 2ex-lab. Os links de publicações de terceiros são referências para leitura e verificação humana; não devem ser importados como fontes.
-- Não configurar OAuth, sincronização por API ou automação de ingestão neste fluxo. Não usar ferramentas pagas nem fornecer dados de pagamento; investimento permanece zero.
-- Prompt de produção: usar exclusivamente o pacote e o artigo autoral efetivamente adicionados; distinguir achados verificados, interpretação editorial, lacunas e limites; não inventar dados, citações, imagens ou depoimentos.
-- A duração e o formato do vídeo devem decorrer da pauta; não limitar a Shorts nem alongar artificialmente. Preservar a direção de arte aprovada pelo 2ex-lab.
-- Após gerar e exportar, enviar manualmente pelo YouTube Studio com visibilidade Privado, sem agendamento. Fazer avaliação humana inicial antes de usar vidIQ para SEO/GEO e metadados. Manter privado até autorização explícita do fundador para publicar ou agendar.
-- Saída do Gemini Notebook é rascunho e deve ser confrontada com as publicações originais lidas pelo revisor humano.
-
+### Produção audiovisual — fluxo vigente D-028
+- Inserir manualmente este pacote autoral no NotebookLM/Gemini Notebook e gerar/exportar somente áudio/narração. Não importar links, páginas, abstracts/resumos, PDFs ou textos integrais de terceiros como fontes.
+- Importar o áudio no BiepBop e renderizar um único MP4, preservando o preset e a composição aprovados.
+- Preferir 10–12 minutos; teto interno 13min30s, sempre abaixo de 15 minutos.
+- Após revisão humana integral e aprovação explícita do MP4 para upload, importar o arquivo no vidIQ com `vidiq_video_upload` (essa etapa não envia ao YouTube).
+- Criar rascunho YouTube Privado com `vidiq_social_post_draft_create`, revisar título, descrição, tags e link Pix, e apresentar ao fundador.
+- Somente após aprovação explícita do rascunho exato iniciar o envio com `vidiq_social_post_publish`; conferir URL e visibilidade. YouTube Studio é contingência manual, não padrão.
+- Não configurar OAuth/API própria nem ingestão automatizada de fontes de terceiros.
+- Saídas de IA são rascunhos e devem ser confrontadas com as publicações originais lidas pelo revisor humano.
 ## 6. Integridade científica e direitos — D-014
 
 - O pacote contém apenas metadados bibliográficos, identificadores, links, proveniência e informações de acesso/licença quando verificadas.
