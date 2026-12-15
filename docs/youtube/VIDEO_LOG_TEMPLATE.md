@@ -7,26 +7,36 @@
 - Esteira:
 - Artigo de origem (URL exata, se aplicável):
 - Pacote editorial (caminho/versão):
-- Arquivo final:
+- Arquivo final MP4:
 - Duração:
-- Ferramenta de produção:
+- Ferramenta de áudio: NotebookLM
+- Ferramenta de vídeo: BiepBop
+- Preset/template:
 - Data da geração:
 
 ## Revisão e aprovação do vídeo
 - Estado: pendente / aprovado para upload / reprovado / ajustes
 - Revisor:
 - Data:
-- Observações/evidência:
+- Evidência/observações:
+- Integridade do áudio e sincronização:
+- Legibilidade móvel/legendas:
+- Direitos, privacidade e disclosures:
 
-## vidIQ — metadados e upload
+## vidIQ — importação e rascunho YouTube
 - Canal/conta:
-- Título e tags conferidos:
-- Aprovação dos metadados:
-- ID do draft/post vidIQ:
-- Estado do upload:
+- Permissão canPublish confirmada:
+- MP4 importado (uploadId):
+- Estado da importação:
+- Rascunho (postId/revision):
+- Título, descrição e tags conferidos:
+- Link de apoio Pix conferido:
+- Visibilidade solicitada: Privado
+- Aprovação explícita do rascunho:
+- Envio iniciado (data/hora):
+- Estado do envio:
 - ID/URL YouTube:
 - Visibilidade confirmada:
-- Data/hora:
 - Erros/pendências:
 
 ## Publicação
