@@ -371,3 +371,20 @@ Esta seção substitui a ordem operacional da seção 11.8. Preserva-se o histó
 ## 12. Precedência operacional do YouTube — D-025 (2026-12-14)
 
 As seções anteriores registram o histórico de decisões de distribuição. Para a execução vigente do canal, consultar docs/youtube/. O formato é audiocast minimalista. Após aprovação humana do vídeo, vidIQ é responsável pela preparação/tagueamento de metadados e pelo upload ao YouTube, inicialmente como Privado. O YouTube Studio pode ser usado para conferência, mas não é o método padrão de upload nesta regra. A publicação pública ou o agendamento depende de autorização explícita posterior. Esta seção substitui qualquer instrução anterior conflitante sobre quem realiza o upload ou sobre o formato visual padrão.
+
+### 11.10 Fluxo audiovisual vigente — NotebookLM, BiepBop e vidIQ (D-028, 15/12/2026)
+
+Esta seção substitui, para a execução atual, os procedimentos históricos incompatíveis das seções 11.8 e 11.9. O histórico permanece para rastreabilidade.
+
+1. **Pacote editorial:** a esteira prepara pergunta central, público, promessa, dossiê, roteiro, links/DOIs, limitações, direção visual, acessibilidade e metadados preliminares. D-014 permanece: não importar abstracts/resumos, PDFs ou textos integrais de terceiros no NotebookLM.
+2. **Áudio:** adicionar manualmente o pacote editorial ao NotebookLM/Gemini Notebook e gerar/exportar somente a narração/áudio. Video Overview não é etapa obrigatória.
+3. **MP4:** importar o áudio no BiepBop e renderizar um único MP4, preservando o preset e a composição aprovados. Não alterar o template ou a composição HyperFrames já validada.
+4. **Duração:** preferir 10–12 minutos quando adequado; teto interno 13min30s, sempre abaixo de 15 minutos. Não alongar artificialmente nem sacrificar conteúdo necessário.
+5. **Revisão:** o fundador revisa o MP4 completo. Conferir evidência, narração, inteligibilidade, ritmo, sincronização, duração, legibilidade móvel, legendas, direitos, privacidade e disclosures.
+6. **Importação vidIQ:** após aprovação explícita do arquivo para upload, usar `vidiq_video_upload` para importar o MP4 para a biblioteca vidIQ. Essa ação não publica no YouTube.
+7. **Rascunho YouTube:** usar `vidiq_social_post_draft_create` com o ID de mídia, canal autorizado, título, descrição, tags e `privacyStatus=private`. A descrição inclui a chamada voluntária e o link Pix obrigatório de D-026. Conferir o rascunho e mostrá-lo ao fundador.
+8. **Envio privado:** somente após aprovação explícita do rascunho exato, usar `vidiq_social_post_publish`. Confirmar status, URL, canal e visibilidade Privado; se houver verificação do YouTube, aguardar a conclusão pelo fundador.
+9. **Publicação pública/agendamento:** exige autorização explícita, específica e posterior. Não inferir autorização a partir da aprovação do vídeo ou do rascunho privado.
+10. **Contingência:** se qualquer etapa vidIQ falhar, interromper e registrar o erro. YouTube Studio é contingência manual, não padrão, e requer autorização específica.
+
+A conta @2exlab está conectada ao vidIQ e com `canPublish=true` (consulta 15/12/2026). A importação do MP4 e a criação do rascunho não consomem créditos; o primeiro ciclo real ainda precisa ser testado. Não afirmar sucesso até haver resposta de ferramenta e URL/visibilidade verificadas.
