@@ -193,7 +193,7 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 ### D-027 — Uso do símbolo oficial 2ex-lab no site
 
 - **Data:** 2026-12-14.
-- **Estado:** aprovada pelo fundador e integrada à `main` pelo PR #88 em 2026-12-14; propagação no GitHub Pages em verificação.
+- **Estado:** aprovada pelo fundador, integrada pelo PR #88 e publicada no GitHub Pages em 2026-12-15 (Actions run #112, jobs `build` e `deploy` concluídos com sucesso).
 - **Decisão:** substituir o wordmark textual no cabeçalho e rodapé pelo símbolo oficial enviado pelo fundador, com fundo transparente para adaptação aos temas de leitura.
 - **Favicon:** utilizar o mesmo símbolo, também sem fundo branco.
 - **Acessibilidade:** preservar o nome acessível do link para a página inicial; a imagem interna é decorativa e recebe `alt=""`.
