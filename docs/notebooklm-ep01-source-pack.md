@@ -1,4 +1,6 @@
 # 2ex-lab | Episódio 01 — Duas excepcionalidades, uma pessoa
+> **Registro histórico:** este pacote foi preparado para o fluxo anterior de Video Overview no NotebookLM. O procedimento operacional atual é NotebookLM para áudio/narração → BiepBop para MP4 → revisão integral → vidIQ para rascunho e envio privado (D-028). Não usar as instruções antigas de Video Overview ou YouTube Studio como fluxo vigente.
+
 ## Pacote único de fontes e instruções para NotebookLM
 
 **Versão:** 1.0 — 03/12/2026  
