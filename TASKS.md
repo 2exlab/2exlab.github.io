@@ -6,8 +6,14 @@
 
 ### P1 — GEO e linguagem simples (2026-12-15)
 - [x] Preparar plano de GEO + linguagem simples (llms.txt, página "Comece por aqui", apoio Pix discreto) a partir da medição de 15/12/2026: Search Console com 0 cliques/0 impressões e sitemap reenviado aguardando leitura do Google.
-- [ ] Revisão humana do fundador do texto da página `/comece-por-aqui/` antes de qualquer integração/deploy.
-- [ ] Após integração e deploy autorizados, conferir `/llms.txt` e `/comece-por-aqui/` no ar e acompanhar impressões no Search Console.
+- [x] Revisão humana do fundador e aprovação de merge em 15/12/2026, sem deploy.
+- [ ] Após deploy autorizado, conferir `/llms.txt` e `/comece-por-aqui/` no ar e acompanhar impressões no Search Console.
+
+### P1 — Temas secundários e sincronia site × YouTube (quinta 17/12/2026)
+- [x] Preparar em branch e PR draft o campo opcional `secondaryCategories`, preenchendo TDAH, Tecnologias assistivas/IA e Altas habilidades sem texto novo (temas vazios de 11 para 8) e adicionando o bloco "Assista à conversa" aos artigos de autismo/TDAH e IA × 2e.
+- [x] Manter os 8 temas restantes visíveis "em expansão editorial" nesta mudança (menor alteração, reversível; ocultar seria mudança separada).
+- [ ] Revisão humana do fundador e aprovação do PR; merge somente com autorização explícita.
+- [ ] Conferir build/check do PR e, após eventual merge, executar deploy somente com autorização específica. Build/check locais não foram executados nesta preparação.
 
 ### P1 — Terceira esteira audiovisual: tecnologia, acessibilidade e reviews responsáveis (D-024)
 - [x] Registrar a diretriz editorial proposta em branch isolada: descoberta e avaliação crítica de IA, tecnologias assistivas, acessibilidade, design universal e UX inclusiva, subordinadas à missão científica do 2ex-lab.

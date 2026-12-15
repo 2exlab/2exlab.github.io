@@ -1,12 +1,19 @@
 
 
-## 2026-12-15 — GEO e linguagem simples (rascunho para revisão)
+## 2026-12-15 — GEO e linguagem simples
 
 - Adicionado `public/llms.txt` com resumo do projeto e links de entrada para leitores e sistemas de IA.
 - Nova página `/comece-por-aqui/` em linguagem simples para quem está chegando ao tema da dupla excepcionalidade, com três perguntas frequentes e links para os textos completos.
 - Link "Comece por aqui" na navegação principal e rota incluída no sitemap.
 - Sem analytics novo e sem alteração nos artigos; o bloco de apoio Pix ao fim dos artigos já existia e foi mantido.
-- Alteração em PR rascunho; integração e deploy dependem de revisão e autorização do fundador.
+- Merge aprovado pelo fundador em 15/12/2026; deploy ainda não executado.
+## 2026-12-15 — PR draft: temas secundários e bloco de vídeo nos artigos
+
+- Adicionado campo opcional `secondaryCategories` ao schema dos artigos; contagem e filtro das páginas de temas passam a incluir categorias secundárias, sem mudar a categoria principal de nenhum texto.
+- TDAH, Tecnologias assistivas/IA e Altas habilidades preenchidos com textos já publicados (temas vazios de 11 para 8); os 8 temas restantes seguem visíveis "em expansão editorial" nesta mudança.
+- Bloco "Assista à conversa" adicionado aos artigos de coexistência autismo/TDAH e IA na educação de estudantes 2e, ligando aos episódios do canal.
+- Preparado em branch e PR draft para revisão do fundador: sem merge, sem deploy e sem build/check locais executados nesta preparação; conferir o CI do PR antes de qualquer integração.
+
 ## 2026-12-14 — D-025: manual exclusivo do YouTube, audiocast e upload via vidIQ
 
 - Criada a pasta docs/youtube/ com README, regras editoriais/visuais, fluxo operacional, modelo de pacote por episódio e modelo de registro por vídeo.
