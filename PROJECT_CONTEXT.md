@@ -80,7 +80,7 @@ Atualize este arquivo somente quando houver mudança duradoura no objetivo, arqu
 A produção audiovisual é uma frente editorial própria, submetida ao rigor científico e aos pilares D-008. Cada episódio parte de pergunta central, público, promessa editorial honesta e dossiê verificado. Fluxo vigente D-028: pacote editorial → áudio/narração no NotebookLM → MP4 único no BiepBop → revisão humana integral → importação do MP4 no vidIQ → rascunho YouTube Privado → aprovação explícita do rascunho → envio e conferência. Preferência de duração: 10–12 minutos; teto interno de 13min30s, sempre abaixo de 15 minutos. Preservar o audiocast visual e os templates aprovados; não alterar HyperFrames já validado. Nenhuma publicação pública ou agendamento sem autorização específica. Investimento zero. Norma: [docs/audiovisual-editorial.md](docs/audiovisual-editorial.md) e [docs/youtube/WORKFLOW.md](docs/youtube/WORKFLOW.md).
 
 
-## Esteira científica compartilhada — D-011; fluxo audiovisual específico — D-021
+## Esteira científica compartilhada — D-011; fluxo audiovisual específico — D-028
 
 A esteira de descoberta e normalização (OpenAlex, Crossref, PubMed e Europe PMC), seleção editorial, dossiês e geração de pacote Markdown compartilhado para artigos e vídeos está integrada à `main` pelas Fases A–D (PRs #46, #49 e #50). Os adaptadores PubMed e Europe PMC foram validados em smoke test real e habilitados na configuração; a descoberta agendada seguinte deve confirmar seu comportamento conjunto em uma execução completa.
 
@@ -114,7 +114,7 @@ A biblioteca /recursos/ também reúne uma seleção inicial, sem comissão, de 
 
 ## YouTube — regra operacional vigente (D-028, 2026-12-15)
 
-- Pasta canônica exclusiva: docs/youtube/ (README, regras editoriais/visuais, fluxo, modelo de pacote e registro por vídeo).
+- Pasta canônica exclusiva: docs/youtube/ (README, regras editoriais/visuais, fluxo, modelo de pacote, registro por vídeo e arquitetura de playlists).
 - Formato visual: audiocast minimalista, com o áudio como protagonista e os vídeos recentes avaliados pelo fundador como referência. Evitar excesso de animação, B-roll, slides e infográficos sem justificativa editorial.
 - Duração dos vídeos principais: sempre inferior a 15 minutos, com margem de segurança.
 - Fluxo: pacote editorial → áudio no NotebookLM → MP4 único no BiepBop → revisão integral → importação no vidIQ → rascunho YouTube Privado → aprovação explícita do rascunho → envio → conferência de URL e visibilidade.
