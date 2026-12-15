@@ -32,7 +32,7 @@ const path = Astro.url.pathname;
   <body>
     <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
     <header class="site-header"><div class="header-inner">
-      <a class="brand" href={base} aria-label="2ex-lab — página inicial"><img class="brand-mark" src={`${base}logo-2ex-lab.svg`} alt="" width="44" height="44" decoding="async" /></a>
+      <a class="brand" href={base} aria-label="2ex-lab — página inicial"><img class="brand-mark" src={`${base}logo-2ex-lab.svg`} alt="" width="40" height="40" decoding="async" /></a>
       <nav aria-label="Navegação principal">
         <a href={`${base}pesquisas/`} aria-current={path.startsWith('/pesquisas/') ? 'page' : undefined}>Pesquisas</a>
         <a href={`${base}arquivo/`} aria-current={path.startsWith('/arquivo/') ? 'page' : undefined}>Arquivo</a>
@@ -117,6 +117,18 @@ const path = Astro.url.pathname;
         document.querySelectorAll('[data-a11y-spacing]').forEach((button) => button.setAttribute('aria-pressed', String(preferences.spacing)));
         try { localStorage.setItem(storageKey, JSON.stringify(preferences)); } catch (_) {}
       };
+      const accessibilityTools = document.querySelector('.accessibility-tools');
+      document.addEventListener('click', (event) => {
+        if (accessibilityTools?.open && event.target instanceof Node && !accessibilityTools.contains(event.target)) {
+          accessibilityTools.open = false;
+        }
+      });
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && accessibilityTools?.open) {
+          accessibilityTools.open = false;
+          accessibilityTools.querySelector('summary')?.focus();
+        }
+      });
       document.addEventListener('click', (event) => {
         const target = event.target;
         if (!(target instanceof Element)) return;
@@ -140,11 +152,11 @@ const path = Astro.url.pathname;
 main :is(p,li,dd,dt,blockquote,figcaption) a, main .prose a, main .about-copy a{color:var(--link);font-weight:600;text-decoration:none;text-underline-offset:.22em;transition:color .18s ease,border-color .18s ease}main :is(p,li,dd,dt,blockquote,figcaption) a:hover,main .prose a:hover,main .about-copy a:hover{color:var(--accent-hover);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}main :is(p,li,dd,dt,blockquote,figcaption) a:focus-visible,main .prose a:focus-visible,main .about-copy a:focus-visible{background:var(--surface);border-radius:2px;text-decoration:underline;text-decoration-thickness:2px}
 .skip-link{position:absolute;top:8px;left:8px;z-index:100;transform:translateY(-160%);padding:12px 16px;background:var(--text);color:#fff}.skip-link:focus{transform:translateY(0)}
 .site-header{position:sticky;top:0;z-index:40;width:100%;background:var(--bg)}.header-inner{width:min(var(--content-width),calc(100% - 2 * var(--page-gutter)));min-height:76px;margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid var(--line)}
-.brand{display:inline-flex;align-items:center;justify-content:center;color:var(--text);flex:0 0 auto;align-self:center}.brand-mark{display:block;width:68px;height:68px;object-fit:contain;vertical-align:middle}.footer-brand .brand-mark{width:38px;height:38px}
+.brand{display:inline-flex;align-items:center;justify-content:center;color:var(--text);flex:0 0 auto;align-self:center}.brand-mark{display:block;width:40px;height:40px;object-fit:contain;vertical-align:middle}.footer-brand .brand-mark{width:38px;height:38px}
 .site-header nav,.site-footer nav{display:flex;align-items:center;flex-wrap:wrap;gap:14px 22px;color:var(--muted);font-size:13px}.site-header nav a,.site-footer nav a{transition:color .18s ease}.site-header nav a:hover,.site-footer nav a:hover,.site-header nav a[aria-current="page"]{color:var(--accent)}
 .shell{width:min(var(--content-width),calc(100% - 2 * var(--page-gutter)));max-width:100%;min-width:0;margin-inline:auto}.page,.article-page{padding-top:clamp(28px,4vw,40px);padding-bottom:clamp(64px,9vw,96px)}
 .site-footer{border-top:1px solid var(--line);background:var(--bg)}.footer-inner{width:min(var(--content-width),calc(100% - 2 * var(--page-gutter)));margin-inline:auto;padding:28px 0 32px;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:14px 28px}.footer-inner>p{margin:0;color:var(--muted);font-size:12px;line-height:1.65}.footer-inner nav{grid-column:1/-1;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);gap:12px 22px}.footer-inner small{grid-column:1/-1;color:var(--muted);font-size:11px;line-height:1.6}
-@media(max-width:560px){:root{--page-gutter:16px}.header-inner{min-height:66px;gap:12px;align-items:center}.brand-mark{width:60px;height:60px}.site-header nav{gap:8px 12px;font-size:12px;justify-content:flex-end}.site-header nav a{min-height:44px;display:inline-flex;align-items:center}.footer-inner{grid-template-columns:1fr;gap:12px}.footer-inner nav,.footer-inner small{grid-column:1}}
+@media(max-width:560px){:root{--page-gutter:16px}.header-inner{min-height:66px;gap:12px;align-items:center}.brand-mark{width:40px;height:40px}.site-header nav{gap:8px 12px;font-size:12px;justify-content:flex-end}.site-header nav a{min-height:44px;display:inline-flex;align-items:center}.footer-inner{grid-template-columns:1fr;gap:12px}.footer-inner nav,.footer-inner small{grid-column:1}}
 @media(max-width:380px){.header-inner{align-items:flex-start;flex-direction:column;justify-content:center;padding:12px 0;gap:12px}.site-header nav{width:100%;justify-content:space-between;gap:8px;font-size:11px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
 
