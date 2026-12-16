@@ -1,3 +1,10 @@
+## 2026-12-16 — D-030: Editorial Master do canal YouTube v1.0
+
+- Criado `docs/youtube/EDITORIAL_MASTER.md` como diretriz estratégica e editorial canônica do canal (identidade de laboratório multidisciplinar, missão, público/promessa, três linhas permanentes = playlists existentes, padrão científico, personalidade editorial, pacote por episódio, governança e indicadores a cada 30 dias), aprovada com ajustes reconciliados por delegação expressa do fundador.
+- Ajustes registrados na D-030: frequência vigente de 1 vídeo principal/semana (segundas, 19h) + 1 Short, com 2/semana como hipótese condicionada à avaliação de 30 dias e a estoque mínimo de 4 episódios aprovados; posicionamento do fundador conforme D-029; padrão audiovisual validado A1+B4 sobre fundo preto (paleta/imagem-mestra só como referência futura); apoio pela linha Pix na descrição (D-026); Short sempre com chamado ao site e ao vídeo longo; upload Privado no Studio + agendamento após aprovação do episódio; vidIQ só pesquisa/SEO/metadados/analytics; nenhum crédito sem autorização específica; investimento zero.
+- Registrada a D-030 em DECISIONS.md, complementando D-008, D-012, D-024, D-025, D-026 e D-029; D-028 permanece reservada à PR #93, intacta. Referência cruzada em `docs/youtube/EDITORIAL_RULES.md` e `TASKS.md`, sem duplicação.
+- Alteração somente documental, preparada em PR draft: sem merge, deploy, publicação, preview ou alteração de páginas públicas, artigos ou vídeos.
+
 ## 2026-12-16 — D-029: posicionamento profissional do fundador (Sistemas, UX e Neurodiversidade)
 
 - Criado `docs/founder-professional-positioning.md` como documento canônico: fundador como Gestor de Sistemas e UX Sênior, perspectiva transversal em quatro dimensões, pergunta orientadora sobre variabilidade humana, protocolo das quatro categorias (evidência científica, análise profissional, experiência vivida, hipótese/proposta), limites clínicos preservados e referenciais técnicos verificados (ISO 9241-210:2019, WCAG 2.2/WAI, CAST UDL Guidelines 3.0, Princípios de Design Universal).
