@@ -5,6 +5,20 @@
 - Registrada a D-030 em DECISIONS.md, complementando D-008, D-012, D-024, D-025, D-026 e D-029; D-028 permanece reservada à PR #93, intacta. Referência cruzada em `docs/youtube/EDITORIAL_RULES.md` e `TASKS.md`, sem duplicação.
 - Alteração somente documental, preparada em PR draft: sem merge, deploy, publicação, preview ou alteração de páginas públicas, artigos ou vídeos.
 
+## 2026-12-15 — Reconciliação documental D-028: fluxo audiovisual verificado
+
+- Auditoria técnica e documental das PRs #82/#93 constatou que o fluxo canonizado (NotebookLM → BiepBop → vidIQ como importador/publicador) não corresponde ao fluxo real aprovado e executado em 14–15/12/2026. Com aprovação do fundador, a D-028 foi reescrita como decisão vigente do fluxo verificado, com precedência sobre a D-021 e sobre as partes da D-025 que presumiam upload pelo vidIQ (histórico preservado com notas de substituição).
+- Fluxo verificado registrado: pauta e pacote/dossiê com fontes verificadas (artigo opcional) → produção no padrão aprovado (vozes A1 quentes/lentas, espectro em camadas B4 reativo à narração, fundo preto, "2ex-lab" e título no topo, 2560×1440, legendas SRT separadas revisadas, pronúncia "two ex lab", áudio em torno de -14 LUFS, abaixo de 15 minutos) + 1 Short derivado por episódio → revisão humana integral → upload inicial Privado pelo YouTube Studio → publicação/agendamento somente com autorização explícita do fundador para a versão exata.
+- Papéis corrigidos: vidIQ = pesquisa, SEO, títulos, metadados e analytics; upload/publicação pelo vidIQ é capacidade alegada e não comprovada, pendente de teste controlado futuro se o fundador quiser. NotebookLM/Gemini Notebook = apoio opcional de roteiro/pesquisa. BiepBop = experimental, não obrigatório nem validado. Identidade visual/presets aprovados não foram alterados.
+- Estado verificado do canal: IA v2 pública (https://youtu.be/oiNVuz0Lrd8), Short da IA público, episódio Autismo e TDAH (https://youtu.be/ACTU9UJq788) e seu Short agendados para 17/12/2026 às 19h (UTC-3). Playlists públicas verificadas em 14/12/2026: Descobertas científicas (PLEEzynsBjVkg), Tecnologia que inclui (PLYcNs-mVkMqU) e O QUE É? — Glossário 2e & Neurodiversidade (PLAru4_QDo1j4, vazia, estreia prevista para jan/2027). Métricas de inscritos/visualizações sem fonte verificável foram removidas dos registros atuais. Verificação avançada do YouTube pendente, bloqueando comentário fixado, links clicáveis e vídeo relacionado do Short.
+- PR #85 (D-026) integrado: linha de apoio Pix obrigatória nas descrições, já aplicada no episódio Autismo e TDAH agendado.
+- PR #87 encerrado como obsoleto, substituído pela logo SVG transparente integrada no PR #88 e refinada no PR #89.
+- PRs #90 e #92 integrados à main; deploy #114 executado em 15/12/2026 e verificado ao vivo (/llms.txt, /comece-por-aqui/ e página do tema TDAH). Sitemap reenviado ao Search Console em 15/12/2026, aguardando leitura do Google; conferência prevista para 22/12/2026.
+- PR #93 permanece em draft, sem merge, aguardando revisão e aprovação do fundador desta reconciliação. PR #82 não deve ser integrada como está (conflito com a main e segunda "D-025"); o vídeo independente de artigo foi incorporado à D-028 e a duração do pacote “O Paradoxo da Dupla Excepcionalidade” aguarda decisão. PRs #83, #86 e #78 permanecem em estados separados para reconciliação/revisão.
+- Nesta etapa documental nenhum vídeo foi enviado, publicado, agendado ou alterado.
+- Atualização em 16/12/2026: PR #93 atualizada sobre a main vigente (com D-029 e D-030 já integradas), conflitos resolvidos preservando a D-028 e as decisões posteriores; permanece em draft, sem merge, aguardando decisão do fundador.
+
+
 ## 2026-12-16 — D-029: posicionamento profissional do fundador (Sistemas, UX e Neurodiversidade)
 
 - Criado `docs/founder-professional-positioning.md` como documento canônico: fundador como Gestor de Sistemas e UX Sênior, perspectiva transversal em quatro dimensões, pergunta orientadora sobre variabilidade humana, protocolo das quatro categorias (evidência científica, análise profissional, experiência vivida, hipótese/proposta), limites clínicos preservados e referenciais técnicos verificados (ISO 9241-210:2019, WCAG 2.2/WAI, CAST UDL Guidelines 3.0, Princípios de Design Universal).
@@ -31,21 +45,22 @@
 - Nova página `/comece-por-aqui/` em linguagem simples para quem está chegando ao tema da dupla excepcionalidade, com três perguntas frequentes e links para os textos completos.
 - Link "Comece por aqui" na navegação principal e rota incluída no sitemap.
 - Sem analytics novo e sem alteração nos artigos; o bloco de apoio Pix ao fim dos artigos já existia e foi mantido.
-- Merge aprovado pelo fundador em 15/12/2026; deploy ainda não executado.
+- Merge aprovado pelo fundador em 15/12/2026 (PR #92); deploy #114 executado no mesmo dia e verificado ao vivo (/llms.txt e /comece-por-aqui/ no ar).
 ## 2026-12-15 — PR draft: temas secundários e bloco de vídeo nos artigos
 
 - Adicionado campo opcional `secondaryCategories` ao schema dos artigos; contagem e filtro das páginas de temas passam a incluir categorias secundárias, sem mudar a categoria principal de nenhum texto.
 - TDAH, Tecnologias assistivas/IA e Altas habilidades preenchidos com textos já publicados (temas vazios de 11 para 8); os 8 temas restantes seguem visíveis "em expansão editorial" nesta mudança.
 - Bloco "Assista à conversa" adicionado aos artigos de coexistência autismo/TDAH e IA na educação de estudantes 2e, ligando aos episódios do canal.
-- Preparado em branch e PR draft para revisão do fundador: sem merge, sem deploy e sem build/check locais executados nesta preparação; conferir o CI do PR antes de qualquer integração.
+- Preparado em branch e PR draft para revisão do fundador. Atualização de 15/12/2026: PR #90 integrado à main, deploy #114 executado e página do tema TDAH verificada ao vivo listando o artigo de autismo/TDAH.
 
 ## 2026-12-14 — D-025: manual exclusivo do YouTube, audiocast e upload via vidIQ
 
 - Criada a pasta docs/youtube/ com README, regras editoriais/visuais, fluxo operacional, modelo de pacote por episódio e modelo de registro por vídeo.
 - Definido audiocast minimalista como formato padrão, usando os vídeos recentes avaliados pelo fundador como referência e mantendo narração como protagonista.
-- Corrigido o fluxo: após aprovação humana do vídeo, vidIQ prepara/tagueia metadados e executa o upload ao YouTube em modo Privado; publicação/agendamento exige autorização explícita posterior.
-- D-025 prevalece sobre instruções antigas conflitantes de upload manual pelo YouTube Studio e sobre a direção visual genérica anterior.
+- Fluxo registrado à época (histórico): após aprovação humana do vídeo, vidIQ prepararia metadados e executaria o upload ao YouTube em modo Privado; publicação/agendamento exige autorização explícita posterior.
+- À época, a D-025 prevaleceu sobre instruções antigas conflitantes de upload manual pelo YouTube Studio e sobre a direção visual genérica anterior.
 - Documentação aprovada para integração; nenhuma publicação pública ou alteração do site foi realizada.
+- Nota de atualização (15/12/2026): as partes da D-025 que presumiam upload pelo vidIQ foram revogadas pela D-028; permanecem o audiocast minimalista e o limite abaixo de 15 minutos. O procedimento verificado de upload/agendamento é o YouTube Studio.
 
 ## 2026-12-14 — Proposta documental D-024: terceira esteira audiovisual de tecnologia e acessibilidade
 
@@ -59,7 +74,7 @@
 - PR #76 integrado à `main` por squash no commit `190480c7d283ff29f4d4e63933948612d9a403d2`.
 - O build da `main` concluiu com sucesso na execução [#48840990398](https://github.com/2exlab/2exlab.github.io/actions/runs/48840990398).
 - As rotas `/recursos/`, `/participar/` e `/privacidade/`, os ajustes de navegação/sitemap e os recursos de participação e compartilhamento estão agora no código da branch principal.
-- Nenhum deploy foi executado. A publicação em GitHub Pages continua manual e requer autorização específica; a revisão visual em dispositivo móvel, teclado e contraste permanece pendente.
+- Nenhum deploy foi executado nesta etapa (11/12/2026); o deploy posterior da main foi executado no workflow #114 em 15/12/2026 e verificado ao vivo. A publicação em GitHub Pages continua manual e requer autorização específica; a revisão interativa em dispositivo móvel, teclado e contraste permanece pendente.
 - A auditoria anexada de 03/12 foi confrontada com o histórico atual: correções A–C já haviam sido integradas pelo PR #42; PubMed/Europe PMC e o gerador compartilhado de pacotes já estavam implementados. D-014 permanece inalterada.
 
 ## 2026-12-11 — Distribuição, monetização ética e participação de leitores (D-023)
@@ -72,14 +87,14 @@
 - Atualizadas políticas de monetização e conteúdo Evergreen; documentados baseline de distribuição e rotina mensal em docs/distribution-measurement.md.
 - Triagem de afiliados documentada em docs/affiliate-programs-research.md: Awin é candidato posterior; Amazon deve aguardar audiência por exigir três vendas qualificadas em 180 dias; Hotmart exige diligência produto a produto. Nenhuma conta foi criada.
 - Registrada D-023: manter GA4 em draft e não instalar rastreamento sem revisão específica; priorizar Search Console, RSS, YouTube Studio e GitHub Traffic.
-- Baseline consultado: Search Console retornou 0 cliques/impressões em 28 dias e “URL is unknown to Google” nas URLs prioritárias; canal YouTube @2exlab com zero inscritos, views acumuladas e vídeos na consulta vidIQ. Isso não prova ausência absoluta de visitantes.
+- Baseline consultado em 11/12/2026: Search Console retornou 0 cliques/impressões em 28 dias e “URL is unknown to Google” nas URLs prioritárias; canal @2exlab ainda sem vídeos públicos naquela data. Isso não prova ausência absoluta de visitantes. Fotografia histórica, superada em 14–15/12/2026 (ver entrada de reconciliação D-028).
 - CI do PR validado na execução #633 (commit 63125cad): testes offline, Astro/TypeScript, build e verificação de páginas/links internos concluídos com sucesso.
 - Revisão humana final, conferência visual móvel, verificação/submissão do sitemap no Search Console e rechecagem da indexação continuam pendentes. Nenhuma integração à main, publicação ou deploy nesta etapa.
 
 ## 2026-12-11 — Deploy público dos seis artigos
 - Workflow manual `Deploy 2ex-lab to GitHub Pages` executado no commit `931a12e3753b4284c8cf1009dad0a525f7fe5ba9`; execução [#48810812433](https://github.com/2exlab/2exlab.github.io/actions/runs/48810812433) concluída com sucesso.
 - Jobs `build` e `deploy` concluídos; validação de páginas/links internos e submissão do sitemap ao IndexNow concluídas.
-- A disponibilidade HTTP das seis rotas e do sitemap não pôde ser confirmada externamente nesta sessão por falha de resolução DNS no ambiente; manter essa verificação como pendente, sem declarar indisponibilidade do site.
+- A disponibilidade HTTP das seis rotas e do sitemap não pôde ser confirmada externamente nesta sessão por falha de resolução DNS no ambiente. Atualização: deploys posteriores foram executados e o deploy #114 (15/12/2026) foi verificado ao vivo; sem afirmação de verificação individual das seis rotas de 11/12.
 - Próxima etapa da esteira: executar nova descoberta a partir da `main`; o disparo manual requer a interface do GitHub Actions, pois o conector não expõe `workflow_dispatch`.
 
 ## 2026-12-11 — Publicação autorizada de artigos científicos
@@ -88,7 +103,7 @@
 - PR #71 integrou o artigo sobre perfis de leitura e escrita em adolescentes com altas habilidades e dislexia pelo squash commit 4d79d3f1fb0a5fad7ee4885389019023e15c09a6.
 - Esta atualização integra o artigo sobre experiências escolares de adultos autistas com altas habilidades, DOI 10.3390/educsci16081254, com dossiê e pacote editorial.
 - Os artigos mantêm limites metodológicos e de generalização; nenhum conteúdo protegido de terceiros foi reproduzido.
-- Os builds dos PRs #68, #71 e #72 passaram. O build pós-merge da main no commit 30c7d7ee53c8a34f3ac99e32362b57be66cf61ca passou na execução [#48810060450](https://github.com/2exlab/2exlab.github.io/actions/runs/48810060450). O deploy manual do GitHub Pages ainda não foi executado.
+- Os builds dos PRs #68, #71 e #72 passaram. O build pós-merge da main no commit 30c7d7ee53c8a34f3ac99e32362b57be66cf61ca passou na execução [#48810060450](https://github.com/2exlab/2exlab.github.io/actions/runs/48810060450). O deploy manual foi executado em seguida (ver entrada “Deploy público dos seis artigos”) e novamente no workflow #114 em 15/12/2026.
  
 ## 2026-12-11 — Publicação de artigo sobre leitura e escrita na 2e com dislexia
 - Revisão humana e aprovação expressa do fundador concluídas em 2026-12-11; artigo publicado com revisor humano identificado.
@@ -314,7 +329,8 @@
 - Atualizados `MASTER_PROMPT.md` e `AGENTS.md` para que as instruções globais aos agentes não reativem OAuth/API nem conflitem com a sequência manual aprovada.
 - Esclarecida em `DECISIONS.md` a precedência da D-021 sobre a permissão geral de integração descrita historicamente na D-011; `PROJECT_CONTEXT.md` distingue a esteira científica do procedimento audiovisual.
 - OAuth, sincronização por API e upload automatizado ficam fora do fluxo atual. Investimento financeiro zero e D-014 permanecem vigentes.
-- A seção 11.8 do fluxo multiplataforma foi preservada como histórico e marcada como substituída; a seção 11.9 registra o procedimento atual.
+- A seção 11.8 do fluxo multiplataforma foi preservada como histórico e marcada como substituída; a seção 11.9 registrava o procedimento então vigente.
+- Nota de atualização (15/12/2026): a D-021 é histórico; o fluxo vigente é o da D-028 (produção A1+B4 + Short, upload inicial Privado pelo YouTube Studio, vidIQ como pesquisa/analytics).
 - Alteração documental proposta em branch isolada; nenhuma publicação pública, upload de vídeo ou mudança no site foi realizada.
 
 
@@ -345,10 +361,10 @@
 ## 2026-12-15 — Validação do refinamento do cabeçalho
 - Build do HEAD do PR #89 aprovado no GitHub Actions #727: diagnósticos Astro/TypeScript, build Astro e validação de páginas e links internos concluídos com sucesso.
 - Fundador aprovou a prévia visual estática desktop/mobile.
-- A revisão interativa final no navegador permanece pendente; PR não integrado e site não publicado.
+- A revisão interativa final no navegador permanece pendente. (Atualização: PR #89 integrado em seguida e deploy #114 executado em 15/12/2026.)
 
 ## 2026-12-15 — Integração do PR #89
 - PR #89 integrado à `main` por squash após build do HEAD aprovado no GitHub Actions #729 e aprovação visual do fundador.
 - Commit de integração: `bf3c971ba8c93276036499f91da7946381eb5f9c`.
 - Revisão interativa final no navegador permanece pendente.
-- Nenhum deploy foi executado; publicação permanece manual e depende de autorização explícita.
+- Nenhum deploy foi executado nesta etapa; o deploy posterior da main foi executado no workflow #114 em 15/12/2026 e verificado ao vivo. Publicação permanece manual e depende de autorização explícita.

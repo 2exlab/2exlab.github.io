@@ -41,9 +41,17 @@ class EditorialPackageTests(unittest.TestCase):
                          "PMID: 12345", "PMCID: PMC9876", "CC BY 4.0",
                          "https://pubmed.ncbi.nlm.nih.gov/12345/",
                          "SEO/GEO para YouTube", "Thumbnail e embalagem visual",
-                         "Pacote Gemini Notebook", "D-013", "D-021", "visibilidade Privado",
+                         "Produção audiovisual", "D-013", "D-028", "visibilidade Privado",
+                         "YouTube Studio", "Short", "SRT", "2560×1440", "1080×1920",
+                         "two ex lab", "-14 LUFS", "artigo opcional",
+                         "nunca etapa obrigatória",
+                         "https://2exlab.github.io/sobre/#apoie",
                          "Autorização de publicação:** Não concedida"):
             self.assertIn(expected, package)
+        for forbidden in ("canPublish", "vidiq_video_upload",
+                          "vidiq_social_post_draft_create",
+                          "vidiq_social_post_publish", "Não listado"):
+            self.assertNotIn(forbidden, package)
 
     def test_package_does_not_copy_abstract_or_full_text(self):
         raw = dict(RECORD, abstract="PRIVATE ABSTRACT MUST NOT APPEAR")
@@ -136,11 +144,17 @@ class EditorialPackageTests(unittest.TestCase):
                 "https://pubmed.ncbi.nlm.nih.gov/42878111/",
                 "Não verificada; não presumir permissão de reprodução",
                 "2026-10-15", "2026-11", "Different publication-date conventions", "D-014", "SEO/GEO para YouTube",
-                "Pacote Gemini Notebook", "Thumbnail e embalagem visual",
-                "Adicionar manualmente pela interface", "visibilidade Privado", "vidIQ", "D-021",
+                "Produção audiovisual", "Thumbnail e embalagem visual",
+                "YouTube Studio", "visibilidade Privado", "Short", "SRT",
+                "2560×1440", "1080×1920", "two ex lab", "-14 LUFS",
+                "vidIQ", "D-028", "https://2exlab.github.io/sobre/#apoie",
                 "Autorização de publicação:** Não concedida",
             ):
                 self.assertIn(expected, package)
+            for forbidden in ("canPublish", "vidiq_video_upload",
+                              "vidiq_social_post_draft_create",
+                              "vidiq_social_post_publish", "Não listado"):
+                self.assertNotIn(forbidden, package)
             self.assertNotIn("PRIVATE ABSTRACT MUST NOT APPEAR", package)
             self.assertNotIn("PRIVATE FULL TEXT MUST NOT APPEAR", package)
 

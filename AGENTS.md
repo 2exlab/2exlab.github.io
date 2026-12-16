@@ -48,18 +48,16 @@ Ao concluir uma sessão, atualize TASKS.md e CHANGELOG.md se houver mudança rel
 
 Se uma instrução do usuário entrar em conflito com uma restrição de segurança, custo, privacidade ou integridade científica, explique o conflito e proponha a alternativa segura de menor fricção.
 
-## Produção audiovisual — fluxo vigente D-021
+## Produção audiovisual — fluxo verificado D-028 (15/12/2026)
 
-- Siga `docs/audiovisual-editorial.md` e `docs/editorial-multiformat-pipeline.md` para pauta, pesquisa, roteiro, direção de arte, acessibilidade e distribuição.
-- Trate vídeo como formato editorial próprio, com pergunta central, público, promessa, narrativa autoral e valor próprio. Formato e duração devem decorrer da pauta; vídeos principais longos/documentários são permitidos, sem alongamento artificial.
-- Pesquise e verifique as publicações originais antes de roteirizar. Diferencie achados, interpretação, hipótese, experiência e tendência.
-- A esteira prepara o pacote completo. A inclusão no Gemini Notebook é manual: adicionar o pacote editorial e, quando pertinente, o artigo autoral do 2ex-lab. Links de terceiros servem à leitura e verificação humana; não importar páginas, abstracts/resumos, PDFs ou textos integrais de terceiros como fontes (D-014).
-- Não configurar OAuth, sincronização por API ou automação de ingestão no fluxo atual. A documentação/sincronizador de API anteriores permanecem como histórico técnico, não como procedimento ativo.
-- O formato visual vigente do canal é audiocast minimalista, conforme os vídeos de referência avaliados pelo fundador e D-025.
-- Após aprovação humana do arquivo audiovisual, usar vidIQ para preparar/taguear metadados e realizar o upload para o YouTube, com visibilidade inicial **Privado**. Publicação pública ou agendamento exige autorização explícita posterior.
-- O procedimento canônico, modelos e registros estão em docs/youtube/. Essa pasta prevalece sobre instruções antigas conflitantes de upload manual pelo YouTube Studio. Não presumir conclusão sem confirmação da ferramenta; investimento financeiro permanece zero.
-- Revisar separadamente roteiro, áudio, vídeo, thumbnail, descrição e legendas. A aprovação de um artigo não aprova automaticamente seus derivados.
-
+- Siga `docs/audiovisual-editorial.md`, a documentação canônica em `docs/youtube/` e a D-028 em DECISIONS.md. A documentação deve refletir o fluxo verificado em 14–15/12/2026, não capacidades presumidas de ferramentas.
+- Cada episódio é unidade editorial independente de artigo do site: artigo é opcional; pauta, pacote/dossiê e fontes verificadas são obrigatórios (D-014: não importar abstracts/resumos, PDFs ou textos integrais de terceiros).
+- Padrão aprovado: vozes A1 (quentes/lentas), espectro em camadas B4 reativo à narração, fundo preto, "2ex-lab" e título no topo (título longo em duas linhas), 2560×1440, legendas SRT separadas e revisadas, pronúncia "two ex lab", áudio em torno de -14 LUFS e vídeo principal abaixo de 15 minutos, sem alongamento artificial. Não alterar identidade visual/presets aprovados sem pedido específico.
+- Cada episódio gera 1 vídeo principal + 1 Short derivado (1080×1920, legendas incorporadas curtas), com autonomia editorial; o Short direciona ao site 2exlab.github.io e ao vídeo principal quando pertinente.
+- NotebookLM/Gemini Notebook é apoio opcional de roteiro/pesquisa, não produtor canônico. BiepBop é experimental: não é etapa obrigatória nem validada do fluxo.
+- vidIQ é ferramenta de pesquisa, SEO, títulos, metadados e analytics. Upload/publicação pelo vidIQ não está comprovado e não é procedimento disponível; só poderá ser reconsiderado após teste controlado futuro aprovado pelo fundador.
+- Upload e agendamento são feitos pelo YouTube Studio, procedimento verificado, até outro método ser testado e comprovado. O upload inicial é sempre **Privado**; publicação pública/agendamento só após revisão e autorização explícita do fundador para a versão exata. Retirar do ar significa tornar Privado, nunca excluir. Comentários só com aprovação do fundador.
+- Revisão humana integral é obrigatória: fidelidade científica, áudio, ritmo, sincronização, duração, legibilidade móvel, legendas, direitos, privacidade e disclosures. Investimento financeiro permanece zero.
 ## Esteira científica
 
 A esteira automatiza descoberta, deduplicação, metadados, dossiês e preparação de pacotes reutilizáveis por artigo e vídeo. Ela não valida conclusões científicas nem publica conteúdo. Manter checkpoints humanos, links rastreáveis, proveniência e licenças verificadas. Não exigir que o fundador pesquise, copie e organize manualmente múltiplas fontes.
