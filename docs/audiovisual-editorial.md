@@ -1,10 +1,12 @@
 # Diretriz editorial audiovisual — 2ex-lab
 
+> **Fonte canônica do fluxo:** `docs/youtube/` (D-028, reescrita em 15/12/2026, fluxo verificado em 14–15/12/2026). Este documento define diretriz editorial e identidade; em divergência sobre formato de produção, ferramentas, upload ou publicação, prevalece `docs/youtube/`. Instruções anteriores incompatíveis são históricas.
+
 ## 1. Papel da produção audiovisual
 
 A produção audiovisual é uma frente editorial própria do 2ex-lab, integrada ao mesmo compromisso científico, mas não reduzida à leitura em voz alta, à apresentação de artigos ou à divulgação promocional do site.
 
-Cada vídeo deve oferecer uma experiência de compreensão que justifique o formato audiovisual: uma pergunta relevante, uma narrativa clara, exemplos cuidadosamente contextualizados e uma contribuição própria para o público. O vídeo deve manter ligação rastreável com as fontes e, quando existir, com o artigo aprofundado do site.
+Cada vídeo deve oferecer uma experiência de compreensão que justifique o formato audiovisual: uma pergunta relevante, uma narrativa clara, exemplos cuidadosamente contextualizados e uma contribuição própria para o público. O vídeo é unidade editorial independente de artigo (artigo opcional); pauta, pacote/dossiê e fontes verificadas são obrigatórios, com ligação rastreável às fontes e, quando existir, ao artigo do site.
 
 A produção deve refletir o posicionamento D-008:
 
@@ -63,7 +65,7 @@ Não inventar dados, gráficos, imagens de estudos ou citações. Não usar imag
 
 ## 6. Experiência audiovisual e formato
 
-O formato deve ser escolhido em função da pergunta, da audiência, da evidência e do valor explicativo. Não presumir que todo conteúdo deva ser podcast, conversa, apresentação de slides ou Video Overview.
+O formato vigente do canal é o audiocast minimalista definido em `docs/youtube/EDITORIAL_RULES.md` (padrão A1+B4). Outros formatos só com necessidade editorial demonstrável e previsão no pacote do episódio; não presumir podcast, conversa, apresentação de slides ou Video Overview como padrão.
 
 Avaliar, sem compromisso prévio:
 - vídeo narrado com infográficos;
@@ -72,12 +74,12 @@ Avaliar, sem compromisso prévio:
 - demonstração de tecnologia, quando o uso real for relevante e verificável;
 - Video Overview ou outros recursos assistidos por IA, como rascunho ou alternativa de produção, nunca como autoridade editorial.
 
-Não fixar duração por hábito. Usar apenas o tempo necessário para responder bem à pergunta. Um formato mais curto só é adequado se preservar contexto e ressalvas essenciais. Shorts devem tratar uma ideia completa, não funcionar apenas como teaser.
+Vídeos principais abaixo de 15 minutos (preferir 10–12 min; teto interno 13min30s), sem alongar artificialmente nem sacrificar ressalvas essenciais. Cada episódio gera 1 vídeo principal + 1 Short derivado (1080×1920, legendas incorporadas curtas), com autonomia editorial — o Short trata uma ideia completa e direciona ao site 2exlab.github.io e ao vídeo principal quando pertinente.
 
 ## 7. Acessibilidade audiovisual
 
 Acessibilidade é requisito de produção, não acabamento opcional. Verificar:
-- legendas revisadas, sincronizadas e fiéis ao conteúdo;
+- legendas SRT separadas e revisadas no vídeo principal (sincronizadas e fiéis ao conteúdo); legendas incorporadas curtas no Short;
 - identificação de falantes quando necessário;
 - texto em tela legível em dispositivos móveis e com tempo suficiente de leitura;
 - contraste e tamanho tipográfico adequados;
@@ -96,10 +98,11 @@ Não confiar cegamente em legendas automáticas, transcrições ou narração ge
 - Não ativar assinaturas, APIs pagas, serviços externos ou integrações não oficiais sem autorização expressa.
 - IA pode auxiliar pesquisa, organização, storyboard, roteiro, imagens de apoio e edição; toda saída deve ser verificada.
 - Não inserir dados pessoais, material confidencial ou conteúdo sem direito de uso em ferramentas externas.
-- Gemini Notebook é a ferramenta de geração audiovisual no fluxo vigente D-021. Embora exista documentação histórica de API/sincronizador, OAuth e ingestão por API não fazem parte do procedimento operacional atual; não configurar nem executar essa integração sem nova decisão expressa. A inclusão do pacote é manual pela interface. Não enviar artigos de terceiros como fontes diretas; preservar D-014.
-- Video Overview/Audio Overview não é formato obrigatório nem substitui roteiro, verificação das fontes e revisão humana. A API ainda não gera artefatos/Video Overview; essa etapa permanece na interface e deve ser revisada.
-- Não assumir sincronização automática do site nem disponibilidade permanente de funcionalidades de ferramentas externas.
-- **Fluxo operacional vigente (D-021):** gerar vídeos, inclusive documentários e vídeos longos quando a pauta exigir, diretamente no Gemini Notebook; preservar a direção de arte aprovada; enviar manualmente pelo YouTube Studio como Privado para avaliação; somente após a avaliação inicial usar vidIQ para otimizar metadados e links; manter privado até autorização explícita. Não configurar OAuth, sincronização por API ou upload automatizado neste fluxo.
+- NotebookLM/Gemini Notebook é apoio opcional de pesquisa/roteiro, não produtor canônico. Não importar abstracts/resumos, PDFs ou textos integrais de terceiros; os links externos servem à leitura humana e verificação das fontes (D-014).
+- BiepBop é experimental, não obrigatório nem validado, e não integra o fluxo vigente. Preservar identidade visual/presets aprovados e renderizações já validadas; não alterá-los sem pedido específico.
+- Video Overview não é etapa obrigatória nem substitui roteiro, verificação das fontes e revisão humana.
+- Não assumir sincronização automática do site nem disponibilidade permanente de funcionalidades de ferramentas externas; documentação reflete fluxo verificado, não capacidades presumidas.
+- **Fluxo operacional vigente (D-028, reescrita em 15/12/2026):** ver `docs/youtube/WORKFLOW.md`. Em resumo: pauta/pacote/dossiê com fontes verificadas → produção no padrão aprovado (A1+B4) → revisão do fundador → upload inicial Privado pelo YouTube Studio → publicação/agendamento somente após revisão e autorização explícita da versão exata. vidIQ apoia pesquisa, SEO, títulos, metadados e analytics; upload/publicação pelo vidIQ não está comprovado. Retirar do ar = Privado, nunca excluir; comentários só com aprovação do fundador. Não configurar OAuth/API própria ou automação de ingestão.
 
 ## 9. Revisão humana e autorização de publicação
 
@@ -111,14 +114,13 @@ Todo roteiro, narração, vídeo, Short, thumbnail e descrição deve passar por
 - título, thumbnail e descrição sem clickbait ou promessa indevida;
 - links, referências, avisos e relação com o artigo do site.
 
-Registrar pessoa revisora, data e estado da peça. A aprovação de um artigo não aprova automaticamente o vídeo derivado: cada formato precisa de revisão própria. Nenhuma plataforma deve receber publicação ou agendamento sem autorização explícita do fundador.
+Registrar pessoa revisora, data e estado da peça. A aprovação de um artigo não aprova automaticamente o vídeo: cada formato precisa de revisão própria. Upload inicial Privado pelo YouTube Studio; nenhuma publicação ou agendamento sem revisão e autorização explícita do fundador sobre a versão exata. Descrição inclui (D-026): “Apoie voluntariamente o 2ex-lab: https://2exlab.github.io/sobre/#apoie”.
 
 ## 10. Distribuição e avaliação
 
 O YouTube é o canal prioritário do primeiro ciclo audiovisual. A distribuição deve ser sustentável e subordinada à qualidade, não a uma meta rígida de frequência.
 
-- Começar por um episódio principal bem pesquisado, roteirizado, acessível e revisado.
-- Derivar Shorts somente quando houver ideias autônomas que mantenham contexto e ressalvas.
+- Cada episódio: 1 vídeo principal bem pesquisado, roteirizado, acessível e revisado + 1 Short derivado com ideia autônoma, contexto e ressalvas.
 - Conectar vídeo, artigo e fontes de forma transparente, sem duplicação mecânica.
 - Adiar podcast/Spotify e novas plataformas até validar qualidade, esforço e sustentabilidade do fluxo principal.
 - Não criar contas, feeds, integrações ou previews públicos sem necessidade e autorização.
@@ -140,7 +142,7 @@ Antes de publicar, exigir revisão da peça final, metadados e autorização exp
 
 ## 12. Primeiro ciclo
 
-O primeiro ciclo deve validar um único episódio principal do início ao fim antes de ampliar a frequência ou derivar formatos. A pauta do Episódio 01 não está automaticamente definida por listas históricas: deve ser escolhida após triagem editorial e pesquisa atualizada. O processo começa pelo dossiê e pela pergunta central, não pela geração automática de áudio ou vídeo.
+O ciclo inicial foi executado e verificado em 14–15/12/2026 no padrão A1+B4 com upload/agendamento pelo YouTube Studio (ver `docs/youtube/PLAYLISTS.md`). Novas pautas seguem triagem editorial e pesquisa atualizada; o processo começa pelo dossiê e pela pergunta central, não pela geração automática de áudio ou vídeo.
 
 ## 13. Direção de arte e consistência visual — 2ex-lab
 
@@ -161,7 +163,7 @@ A identidade audiovisual deve manter continuidade entre cenas, episódios, thumb
 3. Preferir metáforas visuais e diagramas a B-roll genérico quando a cena explicar conceitos abstratos.
 4. Distinguir visualmente ilustração conceitual de fotografia documental e de evidência científica; nunca fazer ilustração parecer imagem de estudo ou dado observado.
 5. Não inserir números, gráficos, citações, logos ou interfaces fictícias. Fontes e ressalvas devem permanecer legíveis e verificáveis.
-6. Usar 16:9 (1920×1080 no master do episódio) para o vídeo principal; preservar área segura para legendas e leitura em telas pequenas.
+6. Vídeo principal em 2560×1440 no padrão aprovado (fundo preto, "2ex-lab" e título no topo); preservar área segura para legendas e leitura em telas pequenas. Short em 1080×1920.
 7. Evitar cortes rápidos, flashes, movimento decorativo e excesso de estímulos. Movimento deve explicar uma relação, não apenas ornamentar.
 
 ### Limite de fidelidade da referência
@@ -240,14 +242,14 @@ Produtos próprios, materiais educativos ou serviços podem ser apresentados ape
 
 ### Fluxo de produção
 
-A terceira esteira segue os mesmos controles da D-021: pacote editorial preparado; produção no Gemini Notebook/NotebookLM ou ferramenta gratuita já aprovada; avaliação humana inicial com vídeo Privado; otimização posterior de metadados com vidIQ; conferência final; autorização explícita antes de publicar ou agendar. A ferramenta de produção não substitui a avaliação do produto nem a checagem das alegações.
+A terceira esteira segue o fluxo canônico de `docs/youtube/` (D-028 reescrita): pacote/dossiê com fontes verificadas, produção no padrão aprovado, revisão humana integral, upload Privado pelo YouTube Studio e autorização explícita posterior para publicar ou agendar. A ferramenta de produção não substitui a avaliação do produto nem a checagem das alegações.
 
 A frequência é subordinada à qualidade e à capacidade operacional. A esteira não deve deslocar a prioridade das descobertas científicas nem exigir compras, novas assinaturas, contas pagas ou produção contínua. Não há quota fixa de reviews.
 
 
-## 15. Formato vigente do canal YouTube — audiocast minimalista (D-025)
+## 15. Formato e produção vigentes do canal YouTube — audiocast visual (D-028)
 
-O formato padrão dos vídeos do canal é audiocast: a narração conduz e o visual acompanha discretamente. Usar os vídeos recentes enviados e avaliados pelo fundador como referência concreta. Priorizar composição estável, poucos elementos, tipografia legível e identidade editorial consistente. Evitar slides densos, B-roll genérico, infográficos decorativos, transições e animações constantes. Não alterar templates ou direção visual aprovados sem necessidade e autorização. Os episódios principais devem permanecer abaixo de 15 minutos, com margem de segurança. Regras detalhadas e modelos: docs/youtube/EDITORIAL_RULES.md e docs/youtube/WORKFLOW.md.
+A narração é protagonista; a visualização acompanha o áudio sem competir. Padrão aprovado e verificado em 14–15/12/2026: vozes A1 (quentes/lentas), espectro em camadas B4 reativo à narração, fundo preto, "2ex-lab" e título no topo (título longo em duas linhas), 2560×1440, legendas SRT separadas revisadas, pronúncia "two ex lab", áudio ~-14 LUFS, audiocast minimalista. Preferência de duração: 10–12 minutos quando a pauta permitir; teto interno de 13min30s e sempre abaixo de 15 minutos. Cada episódio gera também 1 Short derivado (1080×1920, legendas incorporadas curtas). Revisar integralmente o arquivo antes do upload Privado pelo YouTube Studio; publicação pública ou agendamento exige revisão e autorização explícita da versão exata. Regras, fluxo e modelos canônicos: docs/youtube/EDITORIAL_RULES.md, docs/youtube/WORKFLOW.md e docs/youtube/PLAYLISTS.md.
 
 ## 16. Perspectiva profissional do fundador (D-029)
 
