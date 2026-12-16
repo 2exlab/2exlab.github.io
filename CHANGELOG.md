@@ -1,4 +1,8 @@
+## 2026-12-16 — Rótulo do menu: "Início"
 
+- Item de navegação principal renomeado de "Comece por aqui" para "Início" (o rótulo longo quebrava o menu mobile em duas linhas, conforme print do fundador em 16/12/2026).
+- URL `/comece-por-aqui/`, título e conteúdo da página inalterados; demais itens do menu inalterados.
+- Preparado em PR draft para revisão do fundador: sem merge e sem deploy nesta etapa.
 
 ## 2026-12-15 — GEO e linguagem simples
 
