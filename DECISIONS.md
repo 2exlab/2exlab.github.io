@@ -200,3 +200,14 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Arquivos canônicos:** `public/logo-2ex-lab.svg`, `public/favicon.svg` e regras em `docs/design-system.md`.
 - **Escala aprovada:** símbolo em 68 × 68 px no desktop e 60 × 60 px no celular, alinhado verticalmente à linha do menu.
 - **Limites:** não alterar o restante da paleta, tipografia, navegação ou identidade audiovisual; deploy autorizado explicitamente pelo fundador em 2026-12-14.
+
+### D-029 — Posicionamento profissional do fundador e perspectiva transversal de sistemas, UX e neurodiversidade
+
+- **Data:** 2026-12-16.
+- **Estado:** aprovada pelo fundador para implementação documental (PR draft; sem merge, deploy ou publicação nesta etapa). O identificador D-029 foi escolhido pelo fundador porque a D-028 já está reivindicada pela PR #93 (reconciliação audiovisual), que permanece preservada.
+- **Decisão:** reconhecer o fundador como profissional sênior de Gestão de Sistemas e UX (Gestor de Sistemas e UX Sênior) e utilizar essa experiência real como perspectiva transversal de todo o editorial — **Sistemas, UX e Neurodiversidade** — integrando ciência, tecnologia, UX, design universal, acessibilidade e experiência humana. Pergunta orientadora: "O sistema foi projetado considerando a variabilidade humana ou espera que todas as pessoas se adaptem a ele?"
+- **Protocolo metodológico:** distinguir explicitamente evidência científica, análise profissional, experiência vivida e hipótese/proposta, sem misturar as categorias. A experiência familiar é vivência, não qualificação clínica nem evidência populacional; a privacidade da família é preservada e informações pessoais de familiares não viram apresentação pública sem autorização específica.
+- **Credenciais:** não inventar anos de experiência, certificações, diplomas, especializações ou títulos acadêmicos; usar somente a descrição profissional documentada.
+- **Limites preservados:** limites clínicos integrais (não diagnosticar, avaliar clinicamente, prescrever, tratar, recomendar terapia individualizada, substituir profissionais de saúde ou declarar eficácia clínica sem evidência apropriada) e distinção entre utilidade percebida, usabilidade, acessibilidade, desempenho técnico, impacto funcional e eficácia clínica.
+- **Relação com decisões anteriores:** complementa D-008, D-012, D-024 e D-025; não as substitui. Preserva o escopo científico, o fluxo audiovisual e a identidade visual. Não há obrigação de inserir análise tecnológica em todas as pautas.
+- **Documento canônico:** `docs/founder-professional-positioning.md`.

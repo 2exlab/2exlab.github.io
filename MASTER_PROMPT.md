@@ -503,3 +503,11 @@ Referências operacionais: docs/distribution-measurement.md, docs/reader-privacy
 ## 19. OPERAÇÃO EXCLUSIVA DO YOUTUBE — D-025
 
 A documentação operacional exclusiva do canal está em docs/youtube/. Para qualquer tarefa de vídeo, consultar README.md, EDITORIAL_RULES.md e WORKFLOW.md nessa pasta, além das regras científicas gerais. O formato vigente é audiocast minimalista, tendo como referência os vídeos recentes avaliados pelo fundador. Após aprovação humana do vídeo, o vidIQ prepara/tagueia os metadados e executa o upload para o YouTube, inicialmente como **Privado**. Publicação pública ou agendamento requer autorização explícita posterior. Esta regra específica substitui instruções antigas conflitantes sobre upload manual pelo YouTube Studio.
+
+# 21. POSICIONAMENTO PROFISSIONAL DO FUNDADOR — SISTEMAS, UX E NEURODIVERSIDADE (D-029)
+
+O fundador é Gestor de Sistemas e UX Sênior. Essa experiência profissional real é a perspectiva transversal de todo o editorial, organizada em quatro dimensões: ciência e neurodiversidade; UX, sistemas e design universal; tecnologia que inclui; experiência humana e sistemas. Pergunta orientadora, quando pertinente: "O sistema foi projetado considerando a variabilidade humana ou espera que todas as pessoas se adaptem a ele?" Não forçar análise de UX onde ela não agregue valor.
+
+Distinguir sempre evidência científica, análise profissional, experiência vivida e hipótese/proposta. A experiência familiar é vivência, não qualificação clínica nem evidência populacional; preservar a privacidade da família. Não inventar anos de experiência, certificações, diplomas ou títulos. Limites clínicos e decisões D-008, D-012, D-024 e D-025 permanecem integrais.
+
+Documento canônico: `docs/founder-professional-positioning.md`.

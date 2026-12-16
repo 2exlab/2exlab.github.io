@@ -1,3 +1,9 @@
+## 2026-12-16 — D-029: posicionamento profissional do fundador (Sistemas, UX e Neurodiversidade)
+
+- Criado `docs/founder-professional-positioning.md` como documento canônico: fundador como Gestor de Sistemas e UX Sênior, perspectiva transversal em quatro dimensões, pergunta orientadora sobre variabilidade humana, protocolo das quatro categorias (evidência científica, análise profissional, experiência vivida, hipótese/proposta), limites clínicos preservados e referenciais técnicos verificados (ISO 9241-210:2019, WCAG 2.2/WAI, CAST UDL Guidelines 3.0, Princípios de Design Universal).
+- Registrada a D-029 em DECISIONS.md, complementando D-008, D-012, D-024 e D-025 sem substituí-las; D-028 permanece reservada à PR #93. Referências cruzadas adicionadas aos documentos operacionais e editoriais, sem duplicação.
+- Alteração somente documental, preparada em PR draft para revisão do fundador: sem merge, sem deploy, sem publicação e sem alteração visual/arquitetura do site, de artigos ou de vídeos.
+
 ## 2026-12-16 — Menu mobile em uma linha rolável
 
 - Navegação principal no mobile (≤700px) passa a uma única linha com rolagem horizontal por toque, sem quebra em duas linhas: os 7 itens não cabem em ~360px mesmo com o rótulo "Início" (print do fundador em 16/12/2026).
