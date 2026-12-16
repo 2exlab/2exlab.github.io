@@ -4,6 +4,11 @@
 
 ## Próximas ações
 
+### P1 — Posicionamento profissional do fundador: Sistemas, UX e Neurodiversidade (D-029, 2026-12-16)
+- [x] Preparar em branch isolada e PR draft o documento canônico `docs/founder-professional-positioning.md`, o registro da D-029 e as referências cruzadas nos documentos operacionais/editoriais, sem alteração visual, de arquitetura, de artigos ou de vídeos.
+- [x] Revisão humana concluída em 16/12/2026; fundador autorizou merge da PR #96. Deploy permanece em gate separado, sem autorização. Nenhuma publicação decorre desta decisão documental.
+- [ ] Somente após eventual merge, avaliar separadamente se páginas públicas (ex.: Sobre) devem refletir a descrição institucional; nenhuma alteração pública está autorizada nesta etapa.
+
 ### P1 — Menu mobile em uma linha rolável (2026-12-16)
 - [x] Preparar em branch e PR draft o CSS do menu mobile em uma linha rolável (≤700px), preservando itens, URLs e desktop.
 - [ ] Revisão humana do fundador; merge e deploy somente com autorização explícita, em gates separados.

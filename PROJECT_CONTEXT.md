@@ -122,3 +122,7 @@ A biblioteca /recursos/ também reúne uma seleção inicial, sem comissão, de 
 - Fluxo: pacote científico/editorial → Gemini Notebook/NotebookLM → aprovação humana do arquivo → vidIQ para metadados/tags e upload ao YouTube em modo Privado → conferência do upload/metadados → autorização explícita para publicar ou agendar.
 - A aprovação do vídeo autoriza avançar para preparação/upload privado; não autoriza publicação pública.
 - docs/youtube/ prevalece sobre instruções antigas conflitantes de upload manual pelo YouTube Studio. Investimento zero e revisão humana permanecem obrigatórios.
+
+## Posicionamento profissional do fundador — Sistemas, UX e Neurodiversidade (D-029, 2026-12-16)
+
+O fundador é Gestor de Sistemas e UX Sênior, com trajetória em tecnologia, experiência do usuário e arquitetura de soluções. Essa experiência é a perspectiva transversal do editorial, nas dimensões ciência e neurodiversidade; UX, sistemas e design universal; tecnologia que inclui; e experiência humana e sistemas — sem substituir os pilares D-008/D-012 nem obrigar análise tecnológica em todas as pautas. Protocolo: distinguir evidência científica, análise profissional, experiência vivida e hipótese/proposta. A experiência vivida no contexto da neurodiversidade familiar pode orientar perguntas, não é qualificação clínica nem evidência populacional, e informações pessoais e de saúde de familiares permanecem privadas, salvo autorização específica para cada uso. Não inventar anos de experiência ou credenciais. Documento canônico: `docs/founder-professional-positioning.md`.

@@ -371,3 +371,7 @@ Esta seção substitui a ordem operacional da seção 11.8. Preserva-se o histó
 ## 12. Precedência operacional do YouTube — D-025 (2026-12-14)
 
 As seções anteriores registram o histórico de decisões de distribuição. Para a execução vigente do canal, consultar docs/youtube/. O formato é audiocast minimalista. Após aprovação humana do vídeo, vidIQ é responsável pela preparação/tagueamento de metadados e pelo upload ao YouTube, inicialmente como Privado. O YouTube Studio pode ser usado para conferência, mas não é o método padrão de upload nesta regra. A publicação pública ou o agendamento depende de autorização explícita posterior. Esta seção substitui qualquer instrução anterior conflitante sobre quem realiza o upload ou sobre o formato visual padrão.
+
+## Perspectiva profissional transversal do fundador (D-029)
+
+Em todas as etapas e formatos, considerar — quando pertinente, sem forçar — a perspectiva de Sistemas, UX e Neurodiversidade do fundador (Gestor de Sistemas e UX Sênior): formular o problema sob a perspectiva de sistemas e experiência humana, identificar barreiras de interfaces/processos/serviços/ambientes e conectar evidências a questões de projeto. Pergunta orientadora: "O sistema foi projetado considerando a variabilidade humana ou espera que todas as pessoas se adaptem a ele?" No dossiê, no pacote e na revisão, classificar cada afirmação como evidência científica, análise profissional, experiência vivida ou hipótese/proposta. Documento canônico: `docs/founder-professional-positioning.md`.

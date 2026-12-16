@@ -65,3 +65,9 @@ Texto-base: “Apoie voluntariamente o 2ex-lab: https://2exlab.github.io/sobre/#
 A revisão humana do fundador é obrigatória. Aprovar roteiro ou pacote não significa aprovar o vídeo final. Aprovar o vídeo para upload não significa autorizar publicação pública.
 
 O vídeo só avança para o vidIQ após aprovação humana do arquivo audiovisual. O upload inicial deve ser configurado como **Privado**. Publicação pública ou agendamento exige autorização explícita posterior para a versão final de conteúdo e metadados.
+
+## Perspectiva profissional do fundador (D-029)
+- Considerar, quando pertinente, a perspectiva de Sistemas, UX e Neurodiversidade do fundador (Gestor de Sistemas e UX Sênior): barreiras criadas por interfaces, processos, serviços e ambientes; implicações para UX e design universal.
+- Distinguir no roteiro evidência científica, análise profissional, experiência vivida e hipótese/proposta; experiência vivida não é evidência populacional nem qualificação clínica.
+- Shorts podem apresentar análise profissional como pergunta/reflexão independente, com contexto e rigor; evergreen **O QUE É?** pode usar a perspectiva sem transformar definições em opinião.
+- Sem alteração do formato D-025. Documento canônico: `docs/founder-professional-positioning.md`.

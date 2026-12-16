@@ -60,6 +60,12 @@
 - Chamada de apoio voluntário incluída na descrição: sim/não
 - Disclosure comercial (se aplicável):
 
+## Perspectiva profissional do fundador (D-029, quando pertinente)
+- Relação entre evidência e sistemas:
+- Implicações para UX/design universal/acessibilidade:
+- Exemplos contextualizados:
+- Classificação das afirmações: evidência científica / análise profissional / experiência vivida / hipótese ou proposta:
+
 ## Revisão humana
 - [ ] Fontes e roteiro conferidos
 - [ ] Áudio/narração conferidos
@@ -69,6 +75,7 @@
 - [ ] Legendas/acessibilidade conferidas
 - [ ] Direitos/créditos/privacidade conferidos
 - [ ] Metadados conferidos
+- [ ] Categorias D-029 distinguidas (evidência/análise profissional/experiência vivida/hipótese), quando aplicável
 - Aprovação do vídeo para upload:
 - Data:
 - Pendências:
