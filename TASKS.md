@@ -4,6 +4,10 @@
 
 ## Próximas ações
 
+### P1 — Menu mobile: rótulo "Início" (2026-12-16)
+- [x] Preparar em branch e PR draft a troca do rótulo do menu "Comece por aqui" por "Início", mantendo URL, título e conteúdo da página.
+- [ ] Revisão humana do fundador; merge e deploy somente com autorização explícita, em gates separados.
+
 ### P1 — GEO e linguagem simples (2026-12-15)
 - [x] Preparar plano de GEO + linguagem simples (llms.txt, página "Comece por aqui", apoio Pix discreto) a partir da medição de 15/12/2026: Search Console com 0 cliques/0 impressões e sitemap reenviado aguardando leitura do Google.
 - [x] Revisão humana do fundador e aprovação de merge em 15/12/2026, sem deploy.
