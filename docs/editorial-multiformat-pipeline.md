@@ -1,7 +1,5 @@
 # Fluxo editorial multiplataforma — 2ex-lab
 
-> **Fonte canônica do fluxo do YouTube:** `docs/youtube/` (D-028, reescrita em 15/12/2026, fluxo verificado em 14–15/12/2026). Este documento trata do pipeline editorial multiplataforma e aponta para `docs/youtube/` para produção, upload e publicação no canal, sem duplicar fluxo divergente. Seções marcadas como históricas são registro, não procedimento vigente.
-
 ## Objetivo
 
 Transformar uma pauta relevante em um conjunto de entregáveis coerentes, reduzindo retrabalho sem automatizar decisões científicas. O fluxo deve operar com investimento financeiro de R$ 0, preservar a independência editorial e exigir aprovação humana antes de qualquer publicação.
@@ -68,7 +66,7 @@ Não usar repetição artificial de palavras-chave, FAQs fabricadas, páginas qu
 
 ### 5. Artigo principal
 
-Quando houver artigo, ele é o registro aprofundado da pauta no site. O vídeo é unidade editorial independente: artigo é opcional para o episódio, mas pauta, pacote/dossiê e fontes verificadas são obrigatórios. O artigo deve conter:
+O artigo é o registro aprofundado e canônico da pauta. Deve conter:
 1. resposta curta à pergunta central no início;
 2. contexto e definição dos conceitos;
 3. o que a pesquisa investigou;
@@ -82,23 +80,21 @@ Para pautas de tendência, distinguir claramente a alegação viral da evidênci
 
 ### 6. Adaptação por formato
 
-Gerar apenas os formatos que agreguem valor. Cada peça aponta para o artigo quando ele existir e for pertinente, e o Short direciona ao site 2exlab.github.io e ao vídeo principal quando pertinente. Para audiovisual, aplicar [docs/audiovisual-editorial.md](audiovisual-editorial.md) e o fluxo canônico de `docs/youtube/`.
+Gerar apenas os formatos que agreguem valor. Cada peça deve apontar para o artigo principal quando pertinente. Para audiovisual, aplicar integralmente os critérios de pergunta central, público, narrativa autoral, linguagem visual, acessibilidade e revisão em [docs/audiovisual-editorial.md](audiovisual-editorial.md).
 
 | Formato | Função | Adaptação |
 | --- | --- | --- |
 | Artigo do site | Referência aprofundada e busca orgânica | Contexto, evidências, limitações, referências e SEO |
 | YouTube (vídeo) | Explicar uma ideia com narrativa | Roteiro autoral, exemplos cuidadosos, fontes na descrição |
-| Shorts | Descoberta e uma ideia memorável | 1 Short derivado por episódio (1080×1920, legendas incorporadas curtas), autonomia editorial; uma pergunta, uma explicação e uma ressalva essencial; chamada ao site e ao vídeo principal |
+| Shorts | Descoberta e uma ideia memorável | Uma pergunta, uma explicação e uma ressalva essencial; chamada para aprofundar |
 | Podcast/Audio Overview | Formato futuro, fora do primeiro ciclo | Só retomar depois de validar o fluxo de vídeo no YouTube |
 | Slides/carrossel | Síntese visual | Uma ideia por quadro, linguagem acessível e referências finais |
 
 Não copiar o artigo integralmente para voz ou vídeo. Não criar volume repetitivo de vídeos com a mesma estrutura superficial. Não omitir ressalvas essenciais ao encurtar o conteúdo.
 
-### 7. Esteira científica e pacote de episódio (histórico parcial — D-011)
+### 7. Esteira científica integrada ao NotebookLM — requisito inegociável (D-011)
 
-> **Nota de vigência (D-028 reescrita, 15/12/2026):** a preparação científica abaixo (descoberta, seleção, verificação, dossiê e pacote) permanece válida. As referências ao NotebookLM como destino/produtor audiovisual são **históricas**: NotebookLM/Gemini Notebook é hoje apenas apoio opcional de pesquisa/roteiro, e a produção segue o padrão aprovado em `docs/youtube/`.
-
-O trabalho de pesquisa, seleção, verificação, síntese e adaptação deve ser preparado pelo próprio pipeline do 2ex-lab. Não reduzir esta etapa a colar um prompt e pesquisar fontes manualmente.
+O NotebookLM é o destino de produção audiovisual, mas o trabalho de pesquisa, seleção, verificação, síntese e adaptação deve ser preparado pelo próprio pipeline do 2ex-lab. Não reduzir esta etapa a colar um prompt e pesquisar fontes manualmente.
 
 #### Fluxo obrigatório
 
@@ -106,20 +102,20 @@ O trabalho de pesquisa, seleção, verificação, síntese e adaptação deve se
 2. **Seleção e deduplicação:** agrupar registros equivalentes por DOI, PMID, PMCID, título normalizado e outros identificadores; priorizar relevância, qualidade metodológica, atualidade e acesso verificável.
 3. **Verificação:** confirmar título, autores, periódico, data, DOI/URL, tipo de publicação, estado de revisão por pares, população, método, resultados, limitações, financiamento/conflitos e indicadores de acesso/licença na fonte. A leitura da publicação original é obrigatória; não inferir dados ausentes nem copiar conteúdo protegido.
 4. **Dossiê científico:** organizar pergunta, método, população, resultados, limitações, o que se pode e não se pode concluir, referências completas e links persistentes. Distinguir evidência, interpretação e lacunas.
-5. **Adaptação audiovisual:** gerar público, promessa editorial, pergunta central, arco narrativo, roteiro falado autoral, direção visual no padrão aprovado, termos a pronunciar (incl. "two ex lab"), dados que exigem visualização e ressalvas essenciais.
-6. **Pacote de episódio:** gerar um único arquivo Markdown com metadados bibliográficos, identificadores, links para as fontes originais, proveniência e informações de licença somente quando verificadas, além do dossiê, brief, estrutura de artigo, roteiro de trabalho, prompt e direção visual. Conforme D-014, não copiar nem armazenar abstracts/resumos de terceiros ou textos integrais, mesmo quando abertos ou gratuitos. A leitura da fonte original e a síntese autoral com revisão humana continuam obrigatórias.
-7. **Produção:** seguir `docs/youtube/WORKFLOW.md` (padrão A1+B4, legendas SRT separadas revisadas, Short derivado). NotebookLM, se usado, é apoio opcional de pesquisa/roteiro; Video Overview não é etapa de produção.
+5. **Adaptação audiovisual:** gerar público, promessa editorial, pergunta central, arco narrativo, roteiro falado autoral, instruções/prompt para NotebookLM, direção visual/storyboard, termos a pronunciar, dados que exigem visualização e ressalvas essenciais.
+6. **Pacote de episódio:** gerar um único arquivo Markdown com metadados bibliográficos, identificadores, links para as fontes originais, proveniência e informações de licença somente quando verificadas, além do dossiê, brief, estrutura de artigo, roteiro de trabalho, prompt e direção visual. Conforme D-014, não copiar nem armazenar abstracts/resumos de terceiros ou textos integrais, mesmo quando abertos ou gratuitos. A leitura da fonte original e a síntese autoral com revisão humana continuam obrigatórias. O pacote deve possuir um único link para reduzir a inclusão manual no NotebookLM a uma ação simples.
+7. **NotebookLM:** adicionar o pacote/link como fonte e produzir o Video Overview ou outro formato adequado, quando disponível. Não presumir que o NotebookLM sincronize o site ou aceite importação em lote.
 8. **Revisão:** verificar separadamente fidelidade científica, roteiro, narração, imagens, legendas, acessibilidade e metadados. Nenhuma publicação sem aprovação humana explícita.
 
 #### Arquitetura e limites de integração
 
-- Prioridade de implementação: esteira compartilhada de descoberta, deduplicação, verificação e geração de dossiês, reutilizável por artigos e vídeos.
+- Prioridade de implementação: esteira compartilhada de descoberta, deduplicação, verificação e geração de dossiês, reutilizável por artigos e vídeos; depois, adaptador de pacote por episódio para NotebookLM.
 - Componentes propostos a consolidar com o que já existe: `research-discovery`, `evidence-curation`, `video-dossier` e `github-actions`. Inspecionar a automação existente antes de criar componentes duplicados.
 - A saída deve ser versionável e rastreável no GitHub, com fontes, datas de consulta, estado editorial e histórico de revisão.
-- Ferramentas externas de apoio só com inclusão manual do pacote autoral; nenhuma automação de ingestão sem API oficial, gratuita e autorizada.
+- Para NotebookLM pessoal, a entrega por um único link/página é o caminho operacional previsto enquanto não houver API oficial adequada. A inclusão direta só pode ser automatizada por API oficial, gratuita e autorizada.
 - Não usar robôs de navegador, extensões, scraping autenticado, endpoints privados ou APIs não oficiais. Não depender de serviços pagos, cartões, billing ou créditos que violem a política de custo zero.
 - Não exigir que o fundador pesquise, copie, deduplique e organize manualmente cada fonte. Sua intervenção deve se concentrar na validação editorial e na revisão final.
-- NotebookLM é apoio opcional de pesquisa/roteiro; nunca substitui as fontes científicas originais nem a verificação humana.
+- NotebookLM é ferramenta de síntese/produção; nunca substitui as fontes científicas originais nem a verificação humana.
 - A esteira prepara materiais; não aprova nem publica artigos ou vídeos automaticamente.
 
 ### 8. Afiliados e monetização
@@ -157,7 +153,7 @@ Apenas uma pessoa revisora humana identificada pode aprovar o artigo. A revisão
 
 ### 10. Publicação e acompanhamento
 
-Publicar cada formato quando estiver pronto e autorizado; quando houver artigo, manter ligação clara com ele. Vídeo não depende de artigo prévio.
+Publicar primeiro o artigo aprovado no site. Publicar os formatos complementares quando estiverem prontos, com ligação clara para a fonte aprofundada.
 
 Registrar data, URL, formato, estado e revisão. Acompanhar, quando houver dados disponíveis sem custo: impressões, cliques, consultas de busca, visualizações, retenção e cliques de afiliados. Usar esses dados para melhorar utilidade e clareza, não para pressionar conteúdo sensacionalista.
 
@@ -196,13 +192,13 @@ A frequência deve ser regular e sustentável, sem transformar o projeto em uma 
 
 | Canal/formato | Frequência inicial | Papel |
 | --- | --- | --- |
-| YouTube Shorts | 1 por episódio | Descoberta, alcance e entrada de novos públicos |
+| YouTube Shorts | 2 por semana | Descoberta, alcance e entrada de novos públicos |
 | YouTube — episódio principal | 1 a cada 15 dias | Aprofundamento e construção de audiência |
 | Site — artigo científico | Até 1 por semana, somente com pauta validada | Referência aprofundada, SEO e GEO |
 
 ### Reaproveitamento sem duplicação mecânica
 
-- Cada episódio origina 1 Short derivado, com autonomia editorial.
+- Um episódio principal pode originar dois ou três Shorts com perguntas e conclusões distintas.
 - O vídeo completo permanece no YouTube; o artigo do site aprofunda fontes, método, limites e referências.
 - Cada Short precisa entregar uma ideia completa, não apenas funcionar como anúncio do episódio.
 - Não publicar artigo só para cumprir calendário quando não houver evidência ou pauta suficientemente relevante.
@@ -219,7 +215,7 @@ Se o calendário gerar sobrecarga, reduzir a frequência antes de comprometer qu
 
 ### Etapa futura: podcast e Spotify
 
-A distribuição em áudio e o Spotify ficam explicitamente fora do primeiro ciclo. Só retomar depois que o fluxo vigente do canal (`docs/youtube/`) estiver sustentável. Não criar contas, feeds RSS ou integrações de podcast nesta etapa.
+A distribuição em áudio e o Spotify ficam explicitamente fora do primeiro ciclo. Só retomar depois que o fluxo artigo → Video Overview → YouTube estiver validado, publicado e sustentável. Não criar contas, feeds RSS ou integrações de podcast nesta etapa.
 
 ## Princípio transversal — ciência em diálogo com tecnologia (D-012)
 
@@ -237,9 +233,9 @@ A experiência do fundador em UX, gestão de sistemas e tecnologia pode enriquec
 
 O tom deve ser útil e não invasivo: indicar recursos quando forem pertinentes, explicar para quem podem servir e permitir que a pessoa decida, sem pressão comercial ou promessa exagerada.
 
-## 11. Operação audiovisual e publicação no YouTube — histórico (D-015 e seguintes)
+## 11. Operação audiovisual e publicação no YouTube — regra operacional vigente (D-015)
 
-> **Nota de vigência (D-028 reescrita, 15/12/2026):** as subseções 11.1–11.9 e a seção 12 são **registro histórico** de decisões anteriores (incl. a exigência de artigo prévio e os papéis antigos de ferramentas). Não usar como procedimento vigente; o fluxo atual está em `docs/youtube/` e resumido na seção 11.10. Registros de execução (ex.: 11.5) permanecem como histórico factual.
+Esta seção complementa e prevalece sobre referências antigas a ferramentas audiovisuais que tenham sido substituídas por decisões posteriores. O processo deve ser simples, rastreável, gratuito e compatível com a disponibilidade fragmentada do responsável pelo projeto.
 
 ### 11.1 Fonte editorial única
 
@@ -328,7 +324,7 @@ A sequência padrão é: **artigo publicado identificado → pacote derivado de 
 
 ### 11.8 Fluxo audiovisual simplificado — registro histórico (05/12/2026; substituído pela D-021 em 06/12/2026)
 
-**Estado:** histórico; não usar como sequência operacional para novos episódios. O fluxo vigente é o de `docs/youtube/` (D-028 reescrita), resumido na seção 11.10.
+**Estado:** histórico; não usar como sequência operacional para novos episódios. A decisão vigente é a seção 11.9.
 
 Esta decisão substitui, para os próximos episódios, as tentativas de integração direta com HyperFrames, ReelSDK, automação de renderização e transferência automatizada. Os registros anteriores permanecem como histórico; não são etapas obrigatórias do fluxo atual.
 
@@ -354,9 +350,9 @@ Esta decisão substitui, para os próximos episódios, as tentativas de integra�
 **Responsabilidades resumidas:** editorial prepara e define as regras; responsável pelo projeto gera no Gemini Notebook, revisa e publica no YouTube; vidIQ otimiza a descoberta e os metadados dentro das regras editoriais e do orçamento zero.
 
 
-### 11.9 Fluxo audiovisual histórico — Gemini Notebook, YouTube privado e vidIQ (D-021, 06/12/2026; substituído pela D-028 reescrita)
+### 11.9 Fluxo audiovisual vigente — Gemini Notebook, YouTube privado e vidIQ (D-021, 06/12/2026)
 
-Registro histórico da ordem operacional da época; não executar por esta seção.
+Esta seção substitui a ordem operacional da seção 11.8. Preserva-se o histórico, mas a execução dos próximos episódios deve seguir exclusivamente esta sequência.
 
 1. **Pacote editorial:** a esteira científica prepara o pacote completo: pergunta e público; dossiê e fontes verificadas; afirmações rastreáveis; roteiro falado; estrutura narrativa; direção de arte; storyboard/instruções visuais; acessibilidade; artigo canônico de origem; e orientações para SEO/GEO e metadados. Aplicar D-014: somente metadados, links e licenças verificadas; não copiar abstracts/resumos nem textos integrais de terceiros.
 2. **Geração no Gemini Notebook:** o fundador adiciona o pacote e as fontes permitidas ao Gemini Notebook/NotebookLM e gera o vídeo na própria interface. O formato pode ser um vídeo principal ou documentário mais longo; não limitar a produção a Shorts. A duração deve decorrer da necessidade editorial, sem preenchimento artificial.
@@ -372,20 +368,9 @@ Registro histórico da ordem operacional da época; não executar por esta seç�
 **Responsabilidades:** a esteira editorial pesquisa, estrutura e define limites; o fundador gera, envia como privado e avalia; vidIQ otimiza metadados após a avaliação inicial; o fundador confere a versão final e autoriza ou não a publicação.
 
 
-## 12. Precedência operacional do YouTube — histórico (D-025, 2026-12-14; substituída no ponto do upload pela D-028 reescrita)
+## 12. Precedência operacional do YouTube — D-025 (2026-12-14)
 
-Registro histórico: à época, documentou-se o vidIQ como responsável pelo upload. Isso não se comprovou na operação de 14–15/12/2026; o método verificado de upload/agendamento é o YouTube Studio, e o vidIQ apoia pesquisa, SEO, títulos, metadados e analytics. Para a execução vigente, consultar `docs/youtube/`.
-
-### 11.10 Fluxo audiovisual vigente — resumo e apontamento (D-028 reescrita, 15/12/2026)
-
-O fluxo canônico e detalhado está em `docs/youtube/` (README, EDITORIAL_RULES, WORKFLOW, PLAYLISTS e modelos). Este resumo não o substitui; em divergência, prevalece `docs/youtube/`.
-
-1. **Independência editorial:** vídeo independente de artigo (artigo opcional); pauta, pacote/dossiê de evidências e fontes verificadas obrigatórios. D-014 permanece: não importar abstracts/resumos, PDFs ou textos integrais de terceiros em ferramentas de apoio.
-2. **Produção no padrão aprovado:** vozes A1 (quentes/lentas), espectro em camadas B4 reativo à narração, fundo preto, "2ex-lab" e título no topo (título longo em duas linhas), 2560×1440, legendas SRT separadas revisadas, pronúncia "two ex lab", áudio ~-14 LUFS, audiocast minimalista, vídeo principal abaixo de 15 minutos.
-3. **Short:** 1 Short derivado por episódio (1080×1920, legendas incorporadas curtas), com autonomia editorial, direcionando ao site 2exlab.github.io e ao vídeo principal quando pertinente.
-4. **Ferramentas:** NotebookLM/Gemini Notebook é apoio opcional de pesquisa/roteiro, não produtor canônico. BiepBop é experimental, não obrigatório nem validado. vidIQ apoia pesquisa, SEO, títulos, metadados e analytics; upload/publicação pelo vidIQ é capacidade alegada e não comprovada, pendente de teste controlado — não é fluxo disponível.
-5. **Revisão e upload:** o fundador revisa o arquivo completo; upload inicial **Privado pelo YouTube Studio** (sem outro padrão de visibilidade inicial), com conferência de metadados, legendas e playlist. Descrição inclui (D-026): "Apoie voluntariamente o 2ex-lab: https://2exlab.github.io/sobre/#apoie".
-6. **Publicação/agendamento:** somente após revisão e autorização explícita da versão exata, pelo YouTube Studio. Retirar do ar = tornar Privado, nunca excluir. Comentários só com aprovação do fundador.
+As seções anteriores registram o histórico de decisões de distribuição. Para a execução vigente do canal, consultar docs/youtube/. O formato é audiocast minimalista. Após aprovação humana do vídeo, vidIQ é responsável pela preparação/tagueamento de metadados e pelo upload ao YouTube, inicialmente como Privado. O YouTube Studio pode ser usado para conferência, mas não é o método padrão de upload nesta regra. A publicação pública ou o agendamento depende de autorização explícita posterior. Esta seção substitui qualquer instrução anterior conflitante sobre quem realiza o upload ou sobre o formato visual padrão.
 
 ## Perspectiva profissional transversal do fundador (D-029)
 

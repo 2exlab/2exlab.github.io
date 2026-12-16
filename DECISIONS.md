@@ -31,10 +31,10 @@ Este arquivo registra decisões duradouras e sua justificativa. Não substitui a
 - **Condição:** não reintroduzir sem nova decisão e testes.
 - **Verificação:** confirmar o estado atual do site antes de qualquer alteração.
 
-### D-006 — Apoio via Pix em avaliação (histórico)
+### D-006 — Apoio via Pix em avaliação
 - **Decisão histórica/intenção:** avaliar QR Code Pix como substituto do Buy Me a Coffee.
-- **Condição histórica:** confirmar artefato, implementação, exibição em dispositivos móveis e aprovação antes de publicar.
-- **Nota de atualização (15/12/2026):** o apoio via Pix foi implementado e publicado na página Sobre; para descrições do YouTube vale a D-026. Esta decisão permanece como histórico.
+- **Condição:** confirmar artefato, implementação, exibição em dispositivos móveis e aprovação antes de publicar.
+- **Verificação:** não assumir que a integração está concluída.
 
 ### D-007 — Documentação operacional para agentes
 - **Decisão:** manter um protocolo mestre e arquivos de contexto, decisões, tarefas e alterações no repositório.
@@ -55,9 +55,9 @@ Este arquivo registra decisões duradouras e sua justificativa. Não substitui a
 - **Estado:** aprovada pelo fundador em 2026-12-03; Fases A–D implementadas e integradas à main pelo PR #50 em 2026-12-04; Fase E (validação operacional com pauta real e revisão humana) permanece pendente.
 - **Decisão:** conectar o fluxo de descoberta e curadoria científica do 2ex-lab à preparação de conteúdo para NotebookLM por meio de uma esteira automatizada. A esteira descobre literatura em Crossref, OpenAlex, PubMed e Europe PMC; seleciona e deduplica resultados; verifica metadados, fontes e acesso/licença; gera dossiês científicos rastreáveis; e prepara um pacote Markdown compartilhado por artigo e vídeo, com brief editorial, fontes, referências, limitações, estruturas narrativas, roteiro e direção visual. O pacote contém somente metadados, links e informações de licença verificadas; não copia abstracts/resumos nem textos integrais de terceiros, conforme D-014.
 - **Entrega ao NotebookLM:** disponibilizar um pacote por episódio em uma única página/link Markdown ou HTML para reduzir a inclusão a uma única ação manual quando a conta pessoal não oferecer API oficial adequada. Não presumir sincronização automática do site nem exigir que o fundador copie e organize fontes individualmente.
-- **Integração (regra histórica geral):** somente API oficial, gratuita e autorizada poderia automatizar a inclusão direta no NotebookLM. No fluxo vigente (D-028), NotebookLM/Gemini Notebook é apenas apoio opcional de roteiro/pesquisa: não configurar OAuth, sincronização por API ou automação de ingestão sem nova decisão expressa.
+- **Integração (regra histórica geral):** somente API oficial, gratuita e autorizada poderia automatizar a inclusão direta no NotebookLM. A aplicação audiovisual dessa possibilidade foi posteriormente restringida pela D-021: no fluxo vigente, não configurar OAuth, sincronização por API ou automação de ingestão.
 - **Prioridade técnica:** Fases A–D implementadas e integradas. A próxima etapa é a Fase E: executar descoberta real, realizar seleção humana, gerar um pacote real e conferir uma amostra; não ampliar a automação antes de validar qualidade e esforço operacional.
-- **Limites:** NotebookLM é apoio opcional de roteiro/pesquisa (D-028), não produtor canônico nem fonte de autoridade científica. Checagem das fontes, revisão humana de cada formato e autorização explícita antes de publicar continuam obrigatórias. Investimento financeiro permanece R$ 0.
+- **Limites:** NotebookLM é ferramenta de produção, não fonte de autoridade científica. Checagem das fontes, revisão humana de cada formato e autorização explícita antes de publicar continuam obrigatórias. Investimento financeiro permanece R$ 0.
 - **Referências:** `docs/editorial-multiformat-pipeline.md`, `docs/audiovisual-editorial.md` e tarefas P0 em `TASKS.md`.
 
 ## Como registrar novas decisões
@@ -116,9 +116,9 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Referência:** PR #44 e `docs/scientific-dossier-pipeline-plan.md`.
 
 
-### D-021 — Fluxo audiovisual: Gemini Notebook, avaliação privada e otimização vidIQ (histórico)
+### D-021 — Fluxo audiovisual: Gemini Notebook, avaliação privada e otimização vidIQ
 - **Data:** 2026-12-06.
-- **Estado:** histórico. Aprovado à época pelo fundador; substituído como procedimento vigente pela D-028 (15/12/2026). O texto abaixo é preservado como registro, não como instrução atual: em especial, o Gemini Notebook não é mais o gerador canônico do vídeo e documentários longos não são o padrão (vídeos principais abaixo de 15 minutos, D-025/D-028).
+- **Estado:** aprovado expressamente pelo fundador; vigente e substitui a sequência operacional anterior da seção 11.8 para novos episódios.
 - **Decisão:** a esteira editorial científica do 2ex-lab prepara o pacote completo do episódio; o Gemini Notebook/NotebookLM gera o vídeo a partir desse pacote. O formato não fica restrito a Shorts: vídeos principais e documentários mais longos são permitidos e devem ter duração adequada à pergunta, à evidência e à narrativa.
 - **Direção de arte:** preservar a direção de arte já aprovada e registrada nos guias e no pacote de cada episódio. O Gemini Notebook não deve impor automaticamente uma estética própria nem alterar paleta, tipografia, composição, tom, continuidade visual ou critérios de acessibilidade.
 - **Sequência operacional:** (1) esteira editorial prepara pesquisa, dossiê, roteiro, fontes permitidas, direção visual e orientações de metadados; (2) fundador gera o vídeo no Gemini Notebook; (3) vídeo é enviado manualmente pelo YouTube Studio com visibilidade **Privado**, sem agendamento, para avaliação; (4) após a avaliação humana inicial, vidIQ apoia a otimização de título, descrição, tags, palavras-chave e demais metadados disponíveis, além da inclusão de links para fontes, artigo de origem e links de afiliados quando forem genuinamente pertinentes; (5) metadados e links passam por conferência final; (6) somente autorização explícita do fundador permite tornar público ou agendar.
@@ -135,7 +135,7 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Decisão:** o fundador autoriza o agente a conduzir, sem interrupções desnecessárias, descoberta, triagem, leitura das fontes, síntese autoral, dossiês, pacotes editoriais, testes automatizados e preparação de PRs; também autoriza a integração e publicação de artigos que cumpram os critérios editoriais e científicos já aprovados.
 - **Condição obrigatória:** esta delegação não substitui nem revoga a D-002. Cada artigo continua exigindo verificação das fontes, revisão editorial e aprovação humana real antes de receber status `approved` ou `published`. O campo `humanReviewedBy` só pode identificar uma pessoa que efetivamente revisou e aprovou aquele artigo.
 - **Publicação:** após a aprovação humana de cada artigo, o agente pode executar as etapas técnicas de integração e publicação que estiverem disponíveis, respeitando a política de deploy manual. Se a interface de execução do workflow não estiver disponível ao agente, a ação manual mínima do fundador será solicitada.
-- **Execução confirmada em 2026-12-11:** seis artigos foram integrados à `main` pelos PRs #68, #71 e #72, com metadados de revisão humana, e o workflow manual de GitHub Pages concluiu com sucesso na execução #48810812433. A verificação HTTP independente das rotas ficou pendente à época por limitação de DNS no ambiente; deploys posteriores foram executados e o deploy #114 (15/12/2026) foi verificado ao vivo.
+- **Execução confirmada em 2026-12-11:** seis artigos foram integrados à `main` pelos PRs #68, #71 e #72, com metadados de revisão humana, e o workflow manual de GitHub Pages concluiu com sucesso na execução #48810812433. A verificação HTTP independente das rotas permanece pendente por limitação de DNS no ambiente.
 - **Restrições inalteradas:** investimento financeiro zero, D-014 (não copiar abstracts/textos integrais de terceiros), revisão humana obrigatória, sem publicação automática e sem deploy sem autorização/validação.
 
 ### D-023 — Distribuição, mensuração e participação de leitores com privacidade desde a concepção
@@ -144,7 +144,7 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Estado:** aprovada pelo fundador; implementação proposta em PR isolado, sem deploy automático.
 - **Decisão:** ampliar distribuição e sustentabilidade financeira sem comprometer independência editorial, privacidade, custo zero ou baixa manutenção.
 - **Mensuração:** não instalar GA4, pixels, remarketing ou rastreadores comportamentais no site nesta fase. Manter PR #31 em draft até avaliação específica de finalidade, minimização, retenção, consentimento e transparência. Usar Search Console, YouTube Studio e GitHub Traffic como fontes agregadas complementares, sempre com período e limitações.
-- **Distribuição:** priorizar busca orgânica, sitemap, RSS, compartilhamento direto e canais efetivamente ativos. Não inventar perfis, audiência ou métricas. Seguir D-028 para audiovisual.
+- **Distribuição:** priorizar busca orgânica, sitemap, RSS, compartilhamento direto e canais efetivamente ativos. Não inventar perfis, audiência ou métricas. Seguir D-021 para audiovisual.
 - **Participação:** começar por e-mail (mailto) e RSS. Não implantar comentários, cadastro, formulários públicos ou upload nesta fase. Não solicitar laudos, prontuários, dados de crianças ou informações sensíveis de saúde. Relatos não substituem evidência e não serão publicados de forma identificável sem autorização específica.
 - **Recursos e monetização:** biblioteca reúne funções de acessibilidade documentadas oficialmente, sem comissão, e recomendações ligadas a artigos publicados e avaliadas editorialmente. Links afiliados exigem disclosure claro, finalidade, público, limitações, acessibilidade, privacidade, custo, alternativas e data de verificação. Não aceitar inserções pagas.
 - **Produtos e serviços próprios:** guias e produtos digitais dependem de validação de demanda; serviços dependem de escopo, qualificação, preço e condições claramente definidos antes de oferta pública. Não fazer promessas clínicas.
@@ -162,21 +162,21 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Limites de saúde:** não diagnosticar, prescrever ou tratar; não converter depoimentos, usabilidade ou demonstrações em evidência de eficácia clínica. Distinguir utilidade percebida, usabilidade, desempenho técnico, impacto funcional e eficácia clínica.
 - **Monetização:** afiliados e produtos/serviços próprios são permitidos somente quando pertinentes e úteis, com disclosure claro no vídeo e na descrição, sem custo adicional para o público quando aplicável. Comissão, produto recebido ou parceria não podem influenciar pauta, nota, conclusão, ranking ou omissão de limitações. Não aceitar pagamento por review positivo, patrocínio ou publieditorial nesta fase. Produtos próprios exigem escopo, preço, condições e limites transparentes e não podem prometer resultados clínicos.
 - **Restrições:** investimento financeiro zero; não comprar produtos, ativar assinaturas, cadastrar cartão, assumir trials com renovação ou criar novas integrações sem autorização expressa. Não recomendar compra como requisito para inclusão ou autonomia.
-- **Operação:** seguir D-028 (pauta e pacote/dossiê verificados, produção no padrão A1+B4, revisão humana integral, upload inicial Privado pelo YouTube Studio e autorização explícita para publicar/agendar). A nova esteira é complementar e não desloca a prioridade da pesquisa científica; não há quota fixa de reviews.
+- **Operação:** seguir D-021 (pacote editorial, produção, avaliação humana privada, otimização posterior, conferência e autorização explícita para publicar). A nova esteira é complementar e não desloca a prioridade da pesquisa científica; não há quota fixa de reviews.
 - **Referências:** seção 14 de docs/audiovisual-editorial.md e seção 7 de docs/monetization.md.
 
 
-### D-025 — Audiocast minimalista e fluxo de upload pelo vidIQ (partes revogadas)
+### D-025 — Audiocast minimalista e fluxo de upload pelo vidIQ
 
 - **Data:** 2026-12-14.
-- **Estado:** aprovada pelo fundador para registro documental; parcialmente revogada pela D-028 (15/12/2026). Permanecem vigentes o audiocast minimalista e o limite abaixo de 15 minutos. Estão revogadas as partes que presumiam upload pelo vidIQ: o procedimento verificado de upload/agendamento é o YouTube Studio, e o vidIQ é pesquisa, SEO, títulos, metadados e analytics. O texto original abaixo é preservado como histórico nas partes revogadas.
+- **Estado:** aprovada pelo fundador para registro documental.
 - **Decisão visual:** o formato padrão dos vídeos do canal é audiocast minimalista, com áudio/narração como protagonista e acompanhamento visual discreto. Os vídeos recentes enviados e avaliados pelo fundador são a referência concreta. Não adotar por padrão slides densos, B-roll, infográficos ou animações constantes.
 - **Duração:** vídeos principais devem ter menos de 15 minutos, com margem de segurança.
-- **Fluxo (histórico, revogado pela D-028):** pacote editorial e científico → Gemini Notebook/NotebookLM → aprovação humana do vídeo completo → vidIQ para preparar/taguear metadados e realizar o upload ao YouTube em modo **Privado** → conferência do upload e metadados → autorização explícita para publicar ou agendar. Procedimento vigente: ver D-028.
+- **Fluxo:** pacote editorial e científico → Gemini Notebook/NotebookLM → aprovação humana do vídeo completo → vidIQ para preparar/taguear metadados e realizar o upload ao YouTube em modo **Privado** → conferência do upload e metadados → autorização explícita para publicar ou agendar.
 - **Limite de autorização:** aprovação do vídeo significa autorização para avançar com metadados e upload privado; não significa autorização para publicação pública ou agendamento. Cada versão de metadados deve ser conferida antes do envio; a publicação exige aprovação explícita posterior.
-- **Precedência (histórica):** à época, a D-025 substituiu partes conflitantes da D-021. Desde 15/12/2026, a precedência do fluxo audiovisual é da D-028, que prevalece sobre a D-021 e sobre as partes revogadas desta decisão. Os registros antigos permanecem como histórico, não como procedimento vigente.
+- **Precedência:** D-025 substitui as partes conflitantes da D-021 e de documentos anteriores que determinem upload manual pelo YouTube Studio, afirmem que vidIQ não faz upload ou estabeleçam outra direção visual padrão. Os registros antigos permanecem como histórico, não como procedimento vigente.
 - **Documentação canônica:** docs/youtube/README.md, EDITORIAL_RULES.md, WORKFLOW.md, EPISODE_PACKAGE_TEMPLATE.md e VIDEO_LOG_TEMPLATE.md.
-- **Restrições preservadas:** investimento financeiro zero, sem OAuth/API própria, sem publicação sem autorização explícita, revisão humana obrigatória e direitos/privacidade respeitados (ver D-028).
+- **Restrições preservadas:** investimento financeiro zero, sem OAuth/API própria ou automação fora do fluxo suportado pelo vidIQ, sem publicação sem autorização explícita, revisão humana obrigatória e direitos/privacidade respeitados.
 
 
 ### D-026 — Link de apoio via Pix obrigatório nas descrições do YouTube
@@ -198,27 +198,9 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Favicon:** utilizar o mesmo símbolo, também sem fundo branco; o SVG pode usar enquadramento mais fechado para maximizar a área útil em tamanhos pequenos, sem modificar a identidade gráfica.
 - **Acessibilidade:** preservar o nome acessível do link para a página inicial; a imagem interna é decorativa e recebe `alt=""`.
 - **Arquivos canônicos:** `public/logo-2ex-lab.svg`, `public/favicon.svg` e regras em `docs/design-system.md`.
-- **Escala aprovada:** símbolo em 68 × 68 px no desktop e 60 × 60 px no celular, alinhado verticalmente à linha do menu. Nota de atualização (15/12/2026): o PR #89 ajustou a logo do cabeçalho para 40 × 40 px, equivalente à altura do botão Acessibilidade, preservando a do rodapé; conferir a escala vigente no código/design system antes de alterar.
+- **Escala aprovada:** símbolo em 68 × 68 px no desktop e 60 × 60 px no celular, alinhado verticalmente à linha do menu.
 - **Limites:** não alterar o restante da paleta, tipografia, navegação ou identidade audiovisual; deploy autorizado explicitamente pelo fundador em 2026-12-14.
 
-
-### D-028 — Fluxo audiovisual verificado: produção A1+B4, YouTube Studio e vidIQ como pesquisa/analytics
-
-- **Data:** 2026-12-15.
-- **Estado:** aprovada pelo fundador na reconciliação documental de 15/12/2026, após auditoria que constatou que o fluxo antes canonizado nesta decisão (NotebookLM → BiepBop → vidIQ como importador/publicador) não corresponde ao fluxo real aprovado e executado em 14–15/12/2026. Esta redação substitui integralmente a anterior.
-- **Princípio:** a documentação reflete o fluxo verificado, não capacidades presumidas de ferramentas. Nenhuma capacidade de ferramenta entra no procedimento sem teste real comprovado.
-- **Unidade editorial:** o vídeo é unidade editorial independente de artigo do site. Artigo é opcional; pauta, pacote/dossiê e fontes verificadas são obrigatórios. Não criar artigo apenas para justificar vídeo, nem vídeo sem dossiê rastreável. D-014 permanece obrigatória (sem abstracts/resumos nem textos integrais de terceiros).
-- **Padrão aprovado de produção:** audiocast minimalista com vozes A1 (quentes/lentas), espectro em camadas B4 reativo à narração, fundo preto, "2ex-lab" e título no topo (título longo em duas linhas), 2560×1440, legendas SRT separadas e revisadas, pronúncia "two ex lab" e áudio em torno de -14 LUFS. Vídeos principais sempre abaixo de 15 minutos, sem alongamento artificial. Não alterar identidade visual/presets aprovados sem pedido específico.
-- **Short por episódio:** cada episódio gera 1 vídeo principal + 1 Short derivado (1080×1920, legendas incorporadas curtas), com autonomia editorial. O Short direciona ao site 2exlab.github.io e ao vídeo principal quando pertinente.
-- **Ferramentas — papéis verificados:** NotebookLM/Gemini Notebook é apoio opcional de roteiro/pesquisa, não produtor canônico. BiepBop é experimental: não é etapa obrigatória nem validada. O vidIQ conectado é ferramenta de pesquisa, SEO, títulos, metadados e analytics.
-- **vidIQ como publicador — não comprovado:** a capacidade alegada de upload/publicação pelo vidIQ (referências anteriores a `canPublish`, `vidiq_video_upload`, `vidiq_social_post_draft_create` e `vidiq_social_post_publish`) não foi comprovada em execução real e não é procedimento disponível. Fica registrada apenas como capacidade alegada e pendente de teste controlado futuro, se o fundador quiser, antes de qualquer canonização.
-- **Upload e agendamento:** o YouTube Studio é o procedimento de upload e agendamento, verificado em 14–15/12/2026, até outro método ser testado e comprovado. O upload inicial é sempre **Privado** (não adotar "Não listado" como padrão). Publicação pública ou agendamento somente após revisão e autorização explícita do fundador para a versão exata. Retirar do ar significa tornar Privado, nunca excluir. Comentários só com aprovação do fundador.
-- **Playlists reais verificadas em 14/12/2026:** Descobertas científicas — https://www.youtube.com/playlist?list=PLEEzynsBjVkg (episódio Autismo e TDAH agendado); Tecnologia que inclui — https://www.youtube.com/playlist?list=PLYcNs-mVkMqU (IA v2 pública); O QUE É? — Glossário 2e & Neurodiversidade — https://www.youtube.com/playlist?list=PLAru4_QDo1j4 (pública, vazia, estreia prevista para jan/2027).
-- **Estado verificado do canal (14–15/12/2026):** IA v2 pública (https://youtu.be/oiNVuz0Lrd8), Short da IA público, episódio Autismo e TDAH (https://youtu.be/ACTU9UJq788) e seu Short agendados para 17/12/2026 às 19h (UTC-3). A verificação avançada do YouTube está pendente, sem pressão sobre o fundador, e bloqueia comentário fixado, links clicáveis e vídeo relacionado do Short.
-- **Descrições:** preservar a D-026 — toda descrição inclui "Apoie voluntariamente o 2ex-lab: https://2exlab.github.io/sobre/#apoie".
-- **Precedência:** D-028 é a decisão vigente do fluxo audiovisual e prevalece sobre a D-021 e sobre as partes da D-025 que presumiam upload pelo vidIQ. Preservam-se da D-025 o audiocast minimalista e o limite abaixo de 15 minutos. D-021 e as partes revogadas da D-025 permanecem registradas como histórico, com nota de substituição, sem apagar o registro.
-- **Restrições preservadas:** investimento financeiro zero; sem OAuth/API própria, ferramentas pagas, cartão ou trial; revisão humana integral obrigatória; nenhuma publicação/agendamento sem autorização explícita; direitos e privacidade respeitados.
-- **Referências:** docs/youtube/README.md, EDITORIAL_RULES.md, WORKFLOW.md, EPISODE_PACKAGE_TEMPLATE.md, VIDEO_LOG_TEMPLATE.md e PLAYLISTS.md (devem permanecer alinhados a esta decisão).
 ### D-029 — Posicionamento profissional do fundador e perspectiva transversal de sistemas, UX e neurodiversidade
 
 - **Data:** 2026-12-16.

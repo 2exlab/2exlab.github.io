@@ -1,7 +1,6 @@
 # Regras editoriais e visuais — YouTube 2ex-lab
 
-**Regra vigente:** D-028 (reescrita em 2026-12-15), fonte canônica do fluxo verificado em 14–15/12/2026; preserva o princípio de audiocast da D-025. Diretriz estratégica e editorial do canal: `docs/youtube/EDITORIAL_MASTER.md` (D-030, 2026-12-16) — identidade, missão, linhas editoriais, frequência vigente (1 vídeo principal/semana + 1 Short), governança e indicadores; em caso de divergência operacional, prevalecem as regras específicas deste documento e das decisões citadas. Instruções anteriores incompatíveis são históricas.
-
+**Regra vigente:** D-025 (2026-12-14). Diretriz estratégica e editorial do canal: `docs/youtube/EDITORIAL_MASTER.md` (D-030, 2026-12-16) — identidade, missão, linhas editoriais, frequência vigente (1 vídeo principal/semana + 1 Short), governança e indicadores; em caso de divergência operacional, prevalecem as regras específicas deste documento e das decisões citadas.
 
 ## Formato
 O formato padrão do canal é o **audiocast**. A narração e a experiência de escuta são o centro do episódio; a imagem oferece acompanhamento visual, contexto e identidade, sem disputar atenção com o conteúdo falado.
@@ -23,32 +22,15 @@ Usar como referência principal os vídeos recentes enviados pelo fundador e ava
 Os vídeos recentemente avaliados pelo fundador são a referência concreta. Se o arquivo não estiver disponível, não inventar detalhes visuais; solicitar reenvio apenas se for indispensável reproduzir ou comparar a composição.
 
 ## Conteúdo e duração
-- O vídeo é unidade editorial independente: artigo do site é opcional; pauta, pacote/dossiê e fontes verificadas são obrigatórios.
 - Cada episódio parte de pergunta, público, necessidade e promessa editorial explícitos.
 - Distinguir resultados, interpretações, hipóteses, relatos e opiniões.
 - Roteiro natural para narração; evitar leitura acadêmica literal, repetições e introduções longas.
-- Preferir 10–12 minutos quando a pauta permitir; teto interno de 13min30s, sempre abaixo de 15 minutos. Não mirar 15 minutos nem alongar artificialmente.
+- Vídeos principais sempre abaixo de 15 minutos, com margem de segurança. Não mirar 15 minutos nem alongar artificialmente.
 - Conectar ciência e tecnologia quando pertinente; não forçar recomendações de ferramentas.
 - Aplicar D-014: não copiar abstracts/resumos, PDFs ou textos integrais protegidos de terceiros para a produção.
 
-## Padrão aprovado de produção — D-028
-
-- Vozes A1 (quentes/lentas); pronúncia "two ex lab".
-- Espectro em camadas B4, reativo à narração; fundo preto; "2ex-lab" e título no topo (título longo em duas linhas).
-- Vídeo principal em 2560×1440, abaixo de 15 minutos, audiocast minimalista; áudio em torno de -14 LUFS.
-- Legendas SRT separadas e revisadas no vídeo principal.
-- Cada episódio: 1 vídeo principal + 1 Short derivado (1080×1920, legendas incorporadas curtas), com autonomia editorial; o Short direciona ao site 2exlab.github.io e ao vídeo principal quando pertinente.
-
-## Produção e ferramentas — D-028
-
-- NotebookLM/Gemini Notebook: apoio opcional de pesquisa/roteiro, não produtor canônico; Video Overview não é obrigatório.
-- BiepBop: experimental, não obrigatório nem validado; não faz parte do fluxo vigente (registro histórico em WORKFLOW.md).
-- Revisar integralmente o arquivo final antes de qualquer envio.
-- vidIQ: pesquisa, SEO, títulos, metadados e analytics. Upload/publicação pelo vidIQ não está comprovado e não é fluxo disponível (ver WORKFLOW.md).
-- YouTube Studio: método de upload e agendamento, até outro método ser testado e comprovado.
-
 ## Acessibilidade
-- Vídeo principal: legendas SRT separadas e revisadas (precisão, sincronização, legibilidade). Short: legendas incorporadas curtas.
+- Revisar precisão, sincronização e legibilidade das legendas.
 - Não depender apenas de cor, movimento ou imagem para transmitir informação essencial.
 - Verbalizar informações relevantes que apareçam apenas na imagem.
 - Usar linguagem clara, ritmo confortável e organização previsível.
@@ -58,7 +40,7 @@ Os vídeos recentemente avaliados pelo fundador são a referência concreta. Se 
 ## Esteiras do canal
 1. **Descobertas científicas:** esteira principal sobre 2e, altas habilidades/superdotação e neurodivergências.
 2. **O QUE É? — Glossário 2e & Neurodiversidade:** coleção evergreen de conceitos fundamentais.
-3. **Tecnologia que inclui**: descobertas e análises críticas de IA, acessibilidade, design universal, UX inclusiva e tecnologias assistivas.
+3. **Tecnologia que inclui** (nome de trabalho): descobertas e análises críticas de IA, acessibilidade, design universal, UX inclusiva e tecnologias assistivas.
 
 As três esteiras seguem o padrão audiocast minimalista. A terceira parte de necessidades reais e segue a matriz de avaliação e os limites clínicos/comerciais definidos na documentação audiovisual e de monetização.
 
@@ -82,7 +64,7 @@ Texto-base: “Apoie voluntariamente o 2ex-lab: https://2exlab.github.io/sobre/#
 ## Revisão e autorização
 A revisão humana do fundador é obrigatória. Aprovar roteiro ou pacote não significa aprovar o vídeo final. Aprovar o vídeo para upload não significa autorizar publicação pública.
 
-O upload inicial, pelo YouTube Studio, deve ser **Privado**; não há outro padrão de visibilidade inicial. Publicação pública ou agendamento exige revisão e autorização explícita da versão exata (conteúdo e metadados). Retirar do ar significa tornar Privado, nunca excluir. Comentários no canal só com aprovação do fundador.
+O vídeo só avança para o vidIQ após aprovação humana do arquivo audiovisual. O upload inicial deve ser configurado como **Privado**. Publicação pública ou agendamento exige autorização explícita posterior para a versão final de conteúdo e metadados.
 
 ## Perspectiva profissional do fundador (D-029)
 - Considerar, quando pertinente, a perspectiva de Sistemas, UX e Neurodiversidade do fundador (Gestor de Sistemas e UX Sênior): barreiras criadas por interfaces, processos, serviços e ambientes; implicações para UX e design universal.

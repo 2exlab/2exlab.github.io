@@ -1,12 +1,12 @@
 # Pacote de episódio — modelo YouTube 2ex-lab
 
-> Duplicar por episódio. Preencher apenas com dados verificados. Fluxo vigente: D-028 (reescrita em 15/12/2026), ver WORKFLOW.md. Vídeo independente de artigo (artigo opcional); pauta, pacote/dossiê e fontes verificadas obrigatórios.
+> Duplicar por episódio. Preencher apenas com dados verificados.
 
 ## Identificação
 - ID interno:
-- Esteira: descobertas científicas / O QUE É? (evergreen) / Tecnologia que inclui
+- Esteira: descobertas científicas / O QUE É? / tecnologia e acessibilidade
 - Título de trabalho:
-- Artigo relacionado e URL (opcional):
+- Artigo de origem e URL (se aplicável):
 - Data e versão:
 
 ## Brief editorial
@@ -15,7 +15,7 @@
 - Necessidade:
 - Promessa editorial:
 - O que não pretende demonstrar:
-- Duração-alvo: preferir 10–12 min; teto interno 13min30s; sempre abaixo de 15 min.
+- Duração-alvo (sempre inferior a 15 minutos):
 
 ## Dossiê e evidências
 | Afirmação | Fonte verificável (URL/DOI) | Tipo de evidência | Limitações |
@@ -26,8 +26,6 @@
 - Fontes institucionais:
 - Lacunas/incertezas:
 - Data da verificação:
-- Direitos/licenças verificados:
-- D-014: não copiar abstracts/resumos ou textos integrais de terceiros.
 
 ## Roteiro falado
 - Abertura:
@@ -36,31 +34,28 @@
 - Síntese:
 - Encerramento:
 
-## Direção visual — audiocast visual (padrão aprovado)
+## Direção visual — audiocast minimalista
 - Vídeos de referência:
-- Padrão: vozes A1 (quentes/lentas), espectro em camadas B4 reativo à narração, fundo preto, "2ex-lab" e título no topo (título longo em duas linhas), 2560×1440, pronúncia "two ex lab", áudio ~-14 LUFS
 - Composição:
 - Elementos permitidos:
 - Elementos a evitar:
 - Texto na tela:
 - Acessibilidade/legibilidade móvel:
-- Preservar HyperFrames já validado? sim/não; detalhes:
 
 ## Instruções de produção
-- NotebookLM/Gemini Notebook (opcional, apoio de pesquisa/roteiro):
-- Produção do vídeo principal no padrão aprovado:
-- Short derivado (1080×1920, legendas incorporadas curtas; chamada ao site 2exlab.github.io e ao vídeo principal quando pertinente):
-- Voz/narração (A1):
+- Ferramenta:
+- Fontes permitidas para Gemini Notebook/NotebookLM:
+- Voz/narração:
+- Instruções visuais:
 - Duração/ritmo:
 - Restrições científicas/editoriais:
-- Exportação MP4 e versão:
 
 ## Metadados preliminares
 - Título:
 - Descrição:
 - Tags:
 - Thumbnail (se necessária):
-- URL do artigo (se existir):
+- URL do artigo:
 - Link obrigatório de apoio Pix na descrição: https://2exlab.github.io/sobre/#apoie
 - Chamada de apoio voluntário incluída na descrição: sim/não
 - Disclosure comercial (se aplicável):
@@ -74,35 +69,13 @@
 ## Revisão humana
 - [ ] Fontes e roteiro conferidos
 - [ ] Áudio/narração conferidos
-- [ ] Vídeo MP4 completo conferido
-- [ ] Audiocast visual confirmado
-- [ ] Duração dentro do limite
-- [ ] Legendas SRT separadas revisadas (principal) e legendas incorporadas curtas (Short) conferidas
-- [ ] Short derivado conferido (autonomia editorial; chamada ao site/vídeo principal)
+- [ ] Vídeo completo conferido
+- [ ] Audiocast minimalista confirmado
+- [ ] Duração inferior a 15 minutos
+- [ ] Legendas/acessibilidade conferidas
 - [ ] Direitos/créditos/privacidade conferidos
 - [ ] Metadados conferidos
 - [ ] Categorias D-029 distinguidas (evidência/análise profissional/experiência vivida/hipótese), quando aplicável
-- Aprovação do MP4 para upload:
+- Aprovação do vídeo para upload:
 - Data:
 - Pendências:
-
-## Metadados e upload — YouTube Studio
-- Pesquisa/SEO/títulos/metadados com apoio do vidIQ (sem upload/publicação pelo vidIQ):
-- Canal confirmado (@2exlab):
-- Título/descrição/tags conferidos:
-- Link Pix conferido: “Apoie voluntariamente o 2ex-lab: https://2exlab.github.io/sobre/#apoie”
-- Playlist (ver PLAYLISTS.md):
-- Aprovação explícita da versão exata para upload:
-- Upload pelo YouTube Studio iniciado (Privado):
-- Legendas SRT enviadas e conferidas:
-- URL/ID YouTube confirmado (principal e Short):
-- Visibilidade confirmada: Privado
-- Data/hora:
-- Erros/pendências:
-
-## Publicação
-- Estado: privado / agendado / público / retirado do ar (Privado, nunca excluir) / desconhecido
-- Autorização explícita para publicação/agendamento da versão exata:
-- Escopo da autorização:
-- Data/hora autorizada:
-- URL pública confirmada:
