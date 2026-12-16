@@ -140,6 +140,22 @@ class ClassificationTests(unittest.TestCase):
         self.assertEqual(set(merged[0]["topic_ids"]), {"autismo", "intersecao-ux-e-autismo"})
 
 
+    def test_dedup_of_single_domain_records_creates_intersection(self):
+        # A-only + B-only merge: neither source had an intersection, the
+        # merged record must expose A×B (audit of PR #98, D-031).
+        base = {"doi": "10.1000/merge", "title": "Merged", "topic_ids": ["autismo"],
+                "primary_domain": "A", "domains": ["A"], "secondary_domains": [],
+                "intersections": [], "editorial_status": "in-review"}
+        other = {"doi": "10.1000/merge", "title": "Merged", "topic_ids": ["ux-hci-fundamentos"],
+                 "primary_domain": "B", "domains": ["B"], "secondary_domains": [],
+                 "intersections": [], "editorial_status": "discovered"}
+        merged = deduplicate_records([base, other])
+        self.assertEqual(len(merged), 1)
+        self.assertEqual(merged[0]["domains"], ["A", "B"])
+        self.assertIn({"domains": ["A", "B"], "label": "A×B"}, merged[0]["intersections"])
+        self.assertEqual(merged[0]["editorial_status"], "in-review")
+
+
 class CollectorRoutingTests(unittest.TestCase):
     def test_normalize_openalex_carries_classification(self):
         topic = TOPICS["intersecao-hci-e-dupla-excepcionalidade"]

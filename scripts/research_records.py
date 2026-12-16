@@ -216,6 +216,18 @@ def _merge_records(existing: dict, incoming: dict) -> dict:
             domain for domain in merged["domains"] if domain != merged.get("primary_domain")
         ]
     intersections = _as_list(merged.get("intersections")) + _as_list(incoming.get("intersections"))
+    # A merge can create a cross-domain record neither source had alone
+    # (e.g. A-only + B-only): derive every missing domain pair so the
+    # intersection stays identifiable after deduplication (D-031).
+    merged_domains = [d for d in _as_list(merged.get("domains")) if d]
+    known_pairs = {
+        frozenset(item.get("domains") or [])
+        for item in intersections if isinstance(item, dict)
+    }
+    for index, left in enumerate(merged_domains):
+        for right in merged_domains[index + 1:]:
+            if frozenset((left, right)) not in known_pairs:
+                intersections.append({"domains": [left, right], "label": f"{left}×{right}"})
     seen_intersections = set()
     merged["intersections"] = []
     for item in intersections:
