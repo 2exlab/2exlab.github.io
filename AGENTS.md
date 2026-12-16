@@ -25,7 +25,7 @@ Este arquivo é o ponto de entrada operacional para agentes de IA e ferramentas 
 
 ## Escopo editorial e limites de atuação
 
-- O 2ex-lab trabalha na interseção entre ciência, tecnologia, saúde, acessibilidade e experiência humana, com foco em 2e e demais neurodivergências.
+- O 2ex-lab é um laboratório independente de investigação e síntese multidisciplinar (D-031): ciência, tecnologia, sistemas, UX/HCI, arquitetura da informação, acessibilidade, design universal, neurodiversidade e experiência humana. A neurodiversidade é eixo central e diferenciador, não fronteira da pesquisa.
 - Ciência e evidências são o fundamento; tecnologia, UX, acessibilidade e IA são frentes legítimas de investigação, não um desvio para cobertura genérica de tecnologia.
 - É permitido analisar usabilidade, acessibilidade, interação humano-computador, privacidade, segurança, custo e adequação de tecnologias a necessidades descritas.
 - Não diagnosticar, prescrever, tratar, fazer avaliação clínica individual ou substituir profissionais habilitados.
@@ -88,3 +88,7 @@ Aplicar a seção 13 de docs/audiovisual-editorial.md em toda imagem, cena, thum
 - A biblioteca pode reunir funções de acessibilidade documentadas oficialmente, sem comissão, e recomendações editoriais vinculadas a artigos publicados. Disclosure afiliado claro; avaliar acessibilidade, privacidade, segurança, custo total, limitações e alternativas.
 - Não aceitar inserções pagas. Produtos e serviços próprios dependem de validação de demanda, escopo e condições antes de oferta pública.
 - Consulte docs/distribution-measurement.md, docs/reader-privacy-and-participation.md e docs/monetization.md.
+
+## Arquitetura research-first (D-031)
+
+O motor de pesquisa é o núcleo do laboratório: Research Engine → dossiês → blog (biblioteca central) → YouTube (distribuição audiovisual, D-030) → outros canais complementares. A pauta nasce da investigação; o calendário do YouTube não limita o blog e artigo/vídeo não são requisitos um do outro. O cadastro único `config/research-topics.json` cobre quatro domínios (A ciência/neurodiversidade, B UX/HCI, C sistemas, D acessibilidade/design universal) e suas interseções; não criar segundo motor nem cadastro paralelo. PubMed/Europe PMC só para tópicos que tocam o domínio A (principal ou secundário); referenciais normativos/técnicos (W3C/WAI, ISO, CAST, NIST) são classe separada da literatura e nunca evidência empírica. Documento canônico: `docs/research-engine.md`.

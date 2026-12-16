@@ -127,3 +127,7 @@ Fundamentos metodológicos de referência, verificados nas fontes oficiais em 20
 - Nenhuma publicação, deploy ou preview público decorre desta decisão; merge e deploy seguem gates separados de aprovação do fundador.
 - Não modificar dados pessoais nem expor informações familiares sensíveis.
 - Não transformar a decisão em mudança de posicionamento clínico.
+
+## 11. Relação com a arquitetura research-first (D-031)
+
+A D-031 operacionaliza este posicionamento no motor de pesquisa: os domínios B (UX/HCI), C (sistemas) e D (acessibilidade/design universal) são campos legítimos de investigação e de análise profissional do fundador, ao lado do domínio A (ciência/neurodiversidade). Os referenciais técnicos da seção 9 (ISO 9241-210, WCAG, CAST UDL, princípios de design universal) e o NIST AI RMF ficam registrados em `config/research-topics.json` como referências normativas/técnicas separadas da literatura. Limites clínicos, quatro categorias metodológicas e privacidade familiar permanecem integrais; documento canônico da arquitetura: `docs/research-engine.md`.

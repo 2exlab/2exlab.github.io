@@ -131,7 +131,7 @@ def normalize_record(record: dict) -> dict:
     sources.extend(_as_list(clean.get("source_database")))
     clean["source_databases"] = sorted({str(source) for source in sources if source})
 
-    for key in ("authors", "topic_ids"):
+    for key in ("authors", "topic_ids", "domains", "secondary_domains", "intersections"):
         if key in clean:
             clean[key] = _as_list(clean[key])
 
@@ -200,12 +200,43 @@ def _merge_records(existing: dict, incoming: dict) -> dict:
     merged["identifiers"] = ids
     merged.update({key: value for key, value in ids.items() if value})
 
-    for key in ("authors", "topic_ids", "source_databases"):
+    for key in ("authors", "topic_ids", "source_databases", "domains", "secondary_domains"):
         values = _as_list(merged.get(key)) + _as_list(incoming.get(key))
         if key == "source_databases":
             merged[key] = sorted({str(value) for value in values if value})
         else:
             merged[key] = list(dict.fromkeys(value for value in values if value))
+
+    # Classification (D-031): union domains/intersections across providers;
+    # the first-seen primary domain is preserved.
+    if not merged.get("primary_domain") and incoming.get("primary_domain"):
+        merged["primary_domain"] = incoming["primary_domain"]
+    if merged.get("domains"):
+        merged["secondary_domains"] = [
+            domain for domain in merged["domains"] if domain != merged.get("primary_domain")
+        ]
+    intersections = _as_list(merged.get("intersections")) + _as_list(incoming.get("intersections"))
+    # A merge can create a cross-domain record neither source had alone
+    # (e.g. A-only + B-only): derive every missing domain pair so the
+    # intersection stays identifiable after deduplication (D-031).
+    merged_domains = [d for d in _as_list(merged.get("domains")) if d]
+    known_pairs = {
+        frozenset(item.get("domains") or [])
+        for item in intersections if isinstance(item, dict)
+    }
+    for index, left in enumerate(merged_domains):
+        for right in merged_domains[index + 1:]:
+            if frozenset((left, right)) not in known_pairs:
+                intersections.append({"domains": [left, right], "label": f"{left}×{right}"})
+    seen_intersections = set()
+    merged["intersections"] = []
+    for item in intersections:
+        marker = json.dumps(item, ensure_ascii=False, sort_keys=True, default=str)
+        if marker not in seen_intersections:
+            seen_intersections.add(marker)
+            merged["intersections"].append(item)
+    if not merged.get("source_class") and incoming.get("source_class"):
+        merged["source_class"] = incoming["source_class"]
 
     provenance = _as_list(merged.get("provenance")) + _as_list(incoming.get("provenance"))
     seen_provenance = set()

@@ -16,8 +16,10 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 try:
+    from scripts.research_classification import topic_classification
     from scripts.research_records import normalize_record
 except ModuleNotFoundError:  # Direct execution via `python scripts/discover_research.py`.
+    from research_classification import topic_classification
     from research_records import normalize_record
 
 NCBI_BASE = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
@@ -78,6 +80,7 @@ def _topic_fields(topic: dict) -> dict:
         "topic_id": topic["id"],
         "topic_ids": [topic["id"]],
         "topic_label": topic["label"],
+        **topic_classification(topic),
         "editorial_status": "discovered",
     }
 

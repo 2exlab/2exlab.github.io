@@ -1,6 +1,6 @@
 # Descoberta automatizada de literatura
 
-O coletor semanal consulta OpenAlex e Crossref usando o perfil editorial em `config/research-topics.json`. OpenAlex fornece metadados enriquecidos; Crossref amplia a cobertura por DOI e metadados depositados pelos editores. O escopo é especializado em dupla excepcionalidade (2e), altas habilidades/superdotação e neurodivergências. Tecnologias digitais e inteligência artificial entram como eixo transversal de suporte — nunca como finalidade editorial independente.
+O coletor semanal é o Research Engine da arquitetura research-first (D-031; documento canônico: `docs/research-engine.md`). Consulta OpenAlex (provedor primário multidisciplinar) e Crossref (enriquecimento por DOI), com PubMed e Europe PMC como complementos biomédicos restritos aos tópicos do domínio A. O perfil em `config/research-topics.json` (versão 4) cobre quatro domínios — A ciência/inteligência/neurodiversidade, B UX/HCI/experiência, C gestão/engenharia/arquitetura de sistemas, D acessibilidade/design universal — e interseções explícitas entre eles.
 
 ## Escopo editorial
 
@@ -14,7 +14,7 @@ A descoberta prioriza pesquisas sobre:
 - educação, práticas pedagógicas, saúde mental, bem-estar, vida adulta, acessibilidade, direitos e interseccionalidade;
 - tecnologias assistivas, comunicação aumentativa e alternativa, acessibilidade digital e inteligência artificial **quando investigadas como suporte** à aprendizagem, comunicação, organização, autorregulação, participação, autonomia ou qualidade de vida de pessoas 2e/neurodivergentes.
 
-Tecnologia e IA não são um domínio de pesquisa genérico neste projeto. Estudos sobre modelos, aplicativos ou dispositivos só são relevantes quando há relação clara com necessidades, experiências ou resultados de pessoas 2e/neurodivergentes. A ferramenta deve ser avaliada por evidências de benefício, limitações, riscos, privacidade, vieses, acessibilidade e possibilidade de ampliar autonomia — não por novidade ou apelo comercial.
+Desde a D-031, UX, sistemas, acessibilidade, design universal e IA aplicada são campos legítimos de investigação, inclusive em fundamentos gerais sem relação direta com neurodivergência — sempre com justificativa de relevância institucional na triagem. Ferramentas e produtos continuam avaliados por evidências de benefício, limitações, riscos, privacidade, vieses, acessibilidade e autonomia, não por novidade ou apelo comercial; cobertura genérica de tecnologia sem pergunta institucional não é pauta.
 
 Neurodivergência é um termo abrangente, não um diagnóstico único. As categorias não pressupõem que todas as pessoas neurodivergentes tenham as mesmas características, necessidades ou experiências. A dupla excepcionalidade deve ser tratada com precisão, considerando a coexistência de altas habilidades/superdotação com uma ou mais condições, deficiências ou diferenças que podem afetar desenvolvimento, aprendizagem ou funcionamento.
 
@@ -59,3 +59,10 @@ A automação não cria nem publica páginas de artigos. O pull request é a eta
 - Workflow: `.github/workflows/discover-research.yml`
 
 A fila é uma lista de descoberta para triagem, não uma bibliografia de conclusões endossadas pelo 2ex-lab.
+## Operação D-031 (research-first)
+
+- Cada tópico declara domínio principal, domínios secundários e provedores permitidos; `scripts/research_classification.py` valida a configuração e classifica registros com `primary_domain`, `secondary_domains`, `domains`, `intersections` e `source_class`.
+- PubMed/Europe PMC só são consultados para tópicos que tocam o domínio A; falha de provedor/tópico é isolada e registrada em `source_warnings`.
+- Referenciais normativos/técnicos oficiais (W3C/WAI, ISO, CAST, NIST) ficam em `normative_references` na configuração, separados da literatura; norma não é evidência empírica.
+- Limite de 15 resultados/tópico e janela de 30 dias mantidos: nos domínios amplos (B/C) é amostra de descoberta, não cobertura exaustiva. Reavaliar após o primeiro ciclo real com a nova configuração.
+- A fila continua review-only: descoberta não publica artigo nem vídeo.

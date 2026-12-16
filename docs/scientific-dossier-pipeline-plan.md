@@ -162,3 +162,7 @@ Qualquer revisão dessa política exige nova decisão expressa do fundador e an�
 **Fluxo operacional atualizado (D-021, 2026-12-06):** autenticação e sincronização por API não são pendências do fluxo audiovisual vigente. O pacote e o artigo autoral do 2ex-lab são adicionados manualmente à interface do Gemini Notebook. A seleção editorial, a leitura das fontes originais e a revisão humana continuam obrigatórias. A integração técnica não autoriza ingestão de fontes de terceiros, publicação automática ou publicação de vídeo.
 
 **Controle de revisão:** arquitetura/D-014 no PR #44; Fase A no PR #46; Fase B no PR #49; Fases C/D no PR #50.
+
+## Atualização D-031 — dossiês na arquitetura research-first
+
+Este plano passa a operar sob a D-031 (`docs/research-engine.md`): o Research Engine alimenta dossiês científicos **e técnicos** nos quatro domínios (A ciência/neurodiversidade, B UX/HCI, C sistemas, D acessibilidade/design universal) e suas interseções. O contrato de registro inclui classificação temática (`primary_domain`, `secondary_domains`, `domains`, `intersections`) e classe de fonte (`source_class`): literatura científica/técnica separada de referenciais normativos e guias técnicos oficiais, que nunca são apresentados como evidência empírica de eficácia. O pacote editorial pode resultar em artigo, análise técnica, guia evergreen, glossário, investigação multidisciplinar, episódio, Short, atualização ou nenhuma publicação. D-014 e revisão humana permanecem integrais.
