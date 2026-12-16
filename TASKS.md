@@ -4,6 +4,10 @@
 
 ## Próximas ações
 
+### P1 — Menu mobile em uma linha rolável (2026-12-16)
+- [x] Preparar em branch e PR draft o CSS do menu mobile em uma linha rolável (≤700px), preservando itens, URLs e desktop.
+- [ ] Revisão humana do fundador; merge e deploy somente com autorização explícita, em gates separados.
+
 ### P1 — Menu mobile: rótulo "Início" (2026-12-16)
 - [x] Preparar em branch e PR draft a troca do rótulo do menu "Comece por aqui" por "Início", mantendo URL, título e conteúdo da página.
 - [ ] Revisão humana do fundador; merge e deploy somente com autorização explícita, em gates separados.

@@ -1,3 +1,9 @@
+## 2026-12-16 — Menu mobile em uma linha rolável
+
+- Navegação principal no mobile (≤700px) passa a uma única linha com rolagem horizontal por toque, sem quebra em duas linhas: os 7 itens não cabem em ~360px mesmo com o rótulo "Início" (print do fundador em 16/12/2026).
+- Fade na borda direita indica continuação; alvos de toque de 44px; itens, URLs, botão Acessibilidade, logo e desktop inalterados. Mudança só de CSS em `src/layouts/BaseLayout.astro`.
+- Preparado em PR draft para revisão do fundador: sem merge e sem deploy nesta etapa.
+
 ## 2026-12-16 — Rótulo do menu: "Início"
 
 - Item de navegação principal renomeado de "Comece por aqui" para "Início" (o rótulo longo quebrava o menu mobile em duas linhas, conforme print do fundador em 16/12/2026).
