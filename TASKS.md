@@ -4,14 +4,32 @@
 
 ## Próximas ações
 
+### P1 — Editorial Master do YouTube v1.0 (D-030, 2026-12-16)
+- [x] Reconciliar a proposta do fundador com as decisões vigentes (frequência 1/semana + hipótese 2/semana condicionada, D-029, padrão A1+B4, linha Pix, regras de Short/upload/créditos) por delegação expressa dele, criando `docs/youtube/EDITORIAL_MASTER.md` e registrando a D-030 em branch isolada e PR draft, sem alterar PR #93 (D-028), páginas públicas, artigos ou vídeos.
+- [x] Revisão do fundador e merge da PR #97 (D-030) em 16/12/2026, sem deploy; deploy/publicação em gates separados.
+- [ ] Após 30 dias de operação sob a D-030, avaliar indicadores e decidir, com estoque mínimo de 4 episódios aprovados, se a hipótese de 2 vídeos/semana vira meta.
+
+### P1 — Posicionamento profissional do fundador: Sistemas, UX e Neurodiversidade (D-029, 2026-12-16)
+- [x] Preparar em branch isolada e PR draft o documento canônico `docs/founder-professional-positioning.md`, o registro da D-029 e as referências cruzadas nos documentos operacionais/editoriais, sem alteração visual, de arquitetura, de artigos ou de vídeos.
+- [x] Revisão humana concluída em 16/12/2026; fundador autorizou merge da PR #96. Deploy permanece em gate separado, sem autorização. Nenhuma publicação decorre desta decisão documental.
+- [ ] Somente após eventual merge, avaliar separadamente se páginas públicas (ex.: Sobre) devem refletir a descrição institucional; nenhuma alteração pública está autorizada nesta etapa.
+
+### P1 — Menu mobile em uma linha rolável (2026-12-16)
+- [x] Preparar em branch e PR draft o CSS do menu mobile em uma linha rolável (≤700px), preservando itens, URLs e desktop.
+- [ ] Revisão humana do fundador; merge e deploy somente com autorização explícita, em gates separados.
+
+### P1 — Menu mobile: rótulo "Início" (2026-12-16)
+- [x] Preparar em branch e PR draft a troca do rótulo do menu "Comece por aqui" por "Início", mantendo URL, título e conteúdo da página.
+- [ ] Revisão humana do fundador; merge e deploy somente com autorização explícita, em gates separados.
 ### P1 — Reconciliação da fila de pull requests (15/12/2026)
 - [x] Encerrar PR #87 como obsoleto; a logo SVG e os refinamentos estão integrados pelos PRs #88 e #89.
 - [x] Abrir PR #93 em draft para reconciliar D-028, os modelos operacionais e a arquitetura de playlists.
 - [x] Corrigir a falha inicial dos testes: o gerador não explicitava a expressão `visibilidade Privado` esperada pelo contrato; correção registrada no commit `7b596f88`.
 - [x] CI no HEAD `3d7f3829`: testes científicos/editoriais e build do site concluídos com sucesso (workflows #103 e #746).
 - [x] Auditoria de 15/12/2026 constatou que o fluxo canonizado na PR #93 (NotebookLM → BiepBop → vidIQ como importador/publicador) não corresponde ao fluxo real aprovado/executado em 14–15/12/2026; fundador aprovou a reconciliação documental para o fluxo verificado (D-028 reescrita).
-- [ ] Revisão e aprovação do fundador desta PR reconciliada; manter em draft e não integrar antes dessa revisão. Conferir na revisão se `docs/youtube/`, gerador e testes estão alinhados à D-028 (sem exigir strings de ferramenta não comprovada).
-- [ ] PR #82: não integrar como está (conflito com a main, segunda "D-025" e fluxo não verificado). O aproveitável — vídeo independente de artigo — foi incorporado à D-028; resta decidir a duração/formato do pacote “O Paradoxo da Dupla Excepcionalidade” e fechar a PR #82 como substituída após essa decisão.
+- [x] PR #93 atualizada em 16/12/2026 sobre a main vigente (D-029/D-030 integradas), conflitos resolvidos preservando ambos os lados.
+- [ ] Revisão, aprovação e decisão de merge do fundador desta PR reconciliada; manter em draft até essa decisão.
+- [x] PR #82 encerrada como substituída em 15/12/2026, com justificativa documentada; o vídeo independente de artigo foi incorporado à D-028. Resta decidir a duração/formato do pacote “O Paradoxo da Dupla Excepcionalidade”.
 - [ ] PR #83 permanece draft: a biblioteca de pacotes de áudio não está completa enquanto os textos integrais originais não forem recuperados.
 - [ ] PR #86 permanece draft: pacote do Episódio 02 sobre processamento sensorial exige revisão humana antes de qualquer geração.
 - [ ] PR #78 permanece draft: não alterar nem integrar mudanças de voz, template, render ou composição HyperFrames sem autorização específica; preservar exatamente o artefato já validado.

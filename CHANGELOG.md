@@ -1,3 +1,10 @@
+## 2026-12-16 — D-030: Editorial Master do canal YouTube v1.0
+
+- Criado `docs/youtube/EDITORIAL_MASTER.md` como diretriz estratégica e editorial canônica do canal (identidade de laboratório multidisciplinar, missão, público/promessa, três linhas permanentes = playlists existentes, padrão científico, personalidade editorial, pacote por episódio, governança e indicadores a cada 30 dias), aprovada com ajustes reconciliados por delegação expressa do fundador.
+- Ajustes registrados na D-030: frequência vigente de 1 vídeo principal/semana (segundas, 19h) + 1 Short, com 2/semana como hipótese condicionada à avaliação de 30 dias e a estoque mínimo de 4 episódios aprovados; posicionamento do fundador conforme D-029; padrão audiovisual validado A1+B4 sobre fundo preto (paleta/imagem-mestra só como referência futura); apoio pela linha Pix na descrição (D-026); Short sempre com chamado ao site e ao vídeo longo; upload Privado no Studio + agendamento após aprovação do episódio; vidIQ só pesquisa/SEO/metadados/analytics; nenhum crédito sem autorização específica; investimento zero.
+- Registrada a D-030 em DECISIONS.md, complementando D-008, D-012, D-024, D-025, D-026 e D-029; D-028 permanece reservada à PR #93, intacta. Referência cruzada em `docs/youtube/EDITORIAL_RULES.md` e `TASKS.md`, sem duplicação.
+- Alteração somente documental, preparada em PR draft: sem merge, deploy, publicação, preview ou alteração de páginas públicas, artigos ou vídeos.
+
 ## 2026-12-15 — Reconciliação documental D-028: fluxo audiovisual verificado
 
 - Auditoria técnica e documental das PRs #82/#93 constatou que o fluxo canonizado (NotebookLM → BiepBop → vidIQ como importador/publicador) não corresponde ao fluxo real aprovado e executado em 14–15/12/2026. Com aprovação do fundador, a D-028 foi reescrita como decisão vigente do fluxo verificado, com precedência sobre a D-021 e sobre as partes da D-025 que presumiam upload pelo vidIQ (histórico preservado com notas de substituição).
@@ -9,8 +16,28 @@
 - PRs #90 e #92 integrados à main; deploy #114 executado em 15/12/2026 e verificado ao vivo (/llms.txt, /comece-por-aqui/ e página do tema TDAH). Sitemap reenviado ao Search Console em 15/12/2026, aguardando leitura do Google; conferência prevista para 22/12/2026.
 - PR #93 permanece em draft, sem merge, aguardando revisão e aprovação do fundador desta reconciliação. PR #82 não deve ser integrada como está (conflito com a main e segunda "D-025"); o vídeo independente de artigo foi incorporado à D-028 e a duração do pacote “O Paradoxo da Dupla Excepcionalidade” aguarda decisão. PRs #83, #86 e #78 permanecem em estados separados para reconciliação/revisão.
 - Nesta etapa documental nenhum vídeo foi enviado, publicado, agendado ou alterado.
+- Atualização em 16/12/2026: PR #93 atualizada sobre a main vigente (com D-029 e D-030 já integradas), conflitos resolvidos preservando a D-028 e as decisões posteriores; permanece em draft, sem merge, aguardando decisão do fundador.
 
 
+## 2026-12-16 — D-029: posicionamento profissional do fundador (Sistemas, UX e Neurodiversidade)
+
+- Criado `docs/founder-professional-positioning.md` como documento canônico: fundador como Gestor de Sistemas e UX Sênior, perspectiva transversal em quatro dimensões, pergunta orientadora sobre variabilidade humana, protocolo das quatro categorias (evidência científica, análise profissional, experiência vivida, hipótese/proposta), limites clínicos preservados e referenciais técnicos verificados (ISO 9241-210:2019, WCAG 2.2/WAI, CAST UDL Guidelines 3.0, Princípios de Design Universal).
+- Registrada a D-029 em DECISIONS.md, complementando D-008, D-012, D-024 e D-025 sem substituí-las; D-028 permanece reservada à PR #93. Referências cruzadas adicionadas aos documentos operacionais e editoriais, sem duplicação.
+- Auditoria final de privacidade e consistência da PR: experiência vivida registrada apenas em termos genéricos, sem diagnósticos ou informações clínicas/pessoais de familiares; referenciais técnicos conferidos nas fontes oficiais, sem atribuição de certificação ao fundador.
+- Alteração somente documental, preparada em PR draft para revisão do fundador: sem alteração visual/arquitetura do site, de artigos ou de vídeos.
+- Revisão humana concluída e merge da PR #96 autorizado pelo fundador em 2026-12-16; deploy e publicação continuam sem autorização.
+
+## 2026-12-16 — Menu mobile em uma linha rolável
+
+- Navegação principal no mobile (≤700px) passa a uma única linha com rolagem horizontal por toque, sem quebra em duas linhas: os 7 itens não cabem em ~360px mesmo com o rótulo "Início" (print do fundador em 16/12/2026).
+- Fade na borda direita indica continuação; alvos de toque de 44px; itens, URLs, botão Acessibilidade, logo e desktop inalterados. Mudança só de CSS em `src/layouts/BaseLayout.astro`.
+- Preparado em PR draft para revisão do fundador: sem merge e sem deploy nesta etapa.
+
+## 2026-12-16 — Rótulo do menu: "Início"
+
+- Item de navegação principal renomeado de "Comece por aqui" para "Início" (o rótulo longo quebrava o menu mobile em duas linhas, conforme print do fundador em 16/12/2026).
+- URL `/comece-por-aqui/`, título e conteúdo da página inalterados; demais itens do menu inalterados.
+- Preparado em PR draft para revisão do fundador: sem merge e sem deploy nesta etapa.
 
 ## 2026-12-15 — GEO e linguagem simples
 

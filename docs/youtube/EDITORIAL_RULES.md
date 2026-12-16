@@ -1,6 +1,7 @@
 # Regras editoriais e visuais — YouTube 2ex-lab
 
-**Regra vigente:** D-028 (reescrita em 2026-12-15), fonte canônica do fluxo verificado em 14–15/12/2026; preserva o princípio de audiocast da D-025. Instruções anteriores incompatíveis são históricas.
+**Regra vigente:** D-028 (reescrita em 2026-12-15), fonte canônica do fluxo verificado em 14–15/12/2026; preserva o princípio de audiocast da D-025. Diretriz estratégica e editorial do canal: `docs/youtube/EDITORIAL_MASTER.md` (D-030, 2026-12-16) — identidade, missão, linhas editoriais, frequência vigente (1 vídeo principal/semana + 1 Short), governança e indicadores; em caso de divergência operacional, prevalecem as regras específicas deste documento e das decisões citadas. Instruções anteriores incompatíveis são históricas.
+
 
 ## Formato
 O formato padrão do canal é o **audiocast**. A narração e a experiência de escuta são o centro do episódio; a imagem oferece acompanhamento visual, contexto e identidade, sem disputar atenção com o conteúdo falado.
@@ -82,3 +83,9 @@ Texto-base: “Apoie voluntariamente o 2ex-lab: https://2exlab.github.io/sobre/#
 A revisão humana do fundador é obrigatória. Aprovar roteiro ou pacote não significa aprovar o vídeo final. Aprovar o vídeo para upload não significa autorizar publicação pública.
 
 O upload inicial, pelo YouTube Studio, deve ser **Privado**; não há outro padrão de visibilidade inicial. Publicação pública ou agendamento exige revisão e autorização explícita da versão exata (conteúdo e metadados). Retirar do ar significa tornar Privado, nunca excluir. Comentários no canal só com aprovação do fundador.
+
+## Perspectiva profissional do fundador (D-029)
+- Considerar, quando pertinente, a perspectiva de Sistemas, UX e Neurodiversidade do fundador (Gestor de Sistemas e UX Sênior): barreiras criadas por interfaces, processos, serviços e ambientes; implicações para UX e design universal.
+- Distinguir no roteiro evidência científica, análise profissional, experiência vivida e hipótese/proposta; experiência vivida não é evidência populacional nem qualificação clínica.
+- Shorts podem apresentar análise profissional como pergunta/reflexão independente, com contexto e rigor; evergreen **O QUE É?** pode usar a perspectiva sem transformar definições em opinião.
+- Sem alteração do formato D-025. Documento canônico: `docs/founder-professional-positioning.md`.

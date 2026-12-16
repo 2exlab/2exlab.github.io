@@ -80,3 +80,9 @@ Automation may discover sources, normalize metadata, and prepare drafts. It must
 ## Corrections
 
 Corrections should be visible, dated, and described. Preserve a revision history and update affected claims when source papers are corrected or retracted.
+
+## Founder professional perspective (D-029)
+
+The founder is a senior systems management and UX professional (Gestor de Sistemas e UX Sênior). This professional perspective — systems, UX, information architecture, human-computer interaction, universal/inclusive design, digital accessibility, assistive technologies and applied AI — is transversal to all editorial work, not limited to the technology track, and must not be forced into topics where it adds no value. Guiding question: was the system designed considering human variability, or does it expect everyone to adapt to it?
+
+Every piece must explicitly distinguish four categories: (1) scientific evidence; (2) professional analysis based on systems/UX/accessibility/design/technology; (3) lived experience, identified and contextualized; and (4) hypothesis or proposal still to be validated. Lived family experience may inform research questions; it is not clinical qualification or population evidence, and family privacy must be preserved. Do not invent years of experience, certifications, degrees or academic titles. Canonical document: `docs/founder-professional-positioning.md`.
