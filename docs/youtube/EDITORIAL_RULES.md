@@ -1,6 +1,6 @@
 # Regras editoriais e visuais — YouTube 2ex-lab
 
-**Regra vigente:** D-025 (2026-12-14).
+**Regra vigente:** D-025 (2026-12-14). Diretriz estratégica e editorial do canal: `docs/youtube/EDITORIAL_MASTER.md` (D-030, 2026-12-16) — identidade, missão, linhas editoriais, frequência vigente (1 vídeo principal/semana + 1 Short), governança e indicadores; em caso de divergência operacional, prevalecem as regras específicas deste documento e das decisões citadas.
 
 ## Formato
 O formato padrão do canal é o **audiocast**. A narração e a experiência de escuta são o centro do episódio; a imagem oferece acompanhamento visual, contexto e identidade, sem disputar atenção com o conteúdo falado.

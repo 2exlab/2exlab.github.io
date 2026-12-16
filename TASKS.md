@@ -4,6 +4,11 @@
 
 ## Próximas ações
 
+### P1 — Editorial Master do YouTube v1.0 (D-030, 2026-12-16)
+- [x] Reconciliar a proposta do fundador com as decisões vigentes (frequência 1/semana + hipótese 2/semana condicionada, D-029, padrão A1+B4, linha Pix, regras de Short/upload/créditos) por delegação expressa dele, criando `docs/youtube/EDITORIAL_MASTER.md` e registrando a D-030 em branch isolada e PR draft, sem alterar PR #93 (D-028), páginas públicas, artigos ou vídeos.
+- [ ] Revisão do fundador e decisão de merge da PR da D-030; deploy/publicação em gates separados, sem autorização nesta etapa.
+- [ ] Após 30 dias de operação sob a D-030, avaliar indicadores e decidir, com estoque mínimo de 4 episódios aprovados, se a hipótese de 2 vídeos/semana vira meta.
+
 ### P1 — Posicionamento profissional do fundador: Sistemas, UX e Neurodiversidade (D-029, 2026-12-16)
 - [x] Preparar em branch isolada e PR draft o documento canônico `docs/founder-professional-positioning.md`, o registro da D-029 e as referências cruzadas nos documentos operacionais/editoriais, sem alteração visual, de arquitetura, de artigos ou de vídeos.
 - [x] Revisão humana concluída em 16/12/2026; fundador autorizou merge da PR #96. Deploy permanece em gate separado, sem autorização. Nenhuma publicação decorre desta decisão documental.
