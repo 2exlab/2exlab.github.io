@@ -2,6 +2,7 @@
 
 - Criado `docs/founder-professional-positioning.md` como documento canônico: fundador como Gestor de Sistemas e UX Sênior, perspectiva transversal em quatro dimensões, pergunta orientadora sobre variabilidade humana, protocolo das quatro categorias (evidência científica, análise profissional, experiência vivida, hipótese/proposta), limites clínicos preservados e referenciais técnicos verificados (ISO 9241-210:2019, WCAG 2.2/WAI, CAST UDL Guidelines 3.0, Princípios de Design Universal).
 - Registrada a D-029 em DECISIONS.md, complementando D-008, D-012, D-024 e D-025 sem substituí-las; D-028 permanece reservada à PR #93. Referências cruzadas adicionadas aos documentos operacionais e editoriais, sem duplicação.
+- Auditoria final de privacidade e consistência da PR: experiência vivida registrada apenas em termos genéricos, sem diagnósticos ou informações clínicas/pessoais de familiares; referenciais técnicos conferidos nas fontes oficiais, sem atribuição de certificação ao fundador.
 - Alteração somente documental, preparada em PR draft para revisão do fundador: sem merge, sem deploy, sem publicação e sem alteração visual/arquitetura do site, de artigos ou de vídeos.
 
 ## 2026-12-16 — Menu mobile em uma linha rolável

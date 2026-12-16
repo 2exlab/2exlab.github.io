@@ -24,11 +24,7 @@ Regras de apresentação:
 
 ## 2. Experiência vivida e privacidade familiar
 
-A vivência do fundador como pai atípico de uma criança com dupla excepcionalidade (autismo, TDAH e altas habilidades/superdotação) proporciona uma perspectiva interna sobre desafios e necessidades relacionados à neurodiversidade. Essa experiência:
-
-- é apresentada como **vivência**, nunca como qualificação clínica;
-- pode orientar perguntas de pesquisa, mas não constitui evidência populacional;
-- não transforma informações pessoais de saúde de familiares em elemento de apresentação pública. Qualquer uso público de informações sobre a esposa ou a filha exige autorização específica, e a privacidade da família — especialmente da criança — deve ser preservada.
+A experiência vivida do fundador no contexto da neurodiversidade familiar pode orientar perguntas e perspectivas editoriais. Essa vivência não constitui qualificação clínica nem evidência populacional. Informações pessoais e de saúde de familiares devem permanecer privadas, salvo autorização específica para cada uso.
 
 ## 3. Proposta de valor e contribuição profissional
 
