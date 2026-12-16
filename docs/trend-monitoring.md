@@ -74,3 +74,7 @@ O responsável editorial humano deve revisar a síntese antes da publicação. A
 ## Frequência
 
 Fazer uma varredura leve junto à revisão semanal da fila científica e quando um tema relevante surgir durante o trabalho editorial. Acompanhar sinais relevantes, não tentar monitorar toda a internet continuamente. A seleção deve respeitar a disponibilidade de tempo e manter o custo financeiro em zero.
+
+## Atualização D-031 (research-first)
+
+Tendências podem sinalizar perguntas em qualquer dos quatro domínios de pesquisa (A ciência/neurodiversidade, B UX/HCI, C sistemas, D acessibilidade/design universal) e em suas interseções. A ficha mínima passa a registrar também domínio(s) e interseção prováveis e a justificativa de relevância institucional. Tendência continua sendo sinal de interesse público, nunca evidência; a verificação científica/técnica segue obrigatória, e referenciais normativos citados na resposta devem ser identificados como norma/guia, não como evidência empírica. Documento canônico da arquitetura: `docs/research-engine.md`.

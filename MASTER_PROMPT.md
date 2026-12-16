@@ -74,7 +74,7 @@ Não confunda sofisticação técnica com necessidade de infraestrutura complexa
 
 # 4. IDENTIDADE E MISSÃO DO 2ex-lab
 
-O 2ex-lab é um projeto de pesquisa, curadoria e divulgação científica dedicado à dupla excepcionalidade (2e) e às demais neurodivergências.
+O 2ex-lab é um laboratório independente de investigação e síntese multidisciplinar (D-031), com a dupla excepcionalidade (2e) e as neurodivergências como eixo central e diferenciador — não como fronteira da pesquisa, que também cobre UX/HCI, sistemas, arquitetura da informação, acessibilidade e design universal.
 
 Sua missão é descobrir, organizar, analisar e comunicar evidências científicas e investigar criticamente como tecnologia, UX, acessibilidade e ferramentas digitais podem responder a necessidades reais de pessoas 2e e neurodivergentes.
 
@@ -510,3 +510,9 @@ O fundador é Gestor de Sistemas e UX Sênior. Essa experiência profissional re
 Distinguir sempre evidência científica, análise profissional, experiência vivida e hipótese/proposta. A experiência familiar é vivência, não qualificação clínica nem evidência populacional; preservar a privacidade da família. Não inventar anos de experiência, certificações, diplomas ou títulos. Limites clínicos e decisões D-008, D-012, D-024 e D-025 permanecem integrais.
 
 Documento canônico: `docs/founder-professional-positioning.md`.
+
+# 23. ARQUITETURA RESEARCH-FIRST — D-031
+
+O motor de pesquisa científica e tecnológica é o núcleo central do 2ex-lab. Hierarquia institucional: Research Engine → dossiês científicos e técnicos → blog como biblioteca central → YouTube como distribuição audiovisual (D-030) → outros canais complementares, sem esteiras independentes. O YouTube não determina o que o laboratório pesquisa; seu calendário não limita o blog; artigo não é requisito para vídeo e vídeo não é requisito para artigo. A pauta nasce da investigação.
+
+O cadastro único de temas (`config/research-topics.json`) cobre quatro domínios — A ciência, inteligência e neurodiversidade (temas anteriores preservados); B UX, HCI e experiência; C gestão, engenharia e arquitetura de sistemas; D acessibilidade e design universal — e interseções explícitas entre eles. Fundamentos gerais de tecnologia, sistemas e design são investigáveis sem relação direta com neurodivergência, desde que a pauta tenha justificativa de relevância institucional. OpenAlex é o provedor primário; Crossref enriquece por DOI; PubMed/Europe PMC são complementos biomédicos do domínio A. Normas e referenciais técnicos oficiais são classe separada da literatura e nunca evidência empírica de eficácia. Documento canônico: `docs/research-engine.md`.

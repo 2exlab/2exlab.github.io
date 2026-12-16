@@ -125,3 +125,7 @@ O YouTube é uma das plataformas de desenvolvimento do 2ex-lab: construir um ati
 5. **Regras vigentes incorporadas:** Short sempre com chamado ao site e ao vídeo longo; regra permanente de upload Privado + agendamento após aprovação; vidIQ só pesquisa/SEO/metadados/analytics; nenhum crédito sem autorização específica; investimento zero (seções 10–12).
 
 Diretriz final: o 2ex-lab deve ser reconhecido pela qualidade de suas perguntas, pela profundidade de suas investigações e pela capacidade de conectar diferentes áreas do conhecimento. O fundador estabelece a visão; Muse transforma essa visão em execução audiovisual. Conhecimento para compreender. Tecnologia para transformar.
+
+## 16. Relação com a arquitetura research-first (D-031)
+
+A D-031 define a hierarquia institucional: Research Engine → dossiês → blog (biblioteca central) → YouTube (distribuição audiovisual) → outros canais complementares. Este Editorial Master continua vigente para o canal (três linhas, 1 vídeo principal/semana + 1 Short, padrão audiovisual, governança e indicadores). O que a D-031 acrescenta: o YouTube não determina o que o laboratório pesquisa, seu calendário não limita o blog, e a seleção de episódios considera a fila de pesquisas dos quatro domínios (A ciência/neurodiversidade, B UX/HCI, C sistemas, D acessibilidade/design universal) e suas interseções, além da relevância editorial para o canal. Documento canônico da arquitetura: `docs/research-engine.md`.

@@ -4,6 +4,15 @@
 
 ## Próximas ações
 
+### P1 — Arquitetura research-first e motor de pesquisa em quatro domínios (D-031, 2026-12-16)
+
+- [x] Auditar `config/research-topics.json`, coletor, adaptadores, deduplicação, fila de revisão e workflows.
+- [x] Expandir o cadastro único para os domínios A/B/C/D + interseções, com classificação, roteamento de provedores e referenciais normativos separados.
+- [x] Testes offline de classificação/configuração/dedup e dry-run do coletor com mocks, sem tocar dados reais.
+- [ ] Revisão do fundador da PR draft consolidada da D-031. Merge, deploy e publicação não autorizados.
+- [ ] Atualizar os paths de `.github/workflows/test-scientific-records.yml` para incluir `scripts/research_classification.py`, `tests/test_research_classification.py` e `config/research-topics.json` (push da integração GitHub retornou 403 para arquivo de workflow nesta PR; o workflow `build.yml` já roda todos os testes em PRs).
+- [ ] Após eventual merge: primeiro ciclo real de coleta com a nova configuração e reavaliação de limite (15/tópico) e janela (30 dias).
+
 ### P1 — Editorial Master do YouTube v1.0 (D-030, 2026-12-16)
 - [x] Reconciliar a proposta do fundador com as decisões vigentes (frequência 1/semana + hipótese 2/semana condicionada, D-029, padrão A1+B4, linha Pix, regras de Short/upload/créditos) por delegação expressa dele, criando `docs/youtube/EDITORIAL_MASTER.md` e registrando a D-030 em branch isolada e PR draft, sem alterar PR #93 (D-028), páginas públicas, artigos ou vídeos.
 - [x] Revisão do fundador e merge da PR #97 (D-030) em 16/12/2026, sem deploy; deploy/publicação em gates separados.

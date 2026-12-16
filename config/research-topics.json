@@ -1,27 +1,761 @@
 {
-  "version": 3,
-  "description": "Editorial discovery profile centered on twice-exceptionality (2e), giftedness/high abilities, and neurodivergences. Technology and AI are included only when studied as support, accessibility, accommodation, learning, communication, autonomy, or wellbeing tools.",
+  "version": 4,
+  "description": "Research-first discovery profile (D-031): four domains — A science/intelligence/neurodiversity, B UX/HCI, C systems management/engineering/architecture, D accessibility/universal design — plus explicit intersections. OpenAlex is the primary multidisciplinary provider; Crossref enriches by DOI; PubMed and Europe PMC are biomedical complements used only for topics touching domain A. Normative and technical references are registered separately and are never empirical evidence.",
+  "architecture": "research-first",
   "lookback_days": 30,
   "max_results_per_topic": 15,
   "additional_providers_enabled": true,
+  "domains": {
+    "A": "Ciência, inteligência e neurodiversidade",
+    "B": "UX, interação humano-computador e experiência",
+    "C": "Gestão, engenharia e arquitetura de sistemas",
+    "D": "Acessibilidade e design universal"
+  },
+  "providers": {
+    "openalex": "primary multidisciplinary discovery",
+    "crossref": "bibliographic enrichment and reconciliation by DOI",
+    "pubmed": "biomedical literature; domain A topics only",
+    "europe_pmc": "biomedical complement and access information; domain A topics only"
+  },
+  "normative_references": [
+    {
+      "id": "w3c-wcag-2-2",
+      "label": "W3C WCAG 2.2 — Web Content Accessibility Guidelines",
+      "organization": "W3C/WAI",
+      "source_class": "normative-reference",
+      "domains": [
+        "D",
+        "B"
+      ],
+      "url": "https://www.w3.org/TR/2023/REC-WCAG22-20231005/",
+      "note": "Testable accessibility criteria; a recommendation, not empirical evidence of efficacy."
+    },
+    {
+      "id": "iso-9241-210-2019",
+      "label": "ISO 9241-210:2019 — Human-centred design for interactive systems",
+      "organization": "ISO",
+      "source_class": "normative-reference",
+      "domains": [
+        "B",
+        "C"
+      ],
+      "url": "https://www.iso.org/standard/77520.html?browse=tc",
+      "note": "Requirements and recommendations for human-centred design; not empirical evidence."
+    },
+    {
+      "id": "cast-udl-guidelines-3-0",
+      "label": "CAST Universal Design for Learning Guidelines 3.0",
+      "organization": "CAST",
+      "source_class": "technical-guidance",
+      "domains": [
+        "D",
+        "A"
+      ],
+      "url": "https://udlguidelines.cast.org/",
+      "note": "Design framework for learning variability; guidance, not a clinical or efficacy claim."
+    },
+    {
+      "id": "nist-ai-rmf-1-0",
+      "label": "NIST AI Risk Management Framework 1.0 (NIST AI 100-1)",
+      "organization": "NIST",
+      "source_class": "technical-guidance",
+      "domains": [
+        "C"
+      ],
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "note": "Voluntary framework for AI risk management; technical guidance, not empirical evidence."
+    },
+    {
+      "id": "principios-design-universal-ncsu",
+      "label": "The Principles of Universal Design, Version 2.0 (1997)",
+      "organization": "Center for Universal Design, NC State University",
+      "source_class": "technical-guidance",
+      "domains": [
+        "D"
+      ],
+      "url": "https://design.ncsu.edu/research/center-for-universal-design/",
+      "note": "Design principles reference; not empirical evidence of outcomes."
+    }
+  ],
   "topics": [
-    {"id":"dupla-excepcionalidade-2e","label":"Dupla excepcionalidade (2e)","query":"twice exceptional 2e gifted disability gifted autism ADHD"},
-    {"id":"altas-habilidades-superdotacao","label":"Altas habilidades e superdotação","query":"giftedness high ability intellectual giftedness talented students"},
-    {"id":"autismo","label":"Autismo","query":"autism autistic autism spectrum"},
-    {"id":"tdah","label":"TDAH","query":"ADHD attention deficit hyperactivity"},
-    {"id":"dislexia-e-aprendizagem","label":"Dislexia e diferenças de aprendizagem","query":"dyslexia dyscalculia dysgraphia specific learning disorder learning disabilities"},
-    {"id":"coordenacao-e-desenvolvimento-motor","label":"Coordenação e desenvolvimento motor","query":"dyspraxia developmental coordination disorder DCD"},
-    {"id":"linguagem-e-comunicacao","label":"Linguagem e comunicação","query":"developmental language disorder language disorder social communication"},
-    {"id":"tourette-e-tiques","label":"Tourette e tiques","query":"Tourette tic disorder chronic tic disorder"},
-    {"id":"outras-neurodivergencias","label":"Outras neurodivergências e neurodesenvolvimento","query":"neurodevelopmental conditions intellectual disability fetal alcohol spectrum disorder sensory processing disorder nonverbal learning disability"},
-    {"id":"neurociencia-e-cognicao","label":"Neurociência, cognição e funções executivas","query":"neurodivergent cognition executive function sensory processing neurodevelopment"},
-    {"id":"identificacao-avaliacao-e-diagnostico","label":"Identificação, avaliação e diagnóstico","query":"assessment identification diagnosis screening autism ADHD giftedness neurodevelopment masking twice exceptional"},
-    {"id":"educacao-e-praticas-pedagogicas","label":"Educação e práticas pedagógicas","query":"education pedagogy twice exceptional neurodivergent students gifted education inclusive education"},
-    {"id":"saude-mental-e-bem-estar","label":"Saúde mental e bem-estar","query":"mental health anxiety depression wellbeing autism ADHD giftedness neurodivergent"},
-    {"id":"vida-adulta-e-envelhecimento","label":"Vida adulta e envelhecimento","query":"adult autism adult ADHD late diagnosis neurodivergent adults twice exceptional adults"},
-    {"id":"inclusao-acessibilidade-e-direitos","label":"Inclusão, acessibilidade e direitos","query":"neurodiversity inclusion accessibility accommodations disability rights"},
-    {"id":"genetica-e-fatores-biologicos","label":"Genética e fatores biológicos","query":"autism genetics ADHD genetics neurodevelopmental genetics heritability"},
-    {"id":"interseccionalidade-e-diversidade","label":"Interseccionalidade e diversidade","query":"neurodivergence autism ADHD gender culture socioeconomic intersectionality"},
-    {"id":"tecnologia-assistiva-e-ia-de-suporte","label":"Tecnologias assistivas e IA como suporte","query":"assistive technology autism ADHD dyslexia augmentative alternative communication AAC accessibility artificial intelligence support neurodivergent learning adaptive tools"}
+    {
+      "id": "dupla-excepcionalidade-2e",
+      "label": "Dupla excepcionalidade (2e)",
+      "domain": "A",
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "twice exceptional 2e gifted disability gifted autism ADHD"
+    },
+    {
+      "id": "altas-habilidades-superdotacao",
+      "label": "Altas habilidades e superdotação",
+      "domain": "A",
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "giftedness high ability intellectual giftedness talented students"
+    },
+    {
+      "id": "autismo",
+      "label": "Autismo",
+      "domain": "A",
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "autism autistic autism spectrum"
+    },
+    {
+      "id": "tdah",
+      "label": "TDAH",
+      "domain": "A",
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "ADHD attention deficit hyperactivity"
+    },
+    {
+      "id": "dislexia-e-aprendizagem",
+      "label": "Dislexia e diferenças de aprendizagem",
+      "domain": "A",
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "dyslexia dyscalculia dysgraphia specific learning disorder learning disabilities"
+    },
+    {
+      "id": "coordenacao-e-desenvolvimento-motor",
+      "label": "Coordenação e desenvolvimento motor",
+      "domain": "A",
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "dyspraxia developmental coordination disorder DCD"
+    },
+    {
+      "id": "linguagem-e-comunicacao",
+      "label": "Linguagem e comunicação",
+      "domain": "A",
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "developmental language disorder language disorder social communication"
+    },
+    {
+      "id": "tourette-e-tiques",
+      "label": "Tourette e tiques",
+      "domain": "A",
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "Tourette tic disorder chronic tic disorder"
+    },
+    {
+      "id": "outras-neurodivergencias",
+      "label": "Outras neurodivergências e neurodesenvolvimento",
+      "domain": "A",
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "neurodevelopmental conditions intellectual disability fetal alcohol spectrum disorder sensory processing disorder nonverbal learning disability"
+    },
+    {
+      "id": "neurociencia-e-cognicao",
+      "label": "Neurociência, cognição e funções executivas",
+      "domain": "A",
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "neurodivergent cognition executive function sensory processing neurodevelopment"
+    },
+    {
+      "id": "identificacao-avaliacao-e-diagnostico",
+      "label": "Identificação, avaliação e diagnóstico",
+      "domain": "A",
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "assessment identification diagnosis screening autism ADHD giftedness neurodevelopment masking twice exceptional"
+    },
+    {
+      "id": "educacao-e-praticas-pedagogicas",
+      "label": "Educação e práticas pedagógicas",
+      "domain": "A",
+      "secondary_domains": [
+        "D"
+      ],
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "education pedagogy twice exceptional neurodivergent students gifted education inclusive education"
+    },
+    {
+      "id": "saude-mental-e-bem-estar",
+      "label": "Saúde mental e bem-estar",
+      "domain": "A",
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "mental health anxiety depression wellbeing autism ADHD giftedness neurodivergent"
+    },
+    {
+      "id": "vida-adulta-e-envelhecimento",
+      "label": "Vida adulta e envelhecimento",
+      "domain": "A",
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "adult autism adult ADHD late diagnosis neurodivergent adults twice exceptional adults"
+    },
+    {
+      "id": "inclusao-acessibilidade-e-direitos",
+      "label": "Inclusão, acessibilidade e direitos",
+      "domain": "A",
+      "secondary_domains": [
+        "D"
+      ],
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "neurodiversity inclusion accessibility accommodations disability rights"
+    },
+    {
+      "id": "genetica-e-fatores-biologicos",
+      "label": "Genética e fatores biológicos",
+      "domain": "A",
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "autism genetics ADHD genetics neurodevelopmental genetics heritability"
+    },
+    {
+      "id": "interseccionalidade-e-diversidade",
+      "label": "Interseccionalidade e diversidade",
+      "domain": "A",
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "neurodivergence autism ADHD gender culture socioeconomic intersectionality"
+    },
+    {
+      "id": "tecnologia-assistiva-e-ia-de-suporte",
+      "label": "Tecnologias assistivas e IA como suporte",
+      "domain": "A",
+      "secondary_domains": [
+        "D",
+        "B"
+      ],
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "assistive technology autism ADHD dyslexia augmentative alternative communication AAC accessibility artificial intelligence support neurodivergent learning adaptive tools"
+    },
+    {
+      "id": "ux-hci-fundamentos",
+      "label": "UX e interação humano-computador (fundamentos)",
+      "domain": "B",
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "user experience human-computer interaction HCI usability design"
+    },
+    {
+      "id": "usabilidade-e-avaliacao",
+      "label": "Usabilidade e avaliação de usabilidade",
+      "domain": "B",
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "usability evaluation usability testing heuristic evaluation user interface"
+    },
+    {
+      "id": "arquitetura-da-informacao",
+      "label": "Arquitetura da informação",
+      "domain": "B",
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "information architecture navigation findability taxonomy digital systems"
+    },
+    {
+      "id": "design-interacao-centrado-humano",
+      "label": "Design de interação e design centrado no ser humano",
+      "domain": "B",
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "interaction design human-centred design human-centered design"
+    },
+    {
+      "id": "carga-cognitiva-e-interacao",
+      "label": "Carga cognitiva e interação",
+      "domain": "B",
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "cognitive load interface design human-computer interaction"
+    },
+    {
+      "id": "design-inclusivo-e-participativo",
+      "label": "Design inclusivo e design participativo",
+      "domain": "B",
+      "secondary_domains": [
+        "D"
+      ],
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "inclusive design participatory design co-design accessibility"
+    },
+    {
+      "id": "pesquisa-com-usuarios",
+      "label": "Pesquisa com usuários",
+      "domain": "B",
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "user research UX research qualitative usability studies"
+    },
+    {
+      "id": "ergonomia-cognitiva",
+      "label": "Ergonomia cognitiva",
+      "domain": "B",
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "cognitive ergonomics human factors interaction design"
+    },
+    {
+      "id": "sistemas-adaptativos-interfaces-inclusivas",
+      "label": "Sistemas adaptativos e interfaces inclusivas",
+      "domain": "B",
+      "secondary_domains": [
+        "C",
+        "D"
+      ],
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "adaptive interfaces inclusive interfaces personalization accessibility"
+    },
+    {
+      "id": "gestao-sistemas-informacao",
+      "label": "Gestão de sistemas de informação",
+      "domain": "C",
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "information systems management digital governance organizations"
+    },
+    {
+      "id": "sistemas-sociotecnicos",
+      "label": "Sistemas sociotécnicos",
+      "domain": "C",
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "sociotechnical systems human factors technology organizations"
+    },
+    {
+      "id": "arquitetura-e-engenharia-de-sistemas",
+      "label": "Arquitetura e engenharia de sistemas e software",
+      "domain": "C",
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "systems architecture software engineering systems engineering"
+    },
+    {
+      "id": "engenharia-de-requisitos",
+      "label": "Engenharia de requisitos",
+      "domain": "C",
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "requirements engineering human-centred requirements stakeholder needs"
+    },
+    {
+      "id": "governanca-tecnologia-produtos-digitais",
+      "label": "Governança de tecnologia e gestão de produtos digitais",
+      "domain": "C",
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "technology governance digital product management IT governance"
+    },
+    {
+      "id": "transformacao-digital-e-interoperabilidade",
+      "label": "Transformação digital e interoperabilidade",
+      "domain": "C",
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "digital transformation interoperability information systems"
+    },
+    {
+      "id": "sistemas-complexos-resiliencia-confiabilidade",
+      "label": "Sistemas complexos, resiliência e confiabilidade",
+      "domain": "C",
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "complex systems resilience reliability human systems engineering"
+    },
+    {
+      "id": "privacidade-e-seguranca-por-design",
+      "label": "Privacidade e segurança por design",
+      "domain": "C",
+      "secondary_domains": [
+        "B"
+      ],
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "privacy by design security by design human-centred security"
+    },
+    {
+      "id": "automacao-e-ia-aplicada-a-sistemas",
+      "label": "Automação e inteligência artificial aplicada a sistemas",
+      "domain": "C",
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "artificial intelligence automation sociotechnical systems human oversight"
+    },
+    {
+      "id": "engenharia-centrada-no-ser-humano",
+      "label": "Engenharia centrada no ser humano",
+      "domain": "C",
+      "secondary_domains": [
+        "B"
+      ],
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "human-centred engineering human factors systems design"
+    },
+    {
+      "id": "design-universal",
+      "label": "Design universal",
+      "domain": "D",
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "universal design inclusive design built environment digital"
+    },
+    {
+      "id": "udl-desenvolvimento-aprendizagem",
+      "label": "Universal Design for Learning (UDL)",
+      "domain": "D",
+      "secondary_domains": [
+        "A"
+      ],
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "Universal Design for Learning UDL inclusive education"
+    },
+    {
+      "id": "acessibilidade-digital-e-wcag",
+      "label": "Acessibilidade digital e WCAG",
+      "domain": "D",
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "digital accessibility WCAG web accessibility guidelines evaluation"
+    },
+    {
+      "id": "acessibilidade-cognitiva",
+      "label": "Acessibilidade cognitiva",
+      "domain": "D",
+      "secondary_domains": [
+        "B"
+      ],
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "cognitive accessibility plain language digital inclusion"
+    },
+    {
+      "id": "tecnologia-assistiva-e-autonomia",
+      "label": "Tecnologia assistiva e autonomia",
+      "domain": "D",
+      "secondary_domains": [
+        "A",
+        "B"
+      ],
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "assistive technology autonomy participation disability"
+    },
+    {
+      "id": "acessibilidade-na-educacao",
+      "label": "Acessibilidade na educação",
+      "domain": "D",
+      "secondary_domains": [
+        "A"
+      ],
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "accessibility education inclusive learning environments barriers"
+    },
+    {
+      "id": "barreiras-participacao-servicos-inclusivos",
+      "label": "Barreiras de participação e serviços inclusivos",
+      "domain": "D",
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "participation barriers inclusive services accessibility disability"
+    },
+    {
+      "id": "intersecao-ux-e-autismo",
+      "label": "Interseção: UX + autismo",
+      "domain": "B",
+      "secondary_domains": [
+        "A"
+      ],
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "user experience autism interface design autistic users"
+    },
+    {
+      "id": "intersecao-arquitetura-informacao-acessibilidade-cognitiva",
+      "label": "Interseção: arquitetura da informação + acessibilidade cognitiva",
+      "domain": "B",
+      "secondary_domains": [
+        "D"
+      ],
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "information architecture cognitive accessibility navigation"
+    },
+    {
+      "id": "intersecao-design-universal-altas-habilidades",
+      "label": "Interseção: design universal + altas habilidades",
+      "domain": "D",
+      "secondary_domains": [
+        "A"
+      ],
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "universal design gifted students high ability inclusive education"
+    },
+    {
+      "id": "intersecao-sistemas-sociotecnicos-neurodiversidade",
+      "label": "Interseção: sistemas sociotécnicos + neurodiversidade",
+      "domain": "C",
+      "secondary_domains": [
+        "A"
+      ],
+      "providers": [
+        "openalex",
+        "crossref",
+        "europe_pmc"
+      ],
+      "query": "sociotechnical systems neurodiversity neurodivergent work technology"
+    },
+    {
+      "id": "intersecao-engenharia-requisitos-variabilidade-humana",
+      "label": "Interseção: engenharia de requisitos + variabilidade humana",
+      "domain": "C",
+      "secondary_domains": [
+        "B",
+        "D"
+      ],
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "requirements engineering human variability accessibility inclusive design"
+    },
+    {
+      "id": "intersecao-ia-e-tecnologias-assistivas",
+      "label": "Interseção: IA + tecnologias assistivas",
+      "domain": "D",
+      "secondary_domains": [
+        "C",
+        "A"
+      ],
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "artificial intelligence assistive technology accessibility autonomy"
+    },
+    {
+      "id": "intersecao-udl-aprendizagem-neurodivergente",
+      "label": "Interseção: UDL + aprendizagem neurodivergente",
+      "domain": "D",
+      "secondary_domains": [
+        "A"
+      ],
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "Universal Design for Learning neurodivergent learners autism ADHD"
+    },
+    {
+      "id": "intersecao-ergonomia-cognitiva-e-tdah",
+      "label": "Interseção: ergonomia cognitiva + TDAH",
+      "domain": "B",
+      "secondary_domains": [
+        "A"
+      ],
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "cognitive ergonomics ADHD attention interface design"
+    },
+    {
+      "id": "intersecao-acessibilidade-digital-funcoes-executivas",
+      "label": "Interseção: acessibilidade digital + funções executivas",
+      "domain": "D",
+      "secondary_domains": [
+        "B",
+        "A"
+      ],
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "digital accessibility executive function cognitive accessibility"
+    },
+    {
+      "id": "intersecao-gestao-sistemas-e-inclusao",
+      "label": "Interseção: gestão de sistemas + inclusão",
+      "domain": "C",
+      "secondary_domains": [
+        "D"
+      ],
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "information systems management inclusion accessibility digital services"
+    },
+    {
+      "id": "intersecao-hci-e-dupla-excepcionalidade",
+      "label": "Interseção: HCI + dupla excepcionalidade",
+      "domain": "B",
+      "secondary_domains": [
+        "A"
+      ],
+      "providers": [
+        "openalex",
+        "crossref",
+        "pubmed",
+        "europe_pmc"
+      ],
+      "query": "human-computer interaction twice exceptional gifted neurodivergent"
+    }
   ]
 }

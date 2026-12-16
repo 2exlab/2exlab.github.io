@@ -9,7 +9,7 @@
 - Branch principal verificada na criação desta documentação: `main`.
 - Site público informado pelo projeto: https://2exlab.github.io/
 - Idioma editorial principal: português brasileiro, com alcance e referências internacionais.
-- Missão: investigar e comunicar a interseção entre ciência, tecnologia, saúde, acessibilidade e experiência humana, com foco em dupla excepcionalidade (2e), altas habilidades/superdotação e demais neurodivergências.
+- Missão: laboratório independente de investigação e síntese multidisciplinar (research-first, D-031) — ciência, tecnologia, sistemas, UX/HCI, acessibilidade, design universal, neurodiversidade e experiência humana, com 2e/altas habilidades/neurodivergências como eixo central.
 
 ## Escopo editorial vigente — ciência, tecnologia e neurodiversidade
 
@@ -126,3 +126,7 @@ A biblioteca /recursos/ também reúne uma seleção inicial, sem comissão, de 
 ## Posicionamento profissional do fundador — Sistemas, UX e Neurodiversidade (D-029, 2026-12-16)
 
 O fundador é Gestor de Sistemas e UX Sênior, com trajetória em tecnologia, experiência do usuário e arquitetura de soluções. Essa experiência é a perspectiva transversal do editorial, nas dimensões ciência e neurodiversidade; UX, sistemas e design universal; tecnologia que inclui; e experiência humana e sistemas — sem substituir os pilares D-008/D-012 nem obrigar análise tecnológica em todas as pautas. Protocolo: distinguir evidência científica, análise profissional, experiência vivida e hipótese/proposta. A experiência vivida no contexto da neurodiversidade familiar pode orientar perguntas, não é qualificação clínica nem evidência populacional, e informações pessoais e de saúde de familiares permanecem privadas, salvo autorização específica para cada uso. Não inventar anos de experiência ou credenciais. Documento canônico: `docs/founder-professional-positioning.md`.
+
+## Arquitetura research-first (D-031, 2026-12-16)
+
+Research Engine → dossiês → blog (biblioteca central) → YouTube (distribuição audiovisual, D-030) → outros canais complementares. Quatro domínios de pesquisa no cadastro único `config/research-topics.json`: A ciência/inteligência/neurodiversidade (18 temas anteriores preservados), B UX/HCI/experiência, C gestão/engenharia/arquitetura de sistemas, D acessibilidade/design universal, mais interseções explícitas. OpenAlex primário; Crossref enriquecimento por DOI; PubMed/Europe PMC restritos ao domínio A; referenciais normativos/técnicos registrados separadamente da literatura. Execução autorizada apenas em branch isolada + PR draft; merge/deploy/publicação são gates separados. Documento canônico: `docs/research-engine.md`.

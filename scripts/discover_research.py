@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""Collect recent scholarly records from OpenAlex into a review-only inbox."""
+"""Research-first discovery collector (D-031).
+
+OpenAlex is the primary multidisciplinary provider; Crossref enriches by
+DOI; PubMed and Europe PMC are biomedical complements restricted to
+topics touching domain A. Output is a review-only inbox: discovery never
+publishes content.
+"""
 from __future__ import annotations
 
 import json
@@ -12,9 +18,21 @@ from pathlib import Path
 
 try:
     from scripts.research_adapters import discover_europe_pmc, discover_pubmed
+    from scripts.research_classification import (
+        classify_record,
+        providers_for_topic,
+        topic_classification,
+        validate_config,
+    )
     from scripts.research_records import deduplicate_records
 except ModuleNotFoundError:  # Direct execution via the existing GitHub Actions command.
     from research_adapters import discover_europe_pmc, discover_pubmed
+    from research_classification import (
+        classify_record,
+        providers_for_topic,
+        topic_classification,
+        validate_config,
+    )
     from research_records import deduplicate_records
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -116,6 +134,7 @@ def normalize(work: dict, topic: dict) -> dict:
         "is_retracted": work.get("is_retracted", False),
         "topic_id": topic["id"],
         "topic_label": topic["label"],
+        **topic_classification(topic),
         "discovered_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "editorial_status": "discovered",
         "source_database": "OpenAlex"
@@ -159,6 +178,7 @@ def normalize_crossref(item: dict, topic: dict) -> dict | None:
         "is_retracted": None,
         "topic_id": topic["id"],
         "topic_label": topic["label"],
+        **topic_classification(topic),
         "discovered_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "editorial_status": "discovered",
         "source_database": "Crossref",
@@ -188,6 +208,10 @@ def additional_providers_enabled(config: dict) -> bool:
 
 def main() -> None:
     config = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+    config_errors = validate_config(config)
+    if config_errors:
+        raise SystemExit("Invalid research-topics config: " + "; ".join(config_errors))
+    topics_by_id = {topic["id"]: topic for topic in config["topics"]}
     lookback = int(config.get("lookback_days", 30))
     since = (date.today() - timedelta(days=lookback)).isoformat()
     limit = int(config.get("max_results_per_topic", 12))
@@ -211,6 +235,8 @@ def main() -> None:
             record_topics.add(record["topic_id"])
         if not record_topics.intersection(allowed_topic_ids):
             continue
+        # Backfill D-031 classification without erasing editorial state.
+        classify_record(record, topics_by_id)
         for key in (record.get("doi"), record.get("openalex_id")):
             if key:
                 by_key[key] = record
@@ -257,6 +283,7 @@ def main() -> None:
                     topic_ids.add(existing_record["topic_id"])
                 topic_ids.add(topic["id"])
                 existing_record["topic_ids"] = sorted(topic_ids)
+                classify_record(existing_record, topics_by_id)
                 if record.get("doi"):
                     by_key[record["doi"]] = existing_record
                 if record.get("openalex_id"):
@@ -274,7 +301,8 @@ def main() -> None:
     if enable_additional_providers:
         # PubMed and Europe PMC are complementary metadata discovery sources.
         # Their adapters request only bibliographic summaries and normalize before storage.
-        for topic in config["topics"]:
+        pubmed_topics = [t for t in config["topics"] if "pubmed" in providers_for_topic(t)]
+        for topic in pubmed_topics:
             try:
                 found = discover_pubmed(topic, since, today, limit)
                 pubmed_successful_queries += 1
@@ -291,7 +319,8 @@ def main() -> None:
             # NCBI's public limit is three requests per second without an API key.
             time.sleep(0.34)
     
-        for topic in config["topics"]:
+        europe_pmc_topics = [t for t in config["topics"] if "europe_pmc" in providers_for_topic(t)]
+        for topic in europe_pmc_topics:
             try:
                 found = discover_europe_pmc(topic, since, today, limit)
                 europe_pmc_successful_queries += 1
@@ -323,7 +352,7 @@ def main() -> None:
     crossref_matched_dois: set[str] = set()
     crossref_unmatched_ignored = 0
     crossref_errors = []
-    for topic in config["topics"]:
+    for topic in [t for t in config["topics"] if "crossref" in providers_for_topic(t)]:
         try:
             crossref_records = discover_crossref(topic, since, today, limit)
         except Exception as error:
@@ -351,6 +380,7 @@ def main() -> None:
                 topic_ids.add(existing_record["topic_id"])
             topic_ids.add(topic["id"])
             existing_record["topic_ids"] = sorted(topic_ids)
+            classify_record(existing_record, topics_by_id)
 
             # Fill gaps only; OpenAlex remains the primary discovery record.
             for field in ("authors", "publication_date", "venue", "landing_page_url", "type"):
@@ -370,8 +400,18 @@ def main() -> None:
     if enable_additional_providers:
         source_description = "OpenAlex discovery, Crossref enrichment, PubMed and Europe PMC metadata"
 
+    topics_by_domain = {}
+    for topic in config["topics"]:
+        topics_by_domain[topic.get("domain")] = topics_by_domain.get(topic.get("domain"), 0) + 1
     output = {
         "schema_version": 1,
+        "config_version": config.get("version"),
+        "architecture": config.get("architecture", "research-first"),
+        "domains": config.get("domains", {}),
+        "topics_total": len(config["topics"]),
+        "topics_by_domain": topics_by_domain,
+        "normative_references_registered": len(config.get("normative_references") or []),
+        "classification_notice": "primary_domain/secondary_domains/intersections are triage metadata; normative references are registered in config and are not empirical evidence.",
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "source": source_description,
         "lookback_days": lookback,

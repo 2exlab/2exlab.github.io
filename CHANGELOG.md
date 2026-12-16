@@ -1,3 +1,10 @@
+## 2026-12-16 — D-031: arquitetura research-first e motor de pesquisa em quatro domínios (PR draft)
+
+- Diretriz estratégica definitiva do fundador executada em branch isolada, para PR draft consolidada; merge, deploy e publicação não autorizados.
+- `config/research-topics.json` versão 4: domínios A ciência/neurodiversidade (18 temas preservados), B UX/HCI, C sistemas, D acessibilidade/design universal, interseções explícitas e referenciais normativos/técnicos oficiais registrados separadamente da literatura.
+- Novo `scripts/research_classification.py` (validação da configuração, classificação por domínio/interseção, classe de fonte); coletor com roteamento de provedores por tópico (PubMed/Europe PMC só no domínio A), backfill de classificação em registros legados e falha isolada por provedor; deduplicação unindo domínios/interseções.
+- Testes offline novos de classificação/configuração e dry-run do coletor com mocks; documentação reconciliada com documento canônico `docs/research-engine.md`.
+
 ## 2026-12-16 — D-030: Editorial Master do canal YouTube v1.0
 
 - Criado `docs/youtube/EDITORIAL_MASTER.md` como diretriz estratégica e editorial canônica do canal (identidade de laboratório multidisciplinar, missão, público/promessa, três linhas permanentes = playlists existentes, padrão científico, personalidade editorial, pacote por episódio, governança e indicadores a cada 30 dias), aprovada com ajustes reconciliados por delegação expressa do fundador.

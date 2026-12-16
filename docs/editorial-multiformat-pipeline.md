@@ -390,3 +390,7 @@ O fluxo canônico e detalhado está em `docs/youtube/` (README, EDITORIAL_RULES,
 ## Perspectiva profissional transversal do fundador (D-029)
 
 Em todas as etapas e formatos, considerar — quando pertinente, sem forçar — a perspectiva de Sistemas, UX e Neurodiversidade do fundador (Gestor de Sistemas e UX Sênior): formular o problema sob a perspectiva de sistemas e experiência humana, identificar barreiras de interfaces/processos/serviços/ambientes e conectar evidências a questões de projeto. Pergunta orientadora: "O sistema foi projetado considerando a variabilidade humana ou espera que todas as pessoas se adaptem a ele?" No dossiê, no pacote e na revisão, classificar cada afirmação como evidência científica, análise profissional, experiência vivida ou hipótese/proposta. Documento canônico: `docs/founder-professional-positioning.md`.
+
+## Atualização D-031 — pipeline research-first
+
+A origem da pauta é a investigação (Research Engine → dossiê), não o calendário de nenhum canal. O blog é a biblioteca central; o YouTube distribui investigações selecionadas conforme a D-030; artigo não é requisito para vídeo e vídeo não é requisito para artigo. A triagem considera os quatro domínios de pesquisa e suas interseções (`docs/research-engine.md`), com os critérios de priorização da D-031. Formatos possíveis incluem artigo, análise técnica, guia evergreen, glossário, investigação multidisciplinar, episódio, Short, atualização de conteúdo existente ou nenhuma publicação. Revisão humana e aprovação do fundador permanecem obrigatórias antes de qualquer publicação.
