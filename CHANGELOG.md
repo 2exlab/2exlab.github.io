@@ -1,3 +1,9 @@
+## 2026-12-16 — Nome do recebedor Pix no texto da página Sobre (PR draft)
+
+- Na seção de apoio de `src/pages/sobre/index.astro`, a linha do recebedor passa a exibir "Rodolfo Calado, fundador do 2ex-lab" em vez do nome completo, mantendo a instrução de conferir o nome no aplicativo do banco antes de confirmar.
+- QR Code, código Pix (payload), chave e âncora `#apoie` inalterados: em conta de pessoa física, o nome completo do titular continua sendo exibido pelo banco na tela de confirmação do Pix, por regra do Banco Central.
+- Preparado em PR draft para revisão do fundador: sem merge, deploy ou publicação nesta etapa.
+
 ## 2026-12-16 — Página Sobre alinhada à Identidade Textual v2.0 (PR draft)
 
 - Atualizados somente os textos institucionais de `src/pages/sobre/index.astro`: introdução como laboratório independente de pesquisa e divulgação científica (site como biblioteca central, YouTube como distribuição audiovisual — D-031), pergunta orientadora e assinatura oficial "Conhecimento para compreender. Tecnologia para transformar."
