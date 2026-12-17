@@ -4,6 +4,10 @@
 
 ## Próximas ações
 
+### P1 — Nome do recebedor Pix no texto público da página Sobre (2026-12-16)
+- [x] Preparar em branch isolada e PR draft a substituição, somente no texto renderizado da seção de apoio de `src/pages/sobre/index.astro`, do nome completo do recebedor por "Rodolfo Calado, fundador do 2ex-lab", mantendo a instrução de conferir o nome no aplicativo do banco antes de confirmar. QR Code, código Pix (payload), chave e âncora `#apoie` inalterados: em conta de pessoa física o Pix exibe o nome completo do titular na confirmação por regra do Banco Central.
+- [ ] Revisão do fundador da PR draft; merge e deploy somente com autorização explícita dele, em gates separados. Nada foi publicado nesta etapa.
+
 ### P1 — Página institucional do site alinhada à Identidade Textual v2.0 (2026-12-16)
 - [x] Preparar em branch isolada e PR draft a atualização da página Sobre (`src/pages/sobre/index.astro`) conforme Identidade Textual v2.0 aprovada pelo fundador, D-029 (fundador como Gestor de Sistemas e UX Sênior, pergunta orientadora, privacidade familiar), D-030 (canal oficial no YouTube, segundas 19h + Short) e D-031 (site como biblioteca central; YouTube como distribuição audiovisual), preservando princípios editoriais, contato, apoio Pix/QR Code e a âncora `#apoie`; canais oficiais únicos: e-mail editorial e YouTube (@2exlab), com link do YouTube também na navegação de contato do rodapé (`src/layouts/BaseLayout.astro`), sem nenhuma outra rede social.
 - [ ] Revisão do fundador da PR draft; merge e deploy somente com autorização explícita dele, em gates separados. Nada foi publicado nesta etapa.
