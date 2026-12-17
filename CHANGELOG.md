@@ -3,7 +3,7 @@
 - Atualizados somente os textos institucionais de `src/pages/sobre/index.astro`: introdução como laboratório independente de pesquisa e divulgação científica (site como biblioteca central, YouTube como distribuição audiovisual — D-031), pergunta orientadora e assinatura oficial "Conhecimento para compreender. Tecnologia para transformar."
 - Seção "Sobre o editor" substituída por "Sobre o fundador": Rodolfo Calado como Gestor de Sistemas e UX Sênior, fundador e diretor estratégico, perspectiva Sistemas, UX e Neurodiversidade (D-029), com limites clínicos e privacidade familiar preservados; removida a apresentação anterior ("pai atípico e ex-gestor de sistemas").
 - Frase de redes sociais futuras substituída pelo canal oficial no YouTube (https://www.youtube.com/@2exlab — "2ex-lab | Ciência, Sistemas e Neurodiversidade", novo episódio toda segunda às 19h com Short derivado — D-030).
-- Preservados princípios editoriais, contato, seção de apoio com QR Code Pix oficial e âncora `#apoie`; sem alteração de artigos, menu, layout ou identidade visual.
+- Preservados princípios editoriais, contato, seção de apoio com QR Code Pix oficial e âncora `#apoie`; sem alteração de artigos, menu ou identidade visual. Canais oficiais únicos: e-mail editorial e YouTube (@2exlab) — link do YouTube incluído também, de forma mínima, na navegação de contato do rodapé (`src/layouts/BaseLayout.astro`), sem nenhuma outra rede social.
 - Preparado em PR draft para revisão do fundador: sem merge, deploy ou publicação nesta etapa.
 
 ## 2026-12-16 — D-031: arquitetura research-first e motor de pesquisa em quatro domínios (PR draft)
