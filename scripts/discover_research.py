@@ -330,11 +330,8 @@ def main() -> None:
                     topic_ids.add(existing_record["topic_id"])
                 topic_ids.add(topic["id"])
                 existing_record["topic_ids"] = sorted(topic_ids)
-                add_source_provenance(
-                    existing_record,
-                    "OpenAlex",
-                    (record.get("provenance") or [{}])[0],
-                )
+                for provenance in record.get("provenance") or []:
+                    add_source_provenance(existing_record, "OpenAlex", provenance)
                 classify_record(existing_record, topics_by_id)
                 if record.get("doi"):
                     by_key[record["doi"]] = existing_record
