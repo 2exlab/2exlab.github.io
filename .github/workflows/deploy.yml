@@ -30,7 +30,7 @@ jobs:
       - name: Validate generated pages and internal links
         run: python scripts/check_site.py
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: ./dist
 
