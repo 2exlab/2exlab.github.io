@@ -10,6 +10,14 @@ Only entries with `editorialStatus: published` are exposed as public article pag
 ---
 title: "A descriptive title for the research synthesis"
 description: "A concise summary between 40 and 180 characters, grounded in the cited research."
+resumoSimples:
+  pontos:
+    - "Ponto principal em linguagem simples, fiel ao texto da postagem."
+    - "Segundo ponto, com números sempre acompanhados de contexto."
+    - "Terceiro ponto."
+    - "Quarto ponto."
+    - "Quinto ponto."
+  limites: "Limites do estudo e o que ele não demonstra. Este resumo não substitui avaliação profissional."
 pubDate: 2026-11-27
 authors:
   - "2ex-lab Editorial Team"
@@ -35,3 +43,13 @@ Allowed evidence statuses: peer-reviewed, preprint, official-report, evidence-un
 Editorial workflow: discovered → metadata-checked → synthesis-draft → in-review → approved → published. Use correction-needed when a published article requires investigation or correction.
 
 Never invent DOI values, source metadata, authors, review status, or evidence. Keep drafts unpublished until the source has been checked and a human reviewer has approved the final text.
+
+## Resumo em linguagem simples (D-032)
+
+Toda postagem publicada inclui o botão expansível "Resumo em linguagem simples" (campo `resumoSimples` no frontmatter). O schema exige o campo para `editorialStatus: approved` ou `published`.
+
+- Resumo pré-gerado com apoio de IA a partir do texto integral da própria postagem; nunca IA ao vivo no clique, API paga ou créditos.
+- 3 a 5 pontos em PT-BR simples (padrão: 5), frases curtas, sem afirmação, número ou conclusão que não esteja na postagem. Números sempre com contexto/denominador.
+- `limites` é exibido como "O que este resumo não diz": desenho do estudo, país/amostra e o que não foi demonstrado; em tema clínico, fechar com "Este resumo não substitui avaliação profissional."
+- Sem recomendação de diagnóstico ou tratamento individual e sem promessa de eficácia.
+- O fundador revisa e aprova o texto exato do resumo antes da publicação, como o restante da postagem.

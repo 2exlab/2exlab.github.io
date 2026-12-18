@@ -250,3 +250,13 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Classificação:** cada registro expõe área principal, áreas secundárias, interseções identificáveis, proveniência, acesso, licença somente quando verificada e sinalização de retratação quando disponível. Priorização editorial humana pelos critérios do documento canônico; citações e popularidade não são critérios isolados.
 - **Relação com decisões anteriores:** complementa D-029 e D-030, sem reescrever ou revogar decisões anteriores; preserva D-001 (investimento zero), D-002 (revisão humana), D-014 (não copiar abstracts/textos de terceiros) e a frequência e o padrão audiovisual da D-030.
 - **Documento canônico:** `docs/research-engine.md`.
+
+### D-032 — Resumo em linguagem simples como padrão das postagens do blog
+
+- **Data:** 2026-12-18.
+- **Estado:** aprovada pelo fundador em 18/12/2026, após piloto (PR #111) e expansão às 18 postagens publicadas (PR #112), ambas integradas e deployadas no mesmo dia. O identificador D-032 foi verificado livre na `main` (5346735) e nas PRs abertas em 18/12/2026.
+- **Decisão:** toda postagem publicada do blog inclui o botão expansível "Resumo em linguagem simples", com resumo pré-gerado com apoio de IA a partir do texto integral da própria postagem e revisado/aprovado pelo fundador antes da publicação. Não há IA ao vivo no clique, API paga, créditos ou JavaScript adicional: o resumo é conteúdo estático no frontmatter (`resumoSimples`), renderizado com `details`/`summary` nativos.
+- **Formato:** 3 a 5 pontos em PT-BR simples (padrão: 5), números sempre com contexto/denominador, e campo `limites` exibido como "O que este resumo não diz" (desenho do estudo, país/amostra, o que não foi demonstrado; em tema clínico, fechar com "Este resumo não substitui avaliação profissional."). Rodapé fixo: "Resumo assistido por IA, com revisão editorial."
+- **Garantia técnica:** o schema de conteúdo exige `resumoSimples` para `editorialStatus: approved` ou `published`; sem o resumo, a postagem não passa na validação.
+- **Limites preservados:** investimento zero (D-001), revisão humana antes de publicar (D-002), nenhum diagnóstico ou recomendação clínica individual, nenhuma afirmação além do texto da postagem.
+- **Documento canônico:** `docs/content-authoring.md`.
