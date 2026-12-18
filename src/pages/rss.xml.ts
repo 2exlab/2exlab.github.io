@@ -22,12 +22,12 @@ export const GET: APIRoute = async () => {
       <guid isPermaLink="true">${url}</guid>
       <description>${escapeXml(article.data.description)}</description>
       <pubDate>${article.data.pubDate.toUTCString()}</pubDate>
-      ${author ? `<author>${author}</author>` : ''}
+      ${author ? `<dc:creator>${author}</dc:creator>` : ''}
     </item>`;
     }).join('\n');
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>2ex-lab — Pesquisas científicas</title>
     <link>${site}</link>
