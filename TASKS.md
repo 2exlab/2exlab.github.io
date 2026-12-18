@@ -64,6 +64,7 @@
 - [ ] PR #104 permanece draft (lote B de saneamento: CI/pesquisa/SEO/UX + proveniência OpenAlex/Crossref). HEAD `42fd8d359a79790dd87aed5913efd602ee3e0a7c`; CI #793 (build) e #114 (metadata-contract) success. Revisão visual de links/nav/busca continua pendente; sem merge/deploy.
 - [x] PR #105 (lote C: reconciliação de governança) integrada à `main` por squash em 18/12/2026; merge commit `ce6bd9f5e4ecab50f23619919c10a9160c5d2c36`. Nenhum deploy/publicação decorreu dessa integração.
 - [ ] Issue #103 (mandato de execução continuada do Plano de Saneamento Integral) permanece aberta e vigente; autoriza execução técnica reversível em PRs draft, mas não merge, deploy ou publicação. Continuação registrada no relatório `docs/operational/RELATORIO-EXECUCAO-SANEAMENTO-2026-12-18.md` (PR draft #106, atualizado após run #11 e auditoria de proveniência).
+- [x] PR #106 (relatório e reconciliação documental) atualizado com os resultados do primeiro ciclo, auditoria de proveniência, rebases Dependabot e comentários #83/#86; Build #797 passou no HEAD `d0e9918cd47e2e074b61809e256c63e4a2860458`. PR segue draft; sem merge.
 - [ ] Gate de agendamento YouTube pendente de decisão do fundador: reconciliar `docs/youtube/EDITORIAL_MASTER.md` §12 (agendamento após aprovação do episódio, sem nova pergunta) com `docs/youtube/WORKFLOW.md` §7 (autorização explícita da versão exata, incluindo data/hora). Não alterar o procedimento por inferência.
 
 ### P1 — Playlists do YouTube verificadas (14–15/12/2026)
