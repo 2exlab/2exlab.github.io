@@ -156,3 +156,5 @@ Documento de execução: `docs/operational/RELATORIO-EXECUCAO-SANEAMENTO-2026-12
 - Dependabot #79–#81 foram rebased sobre a `main` (ahead 1/behind 0), CI #788–#790 success; nenhuma integração autorizada.
 - Comentários de revisão adicionados a #83 e #86; os textos originais de áudio continuam não recuperados e o pacote Episódio 02 permanece draft.
 - PR #106 (relatório/documentação) permanece draft; nenhuma alteração chegou à `main` por esta atualização.
+
+- PR #106 documental atualizada e validada pelo Build #797 (success) no HEAD `d0e9918cd47e2e074b61809e256c63e4a2860458`; permanece draft e sem merge.
