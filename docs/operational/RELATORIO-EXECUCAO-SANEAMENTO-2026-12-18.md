@@ -34,7 +34,7 @@ A continuação retomou o estado real após a integração da PR #105. As PRs #1
 | Fase 5 — YouTube | Não revalidada nesta sessão | Estado histórico de 17/12 permanece registrado em TASKS/PROJECT_CONTEXT. | Studio, Shorts, descrições, playlists e analytics não foram reabertos; não editar. |
 | Fase 6 — governança | Parcialmente concluída | PR #105 integrada; #102/#104 reconciliadas; fila de PRs abertas conferida. | Documentação atualizada nesta PR draft; não integrar sem autorização. |
 | Fase 7 — custo/monetização | Parcialmente concluída | Política de custo zero, monetização, privacidade e mensuração relidas. GA4 #31 segue draft. | Nenhuma transação/teste Pix ou verificação de painel financeiro foi realizada. |
-| Fase 8 — integração | Parcialmente concluída | CI #780 e #781 success; #782 em execução. | Produção, validação visual e novo ciclo de descoberta continuam pendentes. |
+| Fase 8 — integração | Parcialmente concluída | CI #780, #781 e #782 success. | Produção, validação visual e novo ciclo de descoberta continuam pendentes. |
 
 ## C. Estado técnico e CI
 
@@ -42,7 +42,7 @@ A continuação retomou o estado real após a integração da PR #105. As PRs #1
 
 | PR | Estado | Branch / HEAD | CI atual | Gate |
 |---|---|---|---|---|
-| [#102](https://github.com/2exlab/2exlab.github.io/pull/102) | Open, draft, mergeable | `fix/saneamento-contraste-rss-ci-docs` / `07753867b324bf30d526c7cceed3053c42c4477c` | #780 success; #782 pendente | Revisão visual humana; merge separado |
+| [#102](https://github.com/2exlab/2exlab.github.io/pull/102) | Open, draft, mergeable | `fix/saneamento-contraste-rss-ci-docs` / `07753867b324bf30d526c7cceed3053c42c4477c` | #780 e #782 success | Revisão visual humana; merge separado |
 | [#104](https://github.com/2exlab/2exlab.github.io/pull/104) | Open, draft, mergeable | `fix/saneamento-ci-seo-ux-2026-12-17` / `c796c20c187bc8f4d2c803c99c7380656d5ba158` | #781 success | Revisão visual humana; merge separado |
 | [#105](https://github.com/2exlab/2exlab.github.io/pull/105) | Merged | Merge commit `ce6bd9f5e4ecab50f23619919c10a9160c5d2c36` | Build anterior aprovado | Concluída |
 
@@ -50,7 +50,7 @@ A continuação retomou o estado real após a integração da PR #105. As PRs #1
 
 - [Build #780](https://github.com/2exlab/2exlab.github.io/actions/runs/50214131730) — sucesso: validação de pesquisa, testes offline, setup Node, instalação, Astro/TypeScript, build e checker de páginas/links.
 - [Build #781](https://github.com/2exlab/2exlab.github.io/actions/runs/50214148523) — sucesso nos mesmos passos, incluindo compilação Python e JSON.
-- [Build #782](https://github.com/2exlab/2exlab.github.io/actions/runs/50214377590) — em execução na consulta mais recente; não declarar resultado até nova verificação.
+- [Build #782](https://github.com/2exlab/2exlab.github.io/actions/runs/50214377590) — sucesso; o job executou todos os passos, inclusive o checker atualizado do RSS.
 
 ### Workflows observados
 
@@ -142,7 +142,7 @@ Não é necessária autorização do fundador para microdecisões técnicas adic
 
 ## J. Declaração de integridade
 
-**Confirmado:** estado da main e das PRs #102/#104/#105; branches reconciliadas; runs #780/#781 success; estrutura dos workflows e configuração v4; ausência de `package-lock.json`; falha 403 para leitura administrativa e gravação de workflow; CI #782 iniciada.
+**Confirmado:** estado da main e das PRs #102/#104/#105; branches reconciliadas; runs #780/#781 success; estrutura dos workflows e configuração v4; ausência de `package-lock.json`; falha 403 para leitura administrativa e gravação de workflow; CI #782 success.
 
 **Não confirmado:** funcionamento HTTP atual do site; revisão visual real; configuração administrativa de segurança; primeiro ciclo real de coleta; Search Console atual; YouTube Studio e métricas privadas.
 
