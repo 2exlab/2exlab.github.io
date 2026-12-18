@@ -1,6 +1,14 @@
 ---
 title: "Altas habilidades e dislexia: quando as dificuldades podem ficar mascaradas"
 description: "Uma revisão da literatura sobre perfis discrepantes, leitura, escrita e avaliação de crianças com altas habilidades e dislexia."
+resumoSimples:
+  pontos:
+    - "Uma criança pode ter raciocínio verbal avançado e, ao mesmo tempo, dificuldade persistente para decodificar palavras, ler com fluência ou escrever com ortografia correta."
+    - "Forças na linguagem oral podem compensar parcialmente a dificuldade de leitura. O resultado pode parecer suficiente, mas custar muito esforço, tempo ou apoio constante."
+    - "Uma revisão de 2024 encontrou apenas cinco estudos empíricos diretamente sobre crianças com altas habilidades e dislexia. A base de pesquisa ainda é pequena, e as conclusões são preliminares."
+    - "Avaliar só o desempenho global pode não mostrar a diferença entre forças e necessidades. É preciso observar cada área: leitura de palavras, decodificação, fluência, ortografia, linguagem oral e história escolar."
+    - "O apoio não precisa escolher entre talento e alfabetização: ensino explícito de leitura e escrita pode conviver com acesso a conteúdos complexos e desafios intelectuais."
+  limites: "Os poucos estudos usam critérios, instrumentos, idiomas e amostras diferentes, então os achados não se generalizam automaticamente para adultos, outros transtornos de aprendizagem ou outros sistemas de ensino. Este resumo não substitui avaliação profissional."
 pubDate: 2026-11-28
 authors:
   - "Equipe editorial 2ex-lab"

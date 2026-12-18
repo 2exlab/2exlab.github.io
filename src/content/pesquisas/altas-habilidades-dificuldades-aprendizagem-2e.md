@@ -1,6 +1,14 @@
 ---
 title: "Altas habilidades e dificuldades de aprendizagem: o que uma pesquisa recente acrescenta ao debate sobre 2e"
 description: "Um estudo francês investiga a identificação de dificuldades de aprendizagem em crianças com altas habilidades e aponta questões que ainda exigem pesquisa."
+resumoSimples:
+  pontos:
+    - "Uma criança pode ter altas habilidades e, ao mesmo tempo, dificuldade persistente de leitura ou escrita. Essa é uma das combinações possíveis da dupla excepcionalidade (2e)."
+    - "Um estudo francês de 2026 comparou 301 crianças de 7 a 16 anos em três grupos: só altas habilidades, altas habilidades com transtorno específico de aprendizagem, e só o transtorno, sem altas habilidades."
+    - "A pergunta do estudo é se critérios de avaliação feitos para a população geral conseguem reconhecer a dificuldade de quem tem um perfil muito desigual. Um desempenho médio pode esconder uma necessidade real."
+    - "A contribuição do estudo é reforçar que é preciso olhar o conjunto do perfil de aprendizagem, e não tratar um resultado isolado como retrato completo da criança."
+    - "Não existe um novo critério diagnóstico validado. Os pontos de corte testados são exploratórios e dependem da amostra, dos instrumentos e da língua usados."
+  limites: "O estudo foi feito na França, com instrumentos em francês, grupos recrutados de formas diferentes e sem avaliar compreensão leitora; há ainda divergências entre valores da tabela e do texto do artigo. Os resultados não podem ser transportados diretamente para o Brasil nem usados para decidir o caso de uma criança. Este resumo não substitui avaliação profissional."
 pubDate: "2026-12-03"
 authors:
   - "2ex-lab"

@@ -1,6 +1,14 @@
 ---
 title: "Inteligência artificial na educação de estudantes 2e: o que a pesquisa realmente demonstra?"
 description: "Uma revisão de escopo encontra apenas dois estudos elegíveis sobre IA e estudantes 2e. Entenda o que foi estudado e o que ainda não sabemos."
+resumoSimples:
+  pontos:
+    - "Uma revisão de escopo de 2026 procurou estudos sobre inteligência artificial (IA) na educação de estudantes com dupla excepcionalidade (2e). De 65 registros encontrados, apenas 2 atenderam aos critérios da revisão."
+    - "Só um dos dois estudos envolveu estudantes reais: 12 adolescentes bilíngues com altas habilidades, disgrafia motora e TDAH, em 32 sessões de 90 minutos que combinaram tutoria humana e apoio de IA. Os autores relataram melhorias em medidas de escrita e boa aceitação pelos participantes."
+    - "O outro estudo não teve alunos de verdade: professores usaram perfis fictícios de estudantes, criados com IA, para ensaiar estratégias de ensino. Ele não mediu aprendizagem de nenhum estudante."
+    - "Ainda não foi demonstrado que a IA, sozinha, melhore a aprendizagem de estudantes 2e em geral. Também não há evidência direta de que ela identifique perfis mascarados ou necessidades de apoio."
+    - "Um risco em aberto: um sistema que ajusta a dificuldade só pelos acertos e erros pode confundir uma dificuldade específica com baixa capacidade geral. Isso é uma hipótese a testar, não um efeito já comprovado."
+  limites: "A busca principal usou uma única base de dados (ERIC), a seleção foi feita por um único revisor e só entraram textos em inglês, então os 2 estudos não provam que só existam dois trabalhos no campo. Como o estudo com estudantes combinou apoio humano e IA numa amostra pequena de 12 adolescentes, não dá para atribuir os resultados só à tecnologia nem generalizar para todas as pessoas 2e."
 pubDate: 2026-12-11
 authors:
   - "2ex-lab"

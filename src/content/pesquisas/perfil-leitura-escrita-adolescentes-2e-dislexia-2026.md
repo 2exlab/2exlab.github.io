@@ -1,6 +1,14 @@
 ---
 title: "Altas habilidades e dislexia na adolescência: um estudo revela perfis diferentes de leitura e escrita"
 description: "Pesquisa espanhola com 111 estudantes encontrou um perfil heterogêneo em adolescentes com altas habilidades e dislexia, com pontos fortes e dificuldades em processos distintos."
+resumoSimples:
+  pontos:
+    - "Um estudo de 2026 comparou 111 estudantes espanhóis em três grupos: 33 adolescentes com altas habilidades e dislexia, 46 só com altas habilidades e 32 só com dislexia."
+    - "O grupo com altas habilidades e dislexia teve um perfil desigual: em algumas tarefas foi bem, em outras teve dificuldade. Altas habilidades não eliminam a dislexia."
+    - "Na leitura, esse grupo ficou abaixo do grupo só com altas habilidades em leitura de pseudopalavras (palavras inventadas), em estruturas gramaticais e na compreensão de texto expositivo. Já em comparação com o grupo só com dislexia, foi melhor no índice geral de leitura e na compreensão com o texto disponível para consulta."
+    - "Na escrita, a única diferença clara em relação ao grupo só com altas habilidades foi no ditado de palavras com ortografia arbitrária, aquelas cuja grafia não segue uma regra simples."
+    - "Uma nota global de leitura ou escrita pode esconder essas diferenças. Compreender bem um texto não significa que todos os processos de leitura estejam preservados."
+  limites: "Os 111 estudantes foram avaliados num único centro especializado em Valladolid, na Espanha, com dados de avaliações feitas entre 2017 e 2025, e o espanhol tem ortografia mais transparente que o português, então os resultados não se transportam automaticamente para estudantes brasileiros. O estudo também não corrigiu o grande número de comparações, o que aumenta o risco de achados por acaso, e não testou nenhuma intervenção. Este resumo não substitui avaliação profissional."
 pubDate: 2026-12-11
 authors:
   - "2ex-lab"

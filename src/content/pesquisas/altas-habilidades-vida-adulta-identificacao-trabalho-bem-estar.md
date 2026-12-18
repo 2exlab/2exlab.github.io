@@ -1,6 +1,14 @@
 ---
 title: "Altas habilidades na vida adulta: identificação, trabalho e bem-estar"
 description: "O que estudos sobre adultos com altas habilidades revelam — e quais estereótipos e lacunas ainda limitam o conhecimento."
+resumoSimples:
+  pontos:
+    - "Não existe uma única maneira de ser adulto com altas habilidades, nem um conjunto universal de traços emocionais ou profissionais."
+    - "Altas habilidades, por si só, não garantem sucesso profissional nem ausência de dificuldades. O desenvolvimento de talentos depende também de oportunidades, formação, condições de trabalho, apoio, saúde e barreiras sociais."
+    - "Uma revisão de 2022 sobre a vida profissional desses adultos reuniu 40 estudos e 22 variáveis de trabalho, e achou poucos estudos confiáveis para sustentar estereótipos sobre superdotados e dificuldades no trabalho."
+    - "A identificação pode acontecer na vida adulta, depois de anos sem acesso a esse processo. Ela precisa considerar história, contexto, finalidade da avaliação e limites dos instrumentos; questionário informal ou lista de características não basta."
+    - "Altas habilidades podem coexistir com deficiência ou transtornos do neurodesenvolvimento, a dupla excepcionalidade. Mas isso não deve ser presumido só por relatos de intensidade, tédio, criatividade ou dificuldade de adaptação."
+  limites: "A pesquisa sobre adultos é menor e mais heterogênea que a sobre crianças, com definições e formas de selecionar participantes muito variadas; a revisão brasileira de 2026 citada foi incluída a partir do resumo público, e seus critérios completos devem ser conferidos no artigo integral. Este resumo não substitui avaliação profissional."
 pubDate: 2026-11-28
 authors:
   - "Equipe editorial 2ex-lab"
