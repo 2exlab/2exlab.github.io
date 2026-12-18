@@ -24,7 +24,7 @@ A continuação retomou o estado real após a integração da PR #105. As PRs #1
 | Frente | Estado | Evidência / resultado | Pendência |
 |---|---|---|---|
 | Contexto e governança | Parcialmente concluída | MASTER_PROMPT, AGENTS, PROJECT_CONTEXT, DECISIONS, TASKS, CHANGELOG e plano relidos na main; Issue #103 consultada. PR #105 integrada. | Reconciliar este relatório/documentação por PR draft; não fazer merge. |
-| PR #102 — contraste/RSS/deploy docs | CI anterior aprovada; nova validação pendente | HEAD `07753867b324bf30d526c7cceed3053c42c4477c`; CI #780 success. Compare main→branch: 4 arquivos alterados, sem commits pendentes da main. | CI #782; revisão visual real dos três temas; nenhum merge. |
+| PR #102 — contraste/RSS/deploy docs | CI anterior aprovada; nova validação pendente | HEAD `07753867b324bf30d526c7cceed3053c42c4477c`; CI #780 success. Compare main→branch: 5 arquivos alterados, sem commits pendentes da main. | CI #782; revisão visual real dos três temas; nenhum merge. |
 | PR #104 — pesquisa/SEO/UX | CI aprovada; revisão visual pendente | HEAD `c796c20c187bc8f4d2c803c99c7380656d5ba158`; CI #781 success. | Revisão visual de navegação, links e busca; nenhum merge. |
 | Workflow científico | Bloqueado parcialmente | Filtros atuais omitem `scripts/research_classification.py`, `tests/test_research_classification.py` e `config/research-topics.json`. Tentativa anterior de gravar arquivo de workflow retornou 403. | Permissão de workflow exigida para aplicar patch; não contornar. |
 | Fase 1 — auditoria de repositório/CI | Parcialmente concluída | Workflows build, deploy, discovery, synthesis, smoke e scientific-records lidos. Build CI executa testes offline, Astro/TypeScript, build e checker de páginas/links. | Clone/teste local não executado; package lock ausente; segurança administrativa sem acesso. |
@@ -135,7 +135,7 @@ A continuação retomou o estado real após a integração da PR #105. As PRs #1
 1. **Revisão visual de #102/#104:** conferir em navegador/dispositivo os três temas, links/nav e busca, incluindo teclado e zoom. Os cálculos de contraste e a CI não substituem essa validação.
 2. **Primeiro ciclo real de descoberta v4:** workflow manual [Discover scientific literature](https://github.com/2exlab/2exlab.github.io/actions/workflows/discover-research.yml), branch `main`, acionamento `Run workflow`. A integração disponível não oferece dispatch; nenhum ciclo real foi iniciado nesta sessão.
 3. **Search Console:** conferir o processamento do sitemap em 22/12/2026, sem reenviar repetidamente.
-4. **YouTube Studio:** IDs/URLs dos Shorts, descrição/linha Pix, playlists, duração/legendas e verificação avançada continuam sem acesso/confirmacão atual.
+4. **YouTube Studio:** IDs/URLs dos Shorts, descrição/linha Pix, playlists, duração/legendas e verificação avançada continuam sem acesso/confirmação atual.
 5. **Permissões GitHub:** correção dos filtros do workflow científico e leitura administrativa de proteção/alertas dependem de permissões não disponíveis à integração.
 
 Não é necessária autorização do fundador para microdecisões técnicas adicionais neste momento. Os gates de merge, deploy e publicação permanecem separados.
