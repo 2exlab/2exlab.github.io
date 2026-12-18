@@ -43,7 +43,7 @@ const path = Astro.url.pathname;
         <a href={`${base}sobre/`} aria-current={path.startsWith('/sobre/') ? 'page' : undefined}>Sobre</a>
       </nav>
       <details class="accessibility-tools">
-        <summary aria-label="Abrir controles de acessibilidade">Acessibilidade</summary>
+        <summary>Acessibilidade</summary>
         <div class="accessibility-panel" aria-label="Preferências de leitura">
           <fieldset><legend>Tema de leitura</legend>
             <button type="button" data-a11y-theme="light" aria-pressed="true">Claro</button>
@@ -152,7 +152,7 @@ const path = Astro.url.pathname;
 :root{color-scheme:light;--bg:#fff;--surface:#F6F7F5;--surface-muted:#EEF1ED;--panel:var(--surface);--panel-soft:var(--surface-muted);--text:#1D2321;--muted:#555F59;--line:#D9DED9;--accent:#1B5E41;--accent-hover:#144A32;--focus:#1B5E41;--link:#075C3B;--content-width:820px;--page-gutter:20px;--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-6:24px;--space-8:32px;--space-12:48px;--space-16:64px;--radius-sm:2px;font-family:"Inter",Arial,sans-serif;background:var(--bg);color:var(--text);font-synthesis:none;text-rendering:optimizeLegibility}
 *,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px;font-size:100%}body{margin:0;min-width:320px;width:calc(100% / var(--text-scale, 1));zoom:var(--text-scale, 1);background:var(--bg);color:var(--text)}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--focus);outline-offset:3px}::selection{background:var(--accent);color:var(--bg)}
 main :is(p,li,dd,dt,blockquote,figcaption) a, main .prose a, main .about-copy a{color:var(--link);font-weight:600;text-decoration:none;text-underline-offset:.22em;transition:color .18s ease,border-color .18s ease}main :is(p,li,dd,dt,blockquote,figcaption) a:hover,main .prose a:hover,main .about-copy a:hover{color:var(--accent-hover);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}main :is(p,li,dd,dt,blockquote,figcaption) a:focus-visible,main .prose a:focus-visible,main .about-copy a:focus-visible{background:var(--surface);border-radius:2px;text-decoration:underline;text-decoration-thickness:2px}
-.skip-link{position:absolute;top:8px;left:8px;z-index:100;transform:translateY(-160%);padding:12px 16px;background:var(--text);color:#fff}.skip-link:focus{transform:translateY(0)}
+.skip-link{position:absolute;top:8px;left:8px;z-index:100;transform:translateY(-160%);padding:12px 16px;background:var(--text);color:var(--bg)}.skip-link:focus{transform:translateY(0)}
 .site-header{position:sticky;top:0;z-index:40;width:100%;background:var(--bg)}.header-inner{width:min(var(--content-width),calc(100% - 2 * var(--page-gutter)));min-height:76px;margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid var(--line)}
 .brand{display:inline-flex;align-items:center;justify-content:center;color:var(--text);flex:0 0 auto;align-self:center}.brand-mark{display:block;width:40px;height:40px;object-fit:contain;vertical-align:middle}.footer-brand .brand-mark{width:38px;height:38px}
 .site-header nav,.site-footer nav{display:flex;align-items:center;flex-wrap:wrap;gap:14px 22px;color:var(--muted);font-size:13px}.site-header nav a,.site-footer nav a{transition:color .18s ease}.site-header nav a:hover,.site-footer nav a:hover,.site-header nav a[aria-current="page"]{color:var(--accent)}
