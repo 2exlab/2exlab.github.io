@@ -136,7 +136,7 @@ Research Engine → dossiês → blog (biblioteca central) → YouTube (distribu
 
 - `main` em `ce6bd9f5e4ecab50f23619919c10a9160c5d2c36`, após merge squash da PR #105 em 18/12/2026. Nenhum deploy foi executado nesta continuação.
 - Issue #103 permanece aberta como mandato de execução continuada; gates de merge, deploy, publicação e alterações administrativas continuam intactos.
-- PR #102 permanece draft, branch reconciliada com a `main`; HEAD `07753867b324bf30d526c7cceed3053c42c4477c`. CI #780 passou; nova CI #782 foi iniciada para validar também a checagem do RSS acrescentada a `scripts/check_site.py`. Revisão visual humana dos três temas ainda pendente.
+- PR #102 permanece draft, branch reconciliada com a `main`; HEAD `07753867b324bf30d526c7cceed3053c42c4477c`. CI #780 e #782 passaram; #782 validou também a checagem do RSS acrescentada a `scripts/check_site.py`. Revisão visual humana dos três temas ainda pendente.
 - PR #104 permanece draft, branch reconciliada com a `main`; HEAD `c796c20c187bc8f4d2c803c99c7380656d5ba158`. CI #781 passou; revisão visual de links, navegação e busca ainda pendente.
 - O workflow `Build site` executa compilação Python, testes offline, validação JSON, diagnósticos Astro/TypeScript, build e verificação de páginas/links internos. O workflow de deploy permanece acionável somente por `workflow_dispatch`.
 - Motor research-first: configuração v4, 55 tópicos, domínios A/B/C/D, janela de 30 dias e limite de 15 resultados por tópico; OpenAlex/Crossref para todos, PubMed em 28 tópicos e Europe PMC em 29. Primeiro ciclo real com a configuração v4 continua sem evidência nesta sessão.
