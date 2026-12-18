@@ -6,11 +6,11 @@
 
 ### P1 — Nome do recebedor Pix no texto público da página Sobre (2026-12-16)
 - [x] Preparar em branch isolada e PR draft a substituição, somente no texto renderizado da seção de apoio de `src/pages/sobre/index.astro`, do nome completo do recebedor por "Rodolfo Calado, fundador do 2ex-lab", mantendo a instrução de conferir o nome no aplicativo do banco antes de confirmar. QR Code, código Pix (payload), chave e âncora `#apoie` inalterados: em conta de pessoa física o Pix exibe o nome completo do titular na confirmação por regra do Banco Central.
-- [ ] Revisão do fundador da PR draft; merge e deploy somente com autorização explícita dele, em gates separados. Nada foi publicado nesta etapa.
+- [x] Integrado à `main` pelo PR #100 (merge por `2exlab` em 17/12/2026 02:31 UTC; commit `ec2726d`). A página pública https://2exlab.github.io/sobre/ já exibe "Rodolfo Calado, fundador do 2ex-lab" e a instrução de conferência (leitura pública em 17/12/2026, America/Recife), evidenciando deploy posterior; o run de deploy correspondente não foi identificado nesta reconciliação. Nenhum dado Pix foi alterado.
 
 ### P1 — Página institucional do site alinhada à Identidade Textual v2.0 (2026-12-16)
 - [x] Preparar em branch isolada e PR draft a atualização da página Sobre (`src/pages/sobre/index.astro`) conforme Identidade Textual v2.0 aprovada pelo fundador, D-029 (fundador como Gestor de Sistemas e UX Sênior, pergunta orientadora, privacidade familiar), D-030 (canal oficial no YouTube, segundas 19h + Short) e D-031 (site como biblioteca central; YouTube como distribuição audiovisual), preservando princípios editoriais, contato, apoio Pix/QR Code e a âncora `#apoie`; canais oficiais únicos: e-mail editorial e YouTube (@2exlab), com link do YouTube também na navegação de contato do rodapé (`src/layouts/BaseLayout.astro`), sem nenhuma outra rede social.
-- [ ] Revisão do fundador da PR draft; merge e deploy somente com autorização explícita dele, em gates separados. Nada foi publicado nesta etapa.
+- [x] Integrado à `main` pelo PR #99 (merge por `2exlab` em 17/12/2026 02:17 UTC; commit `623c340`) e verificado na página pública https://2exlab.github.io/sobre/ em 17/12/2026 (biblioteca central, fundador Gestor de Sistemas e UX Sênior, canal oficial no YouTube e seção de apoio). O run de deploy correspondente não foi identificado nesta reconciliação.
 
 
 ### P1 — Arquitetura research-first e motor de pesquisa em quatro domínios (D-031, 2026-12-16)
@@ -18,9 +18,9 @@
 - [x] Auditar `config/research-topics.json`, coletor, adaptadores, deduplicação, fila de revisão e workflows.
 - [x] Expandir o cadastro único para os domínios A/B/C/D + interseções, com classificação, roteamento de provedores e referenciais normativos separados.
 - [x] Testes offline de classificação/configuração/dedup e dry-run do coletor com mocks, sem tocar dados reais.
-- [ ] Revisão do fundador da PR draft consolidada da D-031. Merge, deploy e publicação não autorizados.
+- [x] Integrado à `main` pelo PR #98 (merge por `2exlab` em 16/12/2026 22:00 UTC; commit `6aac797`). Isso não equivale ao primeiro ciclo real de coleta (item abaixo) nem a publicação editorial.
 - [ ] Atualizar os paths de `.github/workflows/test-scientific-records.yml` para incluir `scripts/research_classification.py`, `tests/test_research_classification.py` e `config/research-topics.json` (push da integração GitHub retornou 403 para arquivo de workflow nesta PR; o workflow `build.yml` já roda todos os testes em PRs).
-- [ ] Após eventual merge: primeiro ciclo real de coleta com a nova configuração e reavaliação de limite (15/tópico) e janela (30 dias).
+- [ ] Primeiro ciclo real (merge da D-031 já concluído): de coleta com a nova configuração e reavaliação de limite (15/tópico) e janela (30 dias).
 
 ### P1 — Editorial Master do YouTube v1.0 (D-030, 2026-12-16)
 - [x] Reconciliar a proposta do fundador com as decisões vigentes (frequência 1/semana + hipótese 2/semana condicionada, D-029, padrão A1+B4, linha Pix, regras de Short/upload/créditos) por delegação expressa dele, criando `docs/youtube/EDITORIAL_MASTER.md` e registrando a D-030 em branch isolada e PR draft, sem alterar PR #93 (D-028), páginas públicas, artigos ou vídeos.
@@ -30,15 +30,16 @@
 ### P1 — Posicionamento profissional do fundador: Sistemas, UX e Neurodiversidade (D-029, 2026-12-16)
 - [x] Preparar em branch isolada e PR draft o documento canônico `docs/founder-professional-positioning.md`, o registro da D-029 e as referências cruzadas nos documentos operacionais/editoriais, sem alteração visual, de arquitetura, de artigos ou de vídeos.
 - [x] Revisão humana concluída em 16/12/2026; fundador autorizou merge da PR #96. Deploy permanece em gate separado, sem autorização. Nenhuma publicação decorre desta decisão documental.
-- [ ] Somente após eventual merge, avaliar separadamente se páginas públicas (ex.: Sobre) devem refletir a descrição institucional; nenhuma alteração pública está autorizada nesta etapa.
+- [x] Merge da PR #96 concluído e página pública Sobre atualizada depois pelo PR #99, refletindo a descrição institucional D-029 (verificado publicamente em 17/12/2026).
 
 ### P1 — Menu mobile em uma linha rolável (2026-12-16)
 - [x] Preparar em branch e PR draft o CSS do menu mobile em uma linha rolável (≤700px), preservando itens, URLs e desktop.
-- [ ] Revisão humana do fundador; merge e deploy somente com autorização explícita, em gates separados.
+- [x] Integrado à `main` pelo PR #95 (merge por `2exlab` em 16/12/2026 16:49 UTC; commit `0f85aba`).
+- [ ] Teste interativo em aparelho real (menu rolável, zoom 200%) não evidenciado nesta reconciliação; o merge não substitui essa verificação.
 
 ### P1 — Menu mobile: rótulo "Início" (2026-12-16)
 - [x] Preparar em branch e PR draft a troca do rótulo do menu "Comece por aqui" por "Início", mantendo URL, título e conteúdo da página.
-- [ ] Revisão humana do fundador; merge e deploy somente com autorização explícita, em gates separados.
+- [x] Integrado à `main` pelo PR #94 (merge por `2exlab` em 16/12/2026 16:36 UTC; commit `01225a2`); o código da `main` exibe o rótulo "Início" para `/comece-por-aqui/`.
 ### P1 — Reconciliação da fila de pull requests (15/12/2026)
 - [x] Encerrar PR #87 como obsoleto; a logo SVG e os refinamentos estão integrados pelos PRs #88 e #89.
 - [x] Abrir PR #93 em draft para reconciliar D-028, os modelos operacionais e a arquitetura de playlists.
@@ -46,17 +47,23 @@
 - [x] CI no HEAD `3d7f3829`: testes científicos/editoriais e build do site concluídos com sucesso (workflows #103 e #746).
 - [x] Auditoria de 15/12/2026 constatou que o fluxo canonizado na PR #93 (NotebookLM → BiepBop → vidIQ como importador/publicador) não corresponde ao fluxo real aprovado/executado em 14–15/12/2026; fundador aprovou a reconciliação documental para o fluxo verificado (D-028 reescrita).
 - [x] PR #93 atualizada em 16/12/2026 sobre a main vigente (D-029/D-030 integradas), conflitos resolvidos preservando ambos os lados.
-- [ ] Revisão, aprovação e decisão de merge do fundador desta PR reconciliada; manter em draft até essa decisão.
+- [x] PR #93 integrada à `main` (merge por `2exlab` em 16/12/2026 18:10 UTC; commit `3ea49d9`); a D-028 está vigente na `main`, não mais reservada a PR em draft.
 - [x] PR #82 encerrada como substituída em 15/12/2026, com justificativa documentada; o vídeo independente de artigo foi incorporado à D-028. Resta decidir a duração/formato do pacote “O Paradoxo da Dupla Excepcionalidade”.
 - [ ] PR #83 permanece draft: a biblioteca de pacotes de áudio não está completa enquanto os textos integrais originais não forem recuperados.
 - [ ] PR #86 permanece draft: pacote do Episódio 02 sobre processamento sensorial exige revisão humana antes de qualquer geração.
 - [ ] PR #78 permanece draft: não alterar nem integrar mudanças de voz, template, render ou composição HyperFrames sem autorização específica; preservar exatamente o artefato já validado.
 - [ ] PRs Dependabot #79–#81: revisar mudanças e checks antes de qualquer merge.
 - [ ] PR #31 (GA4) permanece draft; não instalar rastreamento sem revisão de privacidade/consentimento.
+- [ ] PR #75 permanece draft editorial (artigo `in-review`, base antiga e conflitos com a `main` atual); exige revisão científica/humana e atualização de branch antes de qualquer publicação.
+- [ ] PRs #52/#53 permanecem draft: não integrar o inbox histórico; preservar dossiê/pacote autorais do #53 e reconstruir sobre descoberta nova.
+- [x] PR #101 (plano de saneamento integral) integrada à `main` por `2exlab` em 18/12/2026 01:55 UTC (commit `24bf0f4`).
+- [ ] PR #102 permanece draft (contraste do tema preto, RSS `dc:creator`, `docs/deployment.md`), com check `build` success; merge e deploy são gates separados do fundador.
+- [ ] Gate de agendamento YouTube pendente de decisão do fundador: reconciliar `docs/youtube/EDITORIAL_MASTER.md` §12 (agendamento após aprovação do episódio, sem nova pergunta) com `docs/youtube/WORKFLOW.md` §7 (autorização explícita da versão exata, incluindo data/hora). Não alterar o procedimento por inferência.
 
 ### P1 — Playlists do YouTube verificadas (14–15/12/2026)
 - [x] Três playlists públicas criadas e verificadas em 14/12/2026: Descobertas científicas — https://www.youtube.com/playlist?list=PLEEzynsBjVkg (episódio Autismo e TDAH agendado); Tecnologia que inclui — https://www.youtube.com/playlist?list=PLYcNs-mVkMqU (IA v2 pública); O QUE É? — Glossário 2e & Neurodiversidade — https://www.youtube.com/playlist?list=PLAru4_QDo1j4 (pública, vazia, estreia prevista para jan/2027).
-- [x] Estado verificado do canal: IA v2 pública (https://youtu.be/oiNVuz0Lrd8), Short da IA público, episódio Autismo e TDAH (https://youtu.be/ACTU9UJq788) e seu Short agendados para 17/12/2026 às 19h (UTC-3). Métricas de inscritos/visualizações sem fonte verificável não são registradas.
+- [x] Estado verificado do canal em 17/12/2026 (leitura pública do canal e das playlists): vídeo de IA e episódio Autismo e TDAH (https://youtu.be/ACTU9UJq788) públicos e listados nas respectivas playlists após o horário agendado das 19h (UTC-3); O QUE É? pública e vazia. Os Shorts não têm ID/URL registrados e não foram confirmados publicamente nesta leitura; descrição/linha Pix/duração/legendas dos vídeos não foram confirmadas (página do vídeo retornou HTTP 429 e não foi repetida). Métricas de inscritos/visualizações sem fonte verificável não são registradas.
+- [ ] Registrar ID/URL dos Shorts (IA e Autismo/TDAH) e confirmar associação a playlists, descrição e direcionamento ao vídeo principal/site, a partir do YouTube Studio ou de links fornecidos pelo fundador.
 - [ ] Não editar/criar/reordenar playlists públicas sem autorização específica do fundador.
 
 
@@ -94,7 +101,8 @@
 - [x] Fluxo real aprovado/executado em 14–15/12/2026 registrado na D-028: pauta e pacote/dossiê com fontes verificadas (artigo opcional) → produção no padrão A1+B4 (vozes quentes/lentas, espectro em camadas reativo, fundo preto, "2ex-lab" e título no topo, 2560×1440, legendas SRT separadas revisadas, pronúncia "two ex lab", áudio em torno de -14 LUFS, abaixo de 15 minutos) + 1 Short derivado por episódio → revisão humana integral → upload inicial Privado pelo YouTube Studio → publicação/agendamento só com autorização explícita do fundador para a versão exata.
 - [x] Papéis corrigidos: vidIQ = pesquisa, SEO, títulos, metadados e analytics (upload/publicação pelo vidIQ não comprovado); NotebookLM/Gemini Notebook = apoio opcional de roteiro/pesquisa; BiepBop = experimental, não obrigatório nem validado.
 - [x] IA v2 pública (https://youtu.be/oiNVuz0Lrd8) e Short da IA público; episódio Autismo e TDAH (https://youtu.be/ACTU9UJq788) e seu Short agendados para 17/12/2026 às 19h (UTC-3), com legendas em português, tags e linha de apoio Pix (D-026).
-- [ ] Estreia de 17/12/2026 às 19h (UTC-3): conferir episódio + Short no ar e na playlist Descobertas científicas.
+- [x] Estreia de 17/12/2026: episódio principal confirmado público no canal e na playlist Descobertas científicas em leitura pública posterior ao horário agendado.
+- [ ] Conferir o Short do episódio (ID/URL, visibilidade, playlist e descrição); sem registro rastreável, permanece não confirmado.
 - [ ] Verificação avançada do YouTube pendente (sem pressão sobre o fundador); enquanto pendente, comentário fixado, links clicáveis e vídeo relacionado do Short ficam bloqueados.
 - [ ] Somente se o fundador quiser: teste controlado futuro da capacidade alegada de publicação pelo vidIQ (vídeo de teste Privado, custo em créditos registrado) antes de qualquer mudança de procedimento. Até lá, YouTube Studio é o procedimento de upload e agendamento.
 - [ ] Decidir duração/formato do pacote “O Paradoxo da Dupla Excepcionalidade” (origem PR #82) dentro do limite abaixo de 15 minutos da D-028.
@@ -283,7 +291,7 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] Criar docs/youtube/ com regras editoriais/visuais, fluxo, modelo de pacote e registro por vídeo.
 - [x] Atualizar o formato para audiocast minimalista no padrão A1+B4, com áudio como protagonista e duração inferior a 15 minutos.
 - [x] Reconciliar a documentação com o fluxo verificado (D-028, 15/12/2026): produção A1+B4 + Short, upload inicial Privado e agendamento pelo YouTube Studio, vidIQ como pesquisa/SEO/metadados/analytics.
-- [ ] Conferir na revisão desta PR se docs/youtube/ (incluindo PLAYLISTS.md com os IDs/links reais verificados em 14/12/2026), gerador de pacotes e testes estão alinhados à D-028.
+- [x] PR #93 integrada à `main`; docs/youtube/ e PLAYLISTS.md estão na `main` alinhados à D-028, ressalvada a divergência de gate de agendamento registrada acima, pendente de decisão do fundador.
 - [ ] Publicar/agendar somente após autorização explícita específica para a versão exata.
 
 
