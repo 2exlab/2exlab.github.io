@@ -110,7 +110,35 @@ def filter_future_publication_records(records: list[dict], today: str) -> tuple[
             eligible.append(record)
     return eligible, ignored
 
-def normalize(work: dict, topic: dict) -> dict:
+def source_provenance(source: str, topic: dict, source_url: str, retrieved_at: str) -> dict:
+    """Record the provider query and retrieval timestamp for auditability."""
+    return {
+        "source": source,
+        "query": topic["query"],
+        "source_url": source_url,
+        "retrieved_at": retrieved_at,
+    }
+
+
+def add_source_provenance(record: dict, source: str, provenance: dict) -> None:
+    """Merge provider attribution and provenance without duplicating entries."""
+    sources = record.get("source_databases")
+    if not isinstance(sources, list):
+        sources = [sources] if sources else []
+    if record.get("source_database"):
+        sources.append(record["source_database"])
+    sources.append(source)
+    record["source_databases"] = sorted({str(item) for item in sources if item})
+
+    existing = record.get("provenance")
+    if not isinstance(existing, list):
+        existing = []
+    if provenance and provenance not in existing:
+        existing.append(provenance)
+    record["provenance"] = existing
+
+
+def normalize(work: dict, topic: dict, source_url: str | None = None, retrieved_at: str | None = None) -> dict:
     authors = []
     for authorship in work.get("authorships") or []:
         author = (authorship.get("author") or {}).get("display_name")
@@ -137,7 +165,16 @@ def normalize(work: dict, topic: dict) -> dict:
         **topic_classification(topic),
         "discovered_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "editorial_status": "discovered",
-        "source_database": "OpenAlex"
+        "source_database": "OpenAlex",
+        "source_databases": ["OpenAlex"],
+        "provenance": [
+            source_provenance(
+                "OpenAlex",
+                topic,
+                source_url,
+                retrieved_at or datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            )
+        ] if source_url else []
     }
 
 def crossref_date(item: dict) -> str | None:
@@ -151,7 +188,7 @@ def crossref_date(item: dict) -> str | None:
             return date(year, month, day).isoformat()
     return None
 
-def normalize_crossref(item: dict, topic: dict) -> dict | None:
+def normalize_crossref(item: dict, topic: dict, source_url: str | None = None, retrieved_at: str | None = None) -> dict | None:
     doi = clean_doi(item.get("DOI"))
     title_values = item.get("title") or []
     title = (title_values[0] if title_values else "").strip()
@@ -182,7 +219,15 @@ def normalize_crossref(item: dict, topic: dict) -> dict | None:
         "discovered_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "editorial_status": "discovered",
         "source_database": "Crossref",
-        "source_databases": ["Crossref"]
+        "source_databases": ["Crossref"],
+        "provenance": [
+            source_provenance(
+                "Crossref",
+                topic,
+                source_url,
+                retrieved_at or datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            )
+        ] if source_url else []
     }
 
 def discover_crossref(topic: dict, since: str, today: str, limit: int) -> list[dict]:
@@ -195,10 +240,11 @@ def discover_crossref(topic: dict, since: str, today: str, limit: int) -> list[d
         "select": "DOI,title,author,published,published-online,published-print,created,type,container-title,URL,is-referenced-by-count"
     }
     url = "https://api.crossref.org/works?" + urllib.parse.urlencode(params)
+    retrieved_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
     payload = get_json(url)
     return [
         record for item in (payload.get("message") or {}).get("items", [])
-        if (record := normalize_crossref(item, topic)) is not None
+        if (record := normalize_crossref(item, topic, url, retrieved_at)) is not None
     ]
 
 def additional_providers_enabled(config: dict) -> bool:
@@ -259,6 +305,7 @@ def main() -> None:
             "select": "id,doi,title,publication_date,type,authorships,primary_location,best_oa_location,open_access,cited_by_count,is_retracted"
         }
         url = API + "?" + urllib.parse.urlencode(params)
+        retrieved_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
         try:
             payload = get_json(url)
         except Exception as error:
@@ -267,7 +314,7 @@ def main() -> None:
             print(f"OpenAlex lookup failed for {topic['id']}: {error}")
             continue
         for work in payload.get("results", []):
-            record = normalize(work, topic)
+            record = normalize(work, topic, url, retrieved_at)
             # Defensive validation in addition to the API date filter.
             if is_future_publication_date(record.get("publication_date"), today):
                 future_dates_ignored += 1
@@ -283,6 +330,11 @@ def main() -> None:
                     topic_ids.add(existing_record["topic_id"])
                 topic_ids.add(topic["id"])
                 existing_record["topic_ids"] = sorted(topic_ids)
+                add_source_provenance(
+                    existing_record,
+                    "OpenAlex",
+                    (record.get("provenance") or [{}])[0],
+                )
                 classify_record(existing_record, topics_by_id)
                 if record.get("doi"):
                     by_key[record["doi"]] = existing_record
@@ -374,6 +426,8 @@ def main() -> None:
             sources = set(existing_record.get("source_databases") or [existing_record.get("source_database", "OpenAlex")])
             sources.add("Crossref")
             existing_record["source_databases"] = sorted(sources)
+            for provenance in record.get("provenance") or []:
+                add_source_provenance(existing_record, "Crossref", provenance)
 
             topic_ids = set(existing_record.get("topic_ids") or [])
             if existing_record.get("topic_id"):
