@@ -137,13 +137,22 @@ Research Engine → dossiês → blog (biblioteca central) → YouTube (distribu
 - `main` em `ce6bd9f5e4ecab50f23619919c10a9160c5d2c36`, após merge squash da PR #105 em 18/12/2026. Nenhum deploy foi executado nesta continuação.
 - Issue #103 permanece aberta como mandato de execução continuada; gates de merge, deploy, publicação e alterações administrativas continuam intactos.
 - PR #102 permanece draft, branch reconciliada com a `main`; HEAD `07753867b324bf30d526c7cceed3053c42c4477c`. CI #780 e #782 passaram; #782 validou também a checagem do RSS acrescentada a `scripts/check_site.py`. Revisão visual humana dos três temas ainda pendente.
-- PR #104 permanece draft, branch reconciliada com a `main`; HEAD `c796c20c187bc8f4d2c803c99c7380656d5ba158`. CI #781 passou; revisão visual de links, navegação e busca ainda pendente.
+- PR #104 permanece draft, branch reconciliada com a `main`; HEAD `42fd8d359a79790dd87aed5913efd602ee3e0a7c`. Inclui correção de proveniência OpenAlex/Crossref e testes; CI #793 (build) e #114 (metadata-contract) passaram. Revisão visual de links, navegação e busca ainda pendente.
 - O workflow `Build site` executa compilação Python, testes offline, validação JSON, diagnósticos Astro/TypeScript, build e verificação de páginas/links internos. O workflow de deploy permanece acionável somente por `workflow_dispatch`.
-- Motor research-first: configuração v4, 55 tópicos, domínios A/B/C/D, janela de 30 dias e limite de 15 resultados por tópico; OpenAlex/Crossref para todos, PubMed em 28 tópicos e Europe PMC em 29. Primeiro ciclo real com a configuração v4 continua sem evidência nesta sessão.
+- Motor research-first: configuração v4, 55 tópicos, domínios A/B/C/D, janela de 30 dias e limite de 15 resultados por tópico; OpenAlex/Crossref para todos, PubMed em 28 tópicos e Europe PMC em 29. Primeiro ciclo real concluído no run #11: 654 registros. Auditoria identificou 479 registros OpenAlex/Crossref sem `provenance`; correção está na PR #104 e a PR #52 permanece bloqueada até regeneração pós-integração.
 - Pendência técnica: `test-scientific-records.yml` não filtra alterações em `research_classification.py`, seu teste e `research-topics.json`; a integração retornou 403 ao tentar gravar workflow. Não houve contorno. `package-lock.json` não existe na `main`, e o CI usa `npm install`.
 - Segurança administrativa: leitura da proteção de branch retornou 403; estado de Dependabot alerts, secret scanning e code scanning não pôde ser confirmado pelas permissões/endpoints disponíveis. Nenhuma configuração foi alterada.
 - Acesso ao site público falhou nas ferramentas HTTP desta sessão; não afirmar validação em produção. Não houve acesso ao YouTube Studio nem ao Search Console nesta sessão.
-- PRs antigas permanecem isoladas: #31 (GA4, gate de privacidade), #52/#53 (inbox/dossiê históricos), #75 (revisão científica), #78 (HyperFrames histórico), #79–#81 (Dependabot), #83 (biblioteca incompleta) e #86 (pacote sujeito a revisão humana). Nenhuma foi integrada.
+- PRs antigas permanecem isoladas: #31 (GA4, gate de privacidade), #52 (inbox 654 registros, 479 sem proveniência; não usar para síntese), #53 (dossiê em revisão), #75 (revisão científica), #78 (HyperFrames histórico), #79–#81 (rebased, CI #788–#790 success, sem merge), #83 (biblioteca incompleta; segundo título não confirmado) e #86 (pacote com caveats científicos e divergência D-028 registrados; revisão humana pendente). Nenhuma foi integrada.
 - Investimento financeiro zero preservado; sem consumo de créditos, alterações Pix/GA4/YouTube, deploy, publicação ou transação financeira.
 
 Documento de execução: `docs/operational/RELATORIO-EXECUCAO-SANEAMENTO-2026-12-18.md`.
+
+
+## Atualização da continuação — 18/12/2026
+
+- O workflow [Discover scientific literature #11](https://github.com/2exlab/2exlab.github.io/actions/runs/50216118953) foi executado manualmente em `main` por `2exlab` e concluiu com sucesso. O inbox da PR #52 contém 654 registros; auditoria detectou 479 sem `provenance` e nenhum abstract/texto integral. Não usar para síntese editorial.
+- A PR #104 corrige a proveniência OpenAlex/Crossref; HEAD `42fd8d359a79790dd87aed5913efd602ee3e0a7c`; CI #793 e #114 success. PR #102 continua aguardando inspeção visual humana.
+- Dependabot #79–#81 foram rebased sobre a `main` (ahead 1/behind 0), CI #788–#790 success; nenhuma integração autorizada.
+- Comentários de revisão adicionados a #83 e #86; os textos originais de áudio continuam não recuperados e o pacote Episódio 02 permanece draft.
+- PR #106 (relatório/documentação) permanece draft; nenhuma alteração chegou à `main` por esta atualização.
