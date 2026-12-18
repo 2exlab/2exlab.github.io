@@ -48,7 +48,8 @@ A continuação retomou o estado real após a integração da PR #105. As PRs #1
 
 ### Runs confirmados
 
-- [Build #779](https://github.com/2exlab/2exlab.github.io/actions/runs/50213850897) — sucesso no push da main após o merge #105; o workflow de deploy não é acionado por push, pois aceita somente `workflow_dispatch`.\n- [Build #780](https://github.com/2exlab/2exlab.github.io/actions/runs/50214131730) — sucesso: validação de pesquisa, testes offline, setup Node, instalação, Astro/TypeScript, build e checker de páginas/links.
+- [Build #779](https://github.com/2exlab/2exlab.github.io/actions/runs/50213850897) — sucesso no push da main após o merge #105; o workflow de deploy não é acionado por push, pois aceita somente `workflow_dispatch`.
+- [Build #780](https://github.com/2exlab/2exlab.github.io/actions/runs/50214131730) — sucesso: validação de pesquisa, testes offline, setup Node, instalação, Astro/TypeScript, build e checker de páginas/links.
 - [Build #781](https://github.com/2exlab/2exlab.github.io/actions/runs/50214148523) — sucesso nos mesmos passos, incluindo compilação Python e JSON.
 - [Build #782](https://github.com/2exlab/2exlab.github.io/actions/runs/50214377590) — sucesso; o job executou todos os passos, inclusive o checker atualizado do RSS.
 
