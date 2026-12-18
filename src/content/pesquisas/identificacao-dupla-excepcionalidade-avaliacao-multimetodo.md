@@ -9,6 +9,9 @@ resumoSimples:
     - "Uma pontuação global pode misturar áreas muito diferentes e esconder forças e dificuldades específicas. Ela não deve virar conclusão sozinha."
     - "Uma avaliação cuidadosa combina história de aprendizagem, habilidades específicas, investigação das dificuldades, observações em vários contextos e relatos de estudante, família e professores."
   limites: "Os estudos variam em definições, instrumentos, idades e sistemas educacionais, e parte da literatura descreve procedimentos de identificação sem testar sua validade. Este resumo não substitui avaliação profissional."
+audio:
+  url: "https://github.com/2exlab/2exlab.github.io/releases/download/audios-v1/identificacao-dupla-excepcionalidade-avaliacao-multimetodo.mp3"
+  duracao: "10min41s"
 pubDate: 2026-11-28
 authors:
   - "Equipe editorial 2ex-lab"

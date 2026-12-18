@@ -9,6 +9,9 @@ resumoSimples:
     - "Mesmo assim, dois indicadores de ajuste ficaram um pouco acima do limite de referência citado no artigo, e os autores pedem novas investigações."
     - "A escala serve para sinalizar uma possibilidade e apoiar uma avaliação mais ampla. Sozinha, ela não confirma diagnóstico."
   limites: "A amostra é de uma única região de São Paulo e ainda não há normas para o Brasil inteiro; a escala trata só da combinação altas habilidades + TDAH, não de outras formas de 2e. Este resumo não substitui avaliação profissional."
+audio:
+  url: "https://github.com/2exlab/2exlab.github.io/releases/download/audios-v1/escala-brasileira-identificacao-2e-altas-habilidades-tdah.mp3"
+  duracao: "10min59s"
 pubDate: 2026-12-11
 authors:
   - "2ex-lab"

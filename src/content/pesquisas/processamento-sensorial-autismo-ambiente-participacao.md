@@ -9,6 +9,9 @@ resumoSimples:
     - "O ambiente pode criar ou reduzir barreiras. Ajustes como espaço mais silencioso, luz ajustável, aviso prévio de mudanças, pausas e possibilidade de escolha podem ajudar, conforme a necessidade de cada pessoa."
     - "Perguntar à própria pessoa do que ela precisa costuma ser mais respeitoso e útil do que presumir uma solução única para todo mundo."
   limites: "Grande parte dos estudos é transversal ou feita com amostras específicas, então as associações encontradas não demonstram causalidade nem preveem a experiência de cada pessoa. A evidência sobre participação de crianças foi classificada como de nível baixo a moderado, e faltam estudos de longo prazo e com adolescentes e adultos. Este resumo não substitui avaliação profissional."
+audio:
+  url: "https://github.com/2exlab/2exlab.github.io/releases/download/audios-v1/processamento-sensorial-autismo-ambiente-participacao.mp3"
+  duracao: "10min50s"
 pubDate: 2026-11-28
 authors:
   - "Equipe editorial 2ex-lab"

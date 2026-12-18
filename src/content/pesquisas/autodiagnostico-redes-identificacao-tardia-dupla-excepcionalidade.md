@@ -9,6 +9,9 @@ resumoSimples:
     - "Na dupla excepcionalidade, habilidades e dificuldades podem se mascarar. Numa revisão de 2026, 60% dos estudos analisados discutiam esse mascaramento, mas só 7% descreviam como a identificação levava isso em conta. Esses percentuais são dos estudos, não das pessoas 2e."
     - "Comportamento isolado não fecha diagnóstico. O significado depende do conjunto de características, da trajetória, do contexto, da persistência e do impacto na vida cotidiana."
   limites: "Os estudos usaram amostras de vídeos com alto engajamento e publicações públicas, com métodos diferentes; eles não estimam quantas pessoas se autodiagnosticam, não generalizam para toda a população brasileira e não demonstram que redes sociais causem diagnósticos incorretos. Este resumo não substitui avaliação profissional."
+audio:
+  url: "https://github.com/2exlab/2exlab.github.io/releases/download/audios-v1/autodiagnostico-redes-identificacao-tardia-dupla-excepcionalidade.mp3"
+  duracao: "16min01s"
 pubDate: 2026-11-30
 updatedDate: 2026-11-30
 authors:

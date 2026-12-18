@@ -260,3 +260,13 @@ Adicione identificador sequencial, data, estado (proposta, aprovada, substituíd
 - **Garantia técnica:** o schema de conteúdo exige `resumoSimples` para `editorialStatus: approved` ou `published`; sem o resumo, a postagem não passa na validação.
 - **Limites preservados:** investimento zero (D-001), revisão humana antes de publicar (D-002), nenhum diagnóstico ou recomendação clínica individual, nenhuma afirmação além do texto da postagem.
 - **Documento canônico:** `docs/content-authoring.md`.
+
+### D-033 — Áudio da postagem como padrão do blog
+
+- **Data:** 2026-12-18.
+- **Estado:** aprovada pelo fundador em 18/12/2026, após piloto na postagem "Autismo e TDAH podem coexistir?" (PR #114, integrada e deployada no mesmo dia) e expansão às demais 17 postagens publicadas. O identificador D-033 foi verificado livre na `main` e na busca de código do repositório em 18/12/2026.
+- **Decisão:** toda postagem publicada do blog inclui o player "Ouvir esta postagem", com a postagem inteira narrada em voz sintética feminina natural em PT-BR, pré-gerada na produção e aprovada pelo fundador antes da publicação. Não há síntese ao vivo no clique, API paga ou créditos: o áudio é um MP3 estático hospedado fora do repositório (assets de pre-releases do GitHub), referenciado no frontmatter (`audio.url` + `audio.duracao`) e tocado com o player nativo do navegador, sem JavaScript adicional e sem download antes do play (`preload="none"`).
+- **Formato:** ritmo acolhedor na velocidade 97 (a mesma adotada nas vozes do audiocast do canal), nome pronunciado "two ex lab", texto adaptado para escuta sem resumir nem omitir conclusões e limites: títulos de seção falados, números e siglas escritos como devem soar, links internos viram menção ao título, tabelas viram frases corridas, referências remetidas ao texto da postagem e nota editorial mantida no fim. Rótulo fixo: "voz sintética com revisão editorial".
+- **Garantia técnica:** o schema de conteúdo exige `audio` para `editorialStatus: approved` ou `published`; sem o áudio, a postagem não passa na validação.
+- **Limites preservados:** investimento zero (D-001), revisão humana antes de publicar (D-002), nenhum diagnóstico ou recomendação clínica individual, nenhuma afirmação além do texto da postagem.
+- **Documento canônico:** `docs/content-authoring.md`.

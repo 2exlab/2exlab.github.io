@@ -9,6 +9,9 @@ resumoSimples:
     - "A maioria dos estudos avaliou resultados sociais e emocionais. Resultados acadêmicos e de linguagem foram bem menos estudados, justamente áreas centrais para quem tem altas habilidades."
     - "Não é preciso escolher entre desenvolver talentos e oferecer suporte: uma atividade pode ser intelectualmente desafiadora e, ao mesmo tempo, ter estrutura e apoio explícito. Potencial elevado não elimina a necessidade de apoio."
   limites: "Os estudos eram muito diferentes entre si, então não foi possível juntar os resultados para estimar um efeito geral, e a ligação entre características dos programas e bons resultados não prova que cada parte, sozinha, cause melhora. Além disso, 56,86% dos estudos foram em ambientes controlados, como clínicas e universidades, e só 35,29% em escolas, e os participantes tinham de 4 a 18 anos, sem base para extrapolar para adultos. Este resumo não substitui avaliação profissional."
+audio:
+  url: "https://github.com/2exlab/2exlab.github.io/releases/download/audios-v1/intervencoes-estudantes-autistas-altas-habilidades-2e.mp3"
+  duracao: "11min46s"
 pubDate: 2026-11-28
 authors:
   - "Equipe editorial 2ex-lab"

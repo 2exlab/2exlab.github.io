@@ -9,6 +9,9 @@ resumoSimples:
     - "Ainda não foi demonstrado que a IA, sozinha, melhore a aprendizagem de estudantes 2e em geral. Também não há evidência direta de que ela identifique perfis mascarados ou necessidades de apoio."
     - "Um risco em aberto: um sistema que ajusta a dificuldade só pelos acertos e erros pode confundir uma dificuldade específica com baixa capacidade geral. Isso é uma hipótese a testar, não um efeito já comprovado."
   limites: "A busca principal usou uma única base de dados (ERIC), a seleção foi feita por um único revisor e só entraram textos em inglês, então os 2 estudos não provam que só existam dois trabalhos no campo. Como o estudo com estudantes combinou apoio humano e IA numa amostra pequena de 12 adolescentes, não dá para atribuir os resultados só à tecnologia nem generalizar para todas as pessoas 2e."
+audio:
+  url: "https://github.com/2exlab/2exlab.github.io/releases/download/audios-v1/inteligencia-artificial-educacao-estudantes-2e-evidencias.mp3"
+  duracao: "15min22s"
 pubDate: 2026-12-11
 authors:
   - "2ex-lab"

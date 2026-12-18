@@ -9,6 +9,9 @@ resumoSimples:
     - "A contribuição do estudo é reforçar que é preciso olhar o conjunto do perfil de aprendizagem, e não tratar um resultado isolado como retrato completo da criança."
     - "Não existe um novo critério diagnóstico validado. Os pontos de corte testados são exploratórios e dependem da amostra, dos instrumentos e da língua usados."
   limites: "O estudo foi feito na França, com instrumentos em francês, grupos recrutados de formas diferentes e sem avaliar compreensão leitora; há ainda divergências entre valores da tabela e do texto do artigo. Os resultados não podem ser transportados diretamente para o Brasil nem usados para decidir o caso de uma criança. Este resumo não substitui avaliação profissional."
+audio:
+  url: "https://github.com/2exlab/2exlab.github.io/releases/download/audios-v1/altas-habilidades-dificuldades-aprendizagem-2e.mp3"
+  duracao: "7min25s"
 pubDate: "2026-12-03"
 authors:
   - "2ex-lab"

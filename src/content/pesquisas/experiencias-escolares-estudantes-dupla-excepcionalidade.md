@@ -9,6 +9,9 @@ resumoSimples:
     - "Inclusão não é só adaptação nem só atividade avançada: é combinar apoio às barreiras com desafio, aprofundamento, escolha e participação."
     - "Adaptar não precisa baixar o nível do conteúdo: dá para apoiar a organização da tarefa e manter o tema avançado."
   limites: "As revisões juntam estudos com definições, idades e contextos escolares diferentes, e as associações encontradas não provam que uma prática funcione para todos os estudantes 2e. Faltam estudos mais robustos sobre resultados de longo prazo."
+audio:
+  url: "https://github.com/2exlab/2exlab.github.io/releases/download/audios-v1/experiencias-escolares-estudantes-dupla-excepcionalidade.mp3"
+  duracao: "11min52s"
 pubDate: 2026-11-28
 authors:
   - "Equipe editorial 2ex-lab"
