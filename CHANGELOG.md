@@ -408,3 +408,12 @@
 - Commit de integração: `bf3c971ba8c93276036499f91da7946381eb5f9c`.
 - Revisão interativa final no navegador permanece pendente.
 - Nenhum deploy foi executado nesta etapa; o deploy posterior da main foi executado no workflow #114 em 15/12/2026 e verificado ao vivo. Publicação permanece manual e depende de autorização explícita.
+
+
+## 2026-12-18 — Primeiro ciclo real do Research Engine e auditoria de proveniência
+- Workflow `Discover scientific literature` #11 executado manualmente em `main` e concluído com sucesso; inbox da PR #52 atualizado com 654 registros de metadados (55 tópicos, janela de 30 dias, limite 15/tópico).
+- Auditoria encontrou 479 registros OpenAlex/Crossref sem `provenance`, em desacordo com a D-031. Não foram encontrados abstracts/textos integrais, identificadores duplicados ou datas futuras salvas; 169 registros não têm sinal de retratação, o que não confirma ausência de retratação.
+- Correção de proveniência OpenAlex/Crossref e testes de regressão adicionados à PR #104; Build #793 e metadata-contract #114 passaram. A PR #52 permanece bloqueada para síntese até a correção chegar à `main` e a fila ser regenerada.
+- PRs Dependabot #79–#81 rebased sobre a `main`; CI #788–#790 passou. Revisões individuais registradas: #79 ainda requer validação do artefato de deploy; #81 não executou a nova action nos workflows alterados. Nenhuma integração foi realizada.
+- PR #83 recebeu nota de rastreabilidade sobre a identificação não confirmada do segundo pacote de áudio; PR #86 recebeu revisão de caveats psicométricos e divergência com D-028. Ambas permanecem draft e sem produção/publicação.
+- Nenhum merge, deploy, preview público, publicação/edição YouTube, alteração administrativa, GA4/Pix, gasto, trial ou crédito foi executado.
