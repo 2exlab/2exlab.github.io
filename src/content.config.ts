@@ -10,6 +10,10 @@ const articles = defineCollection({
       pontos: z.array(z.string().min(20)).min(3).max(5),
       limites: z.string().min(20)
     }).optional(),
+    audio: z.object({
+      url: z.string().url(),
+      duracao: z.string().min(3)
+    }).optional(),
     pubDate: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),
     authors: z.array(z.string()).default([]),

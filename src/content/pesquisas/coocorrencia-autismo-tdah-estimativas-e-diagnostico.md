@@ -9,6 +9,9 @@ resumoSimples:
     - "Num estudo escolar na Espanha (EPINED), 0,51% das crianças tinham os dois diagnósticos; entre as crianças com autismo, 32,8% também tinham TDAH. São contas com bases diferentes e não devem ser comparadas diretamente."
     - "Ainda falta pesquisa sobre adultos, mulheres, acompanhamento ao longo do tempo e tratamento de quem tem os dois diagnósticos."
   limites: "A revisão de 2026 é narrativa, não uma meta-análise, e o estudo EPINED foi feito numa província espanhola: ele não estima a prevalência no Brasil. Este resumo não substitui avaliação profissional."
+audio:
+  url: "https://github.com/2exlab/2exlab.github.io/releases/download/audio-piloto-v1/coocorrencia-autismo-tdah.mp3"
+  duracao: "12min24s"
 pubDate: 2026-12-11
 authors:
   - "2ex-lab"
