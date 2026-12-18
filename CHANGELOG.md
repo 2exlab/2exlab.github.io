@@ -2,7 +2,7 @@
 
 - PR #105 integrada à `main` por squash; merge commit `ce6bd9f5e4ecab50f23619919c10a9160c5d2c36`.
 - PRs #102 e #104 reconciliadas com a nova `main` por commits de merge que preservam o histórico e as alterações existentes. Ambas continuam draft e sem merge/deploy.
-- PR #102: CI #780 passou; foi acrescentada validação automatizada do RSS 2.0 em `scripts/check_site.py` (XML, estrutura, campos essenciais e `dc:creator`). A nova CI #782 estava em execução no momento do relatório.
+- PR #102: CI #780 passou; foi acrescentada validação automatizada do RSS 2.0 em `scripts/check_site.py` (XML, estrutura, campos essenciais e `dc:creator`). A CI #782 passou, incluindo a validação estrutural do RSS 2.0 gerado.
 - PR #104: CI #781 passou, incluindo compilação Python, validação JSON, testes offline, Astro/TypeScript, build e checagem de páginas/links.
 - Contraste calculado a partir dos tokens CSS para skip link e botão Pix nos três temas; inspeção visual em dispositivo/navegador real continua pendente.
 - Auditoria identificou `package-lock.json` ausente, filtros incompletos no workflow científico e limitações de acesso a configurações administrativas/produção. Nenhuma permissão foi ampliada ou contornada.
