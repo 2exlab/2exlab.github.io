@@ -70,6 +70,13 @@ const articles = defineCollection({
           path: ['humanReviewedAt']
         });
       }
+      if (!article.resumoSimples) {
+        context.addIssue({
+          code: 'custom',
+          message: 'Approved or published articles require resumoSimples (plain-language summary, D-032).',
+          path: ['resumoSimples']
+        });
+      }
     }
     if (article.editorialOrigin === 'internet-trend' && !article.trendSourceUrl) {
       context.addIssue({

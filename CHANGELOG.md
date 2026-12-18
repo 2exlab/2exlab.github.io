@@ -1,3 +1,9 @@
+## 2026-12-18 — Resumo em linguagem simples vira padrão do blog (D-032)
+
+- Botão expansível "Resumo em linguagem simples" no ar nas 18 postagens publicadas (piloto PR #111, expansão PR #112, deploy #121).
+- D-032 registrada: resumo pré-gerado com apoio de IA, revisado pelo fundador, sem IA ao vivo, API ou custo; formato e regras em `docs/content-authoring.md`.
+- Schema de conteúdo passa a exigir `resumoSimples` para postagens `approved`/`published`.
+
 ## 2026-12-18 — Fechamento factual do saneamento (PRs #105/#102/#107/#108)
 
 - PR #105 integrada por `2exlab` (squash `ce6bd9f`), PR #102 integrada após aprovação visual registrada (squash `5525d02`), PR #104 fechada sem merge como substituída pela PR #107 (squash `c4b9cfd`) e PR #108 integrada (squash `8a3a224`), levando a `main` a `8a3a224`.
