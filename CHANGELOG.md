@@ -416,4 +416,5 @@
 - Correção de proveniência OpenAlex/Crossref e testes de regressão adicionados à PR #104; Build #793 e metadata-contract #114 passaram. A PR #52 permanece bloqueada para síntese até a correção chegar à `main` e a fila ser regenerada.
 - PRs Dependabot #79–#81 rebased sobre a `main`; CI #788–#790 passou. Revisões individuais registradas: #79 ainda requer validação do artefato de deploy; #81 não executou a nova action nos workflows alterados. Nenhuma integração foi realizada.
 - PR #83 recebeu nota de rastreabilidade sobre a identificação não confirmada do segundo pacote de áudio; PR #86 recebeu revisão de caveats psicométricos e divergência com D-028. Ambas permanecem draft e sem produção/publicação.
+- PR documental #106 atualizada com o estado final; Build #797 passou no HEAD `d0e9918cd47e2e074b61809e256c63e4a2860458`.
 - Nenhum merge, deploy, preview público, publicação/edição YouTube, alteração administrativa, GA4/Pix, gasto, trial ou crédito foi executado.
