@@ -397,3 +397,23 @@
 - Commit de integração: `bf3c971ba8c93276036499f91da7946381eb5f9c`.
 - Revisão interativa final no navegador permanece pendente.
 - Nenhum deploy foi executado nesta etapa; o deploy posterior da main foi executado no workflow #114 em 15/12/2026 e verificado ao vivo. Publicação permanece manual e depende de autorização explícita.
+
+
+## 2026-12-18 — Integração das correções de UX, RSS, pesquisa e SEO
+
+- O fundador aprovou a validação visual do escopo das PRs #102 e #104.
+- PR #102 integrada por squash no commit `5525d02648fad5844c6ef76c50500e915b949327`: correção de contraste no tema preto, RSS 2.0 com `dc:creator`, documentação de deploy e validação XML/estrutura do feed. Build da `main` aprovado em [#50218464188](https://github.com/2exlab/2exlab.github.io/actions/runs/50218464188).
+- A PR #104 ficou com conflito em `src/layouts/BaseLayout.astro` após a integração da #102. O escopo foi reaplicado sobre a nova `main` na PR #107, preservando as correções anteriores e incluindo proveniência OpenAlex/Crossref, testes de regressão, validação de configuração, ajustes de navegação/links e template de PR.
+- PR #104 fechada como substituída; sem exclusão de branch ou histórico. PR #107 integrada por squash no commit `c4b9cfdf90404dd875e4dbc86d6d0cd9e343591b`. CI da PR: build [#50218629038](https://github.com/2exlab/2exlab.github.io/actions/runs/50218629038) e metadata-contract [#50218629032](https://github.com/2exlab/2exlab.github.io/actions/runs/50218629032), ambos success. Build pós-merge da `main`: [#50218723988](https://github.com/2exlab/2exlab.github.io/actions/runs/50218723988), success.
+- Nenhum deploy de produção, publicação editorial, alteração no YouTube, configuração administrativa, gasto ou serviço pago foi executado.
+- Pendências preservadas: regenerar a fila científica antiga da PR #52 após correção de proveniência; resolver via autorização adequada o bloqueio 403 no workflow `test-scientific-records.yml`; executar deploy somente mediante autorização específica.
+
+
+## 2026-12-18 — Integração das correções de UX, RSS, pesquisa e SEO
+
+- O fundador aprovou a validação visual do escopo das PRs #102 e #104.
+- PR #102 integrada por squash no commit `5525d02648fad5844c6ef76c50500e915b949327`: correção de contraste no tema preto, RSS 2.0 com `dc:creator`, documentação de deploy e validação XML/estrutura do feed. Build da `main` aprovado em [#50218464188](https://github.com/2exlab/2exlab.github.io/actions/runs/50218464188).
+- A PR #104 ficou com conflito em `src/layouts/BaseLayout.astro` após a integração da #102. O escopo foi reaplicado sobre a nova `main` na PR #107, preservando as correções anteriores e incluindo proveniência OpenAlex/Crossref, testes de regressão, validação de configuração, ajustes de navegação/links e template de PR.
+- PR #104 fechada como substituída; sem exclusão de branch ou histórico. PR #107 integrada por squash no commit `c4b9cfdf90404dd875e4dbc86d6d0cd9e343591b`. CI da PR: build [#50218629038](https://github.com/2exlab/2exlab.github.io/actions/runs/50218629038) e metadata-contract [#50218629032](https://github.com/2exlab/2exlab.github.io/actions/runs/50218629032), ambos success. Build pós-merge da `main`: [#50218723988](https://github.com/2exlab/2exlab.github.io/actions/runs/50218723988), success.
+- Nenhum deploy de produção, publicação editorial, alteração no YouTube, configuração administrativa, gasto ou serviço pago foi executado.
+- Pendências preservadas: regenerar a fila científica antiga da PR #52 após correção de proveniência; resolver via autorização adequada o bloqueio 403 no workflow `test-scientific-records.yml`; executar deploy somente mediante autorização específica.

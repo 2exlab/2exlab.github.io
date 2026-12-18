@@ -326,3 +326,27 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] O deploy posterior da main foi executado no workflow #114, incluindo as alterações integradas após o PR #89; build e deploy concluídos com sucesso.
 - [x] Rotas verificadas ao vivo em 15/12/2026 após o deploy #114 (/llms.txt, /comece-por-aqui/, tema TDAH).
 - [ ] Revisão interativa final em navegador/dispositivo móvel; o sucesso do workflow não substitui essa verificação.
+
+
+## 2026-12-18 — Conclusão das PRs de validação visual e saneamento
+
+- [x] Receber aprovação visual do fundador para o escopo das PRs #102 e #104 (temas claro/preto/sépia, contraste, navegação, links e busca).
+- [x] Integrar PR #102 por squash: commit `5525d02648fad5844c6ef76c50500e915b949327`; build da `main` aprovado na execução [#50218464188](https://github.com/2exlab/2exlab.github.io/actions/runs/50218464188).
+- [x] Resolver o conflito surgido na PR #104 após #102, preservando a correção do tema preto e a remoção do `aria-label` redundante; PR #104 fechada como substituída, sem apagar branch/histórico.
+- [x] Reaplicar o escopo técnico da PR #104 sobre a nova `main` na PR #107; build e contrato de metadados aprovados antes do merge (runs [#50218629038](https://github.com/2exlab/2exlab.github.io/actions/runs/50218629038) e [#50218629032](https://github.com/2exlab/2exlab.github.io/actions/runs/50218629032)).
+- [x] Integrar PR #107 por squash: commit `c4b9cfdf90404dd875e4dbc86d6d0cd9e343591b`; build pós-merge da `main` aprovado na execução [#50218723988](https://github.com/2exlab/2exlab.github.io/actions/runs/50218723988).
+- [ ] Regenerar a fila de descoberta científica após a correção de proveniência estar na `main`; a fotografia antiga da PR #52 contém 479 registros sem proveniência e não deve alimentar sínteses editoriais.
+- [ ] Resolver o bloqueio de permissão para os paths de `.github/workflows/test-scientific-records.yml`; não contornar o 403 nem alterar permissões sem autorização.
+- [ ] Executar deploy manual somente após autorização específica e validar o site publicado. Nenhum deploy foi executado nesta etapa.
+
+
+## 2026-12-18 — Conclusão das PRs de validação visual e saneamento
+
+- [x] Receber aprovação visual do fundador para o escopo das PRs #102 e #104 (temas claro/preto/sépia, contraste, navegação, links e busca).
+- [x] Integrar PR #102 por squash: commit `5525d02648fad5844c6ef76c50500e915b949327`; build da `main` aprovado na execução [#50218464188](https://github.com/2exlab/2exlab.github.io/actions/runs/50218464188).
+- [x] Resolver o conflito surgido na PR #104 após #102, preservando a correção do tema preto e a remoção do `aria-label` redundante; PR #104 fechada como substituída, sem apagar branch/histórico.
+- [x] Reaplicar o escopo técnico da PR #104 sobre a nova `main` na PR #107; build e contrato de metadados aprovados antes do merge (runs [#50218629038](https://github.com/2exlab/2exlab.github.io/actions/runs/50218629038) e [#50218629032](https://github.com/2exlab/2exlab.github.io/actions/runs/50218629032)).
+- [x] Integrar PR #107 por squash: commit `c4b9cfdf90404dd875e4dbc86d6d0cd9e343591b`; build pós-merge da `main` aprovado na execução [#50218723988](https://github.com/2exlab/2exlab.github.io/actions/runs/50218723988).
+- [ ] Regenerar a fila de descoberta científica após a correção de proveniência estar na `main`; a fotografia antiga da PR #52 contém 479 registros sem proveniência e não deve alimentar sínteses editoriais.
+- [ ] Resolver o bloqueio de permissão para os paths de `.github/workflows/test-scientific-records.yml`; não contornar o 403 nem alterar permissões sem autorização.
+- [ ] Executar deploy manual somente após autorização específica e validar o site publicado. Nenhum deploy foi executado nesta etapa.
