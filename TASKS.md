@@ -20,7 +20,9 @@
 - [x] Testes offline de classificação/configuração/dedup e dry-run do coletor com mocks, sem tocar dados reais.
 - [x] Integrado à `main` pelo PR #98 (merge por `2exlab` em 16/12/2026 22:00 UTC; commit `6aac797`). Isso não equivale ao primeiro ciclo real de coleta (item abaixo) nem a publicação editorial.
 - [ ] Atualizar os paths de `.github/workflows/test-scientific-records.yml` para incluir `scripts/research_classification.py`, `tests/test_research_classification.py` e `config/research-topics.json` (push da integração GitHub retornou 403 para arquivo de workflow nesta PR; o workflow `build.yml` já roda todos os testes em PRs).
-- [ ] Primeiro ciclo real (merge da D-031 já concluído): de coleta com a nova configuração e reavaliação de limite (15/tópico) e janela (30 dias).
+- [x] Primeiro ciclo real v4 executado manualmente no workflow [Discover scientific literature #11](https://github.com/2exlab/2exlab.github.io/actions/runs/50216118953), com 55 tópicos, janela de 30 dias e limite de 15/tópico; 654 registros gerados sem avisos de provedor.
+- [ ] Corrigir a proveniência dos registros OpenAlex/Crossref e regenerar o inbox depois da integração autorizada da correção. A auditoria identificou 479 registros sem `provenance`; não usar a PR #52 atual para síntese editorial.
+- [ ] Reavaliar o volume e os limites de coleta após observar o primeiro ciclo e a triagem humana; não alterar limite/frequência automaticamente.
 
 ### P1 — Editorial Master do YouTube v1.0 (D-030, 2026-12-16)
 - [x] Reconciliar a proposta do fundador com as decisões vigentes (frequência 1/semana + hipótese 2/semana condicionada, D-029, padrão A1+B4, linha Pix, regras de Short/upload/créditos) por delegação expressa dele, criando `docs/youtube/EDITORIAL_MASTER.md` e registrando a D-030 em branch isolada e PR draft, sem alterar PR #93 (D-028), páginas públicas, artigos ou vídeos.
@@ -49,18 +51,19 @@
 - [x] PR #93 atualizada em 16/12/2026 sobre a main vigente (D-029/D-030 integradas), conflitos resolvidos preservando ambos os lados.
 - [x] PR #93 integrada à `main` (merge por `2exlab` em 16/12/2026 18:10 UTC; commit `3ea49d9`); a D-028 está vigente na `main`, não mais reservada a PR em draft.
 - [x] PR #82 encerrada como substituída em 15/12/2026, com justificativa documentada; o vídeo independente de artigo foi incorporado à D-028. Resta decidir a duração/formato do pacote “O Paradoxo da Dupla Excepcionalidade”.
-- [ ] PR #83 permanece draft: a biblioteca de pacotes de áudio não está completa enquanto os textos integrais originais não forem recuperados.
-- [ ] PR #86 permanece draft: pacote do Episódio 02 sobre processamento sensorial exige revisão humana antes de qualquer geração.
+- [ ] PR #83 permanece draft: textos literais dos pacotes não recuperados. A identificação “Personalizar o Resumo em Áudio” como segundo pacote não foi confirmada; não substituir por “Paradoxo da Aprendizagem” sem fonte original. Comentário de rastreabilidade registrado.
+- [ ] PR #86 permanece draft: pacote do Episódio 02 exige revisão humana. Conferência do artigo primário confirmou os dados centrais; comentários registrados sobre limitações psicométricas e divergência entre o pacote de 14/12 e o fluxo D-028 vigente. Não gerar/upload/publicar.
 - [ ] PR #78 permanece draft: não alterar nem integrar mudanças de voz, template, render ou composição HyperFrames sem autorização específica; preservar exatamente o artefato já validado.
-- [ ] PRs Dependabot #79–#81: revisar mudanças e checks antes de qualquer merge.
+- [x] Revisar individualmente PRs Dependabot #79–#81, solicitar rebase e confirmar branches atualizadas sobre `main` (ahead 1/behind 0) e CI #788–#790 success; recomendações e limites de validação registrados em cada PR. Nenhum merge autorizado.
 - [ ] PR #31 (GA4) permanece draft; não instalar rastreamento sem revisão de privacidade/consentimento.
 - [ ] PR #75 permanece draft editorial (artigo `in-review`, base antiga e conflitos com a `main` atual — `mergeable_state: dirty` verificado em 17/12/2026); exige revisão científica/humana e atualização de branch antes de qualquer publicação.
-- [ ] PRs #52/#53 permanecem draft: não integrar o inbox histórico; preservar dossiê/pacote autorais do #53 e reconstruir sobre descoberta nova.
+- [ ] PR #52 permanece draft: primeiro ciclo #11 atualizou inbox com 654 registros, mas 479 não têm proveniência; build PR em `action_required`, sem jobs. Não integrar nem usar para síntese até correção do coletor na main e nova execução.
+- [ ] PR #53 permanece draft: preservar dossiê/pacote autorais; revisar cientificamente e reconstruir sobre uma fila com proveniência completa antes de qualquer integração.
 - [x] PR #101 (plano de saneamento integral) integrada à `main` por `2exlab` em 18/12/2026 01:55 UTC (commit `24bf0f4`).
-- [ ] PR #102 permanece draft (contraste do tema preto, RSS `dc:creator`, documentação de deploy e validação XML do RSS em `scripts/check_site.py`). Branch reconciliada com a main após #105; HEAD atual `07753867b324bf30d526c7cceed3053c42c4477c`. CI #780 e #782 passaram; #782 valida também o RSS gerado. Revisão visual nos temas claro/preto/sépia continua gate humano; sem merge/deploy.
-- [ ] PR #104 permanece draft (lote B de saneamento: CI/pesquisa/SEO/UX). Branch reconciliada com a main após #105; HEAD `c796c20c187bc8f4d2c803c99c7380656d5ba158`; CI #781 success em 18/12/2026. Revisão visual de links/nav/busca continua pendente; sem merge/deploy.
+- [ ] PR #102 permanece draft (contraste dos temas, RSS `dc:creator`, documentação de deploy e validação XML do RSS em `scripts/check_site.py`). HEAD `07753867b324bf30d526c7cceed3053c42c4477c`; CI #780 e #782 passaram. Revisão visual nos temas claro/preto/sépia continua gate humano; sem merge/deploy.
+- [ ] PR #104 permanece draft (lote B de saneamento: CI/pesquisa/SEO/UX + proveniência OpenAlex/Crossref). HEAD `42fd8d359a79790dd87aed5913efd602ee3e0a7c`; CI #793 (build) e #114 (metadata-contract) success. Revisão visual de links/nav/busca continua pendente; sem merge/deploy.
 - [x] PR #105 (lote C: reconciliação de governança) integrada à `main` por squash em 18/12/2026; merge commit `ce6bd9f5e4ecab50f23619919c10a9160c5d2c36`. Nenhum deploy/publicação decorreu dessa integração.
-- [ ] Issue #103 (mandato de execução continuada do Plano de Saneamento Integral) permanece aberta e vigente; autoriza execução técnica reversível em PRs draft, mas não merge, deploy ou publicação. Continuação registrada no relatório `docs/operational/RELATORIO-EXECUCAO-SANEAMENTO-2026-12-18.md` (PR draft #106).
+- [ ] Issue #103 (mandato de execução continuada do Plano de Saneamento Integral) permanece aberta e vigente; autoriza execução técnica reversível em PRs draft, mas não merge, deploy ou publicação. Continuação registrada no relatório `docs/operational/RELATORIO-EXECUCAO-SANEAMENTO-2026-12-18.md` (PR draft #106, atualizado após run #11 e auditoria de proveniência).
 - [ ] Gate de agendamento YouTube pendente de decisão do fundador: reconciliar `docs/youtube/EDITORIAL_MASTER.md` §12 (agendamento após aprovação do episódio, sem nova pergunta) com `docs/youtube/WORKFLOW.md` §7 (autorização explícita da versão exata, incluindo data/hora). Não alterar o procedimento por inferência.
 
 ### P1 — Playlists do YouTube verificadas (14–15/12/2026)
