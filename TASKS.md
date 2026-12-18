@@ -57,10 +57,10 @@
 - [ ] PR #75 permanece draft editorial (artigo `in-review`, base antiga e conflitos com a `main` atual — `mergeable_state: dirty` verificado em 17/12/2026); exige revisão científica/humana e atualização de branch antes de qualquer publicação.
 - [ ] PRs #52/#53 permanecem draft: não integrar o inbox histórico; preservar dossiê/pacote autorais do #53 e reconstruir sobre descoberta nova.
 - [x] PR #101 (plano de saneamento integral) integrada à `main` por `2exlab` em 18/12/2026 01:55 UTC (commit `24bf0f4`).
-- [ ] PR #102 permanece draft (contraste do tema preto, RSS `dc:creator`, `docs/deployment.md`), com check `build` success; merge e deploy são gates separados do fundador.
-- [ ] PR #104 permanece draft (lote B de saneamento: CI/pesquisa/SEO/UX), com check `build` success verificado em 17/12/2026; merge e deploy são gates separados do fundador.
-- [ ] PR #105 permanece draft (lote C: esta reconciliação de governança), com check `build` success verificado em 17/12/2026; merge é gate separado do fundador.
-- [ ] Issue #103 (mandato de execução continuada do Plano de Saneamento Integral) permanece aberta como registro do mandato; não autoriza merge, deploy ou publicação.
+- [ ] PR #102 permanece draft (contraste do tema preto, RSS `dc:creator`, documentação de deploy e validação XML do RSS em `scripts/check_site.py`). Branch reconciliada com a main após #105; HEAD atual `07753867b324bf30d526c7cceed3053c42c4477c`. CI #780 passou; nova execução #782 pendente nesta atualização. Revisão visual nos temas claro/preto/sépia continua gate humano; sem merge/deploy.
+- [ ] PR #104 permanece draft (lote B de saneamento: CI/pesquisa/SEO/UX). Branch reconciliada com a main após #105; HEAD `c796c20c187bc8f4d2c803c99c7380656d5ba158`; CI #781 success em 18/12/2026. Revisão visual de links/nav/busca continua pendente; sem merge/deploy.
+- [x] PR #105 (lote C: reconciliação de governança) integrada à `main` por squash em 18/12/2026; merge commit `ce6bd9f5e4ecab50f23619919c10a9160c5d2c36`. Nenhum deploy/publicação decorreu dessa integração.
+- [ ] Issue #103 (mandato de execução continuada do Plano de Saneamento Integral) permanece aberta e vigente; autoriza execução técnica reversível em PRs draft, mas não merge, deploy ou publicação. Continuação registrada no relatório `docs/operational/RELATORIO-EXECUCAO-SANEAMENTO-2026-12-18.md` (PR draft #106).
 - [ ] Gate de agendamento YouTube pendente de decisão do fundador: reconciliar `docs/youtube/EDITORIAL_MASTER.md` §12 (agendamento após aprovação do episódio, sem nova pergunta) com `docs/youtube/WORKFLOW.md` §7 (autorização explícita da versão exata, incluindo data/hora). Não alterar o procedimento por inferência.
 
 ### P1 — Playlists do YouTube verificadas (14–15/12/2026)
