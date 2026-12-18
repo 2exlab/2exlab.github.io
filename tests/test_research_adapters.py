@@ -8,7 +8,13 @@ from urllib.parse import parse_qs, urlparse
 
 from scripts.research_adapters import _RESPONSE_CACHE, _get_json, discover_europe_pmc, discover_pubmed
 from scripts.research_records import contains_protected_content, deduplicate_records
-from scripts.discover_research import additional_providers_enabled, filter_future_publication_records
+from scripts.discover_research import (
+    add_source_provenance,
+    additional_providers_enabled,
+    filter_future_publication_records,
+    normalize,
+    normalize_crossref,
+)
 
 
 TOPIC = {
@@ -217,6 +223,84 @@ class CrossProviderDeduplicationTests(unittest.TestCase):
         self.assertEqual(len(records), 1)
         self.assertEqual(records[0]["pmcid"], "PMC9876")
         self.assertEqual(records[0]["source_databases"], ["Europe PMC", "PubMed"])
+
+
+
+class SourceProvenanceTests(unittest.TestCase):
+    def setUp(self):
+        self.topic = {**TOPIC, "domain": "A", "secondary_domains": []}
+        self.retrieved_at = "2026-12-18T03:21:25+00:00"
+
+    def test_openalex_record_preserves_query_provenance(self):
+        source_url = "https://api.openalex.org/works?search=twice+exceptional"
+        record = normalize(
+            {
+                "id": "https://openalex.org/W123",
+                "title": "A metadata-only study",
+                "authorships": [],
+                "primary_location": {},
+                "open_access": {"is_oa": True},
+            },
+            self.topic,
+            source_url,
+            self.retrieved_at,
+        )
+
+        self.assertEqual(record["source_databases"], ["OpenAlex"])
+        self.assertEqual(
+            record["provenance"],
+            [{
+                "source": "OpenAlex",
+                "query": TOPIC["query"],
+                "source_url": source_url,
+                "retrieved_at": self.retrieved_at,
+            }],
+        )
+
+    def test_crossref_record_preserves_query_provenance(self):
+        source_url = "https://api.crossref.org/works?query.bibliographic=twice"
+        record = normalize_crossref(
+            {"DOI": "10.1234/example", "title": ["A metadata-only study"]},
+            self.topic,
+            source_url,
+            self.retrieved_at,
+        )
+
+        self.assertEqual(record["source_databases"], ["Crossref"])
+        self.assertEqual(
+            record["provenance"],
+            [{
+                "source": "Crossref",
+                "query": TOPIC["query"],
+                "source_url": source_url,
+                "retrieved_at": self.retrieved_at,
+            }],
+        )
+
+    def test_source_provenance_merges_without_duplicates(self):
+        pubmed_provenance = {
+            "source": "PubMed",
+            "query": TOPIC["query"],
+            "source_url": "https://eutils.ncbi.nlm.nih.gov/summary",
+            "retrieved_at": self.retrieved_at,
+        }
+        openalex_provenance = {
+            "source": "OpenAlex",
+            "query": TOPIC["query"],
+            "source_url": "https://api.openalex.org/works?search=twice",
+            "retrieved_at": self.retrieved_at,
+        }
+        record = {
+            "source_database": "PubMed",
+            "source_databases": ["PubMed"],
+            "provenance": [pubmed_provenance],
+        }
+
+        add_source_provenance(record, "OpenAlex", openalex_provenance)
+        add_source_provenance(record, "OpenAlex", openalex_provenance)
+
+        self.assertEqual(record["source_databases"], ["OpenAlex", "PubMed"])
+        self.assertEqual(record["provenance"], [pubmed_provenance, openalex_provenance])
 
 
 if __name__ == "__main__":

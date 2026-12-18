@@ -75,6 +75,42 @@ class ConfigContractTests(unittest.TestCase):
             self.assertIn(ref["source_class"], ("normative-reference", "technical-guidance"))
             self.assertTrue(ref["url"].startswith("https://"))
 
+    def test_invalid_limits_and_secondary_domains_are_rejected(self):
+        for field, value in (("lookback_days", 0), ("max_results_per_topic", -1)):
+            broken = json.loads(json.dumps(CONFIG))
+            broken[field] = value
+            self.assertTrue(
+                any(field in error for error in validate_config(broken)), field
+            )
+        for secondary in (["A"], ["Z"], ["D", "D"]):
+            broken = json.loads(json.dumps(CONFIG))
+            broken["topics"][0]["secondary_domains"] = secondary
+            self.assertTrue(
+                any("secondary_domains" in error for error in validate_config(broken)),
+                secondary,
+            )
+        for secondary in ([{"not": "hashable"}], [["A"]]):
+            broken = json.loads(json.dumps(CONFIG))
+            broken["topics"][0]["secondary_domains"] = secondary
+            self.assertTrue(
+                any("secondary_domains" in error for error in validate_config(broken)),
+                secondary,
+            )
+
+    def test_duplicate_normative_reference_id_is_rejected(self):
+        broken = json.loads(json.dumps(CONFIG))
+        broken["normative_references"].append(dict(broken["normative_references"][0]))
+        self.assertTrue(
+            any("duplicate normative" in error for error in validate_config(broken))
+        )
+
+
+    def test_unhashable_normative_reference_id_is_rejected_without_exception(self):
+        broken = json.loads(json.dumps(CONFIG))
+        broken["normative_references"][0]["id"] = ["not", "hashable"]
+        errors = validate_config(broken)
+        self.assertTrue(any("invalid id" in error for error in errors))
+
     def test_invalid_config_is_rejected(self):
         broken = json.loads(json.dumps(CONFIG))
         broken["topics"][0]["providers"] = ["pubmed"]
