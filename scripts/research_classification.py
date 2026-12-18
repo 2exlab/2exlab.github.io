@@ -137,6 +137,10 @@ def validate_config(config: dict) -> list[str]:
     for code in DOMAINS:
         if code not in domains:
             errors.append(f"domain {code} missing from config.domains")
+    for field in ("lookback_days", "max_results_per_topic"):
+        value = config.get(field)
+        if not isinstance(value, int) or isinstance(value, bool) or value <= 0:
+            errors.append(f"config.{field} must be a positive integer")
     topics = config.get("topics") or []
     if not topics:
         errors.append("config.topics is empty")
@@ -150,6 +154,14 @@ def validate_config(config: dict) -> list[str]:
         seen_ids.add(topic_id)
         if not topic.get("label") or not topic.get("query"):
             errors.append(f"topic {topic_id} missing label or query")
+        secondary = topic.get("secondary_domains") or []
+        if (
+            not isinstance(secondary, list)
+            or len(set(secondary)) != len(secondary)
+            or any(domain not in DOMAINS for domain in secondary)
+            or topic.get("domain") in secondary
+        ):
+            errors.append(f"topic {topic_id} has invalid secondary_domains")
         topic_domain_list = topic_domains(topic)
         if not topic_domain_list:
             errors.append(f"topic {topic_id} has no valid domain")
@@ -166,8 +178,12 @@ def validate_config(config: dict) -> list[str]:
     for code, count in topics_by_domain.items():
         if count == 0:
             errors.append(f"domain {code} has no topics")
+    seen_reference_ids: set[str] = set()
     for reference in config.get("normative_references") or []:
         ref_id = reference.get("id") or "<missing id>"
+        if ref_id in seen_reference_ids:
+            errors.append(f"duplicate normative reference id: {ref_id!r}")
+        seen_reference_ids.add(ref_id)
         if reference.get("source_class") not in (SOURCE_CLASS_NORMATIVE, SOURCE_CLASS_TECHNICAL):
             errors.append(f"normative reference {ref_id} must not be classified as scholarly literature")
         url = str(reference.get("url") or "")
