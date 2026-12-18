@@ -190,5 +190,6 @@ Não é necessária autorização do fundador para microdecisões técnicas adic
 - PR #52 permanece draft, com 654 registros e 479 sem proveniência; aguarda correção integrada e nova execução.
 - PR #79–#81 permanecem sem merge, apesar da atualização de branches e dos checks registrados.
 - PR #83 e #86 continuam sujeitos às revisões documentais/editoriais acima.
+- A PR documental #106 foi atualizada com as novas evidências; o Build #797 passou em todos os passos no HEAD `d0e9918cd47e2e074b61809e256c63e4a2860458`.
 - Nenhum deploy, preview público, publicação/edição YouTube, alteração administrativa, GA4/Pix, gasto, trial ou crédito foi executado.
 - A revisão de segurança administrativa, o teste visual interativo, Search Console (22/12/2026) e YouTube Studio permanecem pendentes.
