@@ -3,7 +3,8 @@
 **Data:** 18/12/2026  
 **Repositório:** https://github.com/2exlab/2exlab.github.io  
 **Branch principal:** `main`  
-**HEAD verificado:** `c4b9cfdf90404dd875e4dbc86d6d0cd9e343591b`
+**HEAD antes deste registro (PR #108):** `c4b9cfdf90404dd875e4dbc86d6d0cd9e343591b`  
+**HEAD após a PR #108:** `8a3a224de569050c4d0354ff2b0a1d0a37fbbdfe` (merge por `2exlab`, 18/12/2026 03:40 UTC). PR #105 integrada (`ce6bd9f`); PR #106 segue open/draft sobre base antiga, supersedida como candidata a merge.
 
 ## Resultado desta etapa
 

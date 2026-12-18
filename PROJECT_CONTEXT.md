@@ -130,9 +130,9 @@ O fundador é Gestor de Sistemas e UX Sênior, com trajetória em tecnologia, ex
 
 ## Arquitetura research-first (D-031, 2026-12-16)
 
-Research Engine → dossiês → blog (biblioteca central) → YouTube (distribuição audiovisual, D-030) → outros canais complementares. Quatro domínios de pesquisa no cadastro único `config/research-topics.json`: A ciência/inteligência/neurodiversidade (18 temas anteriores preservados), B UX/HCI/experiência, C gestão/engenharia/arquitetura de sistemas, D acessibilidade/design universal, mais interseções explícitas. OpenAlex primário; Crossref enriquecimento por DOI; PubMed/Europe PMC restritos a tópicos que tocam o domínio A; referenciais normativos/técnicos registrados separadamente da literatura. Integrado à `main` pelo PR #98 em 16/12/2026; o primeiro ciclo real de coleta com a configuração v4 e a fila `data/discovery/inbox.json` na `main` ainda não estão evidenciados. Documento canônico: `docs/research-engine.md`.
+Research Engine → dossiês → blog (biblioteca central) → YouTube (distribuição audiovisual, D-030) → outros canais complementares. Quatro domínios de pesquisa no cadastro único `config/research-topics.json`: A ciência/inteligência/neurodiversidade (18 temas anteriores preservados), B UX/HCI/experiência, C gestão/engenharia/arquitetura de sistemas, D acessibilidade/design universal, mais interseções explícitas. OpenAlex primário; Crossref enriquecimento por DOI; PubMed/Europe PMC restritos a tópicos que tocam o domínio A; referenciais normativos/técnicos registrados separadamente da literatura. Integrado à `main` pelo PR #98 em 16/12/2026; o primeiro ciclo real rodou em 18/12/2026 (run #11): 654 registros na PR #52, 479 sem `provenance` antes da correção integrada pela PR #107; a fila antiga está bloqueada para síntese e deve ser regenerada/auditada. Documento canônico: `docs/research-engine.md`.
 
-## Estado operacional verificado (17/12/2026, America/Recife)
+## Estado operacional verificado (17/12/2026, America/Recife) — fotografia superada em 18/12/2026
 
 - `main` em `24bf0f4` ("docs: plano de saneamento integral do 2ex-lab"), após merge da PR #101 por `2exlab` em 18/12/2026 01:55 UTC. PRs #102 (contraste do tema preto, RSS `dc:creator`, `docs/deployment.md`), #104 (lote B de saneamento CI/pesquisa/SEO/UX) e #105 (lote C, reconciliação de governança) permanecem draft, com check `build` success verificado em 17/12/2026; merge e deploy são gates separados. A Issue #103 registra o mandato de execução continuada e permanece aberta, sem autorizar merge, deploy ou publicação.
 - Página pública Sobre já reflete os PRs #99/#100 (Identidade Textual v2.0, canal oficial no YouTube, nome curto do recebedor Pix no texto), evidenciando deploy posterior; o run correspondente não foi identificado nesta verificação.
@@ -141,18 +141,8 @@ Research Engine → dossiês → blog (biblioteca central) → YouTube (distribu
 
 ## Estado operacional verificado — 18/12/2026 após integração das PRs #102 e #107
 
-- `main`: `c4b9cfdf90404dd875e4dbc86d6d0cd9e343591b`.
-- PR #102 integrada por squash (`5525d02648fad5844c6ef76c50500e915b949327`); correções de contraste do tema preto, RSS `dc:creator`, documentação de deploy e validação estrutural do feed estão na `main`.
-- PR #104 fechada como substituída após conflito de merge com a integração da #102; seu escopo foi reaplicado sem perda de trabalho na PR #107.
-- PR #107 integrada por squash (`c4b9cfdf90404dd875e4dbc86d6d0cd9e343591b`): proveniência OpenAlex/Crossref, testes de regressão e classificação, ajustes de UX/SEO e template de PR. Build e metadata-contract do PR passaram; build pós-merge da `main` também passou.
-- A validação visual do fundador para o escopo das PRs #102/#104 foi aprovada em 18/12/2026.
-- Nenhum deploy de produção foi executado após essas integrações. O build da `main` não equivale a deploy; publicação permanece manual e exige autorização específica.
-- Pendências imediatas: regenerar a fila científica antiga (PR #52) após correção de proveniência; resolver o bloqueio 403 de escrita em `.github/workflows/test-scientific-records.yml` sem contornar controles; continuar as demais fases do Plano de Saneamento Integral conforme evidências e gates documentados.
-
-
-## Estado operacional verificado — 18/12/2026 após integração das PRs #102 e #107
-
-- `main`: `c4b9cfdf90404dd875e4dbc86d6d0cd9e343591b`.
+- `main` antes do registro da PR #108: `c4b9cfdf90404dd875e4dbc86d6d0cd9e343591b`; após a #108 (merge por `2exlab`, 18/12/2026 03:40 UTC): `8a3a224de569050c4d0354ff2b0a1d0a37fbbdfe`.
+- PR #105 integrada por squash (`ce6bd9f`) e PR #108 integrada por squash (`8a3a224`). PR #106 segue open/draft sobre base antiga (`ce6bd9f`), em conflito com a `main` atual e supersedida como candidata a merge; destino é decisão do fundador.
 - PR #102 integrada por squash (`5525d02648fad5844c6ef76c50500e915b949327`); correções de contraste do tema preto, RSS `dc:creator`, documentação de deploy e validação estrutural do feed estão na `main`.
 - PR #104 fechada como substituída após conflito de merge com a integração da #102; seu escopo foi reaplicado sem perda de trabalho na PR #107.
 - PR #107 integrada por squash (`c4b9cfdf90404dd875e4dbc86d6d0cd9e343591b`): proveniência OpenAlex/Crossref, testes de regressão e classificação, ajustes de UX/SEO e template de PR. Build e metadata-contract do PR passaram; build pós-merge da `main` também passou.
