@@ -89,6 +89,13 @@ class ConfigContractTests(unittest.TestCase):
                 any("secondary_domains" in error for error in validate_config(broken)),
                 secondary,
             )
+        for secondary in ([{"not": "hashable"}], [["A"]]):
+            broken = json.loads(json.dumps(CONFIG))
+            broken["topics"][0]["secondary_domains"] = secondary
+            self.assertTrue(
+                any("secondary_domains" in error for error in validate_config(broken)),
+                secondary,
+            )
 
     def test_duplicate_normative_reference_id_is_rejected(self):
         broken = json.loads(json.dumps(CONFIG))
@@ -96,6 +103,13 @@ class ConfigContractTests(unittest.TestCase):
         self.assertTrue(
             any("duplicate normative" in error for error in validate_config(broken))
         )
+
+
+    def test_unhashable_normative_reference_id_is_rejected_without_exception(self):
+        broken = json.loads(json.dumps(CONFIG))
+        broken["normative_references"][0]["id"] = ["not", "hashable"]
+        errors = validate_config(broken)
+        self.assertTrue(any("invalid id" in error for error in errors))
 
     def test_invalid_config_is_rejected(self):
         broken = json.loads(json.dumps(CONFIG))
