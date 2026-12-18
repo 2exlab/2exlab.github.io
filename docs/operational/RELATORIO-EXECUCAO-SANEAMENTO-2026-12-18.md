@@ -12,7 +12,7 @@
 A continuação retomou o estado real após a integração da PR #105. As PRs #102 e #104 foram reconciliadas com a nova `main` por commits de merge, preservando o histórico original e sem reescrever branches. Ambas continuam em draft e não foram integradas.
 
 - **PR #105:** integrada por squash; merge commit `ce6bd9f5e4ecab50f23619919c10a9160c5d2c36`.
-- **PR #102:** branch reconciliada; CI #780 passou. Foi adicionada validação automatizada do RSS 2.0 em `scripts/check_site.py`; CI #782 estava em execução no momento da elaboração deste relatório.
+- **PR #102:** branch reconciliada; CI #780 e #782 passaram. A CI #782 validou também a checagem automatizada do RSS 2.0 em `scripts/check_site.py`.
 - **PR #104:** branch reconciliada; CI #781 passou em todos os passos do workflow Build site.
 - **Main:** build workflow e deploy workflow foram inspecionados. O deploy permanece manual por `workflow_dispatch`; nenhum deploy foi acionado.
 - **Research Engine:** configuração v4 tem 55 tópicos, quatro domínios, 30 dias de janela e limite de 15 resultados por tópico. O primeiro ciclo real de coleta não foi executado nesta sessão.
@@ -24,7 +24,7 @@ A continuação retomou o estado real após a integração da PR #105. As PRs #1
 | Frente | Estado | Evidência / resultado | Pendência |
 |---|---|---|---|
 | Contexto e governança | Parcialmente concluída | MASTER_PROMPT, AGENTS, PROJECT_CONTEXT, DECISIONS, TASKS, CHANGELOG e plano relidos na main; Issue #103 consultada. PR #105 integrada. | Reconciliar este relatório/documentação por PR draft; não fazer merge. |
-| PR #102 — contraste/RSS/deploy docs | CI anterior aprovada; nova validação pendente | HEAD `07753867b324bf30d526c7cceed3053c42c4477c`; CI #780 success. Compare main→branch: 5 arquivos alterados, sem commits pendentes da main. | CI #782; revisão visual real dos três temas; nenhum merge. |
+| PR #102 — contraste/RSS/deploy docs | CI aprovada | HEAD `07753867b324bf30d526c7cceed3053c42c4477c`; CI #780 e #782 success. Compare main→branch: 5 arquivos alterados, sem commits pendentes da main. | revisão visual real dos três temas; nenhum merge. |
 | PR #104 — pesquisa/SEO/UX | CI aprovada; revisão visual pendente | HEAD `c796c20c187bc8f4d2c803c99c7380656d5ba158`; CI #781 success. | Revisão visual de navegação, links e busca; nenhum merge. |
 | Workflow científico | Bloqueado parcialmente | Filtros atuais omitem `scripts/research_classification.py`, `tests/test_research_classification.py` e `config/research-topics.json`. Tentativa anterior de gravar arquivo de workflow retornou 403. | Permissão de workflow exigida para aplicar patch; não contornar. |
 | Fase 1 — auditoria de repositório/CI | Parcialmente concluída | Workflows build, deploy, discovery, synthesis, smoke e scientific-records lidos. Build CI executa testes offline, Astro/TypeScript, build e checker de páginas/links. | Clone/teste local não executado; package lock ausente; segurança administrativa sem acesso. |
@@ -100,7 +100,7 @@ A continuação retomou o estado real após a integração da PR #105. As PRs #1
 ## F. Site, SEO/GEO e produção
 
 - O checker do build valida páginas HTML geradas, títulos, meta description, canonical, idioma, um main, um H1, labels, alt text, links internos, sitemap e robots.
-- PR #102 acrescenta validação estrutural do RSS 2.0. A CI específica dessa alteração ainda aguardava conclusão no run #782.
+- PR #102 acrescenta validação estrutural do RSS 2.0. A CI #782 passou, incluindo a validação do RSS.
 - Tentativas de abrir as rotas públicas principais (home, RSS, sitemap, robots, llms.txt e Sobre) falharam na ferramenta HTTP; clone Git também falhou por DNS indisponível. Não há confirmação HTTP de produção nesta sessão.
 - Search Console previsto para 22/12/2026 continua pendente; não houve reenvio de sitemap.
 - GA4 permanece não instalado; PR #31 draft por decisão de privacidade.
@@ -144,7 +144,7 @@ Não é necessária autorização do fundador para microdecisões técnicas adic
 
 **Confirmado:** estado da main e das PRs #102/#104/#105; branches reconciliadas; runs #780/#781 success; estrutura dos workflows e configuração v4; ausência de `package-lock.json`; falha 403 para leitura administrativa e gravação de workflow; CI #782 iniciada.
 
-**Não confirmado:** resultado final de #782 no momento da redação; funcionamento HTTP atual do site; revisão visual real; configuração administrativa de segurança; primeiro ciclo real de coleta; Search Console atual; YouTube Studio e métricas privadas.
+**Não confirmado:** funcionamento HTTP atual do site; revisão visual real; configuração administrativa de segurança; primeiro ciclo real de coleta; Search Console atual; YouTube Studio e métricas privadas.
 
 **Não executado:** merge de #102/#104, deploy, preview público, publicação/edição YouTube, alteração administrativa, gasto, crédito, trial, transação Pix ou alteração de analytics.
 
