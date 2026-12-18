@@ -35,10 +35,10 @@ def topic_domains(topic: dict) -> list[str]:
     """Ordered domains of a topic: primary first, then secondaries."""
     domains = []
     primary = topic.get("domain")
-    if primary in DOMAINS:
+    if isinstance(primary, str) and primary in DOMAINS:
         domains.append(primary)
     for domain in topic.get("secondary_domains") or []:
-        if domain in DOMAINS and domain not in domains:
+        if isinstance(domain, str) and domain in DOMAINS and domain not in domains:
             domains.append(domain)
     return domains
 
@@ -147,9 +147,15 @@ def validate_config(config: dict) -> list[str]:
     seen_ids: set[str] = set()
     topics_by_domain = {code: 0 for code in DOMAINS}
     for topic in topics:
+        if not isinstance(topic, dict):
+            errors.append("topic entry must be an object")
+            continue
         topic_id = topic.get("id")
-        if not topic_id or topic_id in seen_ids:
-            errors.append(f"duplicate or missing topic id: {topic_id!r}")
+        if not isinstance(topic_id, str) or not topic_id.strip():
+            errors.append(f"missing or invalid topic id: {topic_id!r}")
+            continue
+        if topic_id in seen_ids:
+            errors.append(f"duplicate topic id: {topic_id!r}")
             continue
         seen_ids.add(topic_id)
         if not topic.get("label") or not topic.get("query"):
@@ -157,6 +163,7 @@ def validate_config(config: dict) -> list[str]:
         secondary = topic.get("secondary_domains") or []
         if (
             not isinstance(secondary, list)
+            or any(not isinstance(domain, str) for domain in secondary)
             or len(set(secondary)) != len(secondary)
             or any(domain not in DOMAINS for domain in secondary)
             or topic.get("domain") in secondary
@@ -180,16 +187,24 @@ def validate_config(config: dict) -> list[str]:
             errors.append(f"domain {code} has no topics")
     seen_reference_ids: set[str] = set()
     for reference in config.get("normative_references") or []:
-        ref_id = reference.get("id") or "<missing id>"
-        if ref_id in seen_reference_ids:
-            errors.append(f"duplicate normative reference id: {ref_id!r}")
-        seen_reference_ids.add(ref_id)
+        if not isinstance(reference, dict):
+            errors.append("normative reference entry must be an object")
+            continue
+        raw_ref_id = reference.get("id")
+        if not isinstance(raw_ref_id, str) or not raw_ref_id.strip():
+            ref_id = "<missing or invalid id>"
+            errors.append(f"normative reference has missing or invalid id: {raw_ref_id!r}")
+        else:
+            ref_id = raw_ref_id
+            if ref_id in seen_reference_ids:
+                errors.append(f"duplicate normative reference id: {ref_id!r}")
+            seen_reference_ids.add(ref_id)
         if reference.get("source_class") not in (SOURCE_CLASS_NORMATIVE, SOURCE_CLASS_TECHNICAL):
             errors.append(f"normative reference {ref_id} must not be classified as scholarly literature")
         url = str(reference.get("url") or "")
         if not url.startswith("https://"):
             errors.append(f"normative reference {ref_id} missing official https url")
         for domain in reference.get("domains") or []:
-            if domain not in DOMAINS:
+            if not isinstance(domain, str) or domain not in DOMAINS:
                 errors.append(f"normative reference {ref_id} has invalid domain {domain!r}")
     return errors
