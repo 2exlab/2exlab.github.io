@@ -48,7 +48,7 @@ A continuação retomou o estado real após a integração da PR #105. As PRs #1
 
 ### Runs confirmados
 
-- [Build #780](https://github.com/2exlab/2exlab.github.io/actions/runs/50214131730) — sucesso: validação de pesquisa, testes offline, setup Node, instalação, Astro/TypeScript, build e checker de páginas/links.
+- [Build #779](https://github.com/2exlab/2exlab.github.io/actions/runs/50213850897) — sucesso no push da main após o merge #105; o workflow de deploy não é acionado por push, pois aceita somente `workflow_dispatch`.\n- [Build #780](https://github.com/2exlab/2exlab.github.io/actions/runs/50214131730) — sucesso: validação de pesquisa, testes offline, setup Node, instalação, Astro/TypeScript, build e checker de páginas/links.
 - [Build #781](https://github.com/2exlab/2exlab.github.io/actions/runs/50214148523) — sucesso nos mesmos passos, incluindo compilação Python e JSON.
 - [Build #782](https://github.com/2exlab/2exlab.github.io/actions/runs/50214377590) — sucesso; o job executou todos os passos, inclusive o checker atualizado do RSS.
 
@@ -124,7 +124,7 @@ A continuação retomou o estado real após a integração da PR #105. As PRs #1
 | #53 dossiê 2e | Open, draft, base #52, mergeable false, 11.910 adições | Preservar pacote autoral; revisão científica e reconstrução sobre descoberta nova antes de qualquer integração. |
 | #75 artigo motivação acadêmica | Open, draft, mergeable false | Revisão científica/humana e rebase; manter `in-review`. |
 | #78 HyperFrames | Open, draft, mergeable false, 101 commits | Preservar como histórico; D-028 vigente não usa HyperFrames como fluxo ativo. |
-| #79–#81 Dependabot | Open, não draft, mergeable false | Revisar checks e compatibilidade individual; não fazer merge sem autorização. |
+| #79–#81 Dependabot | Open, não draft, mergeable false; cada branch está 27 commits atrás da main | Diff limitado a atualização de Actions: #79 upload-pages-artifact 3→5 (CI histórica #683 success); #80 setup-node 4→7 (CI #684 success); #81 setup-python 5→7 (CI #685 success). Checks são de heads antigos, não da base atual. Solicitar rebase/recriação do Dependabot e CI nova antes de qualquer decisão; não fazer merge sem autorização. |
 | #83 biblioteca de pacotes | Open, draft, mergeable false | Não declarar completa sem recuperar os textos originais. |
 | #86 pacote Episódio 02 | Open, draft, mergeable true | Revisão humana do pacote; não gerar/upload/publicar automaticamente. |
 | #102 | Open, draft, mergeable true | Aguardar CI #782 e revisão visual humana. |
@@ -133,7 +133,7 @@ A continuação retomou o estado real após a integração da PR #105. As PRs #1
 ## I. Bloqueios e decisões humanas realmente necessárias
 
 1. **Revisão visual de #102/#104:** conferir em navegador/dispositivo os três temas, links/nav e busca, incluindo teclado e zoom. Os cálculos de contraste e a CI não substituem essa validação.
-2. **Primeiro ciclo real de descoberta v4:** workflow manual [Discover scientific literature](https://github.com/2exlab/2exlab.github.io/actions/workflows/discover-research.yml), branch `main`, acionamento `Run workflow`. A integração disponível não oferece dispatch; nenhum ciclo real foi iniciado nesta sessão.
+2. **Primeiro ciclo real de descoberta v4:** workflow manual [Discover scientific literature](https://github.com/2exlab/2exlab.github.io/actions/workflows/discover-research.yml), branch `main`, acionamento `Run workflow`. A integração GitHub disponível nesta sessão é somente leitura para workflows e não oferece dispatch; nenhum ciclo real foi iniciado. A execução exige um clique do fundador na interface do GitHub.
 3. **Search Console:** conferir o processamento do sitemap em 22/12/2026, sem reenviar repetidamente.
 4. **YouTube Studio:** IDs/URLs dos Shorts, descrição/linha Pix, playlists, duração/legendas e verificação avançada continuam sem acesso/confirmação atual.
 5. **Permissões GitHub:** correção dos filtros do workflow científico e leitura administrativa de proteção/alertas dependem de permissões não disponíveis à integração.
