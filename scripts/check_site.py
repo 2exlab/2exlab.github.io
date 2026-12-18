@@ -153,6 +153,31 @@ def main() -> int:
                 if target_parser and fragment not in target_parser.ids:
                     errors.append(f"{page.relative_to(root.resolve())}: missing anchor #{fragment} in {target.relative_to(root.resolve())}")
 
+    rss_path = root / "rss.xml"
+    if not rss_path.is_file():
+        errors.append("dist/rss.xml: missing RSS feed")
+    else:
+        try:
+            rss = ET.parse(rss_path).getroot()
+            if rss.tag != "rss" or rss.attrib.get("version") != "2.0":
+                errors.append("dist/rss.xml: expected an RSS 2.0 root element")
+            channel = rss.find("channel")
+            if channel is None:
+                errors.append("dist/rss.xml: channel element missing")
+            else:
+                dc_namespace = {"dc": "http://purl.org/dc/elements/1.1/"}
+                for index, item in enumerate(channel.findall("item"), start=1):
+                    for field in ("title", "link", "guid", "description", "pubDate"):
+                        if not (item.findtext(field) or "").strip():
+                            errors.append(f"dist/rss.xml: item {index} missing {field}")
+                    if item.find("author") is not None:
+                        errors.append(f"dist/rss.xml: item {index} uses non-standard author element")
+                    for creator in item.findall("dc:creator", dc_namespace):
+                        if not (creator.text or "").strip():
+                            errors.append(f"dist/rss.xml: item {index} has an empty dc:creator")
+        except ET.ParseError as error:
+            errors.append(f"dist/rss.xml: invalid XML ({error})")
+
     sitemap_path = root / "sitemap.xml"
     robots_path = root / "robots.txt"
     sitemap_urls: set[str] = set()
