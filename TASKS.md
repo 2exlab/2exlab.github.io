@@ -20,7 +20,7 @@
 - [x] Testes offline de classificação/configuração/dedup e dry-run do coletor com mocks, sem tocar dados reais.
 - [x] Integrado à `main` pelo PR #98 (merge por `2exlab` em 16/12/2026 22:00 UTC; commit `6aac797`). Isso não equivale ao primeiro ciclo real de coleta (item abaixo) nem a publicação editorial.
 - [ ] Atualizar os paths de `.github/workflows/test-scientific-records.yml` para incluir `scripts/research_classification.py`, `tests/test_research_classification.py` e `config/research-topics.json` (push da integração GitHub retornou 403 para arquivo de workflow nesta PR; o workflow `build.yml` já roda todos os testes em PRs).
-- [ ] Primeiro ciclo real (merge da D-031 já concluído): de coleta com a nova configuração e reavaliação de limite (15/tópico) e janela (30 dias).
+- [x] Primeiro ciclo real executado (run #11, 18/12/2026): 654 registros na PR #52, 479 sem `provenance` antes da correção integrada pela PR #107; fila antiga bloqueada para síntese. Pendente: regenerar/auditar após a correção e reavaliar limite (15/tópico) e janela (30 dias).
 
 ### P1 — Editorial Master do YouTube v1.0 (D-030, 2026-12-16)
 - [x] Reconciliar a proposta do fundador com as decisões vigentes (frequência 1/semana + hipótese 2/semana condicionada, D-029, padrão A1+B4, linha Pix, regras de Short/upload/créditos) por delegação expressa dele, criando `docs/youtube/EDITORIAL_MASTER.md` e registrando a D-030 em branch isolada e PR draft, sem alterar PR #93 (D-028), páginas públicas, artigos ou vídeos.
@@ -57,9 +57,11 @@
 - [ ] PR #75 permanece draft editorial (artigo `in-review`, base antiga e conflitos com a `main` atual — `mergeable_state: dirty` verificado em 17/12/2026); exige revisão científica/humana e atualização de branch antes de qualquer publicação.
 - [ ] PRs #52/#53 permanecem draft: não integrar o inbox histórico; preservar dossiê/pacote autorais do #53 e reconstruir sobre descoberta nova.
 - [x] PR #101 (plano de saneamento integral) integrada à `main` por `2exlab` em 18/12/2026 01:55 UTC (commit `24bf0f4`).
-- [ ] PR #102 permanece draft (contraste do tema preto, RSS `dc:creator`, `docs/deployment.md`), com check `build` success; merge e deploy são gates separados do fundador.
-- [ ] PR #104 permanece draft (lote B de saneamento: CI/pesquisa/SEO/UX), com check `build` success verificado em 17/12/2026; merge e deploy são gates separados do fundador.
-- [ ] PR #105 permanece draft (lote C: esta reconciliação de governança), com check `build` success verificado em 17/12/2026; merge é gate separado do fundador.
+- [x] PR #105 integrada à `main` por `2exlab` em 18/12/2026 03:01 UTC (squash `ce6bd9f`).
+- [x] PR #102 integrada à `main` por `2exlab` em 18/12/2026 03:36 UTC (squash `5525d02`), após aprovação visual registrada do fundador.
+- [x] PR #104 fechada sem merge em 18/12/2026 como substituída pela PR #107 (reaplicação do lote B), integrada por `2exlab` às 03:38 UTC (squash `c4b9cfd`).
+- [x] PR #108 integrada por `2exlab` em 18/12/2026 03:40 UTC (squash `8a3a224`), registrando a conclusão das PRs de saneamento.
+- [ ] PR #106 permanece open/draft sobre base antiga (`ce6bd9f`), com conflito (`dirty`) contra a `main` atual e estado pré-#102/#107/#108: não mergear como está; destino (fechar como supersedida × extrair auditoria detalhada) é decisão do fundador. Deploy continua gate separado.
 - [ ] Issue #103 (mandato de execução continuada do Plano de Saneamento Integral) permanece aberta como registro do mandato; não autoriza merge, deploy ou publicação.
 - [ ] Gate de agendamento YouTube pendente de decisão do fundador: reconciliar `docs/youtube/EDITORIAL_MASTER.md` §12 (agendamento após aprovação do episódio, sem nova pergunta) com `docs/youtube/WORKFLOW.md` §7 (autorização explícita da versão exata, incluindo data/hora). Não alterar o procedimento por inferência.
 
@@ -180,7 +182,7 @@
 - [x] Encerrar PRs #23 e #24 como supersedidos: as regras de tendências, metadados e revisão humana já estão na `main`.
 - [x] Converter PR #31 (GA4) em draft; não integrar sem avaliação de privacidade/consentimento e autorização do fundador.
 - [ ] Executar a descoberta real corrigida pela interface do GitHub Actions; o conector não oferece `workflow_dispatch`. PR #52 (inbox de 07/12) foi convertido em draft por estar desatualizado em relação ao PR #65; PR #53 permanece draft e baseado na branch histórica do #52. Não integrar nenhum dos dois inboxes. Depois da nova descoberta, reconciliar PR #53 preservando somente dossiê/pacote autorais.
-- [ ] Manter PR #63 em draft e adiar qualquer avaliação, renderização ou upload do MP4 até nova solicitação do fundador.
+- [x] PR #63 fechada sem merge em 11/12/2026; adiar qualquer avaliação, renderização ou upload do MP4 até nova solicitação do fundador.
 
 ### P2 — Automação e distribuição
 - [ ] Mapear workflows, gatilhos, permissões, limites e riscos de custo.
@@ -326,18 +328,6 @@ Ao iniciar uma tarefa, atualize seu status com base em evidência. Ao concluir, 
 - [x] O deploy posterior da main foi executado no workflow #114, incluindo as alterações integradas após o PR #89; build e deploy concluídos com sucesso.
 - [x] Rotas verificadas ao vivo em 15/12/2026 após o deploy #114 (/llms.txt, /comece-por-aqui/, tema TDAH).
 - [ ] Revisão interativa final em navegador/dispositivo móvel; o sucesso do workflow não substitui essa verificação.
-
-
-## 2026-12-18 — Conclusão das PRs de validação visual e saneamento
-
-- [x] Receber aprovação visual do fundador para o escopo das PRs #102 e #104 (temas claro/preto/sépia, contraste, navegação, links e busca).
-- [x] Integrar PR #102 por squash: commit `5525d02648fad5844c6ef76c50500e915b949327`; build da `main` aprovado na execução [#50218464188](https://github.com/2exlab/2exlab.github.io/actions/runs/50218464188).
-- [x] Resolver o conflito surgido na PR #104 após #102, preservando a correção do tema preto e a remoção do `aria-label` redundante; PR #104 fechada como substituída, sem apagar branch/histórico.
-- [x] Reaplicar o escopo técnico da PR #104 sobre a nova `main` na PR #107; build e contrato de metadados aprovados antes do merge (runs [#50218629038](https://github.com/2exlab/2exlab.github.io/actions/runs/50218629038) e [#50218629032](https://github.com/2exlab/2exlab.github.io/actions/runs/50218629032)).
-- [x] Integrar PR #107 por squash: commit `c4b9cfdf90404dd875e4dbc86d6d0cd9e343591b`; build pós-merge da `main` aprovado na execução [#50218723988](https://github.com/2exlab/2exlab.github.io/actions/runs/50218723988).
-- [ ] Regenerar a fila de descoberta científica após a correção de proveniência estar na `main`; a fotografia antiga da PR #52 contém 479 registros sem proveniência e não deve alimentar sínteses editoriais.
-- [ ] Resolver o bloqueio de permissão para os paths de `.github/workflows/test-scientific-records.yml`; não contornar o 403 nem alterar permissões sem autorização.
-- [ ] Executar deploy manual somente após autorização específica e validar o site publicado. Nenhum deploy foi executado nesta etapa.
 
 
 ## 2026-12-18 — Conclusão das PRs de validação visual e saneamento

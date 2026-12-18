@@ -7,6 +7,8 @@
 **Responsável estratégico pela avaliação final:** ChatGPT estrategista do 2ex-lab  
 **Objetivo:** eliminar o máximo possível de pendências técnicas, editoriais, científicas, operacionais e de distribuição, com investimento financeiro zero e mínima intervenção do fundador.
 
+> **Status em 18/12/2026:** fotografia do plano na data-base. Parte foi executada e integrada (#105/#102/#107/#108); ver `docs/operational/RELATORIO-EXECUCAO-SANEAMENTO-2026-12-18.md`, TASKS.md e Issue #103 para o estado atual. Caixas desmarcadas abaixo não significam, por si só, que nada foi feito.
+
 ---
 
 ## 1. Mandato de execução

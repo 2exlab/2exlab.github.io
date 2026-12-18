@@ -500,10 +500,10 @@ A biblioteca de recursos pode reunir funções de acessibilidade documentadas of
 Referências operacionais: docs/distribution-measurement.md, docs/reader-privacy-and-participation.md e docs/monetization.md.
 
 
-## 22. OPERAÇÃO EXCLUSIVA DO YOUTUBE — D-028
+## 21. OPERAÇÃO EXCLUSIVA DO YOUTUBE — D-028
 
 A documentação operacional exclusiva do canal está em docs/youtube/. Para qualquer tarefa audiovisual, consultar README.md, EDITORIAL_RULES.md, WORKFLOW.md e PLAYLISTS.md, sempre alinhados à D-028. Fluxo verificado: pauta e pacote/dossiê com fontes verificadas (artigo opcional) → produção no padrão A1+B4 (fundo preto, "2ex-lab" e título no topo, 2560×1440, legendas SRT separadas revisadas, pronúncia "two ex lab", áudio em torno de -14 LUFS, abaixo de 15 minutos) + 1 Short derivado → revisão humana integral → upload inicial Privado pelo YouTube Studio → conferência → publicação/agendamento somente com autorização explícita do fundador para a versão exata. O vidIQ apoia pesquisa, SEO, títulos, metadados e analytics; upload/publicação pelo vidIQ não está comprovado. NotebookLM/Gemini Notebook é apoio opcional; BiepBop é experimental. Playlists verificadas em 14/12/2026: Descobertas científicas (https://www.youtube.com/playlist?list=PLEEzynsBjVkg), Tecnologia que inclui (https://www.youtube.com/playlist?list=PLYcNs-mVkMqU) e O QUE É? — Glossário 2e & Neurodiversidade (https://www.youtube.com/playlist?list=PLAru4_QDo1j4, pública e vazia, estreia prevista para jan/2027). A verificação avançada do YouTube está pendente e bloqueia comentário fixado, links clicáveis e vídeo relacionado do Short. D-028 prevalece sobre a D-021 e sobre as partes revogadas da D-025.
-# 21. POSICIONAMENTO PROFISSIONAL DO FUNDADOR — SISTEMAS, UX E NEURODIVERSIDADE (D-029)
+## 22. POSICIONAMENTO PROFISSIONAL DO FUNDADOR — SISTEMAS, UX E NEURODIVERSIDADE (D-029)
 
 O fundador é Gestor de Sistemas e UX Sênior. Essa experiência profissional real é a perspectiva transversal de todo o editorial, organizada em quatro dimensões: ciência e neurodiversidade; UX, sistemas e design universal; tecnologia que inclui; experiência humana e sistemas. Pergunta orientadora, quando pertinente: "O sistema foi projetado considerando a variabilidade humana ou espera que todas as pessoas se adaptem a ele?" Não forçar análise de UX onde ela não agregue valor.
 
@@ -511,7 +511,7 @@ Distinguir sempre evidência científica, análise profissional, experiência vi
 
 Documento canônico: `docs/founder-professional-positioning.md`.
 
-# 23. ARQUITETURA RESEARCH-FIRST — D-031
+## 23. ARQUITETURA RESEARCH-FIRST — D-031
 
 O motor de pesquisa científica e tecnológica é o núcleo central do 2ex-lab. Hierarquia institucional: Research Engine → dossiês científicos e técnicos → blog como biblioteca central → YouTube como distribuição audiovisual (D-030) → outros canais complementares, sem esteiras independentes. O YouTube não determina o que o laboratório pesquisa; seu calendário não limita o blog; artigo não é requisito para vídeo e vídeo não é requisito para artigo. A pauta nasce da investigação.
 
