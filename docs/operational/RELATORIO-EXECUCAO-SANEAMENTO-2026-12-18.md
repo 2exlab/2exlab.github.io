@@ -13,9 +13,9 @@ A continuação retomou o estado real após a integração da PR #105. As PRs #1
 
 - **PR #105:** integrada por squash; merge commit `ce6bd9f5e4ecab50f23619919c10a9160c5d2c36`.
 - **PR #102:** branch reconciliada; CI #780 e #782 passaram. A CI #782 validou também a checagem automatizada do RSS 2.0 em `scripts/check_site.py`.
-- **PR #104:** branch reconciliada; CI #781 passou em todos os passos do workflow Build site.
+- **PR #104:** branch reconciliada e posteriormente corrigida para preservar proveniência OpenAlex/Crossref; HEAD `42fd8d359a79790dd87aed5913efd602ee3e0a7c`; CI #793 (Build site) e #114 (metadata-contract) passaram em todos os passos.
 - **Main:** build workflow e deploy workflow foram inspecionados. O deploy permanece manual por `workflow_dispatch`; nenhum deploy foi acionado.
-- **Research Engine:** configuração v4 tem 55 tópicos, quatro domínios, 30 dias de janela e limite de 15 resultados por tópico. O primeiro ciclo real de coleta não foi executado nesta sessão.
+- **Research Engine:** configuração v4 tem 55 tópicos, quatro domínios, 30 dias de janela e limite de 15 resultados por tópico. O primeiro ciclo real foi executado com sucesso no run #11; a auditoria dos 654 registros encontrou 479 sem `provenance`. A correção foi adicionada à PR #104 e passou nos CI #793 e #114; a PR #52 permanece bloqueada para síntese até regeneração dos dados após a integração da correção.
 - **Acesso/validação:** não foi possível acessar o site público por HTTP pelas ferramentas disponíveis; clone local falhou por indisponibilidade de resolução DNS; YouTube Studio e Search Console não foram acessados.
 - **Gates:** nenhum merge de #102/#104, deploy, preview público, publicação, edição YouTube, mudança administrativa, gasto, trial, crédito ou transação financeira.
 
@@ -29,7 +29,7 @@ A continuação retomou o estado real após a integração da PR #105. As PRs #1
 | Workflow científico | Bloqueado parcialmente | Filtros atuais omitem `scripts/research_classification.py`, `tests/test_research_classification.py` e `config/research-topics.json`. Tentativa anterior de gravar arquivo de workflow retornou 403. | Permissão de workflow exigida para aplicar patch; não contornar. |
 | Fase 1 — auditoria de repositório/CI | Parcialmente concluída | Workflows build, deploy, discovery, synthesis, smoke e scientific-records lidos. Build CI executa testes offline, Astro/TypeScript, build e checker de páginas/links. | Clone/teste local não executado; package lock ausente; segurança administrativa sem acesso. |
 | Fase 2 — UX/acessibilidade | Parcialmente concluída | CSS e semântica das PRs revisados. Contrastes calculados com os tokens de tema. | Inspeção interativa em navegador/dispositivo, zoom 200% e navegação por teclado não executadas. |
-| Fase 3 — Research Engine | Parcialmente concluída | Config v4: 55 tópicos; A/B/C/D; 30 dias; 15 resultados/tópico; OpenAlex e Crossref em 55 tópicos; PubMed em 28; Europe PMC em 29; 5 referências normativas. | Primeiro ciclo real de descoberta v4 e smoke test não executados. |
+| Fase 3 — Research Engine | Parcialmente concluída | Config v4: 55 tópicos; A/B/C/D; 30 dias; 15 resultados/tópico; OpenAlex e Crossref em 55 tópicos; PubMed em 28; Europe PMC em 29; 5 referências normativas. Run #11 concluído com sucesso: 654 registros. | 479 registros sem proveniência; PR #104 corrige o coletor e passou CI, mas #52 precisa ser regenerada após integração autorizada. |
 | Fase 4 — SEO/GEO | Parcialmente concluída | Build checker valida HTML, links internos, metadados, canonical, sitemap e robots; schemas revisados no diff #104. | Rotas HTTP em produção, Search Console, processamento do sitemap e OG image não confirmados. |
 | Fase 5 — YouTube | Não revalidada nesta sessão | Estado histórico de 17/12 permanece registrado em TASKS/PROJECT_CONTEXT. | Studio, Shorts, descrições, playlists e analytics não foram reabertos; não editar. |
 | Fase 6 — governança | Parcialmente concluída | PR #105 integrada; #102/#104 reconciliadas; fila de PRs abertas conferida. | Documentação atualizada nesta PR draft; não integrar sem autorização. |
@@ -94,7 +94,7 @@ A continuação retomou o estado real após a integração da PR #105. As PRs #1
 - OpenAlex/Crossref declarados em todos os 55 tópicos; PubMed em 28; Europe PMC em 29; os provedores biomédicos permanecem restritos a tópicos que tocam o domínio A.
 - Cinco referenciais normativos/técnicos separados da literatura empírica.
 - PR #104 endurece `validate_config` e inclui testes de regressão para limites, `secondary_domains` inválido/duplicado e IDs normativos duplicados/malformados.
-- CI #781 passou; não houve ciclo real de coleta v4 nem smoke test nesta sessão.
+- O ciclo real v4 foi executado no run #11, com 654 registros e `source_warnings: []`. Auditoria: 479 registros OpenAlex/Crossref sem `provenance`; sem abstracts/texto integral, identificadores duplicados ou datas futuras salvas. A PR #104 corrige a proveniência e passou CI #793/#114; o inbox atual #52 continua bloqueado até regeneração após integração autorizada.
 - D-014 permanece: apenas metadados, links e direitos/licenças verificados; sem copiar abstracts ou textos integrais de terceiros.
 - A coleta prepara inbox para revisão; não publica conteúdo.
 
@@ -111,8 +111,8 @@ A continuação retomou o estado real após a integração da PR #105. As PRs #1
 
 - Nenhum acesso ao YouTube Studio nesta sessão; nenhum vídeo, Short, playlist, descrição, comentário ou metadado foi editado.
 - Estado público histórico de 17/12 permanece como fotografia: vídeos IA e Autismo/TDAH públicos e listados; três playlists públicas; Shorts sem IDs/URLs confirmados; O QUE É? vazia.
-- PR #83 permanece draft porque os textos originais dos pacotes de áudio não foram recuperados.
-- PR #86 permanece draft e depende de revisão humana do pacote editorial.
+- PR #83 permanece draft: textos literais dos pacotes não recuperados; comentário de revisão sinaliza que o rótulo “Personalizar o Resumo em Áudio” não foi confirmado como título de pacote. Não substituir por “Paradoxo da Aprendizagem” por inferência.
+- PR #86 permanece draft: conferência do artigo primário confirmou os números centrais, mas foram registrados pontos de revisão sobre validade/consistência das escalas, comparações múltiplas e divergência do fluxo D-028 (NotebookLM/vidIQ versus produção A1+B4/YouTube Studio).
 - Pix não alterado nem testado financeiramente. PR #102 altera somente contraste do botão e não o payload/chave/QR.
 - Nenhum gasto, trial, assinatura, crédito vidIQ ou consumo de serviço pago.
 
@@ -121,20 +121,20 @@ A continuação retomou o estado real após a integração da PR #105. As PRs #1
 | PR | Estado verificado | Recomendação / gate |
 |---|---|---|
 | #31 GA4 | Open, draft | Manter bloqueada por privacidade/consentimento. |
-| #52 inbox | Open, draft, base antiga, mergeable false | Não integrar inbox histórico; executar descoberta nova antes de reconciliar. |
+| #52 inbox | Open, draft, mergeable true; HEAD `a203b89` | Run #11 atualizou o inbox com 654 registros; 479 estão sem `provenance`. Build do PR está `action_required` sem jobs. Não usar para síntese; aguardar correção do coletor chegar à main e regenerar a fila. |
 | #53 dossiê 2e | Open, draft, base #52, mergeable false, 11.910 adições | Preservar pacote autoral; revisão científica e reconstrução sobre descoberta nova antes de qualquer integração. |
 | #75 artigo motivação acadêmica | Open, draft, mergeable false | Revisão científica/humana e rebase; manter `in-review`. |
 | #78 HyperFrames | Open, draft, mergeable false, 101 commits | Preservar como histórico; D-028 vigente não usa HyperFrames como fluxo ativo. |
-| #79–#81 Dependabot | Open, não draft, mergeable false; cada branch está 27 commits atrás da main | Diff limitado a atualização de Actions: #79 upload-pages-artifact 3→5 (CI histórica #683 success); #80 setup-node 4→7 (CI #684 success); #81 setup-python 5→7 (CI #685 success). Checks são de heads antigos, não da base atual. Solicitar rebase/recriação do Dependabot e CI nova antes de qualquer decisão; não fazer merge sem autorização. |
+| #79–#81 Dependabot | Open, draft; branches rebased sobre main, ahead 1/behind 0 | #79 upload-pages-artifact 3→4, CI #790 success; ação v4 exclui dotfiles por padrão e o deploy não foi testado. #80 setup-node 4→7, Node 22, CI #788 success no build. #81 setup-python 5→7, Python 3.12, CI #789 build success, mas os workflows alterados não executaram a nova action. Revisão individual registrada nos PRs; sem merge. |
 | #83 biblioteca de pacotes | Open, draft, mergeable false | Não declarar completa sem recuperar os textos originais. |
 | #86 pacote Episódio 02 | Open, draft, mergeable true | Revisão humana do pacote; não gerar/upload/publicar automaticamente. |
-| #102 | Open, draft, mergeable true | Aguardar CI #782 e revisão visual humana. |
-| #104 | Open, draft, mergeable true | Aguardar revisão visual humana. |
+| #102 | Open, draft, mergeable true; HEAD `07753867` | CI #782 success; inspeção visual dos temas claro/preto/sépia ainda pendente. |
+| #104 | Open, draft, mergeable true; HEAD `42fd8d35` | CI #793 e #114 success, incluindo correção de proveniência; revisão visual de links/nav/busca ainda pendente. |
 
 ## I. Bloqueios e decisões humanas realmente necessárias
 
 1. **Revisão visual de #102/#104:** conferir em navegador/dispositivo os três temas, links/nav e busca, incluindo teclado e zoom. Os cálculos de contraste e a CI não substituem essa validação.
-2. **Primeiro ciclo real de descoberta v4:** workflow manual [Discover scientific literature](https://github.com/2exlab/2exlab.github.io/actions/workflows/discover-research.yml), branch `main`, acionamento `Run workflow`. A integração GitHub disponível nesta sessão é somente leitura para workflows e não oferece dispatch; nenhum ciclo real foi iniciado. A execução exige um clique do fundador na interface do GitHub.
+2. **Regeneração da fila após correção de proveniência:** o primeiro ciclo real já foi executado no [run #11](https://github.com/2exlab/2exlab.github.io/actions/runs/50216118953). A PR #104 contém a correção do coletor e passou CI; após integração autorizada, executar novamente o workflow para substituir/atualizar o inbox #52. Não usar os 479 registros sem proveniência.
 3. **Search Console:** conferir o processamento do sitemap em 22/12/2026, sem reenviar repetidamente.
 4. **YouTube Studio:** IDs/URLs dos Shorts, descrição/linha Pix, playlists, duração/legendas e verificação avançada continuam sem acesso/confirmação atual.
 5. **Permissões GitHub:** correção dos filtros do workflow científico e leitura administrativa de proteção/alertas dependem de permissões não disponíveis à integração.
@@ -143,12 +143,52 @@ Não é necessária autorização do fundador para microdecisões técnicas adic
 
 ## J. Declaração de integridade
 
-**Confirmado:** estado da main e das PRs #102/#104/#105; branches reconciliadas; runs #780/#781 success; estrutura dos workflows e configuração v4; ausência de `package-lock.json`; falha 403 para leitura administrativa e gravação de workflow; CI #782 success.
+**Confirmado:** estado da main e das PRs #102/#104/#105; primeiro ciclo real run #11 success; auditoria dos 654 registros; correção de proveniência na PR #104 com CI #793/#114 success; Dependabot #79–#81 rebased com CI #788–#790; ausência de `package-lock.json`; falha 403 para leitura administrativa e gravação de workflow; CI #782 success.
 
-**Não confirmado:** funcionamento HTTP atual do site; revisão visual real; configuração administrativa de segurança; primeiro ciclo real de coleta; Search Console atual; YouTube Studio e métricas privadas.
+**Não confirmado:** funcionamento HTTP atual do site; revisão visual real; configuração administrativa de segurança; Search Console atual; YouTube Studio e métricas privadas; validação de deploy para upload-pages-artifact v4.
 
 **Não executado:** merge de #102/#104, deploy, preview público, publicação/edição YouTube, alteração administrativa, gasto, crédito, trial, transação Pix ou alteração de analytics.
 
 **Limitação de execução local:** clone Git falhou porque o ambiente não conseguiu resolver `github.com`; portanto, não houve execução local. Os testes citados são exclusivamente os resultados de GitHub Actions indicados.
 
 **Conclusão:** o saneamento técnico/documental avançou com branches reconciliadas e CI aprovada, mas o plano integral não pode ser declarado concluído enquanto persistirem os gates humanos, o workflow científico bloqueado, a ausência do primeiro ciclo real de coleta e as verificações externas inacessíveis.
+
+## K. Auditoria complementar e continuação executada em 18/12/2026
+
+### Primeiro ciclo real de descoberta — run #11
+
+- Acionado manualmente em `main` por `2exlab`; commit `ce6bd9f5e4ecab50f23619919c10a9160c5d2c36`; workflow [run #11](https://github.com/2exlab/2exlab.github.io/actions/runs/50216118953) concluído com sucesso.
+- Configuração v4: 55 tópicos, janela de 30 dias, limite de 15 por tópico.
+- Resultado: 654 registros; 485 retornados por OpenAlex, 70 por PubMed e 136 por Europe PMC; 5 correspondências enriquecidas pelo Crossref; 797 resultados só-Crossref descartados; 5 datas futuras descartadas; `source_warnings: []`.
+- Auditoria do JSON (1.231.949 caracteres): títulos e URLs de destino presentes; nenhum DOI, PMID, PMCID ou OpenAlex ID duplicado; nenhuma data futura salva; nenhum campo de abstract/full text; nenhuma licença declarada sem verificação; todos os registros com `editorial_status: discovered`.
+- **Falha material:** 479 registros (474 OpenAlex e 5 Crossref+OpenAlex) sem `provenance`. Os 175 registros com proveniência vêm de PubMed/Europe PMC. Em 169 registros o sinal de retratação está ausente; ausência não confirma ausência de retratação.
+- A PR #52 foi atualizada pelo workflow, mas o build associado ficou `action_required`, sem jobs executados. O inbox permanece em revisão e não pode alimentar síntese editorial até a correção chegar à `main` e a fila ser regenerada.
+
+### Correção de proveniência — PR #104
+
+- A PR #104 passou a registrar provedor, consulta, URL da requisição e `retrieved_at` para OpenAlex e Crossref, mesclando fontes/proveniência sem duplicação quando um registro já existe.
+- Testes de regressão adicionados em `tests/test_research_adapters.py`.
+- HEAD atual: `42fd8d359a79790dd87aed5913efd602ee3e0a7c`.
+- [Build #793](https://github.com/2exlab/2exlab.github.io/actions/runs/50216883048) e [metadata-contract #114](https://github.com/2exlab/2exlab.github.io/actions/runs/50216883378) concluídos com sucesso. A PR continua draft; a revisão visual de links/nav/busca segue pendente. Nenhum merge.
+
+### Dependabot #79–#81
+
+- Os três branches foram atualizados sobre `main` após comentários `@dependabot rebase`; todos estão ahead 1/behind 0.
+- #79: `actions/upload-pages-artifact` 3→4; [Build #790](https://github.com/2exlab/2exlab.github.io/actions/runs/50216479610) success. A v4 exclui arquivos ocultos por padrão; raiz e `public/` não contêm dotfiles, mas o artefato de deploy não foi testado.
+- #80: `actions/setup-node` 4→7, Node 22; [Build #788](https://github.com/2exlab/2exlab.github.io/actions/runs/50216440178) success com a nova action no workflow de build.
+- #81: `actions/setup-python` 5→7, Python 3.12; [Build #789](https://github.com/2exlab/2exlab.github.io/actions/runs/50216461416) success, mas o workflow de build não executou a nova action nos dois workflows alterados.
+- Recomendações individuais registradas em cada PR. Nenhuma integração foi feita.
+
+### Revisões documentais/editoriais de PRs antigas
+
+- **PR #83:** comentário registra que o rótulo “Personalizar o Resumo em Áudio” não foi confirmado como título de pacote nas conversas recuperadas. Os textos literais originais dos pacotes continuam ausentes; não reconstruir nem substituir por “Paradoxo da Aprendizagem” sem fonte.
+- **PR #86:** o artigo primário foi conferido. Os números centrais e a interação em registro sensorial estão alinhados, mas o comentário de revisão pede explicitar limitações psicométricas (HSPS adaptada para relato parental; validade não reavaliada; consistência interna do SP2 não calculada; ausência de correção para comparações múltiplas). Também foi apontada divergência entre o pacote de 14/12 e a D-028 vigente: NotebookLM/Gemini Notebook é apoio opcional, padrão de produção A1+B4 e upload Privado pelo YouTube Studio; vidIQ não realiza upload. O PR permanece draft e sem produção.
+
+### Situação de fechamento
+
+- PR #102 e #104 continuam draft e não integradas; revisão visual humana continua gate.
+- PR #52 permanece draft, com 654 registros e 479 sem proveniência; aguarda correção integrada e nova execução.
+- PR #79–#81 permanecem sem merge, apesar da atualização de branches e dos checks registrados.
+- PR #83 e #86 continuam sujeitos às revisões documentais/editoriais acima.
+- Nenhum deploy, preview público, publicação/edição YouTube, alteração administrativa, GA4/Pix, gasto, trial ou crédito foi executado.
+- A revisão de segurança administrativa, o teste visual interativo, Search Console (22/12/2026) e YouTube Studio permanecem pendentes.
