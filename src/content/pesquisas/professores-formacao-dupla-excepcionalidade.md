@@ -1,6 +1,14 @@
 ---
 title: "Professores e dupla excepcionalidade: formação para reconhecer potencial e necessidades"
 description: "Uma revisão sistemática de 20 estudos examina desafios docentes, formação profissional e apoio a estudantes com dupla excepcionalidade."
+resumoSimples:
+  pontos:
+    - "Uma revisão sistemática de 2026 reuniu 20 estudos sobre professores de estudantes com dupla excepcionalidade (2e), que combinam altas habilidades com uma deficiência, transtorno do neurodesenvolvimento ou dificuldade de aprendizagem."
+    - "Os estudos apontam conhecimento limitado dos professores sobre dupla excepcionalidade e necessidade de formação profissional específica."
+    - "Também apareceu uma tendência: alguns professores concentram a atenção nas dificuldades do estudante e relutam em encaminhá-lo para oportunidades voltadas a altas habilidades."
+    - "Reconhecer os dois lados é difícil porque a escola costuma separar as categorias: quem é visto pela dificuldade pode perder o aprofundamento, e quem é visto como muito capaz pode ter o apoio minimizado."
+    - "A formação docente pode ajudar a reconhecer forças e necessidades ao mesmo tempo, manter o desafio intelectual e oferecer apoios, sem reduzir expectativas. Observar e registrar padrões é papel do professor; diagnosticar condições clínicas, não."
+  limites: "Os 20 estudos têm métodos, contextos e definições diferentes, então a revisão não prova que uma formação específica produza determinado resultado em todas as escolas. Ainda faltam estudos que avaliem programas de formação e representem melhor diferentes países e sistemas educacionais. Este resumo não substitui avaliação profissional."
 pubDate: 2026-11-28
 authors:
   - "Equipe editorial 2ex-lab"

@@ -1,6 +1,14 @@
 ---
 title: "Como são as experiências escolares de estudantes com dupla excepcionalidade?"
 description: "Revisão da pesquisa sobre barreiras escolares e fatores que favorecem aprendizagem, pertencimento e desenvolvimento de estudantes 2e."
+resumoSimples:
+  pontos:
+    - "Um estudante 2e pode ser visto só pela dificuldade, e o potencial passa despercebido; ou só pela habilidade, e presume-se que ele não precisa de apoio."
+    - "Uma revisão de 2025 reuniu 19 estudos publicados entre 2000 e 2022 e encontrou tendência de experiências escolares negativas, ligadas a foco na deficiência, pouco acesso a serviços e programas pouco flexíveis."
+    - "Fatores ligados a experiências mais positivas apareceram em seis dos estudos revisados: programas que consideram os dois lados, abordagem baseada em forças, escolha, flexibilidade e ambiente escolar seguro."
+    - "Inclusão não é só adaptação nem só atividade avançada: é combinar apoio às barreiras com desafio, aprofundamento, escolha e participação."
+    - "Adaptar não precisa baixar o nível do conteúdo: dá para apoiar a organização da tarefa e manter o tema avançado."
+  limites: "As revisões juntam estudos com definições, idades e contextos escolares diferentes, e as associações encontradas não provam que uma prática funcione para todos os estudantes 2e. Faltam estudos mais robustos sobre resultados de longo prazo."
 pubDate: 2026-11-28
 authors:
   - "Equipe editorial 2ex-lab"

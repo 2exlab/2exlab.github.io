@@ -1,6 +1,14 @@
 ---
 title: "Identificação da dupla excepcionalidade: por que uma medida isolada não basta"
 description: "O que revisões recentes mostram sobre avaliação, mascaramento, múltiplas fontes de informação e limites dos critérios de identificação 2e."
+resumoSimples:
+  pontos:
+    - "Não existe um teste único que identifique todas as formas de dupla excepcionalidade."
+    - "Se a avaliação olha só as dificuldades, o potencial passa despercebido; se olha só os pontos fortes, a necessidade de apoio fica sem resposta."
+    - "Numa revisão sistemática de 2026, 60% dos estudos analisados discutiam o mascaramento, mas só 7% descreviam como a identificação levava esse efeito em conta; apenas 15% dos estudos investigavam intervenções."
+    - "Uma pontuação global pode misturar áreas muito diferentes e esconder forças e dificuldades específicas. Ela não deve virar conclusão sozinha."
+    - "Uma avaliação cuidadosa combina história de aprendizagem, habilidades específicas, investigação das dificuldades, observações em vários contextos e relatos de estudante, família e professores."
+  limites: "Os estudos variam em definições, instrumentos, idades e sistemas educacionais, e parte da literatura descreve procedimentos de identificação sem testar sua validade. Este resumo não substitui avaliação profissional."
 pubDate: 2026-11-28
 authors:
   - "Equipe editorial 2ex-lab"

@@ -1,6 +1,14 @@
 ---
 title: "Altas habilidades e TDAH: estudo investiga como crianças processam estímulos sensoriais"
 description: "Pesquisa com 209 crianças encontrou padrões distintos de sensibilidade e processamento sensorial, mas os resultados dependem de relatos parentais."
+resumoSimples:
+  pontos:
+    - "Um estudo de 2026, feito em Quebec, no Canadá, comparou 209 crianças de 6 a 16 anos: 50 só com altas habilidades, 61 só com TDAH, 52 com os dois e 46 sem nenhuma das duas condições."
+    - "Altas habilidades apareceram associadas a pontuações maiores de sensibilidade, numa subamostra de 90 responsáveis que responderam a essa escala. Isso não significa que toda criança com altas habilidades seja altamente sensível."
+    - "O TDAH apareceu associado a diferenças em várias dimensões do processamento sensorial, como sons, imagens, tato, movimento, busca e evitação de estímulos, segundo relatos dos pais de 159 responsáveis."
+    - "A combinação dos dois apareceu numa dimensão específica, o registro sensorial: pontuação menor, o que sugere perceber estímulos do ambiente com maior facilidade e talvez ter mais dificuldade para filtrá-los. Foi uma dimensão, não todas, e o estudo não demonstra sobrecarga sensorial em todas essas crianças."
+    - "Pontuação em questionário não determina necessidade de terapia. Decisões de apoio devem considerar a experiência da própria criança e o contexto."
+  limites: "É um estudo transversal e correlacional, baseado só em relatos de pais, em famílias com escolaridade e renda acima da média canadense, sem correção para comparações múltiplas e excluindo crianças autistas; ele não demonstra causa nem eficácia de intervenções. Este resumo não substitui avaliação profissional."
 pubDate: 2026-12-11
 authors:
   - "2ex-lab"

@@ -1,6 +1,14 @@
 ---
 title: "Funções executivas no autismo e no TDAH: o que a pesquisa mostra"
 description: "Entenda planejamento, memória de trabalho, flexibilidade e autorregulação no autismo e no TDAH, sem reduzir pessoas a um perfil único."
+resumoSimples:
+  pontos:
+    - "Funções executivas são processos como começar uma tarefa, manter informações em mente, planejar etapas, mudar de estratégia e acompanhar o próprio progresso."
+    - "Elas não são uma medida única de inteligência, esforço ou caráter: dificuldade para começar, planejar ou concluir uma atividade não significa falta de interesse."
+    - "No autismo e no TDAH, os grupos têm, em média, desempenho menor em algumas medidas — mas os resultados variam muito entre pessoas, tarefas, idades e contextos."
+    - "Numa meta-análise de estudos que compararam diretamente os dois grupos (58 artigos identificados), não apareceram diferenças consistentes nas medidas executivas: esses testes, sozinhos, não servem para distinguir autismo de TDAH."
+    - "Apoios simples podem reduzir barreiras: dividir instruções em etapas visíveis, registrar prazos, começar por uma ação pequena e planejar pausas. O que ajuda uma pessoa pode distrair outra."
+  limites: "Muitos estudos não consideram bem a coexistência de autismo e TDAH nem a diversidade dos participantes, e não existe um perfil executivo universal nem um teste único de identificação. Este resumo não substitui avaliação profissional."
 pubDate: 2026-11-28
 authors:
   - "Equipe editorial 2ex-lab"

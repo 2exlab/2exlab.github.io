@@ -1,6 +1,14 @@
 ---
 title: "Autodiagnóstico nas redes: como separar identificação, experiência pessoal e evidência científica"
 description: "Pesquisas sobre TikTok, identificação tardia e dupla excepcionalidade mostram por que relatos online podem acolher, mas não substituem avaliação cuidadosa."
+resumoSimples:
+  pontos:
+    - "Conteúdo nas redes pode ajudar alguém a encontrar linguagem, reconhecimento e comunidade, e a formular perguntas. Mas relato pessoal não é instrumento diagnóstico: o que vale para uma pessoa não conclui o caso de outra."
+    - "Um estudo analisou 150 vídeos populares do TikTok sobre autismo na vida adulta, escolhidos por hashtags e alto engajamento: pelos critérios do estudo, 46% foram classificados como enganosos, 55% como relatos pessoais e 6% como clinicamente precisos. Essas categorias não devem ser somadas como se fossem excludentes."
+    - "Um estudo qualitativo com 225 publicações sobre identificação tardia de neurodivergência encontrou luto, alívio, crença e esgotamento convivendo. Ele descreve experiências relatadas; não conta quantas pessoas sentem cada coisa nem valida clinicamente autodiagnósticos."
+    - "Na dupla excepcionalidade, habilidades e dificuldades podem se mascarar. Numa revisão de 2026, 60% dos estudos analisados discutiam esse mascaramento, mas só 7% descreviam como a identificação levava isso em conta. Esses percentuais são dos estudos, não das pessoas 2e."
+    - "Comportamento isolado não fecha diagnóstico. O significado depende do conjunto de características, da trajetória, do contexto, da persistência e do impacto na vida cotidiana."
+  limites: "Os estudos usaram amostras de vídeos com alto engajamento e publicações públicas, com métodos diferentes; eles não estimam quantas pessoas se autodiagnosticam, não generalizam para toda a população brasileira e não demonstram que redes sociais causem diagnósticos incorretos. Este resumo não substitui avaliação profissional."
 pubDate: 2026-11-30
 updatedDate: 2026-11-30
 authors:

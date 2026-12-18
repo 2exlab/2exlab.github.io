@@ -1,6 +1,14 @@
 ---
 title: "Dupla excepcionalidade: conceitos, perfis e mascaramento cognitivo"
 description: "Uma introdução aos conceitos de dupla excepcionalidade, aos perfis discrepantes e ao que revisões científicas revelam sobre mascaramento cognitivo."
+resumoSimples:
+  pontos:
+    - "Dupla excepcionalidade (2e) é quando altas habilidades coexistem com uma deficiência ou condição que afeta a aprendizagem. Não é um diagnóstico clínico único, e os perfis variam muito de pessoa para pessoa."
+    - "Habilidade alta não apaga a necessidade de apoio. E uma dificuldade não apaga o talento."
+    - "No mascaramento, um lado pode esconder o outro: a habilidade compensa a dificuldade, ou a dificuldade reduz o desempenho e esconde a habilidade. Isso não deve ser presumido em toda pessoa 2e."
+    - "Numa revisão de 2026, 60% dos estudos analisados discutiam o mascaramento, mas só 7% desses estudos descreviam como a identificação levava esse efeito em conta."
+    - "Uma pontuação global, como um QI total, pode não mostrar o perfil completo. A identificação precisa olhar habilidades e necessidades juntas, com várias fontes de informação."
+  limites: "As fontes são revisões e uma meta-análise, com definições e métodos diferentes entre os estudos; os números descrevem os estudos incluídos, não a frequência de 2e na população. Ainda há poucos estudos testando intervenções. Este resumo não substitui avaliação profissional."
 pubDate: 2026-11-28
 updatedDate: 2026-11-28
 authors:

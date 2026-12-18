@@ -1,6 +1,14 @@
 ---
 title: "Adultos autistas com altas habilidades revisitam a escola: barreiras e apoios em estudo qualitativo"
 description: "Entrevistas com 17 adultos autistas com altas habilidades identificaram obstáculos à identificação e ao desenvolvimento de talentos, além de fatores de apoio e pertencimento."
+resumoSimples:
+  pontos:
+    - "Um estudo qualitativo de 2026 entrevistou 17 adultos autistas com altas habilidades, da Austrália, dos Estados Unidos e do Canadá, sobre a época da escola."
+    - "Vários relataram identificação tardia: o autismo, as altas habilidades ou os dois só foram reconhecidos depois da vida escolar."
+    - "Entre as barreiras citadas estão pouco desafio nas aulas, apoio só nas dificuldades sem desenvolver talentos, ruído e sobrecarga sensorial, bullying e dificuldade de pertencimento."
+    - "O que ajudou: aprender no próprio ritmo seguindo interesses, professores e mentores que reconheciam habilidades e necessidades, autoconhecimento e grupos de interesse onde podiam pertencer."
+    - "Bom desempenho em algumas áreas não significa ausência de necessidade de apoio: dificuldades de organização e sensoriais coexistiam com capacidade intelectual elevada."
+  limites: "São relatos de memória de 17 pessoas, maioria mulheres, de três países; o estudo não mede a frequência dessas experiências nem testa se alguma estratégia funciona. Os resultados não se transferem automaticamente para escolas brasileiras."
 pubDate: 2026-12-11
 authors:
   - "2ex-lab"

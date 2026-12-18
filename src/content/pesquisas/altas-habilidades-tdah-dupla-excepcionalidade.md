@@ -1,6 +1,14 @@
 ---
 title: "Altas habilidades e TDAH: compreendendo a dupla excepcionalidade"
 description: "O que revisões científicas revelam sobre a coexistência de altas habilidades e TDAH, identificação, experiências socioemocionais e apoio educacional."
+resumoSimples:
+  pontos:
+    - "Altas habilidades não excluem TDAH, e o TDAH não elimina potencial elevado. Os dois podem estar presentes na mesma pessoa."
+    - "O perfil pode ser desigual: raciocínio avançado em alguns assuntos e, ao mesmo tempo, dificuldade para organizar tarefas, cumprir prazos ou manter a atenção em atividades pouco significativas. Exemplos assim não são critérios diagnósticos."
+    - "Uma dimensão pode ocultar a outra: habilidades elevadas compensam parte das dificuldades, e as dificuldades podem tornar o potencial menos visível. Uma meta-análise com 15 estudos e 2.106 participantes achou diferenças médias em alguns índices cognitivos, sem definir um perfil individual."
+    - "Uma revisão sistemática de 2022, com 27 artigos publicados entre 2011 e 2021, concluiu que, com necessidades atendidas e apoio da escola, esses estudantes podem ter sucesso acadêmico, autoconceito positivo e boas relações. Isso não prova que uma intervenção específica funcione para todos."
+    - "Identificar exige olhar as duas dimensões, em vários contextos e com várias fontes de informação. Uma revisão de 2026, com 22 estudos, observou que nenhum critério isolado deve decidir a identificação."
+  limites: "A literatura sobre essa combinação é menor e heterogênea, com definições, critérios e amostras variados; ela não permite estimar quantas pessoas são 2e nem gerar recomendações universais. Este resumo não substitui avaliação profissional."
 pubDate: 2026-11-28
 authors:
   - "Equipe editorial 2ex-lab"

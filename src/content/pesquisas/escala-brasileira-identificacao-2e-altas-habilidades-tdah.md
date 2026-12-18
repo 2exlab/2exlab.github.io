@@ -1,6 +1,14 @@
 ---
 title: "Uma escala para identificar estudantes 2e com altas habilidades e TDAH: evidências iniciais no Brasil"
 description: "Estudo com 271 professores reduziu uma escala de 39 para 32 itens e apresenta evidências iniciais de validade, ainda sem normas nacionais definitivas."
+resumoSimples:
+  pontos:
+    - "Uma pesquisa brasileira de 2026 testou uma escala para ajudar a identificar estudantes com altas habilidades e TDAH, respondida por professores."
+    - "Participaram 271 professores de 24 escolas da região de Marília (SP), que avaliaram 271 estudantes do 1º ao 9º ano do Ensino Fundamental."
+    - "A escala tinha 39 itens; retirando 7, a versão de 32 itens se ajustou melhor aos dados, nas quatro dimensões: acadêmica, cognitiva, emocional/comportamental e social."
+    - "Mesmo assim, dois indicadores de ajuste ficaram um pouco acima do limite de referência citado no artigo, e os autores pedem novas investigações."
+    - "A escala serve para sinalizar uma possibilidade e apoiar uma avaliação mais ampla. Sozinha, ela não confirma diagnóstico."
+  limites: "A amostra é de uma única região de São Paulo e ainda não há normas para o Brasil inteiro; a escala trata só da combinação altas habilidades + TDAH, não de outras formas de 2e. Este resumo não substitui avaliação profissional."
 pubDate: 2026-12-11
 authors:
   - "2ex-lab"
