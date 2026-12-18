@@ -9,6 +9,9 @@ resumoSimples:
     - "Numa revisão de 2026, 60% dos estudos analisados discutiam o mascaramento, mas só 7% desses estudos descreviam como a identificação levava esse efeito em conta."
     - "Uma pontuação global, como um QI total, pode não mostrar o perfil completo. A identificação precisa olhar habilidades e necessidades juntas, com várias fontes de informação."
   limites: "As fontes são revisões e uma meta-análise, com definições e métodos diferentes entre os estudos; os números descrevem os estudos incluídos, não a frequência de 2e na população. Ainda há poucos estudos testando intervenções. Este resumo não substitui avaliação profissional."
+audio:
+  url: "https://github.com/2exlab/2exlab.github.io/releases/download/audios-v1/dupla-excepcionalidade-identificacao-e-mascaramento.mp3"
+  duracao: "14min06s"
 pubDate: 2026-11-28
 updatedDate: 2026-11-28
 authors:

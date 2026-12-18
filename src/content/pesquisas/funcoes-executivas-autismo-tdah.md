@@ -9,6 +9,9 @@ resumoSimples:
     - "Numa meta-análise de estudos que compararam diretamente os dois grupos (58 artigos identificados), não apareceram diferenças consistentes nas medidas executivas: esses testes, sozinhos, não servem para distinguir autismo de TDAH."
     - "Apoios simples podem reduzir barreiras: dividir instruções em etapas visíveis, registrar prazos, começar por uma ação pequena e planejar pausas. O que ajuda uma pessoa pode distrair outra."
   limites: "Muitos estudos não consideram bem a coexistência de autismo e TDAH nem a diversidade dos participantes, e não existe um perfil executivo universal nem um teste único de identificação. Este resumo não substitui avaliação profissional."
+audio:
+  url: "https://github.com/2exlab/2exlab.github.io/releases/download/audios-v1/funcoes-executivas-autismo-tdah.mp3"
+  duracao: "10min26s"
 pubDate: 2026-11-28
 authors:
   - "Equipe editorial 2ex-lab"

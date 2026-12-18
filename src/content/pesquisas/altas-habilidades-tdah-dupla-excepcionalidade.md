@@ -9,6 +9,9 @@ resumoSimples:
     - "Uma revisão sistemática de 2022, com 27 artigos publicados entre 2011 e 2021, concluiu que, com necessidades atendidas e apoio da escola, esses estudantes podem ter sucesso acadêmico, autoconceito positivo e boas relações. Isso não prova que uma intervenção específica funcione para todos."
     - "Identificar exige olhar as duas dimensões, em vários contextos e com várias fontes de informação. Uma revisão de 2026, com 22 estudos, observou que nenhum critério isolado deve decidir a identificação."
   limites: "A literatura sobre essa combinação é menor e heterogênea, com definições, critérios e amostras variados; ela não permite estimar quantas pessoas são 2e nem gerar recomendações universais. Este resumo não substitui avaliação profissional."
+audio:
+  url: "https://github.com/2exlab/2exlab.github.io/releases/download/audios-v1/altas-habilidades-tdah-dupla-excepcionalidade.mp3"
+  duracao: "11min45s"
 pubDate: 2026-11-28
 authors:
   - "Equipe editorial 2ex-lab"

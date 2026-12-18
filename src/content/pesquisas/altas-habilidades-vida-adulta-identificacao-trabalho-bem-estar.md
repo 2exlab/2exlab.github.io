@@ -9,6 +9,9 @@ resumoSimples:
     - "A identificação pode acontecer na vida adulta, depois de anos sem acesso a esse processo. Ela precisa considerar história, contexto, finalidade da avaliação e limites dos instrumentos; questionário informal ou lista de características não basta."
     - "Altas habilidades podem coexistir com deficiência ou transtornos do neurodesenvolvimento, a dupla excepcionalidade. Mas isso não deve ser presumido só por relatos de intensidade, tédio, criatividade ou dificuldade de adaptação."
   limites: "A pesquisa sobre adultos é menor e mais heterogênea que a sobre crianças, com definições e formas de selecionar participantes muito variadas; a revisão brasileira de 2026 citada foi incluída a partir do resumo público, e seus critérios completos devem ser conferidos no artigo integral. Este resumo não substitui avaliação profissional."
+audio:
+  url: "https://github.com/2exlab/2exlab.github.io/releases/download/audios-v1/altas-habilidades-vida-adulta-identificacao-trabalho-bem-estar.mp3"
+  duracao: "11min35s"
 pubDate: 2026-11-28
 authors:
   - "Equipe editorial 2ex-lab"

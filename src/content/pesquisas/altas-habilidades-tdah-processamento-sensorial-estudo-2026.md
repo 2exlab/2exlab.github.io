@@ -9,6 +9,9 @@ resumoSimples:
     - "A combinação dos dois apareceu numa dimensão específica, o registro sensorial: pontuação menor, o que sugere perceber estímulos do ambiente com maior facilidade e talvez ter mais dificuldade para filtrá-los. Foi uma dimensão, não todas, e o estudo não demonstra sobrecarga sensorial em todas essas crianças."
     - "Pontuação em questionário não determina necessidade de terapia. Decisões de apoio devem considerar a experiência da própria criança e o contexto."
   limites: "É um estudo transversal e correlacional, baseado só em relatos de pais, em famílias com escolaridade e renda acima da média canadense, sem correção para comparações múltiplas e excluindo crianças autistas; ele não demonstra causa nem eficácia de intervenções. Este resumo não substitui avaliação profissional."
+audio:
+  url: "https://github.com/2exlab/2exlab.github.io/releases/download/audios-v1/altas-habilidades-tdah-processamento-sensorial-estudo-2026.mp3"
+  duracao: "11min08s"
 pubDate: 2026-12-11
 authors:
   - "2ex-lab"

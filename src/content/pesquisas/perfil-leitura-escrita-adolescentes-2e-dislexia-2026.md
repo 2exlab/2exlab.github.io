@@ -9,6 +9,9 @@ resumoSimples:
     - "Na escrita, a única diferença clara em relação ao grupo só com altas habilidades foi no ditado de palavras com ortografia arbitrária, aquelas cuja grafia não segue uma regra simples."
     - "Uma nota global de leitura ou escrita pode esconder essas diferenças. Compreender bem um texto não significa que todos os processos de leitura estejam preservados."
   limites: "Os 111 estudantes foram avaliados num único centro especializado em Valladolid, na Espanha, com dados de avaliações feitas entre 2017 e 2025, e o espanhol tem ortografia mais transparente que o português, então os resultados não se transportam automaticamente para estudantes brasileiros. O estudo também não corrigiu o grande número de comparações, o que aumenta o risco de achados por acaso, e não testou nenhuma intervenção. Este resumo não substitui avaliação profissional."
+audio:
+  url: "https://github.com/2exlab/2exlab.github.io/releases/download/audios-v1/perfil-leitura-escrita-adolescentes-2e-dislexia-2026.mp3"
+  duracao: "14min12s"
 pubDate: 2026-12-11
 authors:
   - "2ex-lab"

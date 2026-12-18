@@ -9,6 +9,9 @@ resumoSimples:
     - "O que ajudou: aprender no próprio ritmo seguindo interesses, professores e mentores que reconheciam habilidades e necessidades, autoconhecimento e grupos de interesse onde podiam pertencer."
     - "Bom desempenho em algumas áreas não significa ausência de necessidade de apoio: dificuldades de organização e sensoriais coexistiam com capacidade intelectual elevada."
   limites: "São relatos de memória de 17 pessoas, maioria mulheres, de três países; o estudo não mede a frequência dessas experiências nem testa se alguma estratégia funciona. Os resultados não se transferem automaticamente para escolas brasileiras."
+audio:
+  url: "https://github.com/2exlab/2exlab.github.io/releases/download/audios-v1/experiencias-escolares-adultos-autistas-2e-2026.mp3"
+  duracao: "14min39s"
 pubDate: 2026-12-11
 authors:
   - "2ex-lab"

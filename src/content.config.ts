@@ -81,6 +81,13 @@ const articles = defineCollection({
           path: ['resumoSimples']
         });
       }
+      if (!article.audio) {
+        context.addIssue({
+          code: 'custom',
+          message: 'Approved or published articles require audio (post narration, D-033).',
+          path: ['audio']
+        });
+      }
     }
     if (article.editorialOrigin === 'internet-trend' && !article.trendSourceUrl) {
       context.addIssue({
