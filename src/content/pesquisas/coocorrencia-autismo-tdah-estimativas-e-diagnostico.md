@@ -1,6 +1,14 @@
 ---
 title: "Autismo e TDAH podem coexistir? Por que as estimativas variam tanto"
 description: "Uma revisão de 2026 explica por que triagens, diagnósticos e registros produzem números diferentes sobre a coexistência entre autismo e TDAH."
+resumoSimples:
+  pontos:
+    - "Autismo e TDAH podem estar presentes na mesma pessoa. Um diagnóstico não exclui o outro."
+    - "Os números das pesquisas variam porque elas medem coisas diferentes: questionários de triagem, avaliação diagnóstica e registros de serviços de saúde."
+    - "Pontuação alta em questionário é um sinal para investigar melhor. Sozinha, ela não confirma diagnóstico."
+    - "Num estudo escolar na Espanha (EPINED), 0,51% das crianças tinham os dois diagnósticos; entre as crianças com autismo, 32,8% também tinham TDAH. São contas com bases diferentes e não devem ser comparadas diretamente."
+    - "Ainda falta pesquisa sobre adultos, mulheres, acompanhamento ao longo do tempo e tratamento de quem tem os dois diagnósticos."
+  limites: "A revisão de 2026 é narrativa, não uma meta-análise, e o estudo EPINED foi feito numa província espanhola: ele não estima a prevalência no Brasil. Este resumo não substitui avaliação profissional."
 pubDate: 2026-12-11
 authors:
   - "2ex-lab"

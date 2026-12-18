@@ -6,6 +6,10 @@ const articles = defineCollection({
   schema: z.object({
     title: z.string().min(12),
     description: z.string().min(40).max(180),
+    resumoSimples: z.object({
+      pontos: z.array(z.string().min(20)).min(3).max(5),
+      limites: z.string().min(20)
+    }).optional(),
     pubDate: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),
     authors: z.array(z.string()).default([]),
