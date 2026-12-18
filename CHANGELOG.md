@@ -1,3 +1,14 @@
+## 2026-12-18 — Continuação do saneamento integral (Issue #103)
+
+- PR #105 integrada à `main` por squash; merge commit `ce6bd9f5e4ecab50f23619919c10a9160c5d2c36`.
+- PRs #102 e #104 reconciliadas com a nova `main` por commits de merge que preservam o histórico e as alterações existentes. Ambas continuam draft e sem merge/deploy.
+- PR #102: CI #780 passou; foi acrescentada validação automatizada do RSS 2.0 em `scripts/check_site.py` (XML, estrutura, campos essenciais e `dc:creator`). A nova CI #782 estava em execução no momento do relatório.
+- PR #104: CI #781 passou, incluindo compilação Python, validação JSON, testes offline, Astro/TypeScript, build e checagem de páginas/links.
+- Contraste calculado a partir dos tokens CSS para skip link e botão Pix nos três temas; inspeção visual em dispositivo/navegador real continua pendente.
+- Auditoria identificou `package-lock.json` ausente, filtros incompletos no workflow científico e limitações de acesso a configurações administrativas/produção. Nenhuma permissão foi ampliada ou contornada.
+- Site público não pôde ser validado nesta sessão por indisponibilidade de acesso HTTP nas ferramentas; YouTube Studio e Search Console não foram acessados.
+- Nenhum merge de #102/#104, deploy, publicação, edição YouTube, transação Pix, gasto ou consumo de créditos foi executado nesta continuação.
+
 ## 2026-12-17 — Reconciliação factual de governança (PRs #93–#105, Issue #103 e estreia YouTube)
 
 - Registro de estado, sem reescrever as entradas históricas abaixo: PRs #93 (D-028), #94 (rótulo "Início"), #95 (menu mobile rolável), #96 (D-029), #97 (D-030), #98 (D-031), #99 (página Sobre Identidade Textual v2.0) e #100 (nome curto do recebedor Pix no texto) foram integradas à `main` por `2exlab` entre 16 e 17/12/2026 (UTC); a PR #101 (plano de saneamento integral) foi integrada em 18/12/2026 01:55 UTC, levando a `main` a `24bf0f4`. Entradas anteriores que descrevem esses itens como "PR draft" são fotografia da época e estão superadas quanto ao estado de integração.
