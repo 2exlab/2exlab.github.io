@@ -1,3 +1,9 @@
+## 2026-12-20 — Link do X no rodapé, na página Sobre e no llms.txt (PR draft)
+
+- A pedido do fundador, o perfil complementar de distribuição no X (https://x.com/2exlab) passa a ser linkado no rodapé global (`src/layouts/BaseLayout.astro`, ao lado do YouTube), na seção de contato da página Sobre e em `public/llms.txt` (com o YouTube, para consistência).
+- Nenhum outro perfil ou rede social adicionado; sem rastreamento, custo ou alteração editorial.
+- Preparado em PR draft para revisão do fundador: sem merge, deploy ou publicação nesta etapa.
+
 ## 2026-12-18 — Resumo em linguagem simples vira padrão do blog (D-032)
 
 - Botão expansível "Resumo em linguagem simples" no ar nas 18 postagens publicadas (piloto PR #111, expansão PR #112, deploy #121).

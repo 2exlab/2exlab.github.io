@@ -4,6 +4,10 @@
 
 ## Próximas ações
 
+### P2 — Link do X no rodapé do site (2026-12-20)
+- [x] Preparar em branch isolada e PR draft o link https://x.com/2exlab no rodapé global, na página Sobre e no `public/llms.txt`, a pedido do fundador (X como canal complementar de distribuição).
+- [ ] Revisão do fundador, merge e deploy em gates separados; nada publicado nesta etapa.
+
 ### P1 — Nome do recebedor Pix no texto público da página Sobre (2026-12-16)
 - [x] Preparar em branch isolada e PR draft a substituição, somente no texto renderizado da seção de apoio de `src/pages/sobre/index.astro`, do nome completo do recebedor por "Rodolfo Calado, fundador do 2ex-lab", mantendo a instrução de conferir o nome no aplicativo do banco antes de confirmar. QR Code, código Pix (payload), chave e âncora `#apoie` inalterados: em conta de pessoa física o Pix exibe o nome completo do titular na confirmação por regra do Banco Central.
 - [x] Integrado à `main` pelo PR #100 (merge por `2exlab` em 17/12/2026 02:31 UTC; commit `ec2726d`). A página pública https://2exlab.github.io/sobre/ já exibe "Rodolfo Calado, fundador do 2ex-lab" e a instrução de conferência (leitura pública em 17/12/2026, America/Recife), evidenciando deploy posterior; o run de deploy correspondente não foi identificado nesta reconciliação. Nenhum dado Pix foi alterado.
