@@ -1,3 +1,7 @@
+## 2026-12-22 — Meta tag de validação do canal Lomadee
+
+- Adicionada `<meta name="lomadee" content="2324685" />` ao `<head>` do layout base (`src/layouts/BaseLayout.astro`), para validação do canal do 2ex-lab no cadastro de afiliado Lomadee feito pelo fundador. Nenhuma outra alteração.
+
 ## 2026-12-22 — Seção /recursos/ vira biblioteca evergreen em 4 categorias (PR draft)
 
 - A pedido do fundador, /recursos/ passa a se organizar em autorregulação sensorial, informações e conhecimento, tecnologias assistivas e IA, cada item com por que ajuda, para quem e limites, sem promessa clínica.
