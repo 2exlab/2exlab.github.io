@@ -15,6 +15,9 @@
 - [Arquivo](https://2exlab.github.io/arquivo/)
 - [Temas](https://2exlab.github.io/categorias/)
 
+## Recursos
+- [Recursos úteis](https://2exlab.github.io/recursos/): biblioteca permanente de recursos de autorregulação sensorial, informações e conhecimento, tecnologias assistivas e IA, com critério de escolha, limites e divulgação de afiliado quando houver.
+
 ## Sobre
 - [Sobre o 2ex-lab e apoio voluntário](https://2exlab.github.io/sobre/)
 - [Apoie o 2ex-lab](https://2exlab.github.io/sobre/#apoie)

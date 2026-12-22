@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img">
+<rect width="1200" height="800" fill="#D2E3FC"/>
+<rect x="40" y="40" width="1120" height="720" rx="36" fill="none" stroke="#202124" stroke-width="4"/>
+<g fill="none" stroke="#202124" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M470 300 L470 220 L540 220 L650 140 L650 380 L540 300 Z"/><path d="M700 200 C740 240 740 280 700 320"/><path d="M750 160 C820 230 820 290 750 360"/></g>
+<text x="600" y="500" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="3" fill="#202124">TECNOLOGIAS ASSISTIVAS</text>
+<text x="600" y="560" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="56" font-weight="800" fill="#202124">Leitores de tela</text><text x="600" y="624" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="32" fill="#202124">Gratuitos e nativos</text><text x="600" y="664" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="32" fill="#202124">do aparelho</text>
+</svg>

@@ -1,3 +1,11 @@
+## 2026-12-22 — Seção /recursos/ vira biblioteca evergreen em 4 categorias (PR draft)
+
+- A pedido do fundador, /recursos/ passa a se organizar em autorregulação sensorial, informações e conhecimento, tecnologias assistivas e IA, cada item com por que ajuda, para quem e limites, sem promessa clínica.
+- Primeira versão só com itens gratuitos/referência (myNoise, Cartilha W3C + COGA, leitores de tela, VLibras, Leitura Imersiva, IA como apoio executivo, ditado por voz, legendas automáticas), cartões próprios pastel com texto alternativo e lazy loading; nenhum link comercial.
+- Estrutura pronta para itens de afiliado futuros (selo "Link de afiliado", rel sponsored, disclosure), que só entram com comissão/link confirmados e aprovação do fundador na versão exata.
+- /recursos/ incluída no public/llms.txt.
+- Preparado em PR draft para revisão do fundador: sem merge, deploy ou publicação nesta etapa.
+
 ## 2026-12-20 — Link do X no rodapé, na página Sobre e no llms.txt (PR draft)
 
 - A pedido do fundador, o perfil complementar de distribuição no X (https://x.com/2exlab) passa a ser linkado no rodapé global (`src/layouts/BaseLayout.astro`, ao lado do YouTube), na seção de contato da página Sobre e em `public/llms.txt` (com o YouTube, para consistência).
