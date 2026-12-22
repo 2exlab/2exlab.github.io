@@ -18,7 +18,36 @@ const articleFeedbackHref = 'mailto:2exlab.br@gmail.com?subject=' + encodeURICom
 const publishedAt = article.data.pubDate.toISOString();
 const modifiedAt = (article.data.updatedDate ?? article.data.pubDate).toISOString();
 const dateOptions: Intl.DateTimeFormatOptions = { timeZone: 'UTC', day: '2-digit', month: 'long', year: 'numeric' };
-const structuredData = {'@context':'https://schema.org','@type':'Article',headline:article.data.title,description:article.data.description,datePublished:publishedAt,dateModified:modifiedAt,inLanguage:'pt-BR',isAccessibleForFree:true,articleSection:category?.title??article.data.category,keywords:article.data.tags,citation:article.data.citations.map((source)=>({'@type':'CreativeWork',name:source.title,url:source.url})),author:article.data.authors.map((name)=>({'@type':'Organization',name})),publisher:{'@type':'Organization',name:'2ex-lab',url:'https://2exlab.github.io/',logo:'https://2exlab.github.io/logo-2ex-lab.svg'},mainEntityOfPage:canonical.toString(),url:canonical.toString(),isBasedOn:article.data.citations.map((source)=>source.url),identifier:article.data.doi?`https://doi.org/${article.data.doi}`:undefined};
+const structuredData = {
+  '@context': 'https://schema.org', '@type': 'Article',
+  '@id': canonical.toString() + '#artigo',
+  headline: article.data.title, description: article.data.description,
+  abstract: article.data.resumoSimples ? article.data.resumoSimples.pontos.join(' ') : undefined,
+  image: 'https://2exlab.github.io/og-2exlab.png',
+  datePublished: publishedAt, dateModified: modifiedAt, inLanguage: 'pt-BR',
+  isAccessibleForFree: true,
+  articleSection: category?.title ?? article.data.category,
+  keywords: article.data.tags,
+  about: { '@type': 'Thing', name: category?.title ?? article.data.category },
+  citation: article.data.citations.map((source) => ({ '@type': 'CreativeWork', name: source.title, url: source.url })),
+  author: { '@id': 'https://2exlab.github.io/#organizacao' },
+  reviewedBy: article.data.humanReviewedBy ? { '@id': 'https://2exlab.github.io/sobre/#fundador' } : undefined,
+  publisher: { '@id': 'https://2exlab.github.io/#organizacao' },
+  isPartOf: { '@id': 'https://2exlab.github.io/#site' },
+  mainEntityOfPage: canonical.toString(), url: canonical.toString(),
+  isBasedOn: article.data.citations.map((source) => source.url),
+  identifier: article.data.doi ? `https://doi.org/${article.data.doi}` : undefined,
+  audio: article.data.audio ? { '@type': 'AudioObject', contentUrl: article.data.audio.url, inLanguage: 'pt-BR', name: 'Ouvir esta postagem — ' + article.data.title } : undefined
+};
+const breadcrumbData = {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://2exlab.github.io/' },
+    { '@type': 'ListItem', position: 2, name: 'Pesquisas', item: 'https://2exlab.github.io/pesquisas/' },
+    ...(category ? [{ '@type': 'ListItem', position: 3, name: category.title, item: `https://2exlab.github.io/categorias/${category.slug}/` }] : []),
+    { '@type': 'ListItem', position: category ? 4 : 3, name: article.data.title, item: canonical.toString() }
+  ]
+};
 const affiliateRecommendations = article.data.recommendations.filter((item) => item.relationship === 'affiliate');
 const relatedArticles = (await getCollection('articles', ({ data }) => data.editorialStatus === 'published'))
   .filter((candidate) => candidate.id !== article.id)
@@ -35,6 +64,7 @@ const relatedArticles = (await getCollection('articles', ({ data }) => data.edit
 ---
 <BaseLayout title={`${article.data.title} | 2ex-lab`} description={article.data.description} ogType="article" publishedAt={publishedAt} modifiedAt={modifiedAt}>
 <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbData)} />
 <main id="main-content" class="shell article-page">
 <a class="back" href={`${base}pesquisas/`}>← Biblioteca científica</a>
 <p class="eyebrow"><a href={`${base}categorias/${article.data.category}/`}>{category?.title ?? article.data.category}</a> · {article.data.evidenceStatus === 'peer-reviewed' ? 'FONTE PRINCIPAL REVISADA POR PARES' : article.data.evidenceStatus}</p>

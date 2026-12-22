@@ -1,8 +1,19 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 const base = import.meta.env.BASE_URL;
+const faqData = {
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: [
+    { '@type': 'Question', name: 'O que é dupla excepcionalidade (2e)?', acceptedAnswer: { '@type': 'Answer', text: 'Algumas pessoas têm altas habilidades ou superdotação e, ao mesmo tempo, uma condição como autismo, TDAH ou dislexia. Isso se chama dupla excepcionalidade, ou 2e. Uma característica pode esconder a outra: o talento compensa a dificuldade, e a dificuldade esconde o talento.' } },
+    { '@type': 'Question', name: 'Autismo e TDAH podem estar juntos?', acceptedAnswer: { '@type': 'Answer', text: 'Sim. As duas condições coexistem em parte das pessoas, e os números mudam conforme o método de cada estudo. Um cuidado importante: triagem não é diagnóstico.' } },
+    { '@type': 'Question', name: 'Quem tem altas habilidades precisa de apoio?', acceptedAnswer: { '@type': 'Answer', text: 'Pode precisar. Ir muito bem em uma área não elimina dificuldades em outra, e é justamente essa combinação que costuma atrasar a identificação.' } },
+    { '@type': 'Question', name: 'Inteligência artificial ajuda estudantes 2e?', acceptedAnswer: { '@type': 'Answer', text: 'A pesquisa ainda é inicial: há poucos estudos com estudantes reais, e eles não permitem concluir que a IA, em geral, melhora resultados.' } }
+  ]
+};
 ---
+
 <BaseLayout title="Comece por aqui | 2ex-lab" description="Introdução em linguagem simples à dupla excepcionalidade (2e): o que é, perguntas frequentes e por onde começar a ler no 2ex-lab.">
+<script type="application/ld+json" set:html={JSON.stringify(faqData)} />
 <main id="main-content" class="shell page"><p class="eyebrow">COMECE POR AQUI</p><h1>Dupla excepcionalidade, <em>sem complicação.</em></h1>
 <section><h2>Em uma frase</h2><p>Algumas pessoas têm altas habilidades ou superdotação e, ao mesmo tempo, uma condição como autismo, TDAH ou dislexia. Isso se chama <strong>dupla excepcionalidade</strong>, ou <strong>2e</strong>. Uma característica pode esconder a outra: o talento compensa a dificuldade, e a dificuldade esconde o talento. Por isso, muita gente 2e passa anos sem ser identificada.</p><p>O 2ex-lab traduz pesquisas científicas sobre esse tema para uma linguagem acessível, sempre mostrando as fontes e os limites do que a ciência sabe — e do que ainda não sabe.</p></section>
 <section><h2>Três perguntas que todo mundo faz</h2>
