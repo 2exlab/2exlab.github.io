@@ -12,8 +12,6 @@ const recommendations = articles.flatMap((article) =>
     articleTitle: article.data.title
   }))
 ).sort((a, b) => a.name.localeCompare(b.name, 'pt-BR'));
-const hasAffiliate = recommendations.some((item) => item.relationship === 'affiliate')
-  || evergreenItems.some((item) => item.relationship === 'affiliate');
 // Itens com published: false estão preparados, mas fora do ar até link e
 // comissão confirmados e aprovação do fundador na versão exata (D-023).
 const categoriasPublicadas = recursosEvergreen.map((categoria) => ({
@@ -21,6 +19,8 @@ const categoriasPublicadas = recursosEvergreen.map((categoria) => ({
   items: categoria.items.filter((item) => item.published !== false)
 }));
 const evergreenItems = categoriasPublicadas.flatMap((categoria) => categoria.items);
+const hasAffiliate = recommendations.some((item) => item.relationship === 'affiliate')
+  || evergreenItems.some((item) => item.relationship === 'affiliate');
 const itemList = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
