@@ -33,19 +33,24 @@ export const GET: APIRoute = async () => {
     }
   }
 
+  const latestArticle = articles.reduce<Date | undefined>(
+    (latest, article) => {
+      const date = article.data.updatedDate ?? article.data.pubDate;
+      return !latest || date.valueOf() > latest.valueOf() ? date : latest;
+    }, undefined);
   const urls: { path: string; lastmod?: Date }[] = [
-    { path: '' },
+    { path: '', lastmod: latestArticle },
     { path: 'comece-por-aqui/' },
-    { path: 'pesquisas/' },
-    { path: 'categorias/' },
-    { path: 'tags/' },
-    { path: 'arquivo/' },
+    { path: 'pesquisas/', lastmod: latestArticle },
+    { path: 'categorias/', lastmod: latestArticle },
+    { path: 'tags/', lastmod: latestArticle },
+    { path: 'arquivo/', lastmod: latestArticle },
     { path: 'sobre/' },
     { path: 'recursos/' },
     { path: 'participar/' },
     { path: 'privacidade/' },
     ...[...categoryCounts.entries()]
-      .filter(([slug, count]) => count >= 2 && researchCategories.some((category) => category.slug === slug))
+      .filter(([slug, count]) => count >= 1 && researchCategories.some((category) => category.slug === slug))
       .map(([slug]) => ({ path: `categorias/${slug}/`, lastmod: categoryDates.get(slug) })),
     ...articles.map((article) => ({
       path: `pesquisas/${article.id}/`,

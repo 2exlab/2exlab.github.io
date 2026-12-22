@@ -1,3 +1,13 @@
+## 2026-12-22 — SEO/GEO/AEO: entidade, og:image, llms.txt dinâmico (PR draft)
+
+- Pedido do fundador: ser encontrado primeiro em busca, busca generativa e motores de resposta, sem promessa de ranking e com custo zero.
+- Grafo de entidade (Organization + Person fundador + WebSite, `@id` estáveis, `sameAs` YouTube/X/GitHub) em toda página; schema duplicado da home removido.
+- `og:image` 1200×630 (`/og-2exlab.png`, gerado no build) e Twitter `summary_large_image`; hreflang pt-BR/x-default.
+- Artigo: schema enriquecido (`abstract` do resumo simples, `reviewedBy`, áudio, imagem) + BreadcrumbList. `/comece-por-aqui/`: FAQPage das perguntas visíveis.
+- `/llms.txt` passa a ser gerado da coleção (todos os artigos por tema, orientação de citação); `public/llms.txt` estático removido.
+- robots.txt libera explicitamente crawlers de IA; sitemap inclui temas com 1 artigo e `lastmod` nos hubs; fontes enxutas (Montserrat e Inter 500 removidos, sem uso).
+- Rotina e checklist em `docs/seo-geo-aeo.md`. Preparado em PR para revisão do fundador: sem merge nem deploy nesta etapa.
+
 ## 2026-12-22 — Meta tag de validação do canal Lomadee
 
 - Adicionada `<meta name="lomadee" content="2324685" />` ao `<head>` do layout base (`src/layouts/BaseLayout.astro`), para validação do canal do 2ex-lab no cadastro de afiliado Lomadee feito pelo fundador. Nenhuma outra alteração.
