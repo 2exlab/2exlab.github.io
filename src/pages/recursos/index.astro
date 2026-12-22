@@ -12,9 +12,15 @@ const recommendations = articles.flatMap((article) =>
     articleTitle: article.data.title
   }))
 ).sort((a, b) => a.name.localeCompare(b.name, 'pt-BR'));
+// Itens com published: false estão preparados, mas fora do ar até link e
+// comissão confirmados e aprovação do fundador na versão exata (D-023).
+const categoriasPublicadas = recursosEvergreen.map((categoria) => ({
+  ...categoria,
+  items: categoria.items.filter((item) => item.published !== false)
+}));
+const evergreenItems = categoriasPublicadas.flatMap((categoria) => categoria.items);
 const hasAffiliate = recommendations.some((item) => item.relationship === 'affiliate')
-  || recursosEvergreen.some((categoria) => categoria.items.some((item) => item.relationship === 'affiliate'));
-const evergreenItems = recursosEvergreen.flatMap((categoria) => categoria.items);
+  || evergreenItems.some((item) => item.relationship === 'affiliate');
 const itemList = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
@@ -41,12 +47,12 @@ const relationshipLabel = (relationship: string) =>
     <p class="disclosure"><strong>Critério de escolha:</strong> só entra o que indicaríamos sem ganhar nada — livros de referência, ferramentas consolidadas e recursos gratuitos estáveis. Nada de moda, nada com promessa de tratamento ou de resultado. Quando a evidência é limitada, dizemos isso no próprio item.</p>
     <p class="disclosure"><strong>Divulgação:</strong> quando houver links de afiliado nesta página, eles virão marcados com o selo “Link de afiliado” — se você comprar por eles, o 2ex-lab recebe uma comissão, sem custo extra para você. Os recursos gratuitos e de referência não geram comissão nenhuma. A lista é revisada periodicamente; item que deixar de fazer sentido, sai.</p>
     <nav class="category-nav" aria-label="Categorias de recursos">
-      {recursosEvergreen.map((categoria) => (
+      {categoriasPublicadas.map((categoria) => (
         <a href={'#' + categoria.id}>{categoria.title}</a>
       ))}
     </nav>
     <div class="categories">
-    {recursosEvergreen.map((categoria) => (
+    {categoriasPublicadas.map((categoria) => (
       <section class={'category ' + (categoria.items.length === 1 ? 'category-single' : 'category-multi')} aria-labelledby={categoria.id + '-heading'}>
         <h2 id={categoria.id + '-heading'}>{categoria.title}</h2>
         <p class="section-intro">{categoria.intro}</p>

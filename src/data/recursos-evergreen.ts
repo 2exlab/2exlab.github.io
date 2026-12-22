@@ -14,6 +14,9 @@ export type RecursoEvergreen = {
   imageAlt: string;
   links: { label: string; url: string; external?: boolean }[];
   lastChecked: string;
+  // false = item preparado, fora do ar até link/comissão confirmados e
+  // aprovação do fundador na versão exata (D-023). Omitido = publicado.
+  published?: boolean;
 };
 
 export type CategoriaRecursos = {
@@ -45,7 +48,7 @@ export const recursosEvergreen: CategoriaRecursos[] = [
   {
     id: 'informacoes-e-conhecimento',
     title: 'Informações e conhecimento',
-    intro: 'Referências gratuitas e estáveis para aprender na fonte, não no resumo.',
+    intro: 'Livros de referência e fontes gratuitas e estáveis para aprender na fonte, não no resumo. Livro com selo de afiliado só entra com link e comissão confirmados.',
     items: [
       {
         name: 'Cartilha de Acessibilidade na Web (W3C Brasil) + COGA (W3C)',
@@ -60,7 +63,83 @@ export const recursosEvergreen: CategoriaRecursos[] = [
           { label: 'COGA — Making Content Usable (W3C)', url: 'https://www.w3.org/TR/coga-usable/', external: true }
         ],
         lastChecked: '22/12/2026'
-      }
+      },
+      // Livros aprovados pelo fundador em 22/12/2026 (Livraria Leitura).
+      // Cadastro de afiliado em análise: links ainda não existem.
+      // published: false mantém fora do ar; ao aprovar, gerar o link no
+      // painel, conferir a comissão real, preencher links e remover a flag.
+      {
+        name: '“Não me faça pensar” — Steve Krug',
+        why: 'O clássico mais direto sobre usabilidade: como pessoas de verdade usam interfaces e como testar isso sem complicar. Base prática da conversa IHC × neurodiversidade do 2ex-lab — interface boa é a que exige menos esforço de quem usa.',
+        audience: 'Quem projeta, avalia ou aprova interfaces e serviços digitais.',
+        limitations: 'Usabilidade geral, não neurodiversidade; parte dos exemplos é datada.',
+        relationship: 'affiliate',
+        image: 'recursos/livro-nao-me-faca-pensar.svg',
+        imageAlt: 'Cartão amarelo com desenho de livro aberto e o texto Não me faça pensar, de Steve Krug',
+        links: [], // TODO: {{LINK_AFILIADO_LEITURA_KRUG}}
+        lastChecked: '22/12/2026',
+        published: false
+      },
+      {
+        name: '“UX/UI design” — Grace Lis Meireles Barreto Porto',
+        why: 'Junta interação humano-computador, IA a favor do usuário, acessibilidade e inclusão e ética digital (privacidade, viés algorítmico) — exatamente as frentes do 2ex-lab, com exemplos e exercícios de projeto e teste com público.',
+        audience: 'Quem está entrando em UX/UI ou quer a visão brasileira e aplicada do campo.',
+        limitations: 'Panorama introdutório (Senac); não substitui as diretrizes primárias (WCAG/COGA, gratuitas nesta página).',
+        relationship: 'affiliate',
+        image: 'recursos/livro-ux-ui-design.svg',
+        imageAlt: 'Cartão amarelo com desenho de livro aberto e o texto UX/UI design, de Grace Lis Meireles Barreto Porto',
+        links: [], // TODO: {{LINK_AFILIADO_LEITURA_UXUI}}
+        lastChecked: '22/12/2026',
+        published: false
+      },
+      {
+        name: '“O poder da neurodiversidade” — Thomas Armstrong',
+        why: 'Defende a neurodiversidade como diversidade natural do cérebro e propõe adaptar ambientes e rotinas às necessidades de cada pessoa, em vez de tratar diferença só como defeito. Porta de entrada para o conceito que organiza o 2ex-lab.',
+        audience: 'Famílias, educadores e quem quer o enquadramento antes dos artigos técnicos.',
+        limitations: 'Manifesto e guia prático com ênfase em pontos fortes — não é fonte de evidência clínica nem promete resultado; leia junto das sínteses do blog.',
+        relationship: 'affiliate',
+        image: 'recursos/livro-poder-neurodiversidade.svg',
+        imageAlt: 'Cartão amarelo com desenho de livro aberto e o texto O poder da neurodiversidade, de Thomas Armstrong',
+        links: [], // TODO: {{LINK_AFILIADO_LEITURA_NEURODIVERSIDADE}}
+        lastChecked: '22/12/2026',
+        published: false
+      },
+      {
+        name: '“TDAH” — Russell A. Barkley',
+        why: 'Referência consolidada para entender o TDAH — o que é, mitos, impactos na família e na escola e que tipo de ajuda profissional procurar. Informação organizada reduz desinformação, que é parte do problema.',
+        audience: 'Famílias, educadores e adultos que convivem com o TDAH.',
+        limitations: 'Guia de orientação, não substitui avaliação profissional; parte do foco é infância e adolescência.',
+        relationship: 'affiliate',
+        image: 'recursos/livro-tdah-barkley.svg',
+        imageAlt: 'Cartão amarelo com desenho de livro aberto e o texto TDAH, de Russell A. Barkley',
+        links: [], // TODO: {{LINK_AFILIADO_LEITURA_TDAH}}
+        lastChecked: '22/12/2026',
+        published: false
+      },
+      {
+        name: '“Altas habilidades e superdotação” — Daiane Simão e Jefferson Soares da Silva',
+        why: 'Trata identificação, dupla excepcionalidade e aspectos neuropsicológicos e socioemocionais da superdotação no Brasil, para além de mitos e estereótipos — o tema central do 2ex-lab representado na prateleira.',
+        audience: 'Famílias, educadores e profissionais que apoiam pessoas com altas habilidades, incluindo 2e.',
+        limitations: 'Coletânea de especialistas; confira sempre com a literatura atual nas sínteses do blog.',
+        relationship: 'affiliate',
+        image: 'recursos/livro-altas-habilidades.svg',
+        imageAlt: 'Cartão amarelo com desenho de livro aberto e o texto Altas habilidades e superdotação, de Daiane Simão e Jefferson Soares da Silva',
+        links: [], // TODO: {{LINK_AFILIADO_LEITURA_AHSD}}
+        lastChecked: '22/12/2026',
+        published: false
+      },
+      {
+        name: '“Acessibilize-se” — Francisco Varder Braga Junior',
+        why: 'Acessibilidade como participação de todos: pesquisa, inclusão, legislação, formação e políticas públicas em linguagem direta. Amplia a conversa para além da tela — escola, cidade e serviços.',
+        audience: 'Educadores, gestores e quem trabalha com inclusão no Brasil.',
+        limitations: 'Foco em acessibilidade ampla e educacional; não é manual de acessibilidade web (para isso, a Cartilha gratuita nesta página).',
+        relationship: 'affiliate',
+        image: 'recursos/livro-acessibilize-se.svg',
+        imageAlt: 'Cartão amarelo com desenho de livro aberto e o texto Acessibilize-se, de Francisco Varder Braga Junior',
+        links: [], // TODO: {{LINK_AFILIADO_LEITURA_ACESSIBILIZE}}
+        lastChecked: '22/12/2026',
+        published: false
+      },
     ]
   },
   {

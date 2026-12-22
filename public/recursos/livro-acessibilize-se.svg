@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img">
+<rect width="1200" height="800" fill="#FEEFC3"/>
+<rect x="40" y="40" width="1120" height="720" rx="36" fill="none" stroke="#202124" stroke-width="4"/>
+<g fill="none" stroke="#202124" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M600 150 C545 115 470 110 425 128 L425 300 C470 282 545 287 600 322 C655 287 730 282 775 300 L775 128 C730 110 655 115 600 150 Z"/><line x1="600" y1="150" x2="600" y2="322"/></g>
+<text x="600" y="382" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="3" fill="#202124">INFORMAÇÕES E CONHECIMENTO · LIVRO</text>
+<text x="600" y="470" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="56" font-weight="800" fill="#202124">Acessibilize-se</text>
+<text x="600" y="556" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="32" fill="#202124">Francisco Varder</text>
+<text x="600" y="600" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="30" fill="#202124">Braga Junior</text>
+</svg>
