@@ -155,7 +155,8 @@ const pngBase64 =
   'EFgAsIH/A0ufaODrA8fIAAAAAElFTkSuQmCC' ;
 
 export const GET: APIRoute = () => {
-  const bytes = Buffer.from(pngBase64, 'base64');
+  const binary = atob(pngBase64);
+  const bytes = Uint8Array.from(binary, (char) => char.charCodeAt(0));
   return new Response(bytes, {
     headers: { 'Content-Type': 'image/png', 'Cache-Control': 'public, max-age=31536000, immutable' }
   });

@@ -8,7 +8,7 @@ custo zero, sem ferramenta paga, sem rastreamento comportamental (D-023).
 ## O que já roda sozinho
 
 - Canonical, robots `index,follow,max-image-preview:large`, hreflang pt-BR.
-- Sitemap dinâmico (`/sitemap.xml`) com artigos, temas e tags; robots.txt
+- Sitemap dinâmico (`/sitemap.xml`) com artigos, temas com 2+ artigos e tags (temas com 1 artigo são `noindex` por desenho, até ganharem o segundo); robots.txt
   aponta o sitemap e libera explicitamente crawlers de IA (GPTBot,
   OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot).
 - IndexNow após cada deploy (Bing/Yandex e motores de resposta que o usam).
