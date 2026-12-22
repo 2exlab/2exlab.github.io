@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img">
+<rect width="1200" height="800" fill="#E8EAED"/>
+<rect x="40" y="40" width="1120" height="720" rx="36" fill="none" stroke="#202124" stroke-width="4"/>
+<g fill="none" stroke="#202124" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><rect x="400" y="190" width="400" height="170" rx="24"/><line x1="450" y1="255" x2="750" y2="255"/><line x1="450" y1="310" x2="650" y2="310"/></g>
+<text x="600" y="500" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="3" fill="#202124">IA</text>
+<text x="600" y="560" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="50" font-weight="800" fill="#202124">Legendas</text><text x="600" y="624" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="50" font-weight="800" fill="#202124">automáticas</text><text x="600" y="688" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="30" fill="#202124">Legenda em tempo real</text><text x="600" y="728" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="30" fill="#202124">no aparelho</text>
+</svg>

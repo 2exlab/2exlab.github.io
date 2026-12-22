@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img">
+<rect width="1200" height="800" fill="#CEEAD6"/>
+<rect x="40" y="40" width="1120" height="720" rx="36" fill="none" stroke="#202124" stroke-width="4"/>
+<g fill="none" stroke="#202124" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><line x="460" y1="225" x2="460" y2="295"/><line x="540" y1="185" x2="540" y2="335"/><line x="620" y1="155" x2="620" y2="365"/><line x="700" y1="185" x2="700" y2="335"/><line x="780" y1="225" x2="780" y2="295"/></g>
+<text x="600" y="500" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="3" fill="#202124">AUTORREGULAÇÃO SENSORIAL</text>
+<text x="600" y="560" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="50" font-weight="800" fill="#202124">myNoise</text><text x="600" y="624" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="30" fill="#202124">Paisagens sonoras</text><text x="600" y="664" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="30" fill="#202124">ajustáveis</text>
+</svg>

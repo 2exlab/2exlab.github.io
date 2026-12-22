@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img">
+<rect width="1200" height="800" fill="#E8EAED"/>
+<rect x="40" y="40" width="1120" height="720" rx="36" fill="none" stroke="#202124" stroke-width="4"/>
+<g fill="none" stroke="#202124" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><rect x="555" y="130" width="90" height="190" rx="45"/><path d="M480 260 C480 350 530 400 600 400 C670 400 720 350 720 260"/><line x1="600" y1="400" x2="600" y2="455"/></g>
+<text x="600" y="500" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="3" fill="#202124">IA</text>
+<text x="600" y="560" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="50" font-weight="800" fill="#202124">Ditado por voz</text><text x="600" y="624" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="30" fill="#202124">Falar em vez</text><text x="600" y="664" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="30" fill="#202124">de digitar</text>
+</svg>
