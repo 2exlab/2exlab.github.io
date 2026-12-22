@@ -2,6 +2,6 @@
 <rect width="1200" height="800" fill="#FEEFC3"/>
 <rect x="40" y="40" width="1120" height="720" rx="36" fill="none" stroke="#202124" stroke-width="4"/>
 <g fill="none" stroke="#202124" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M600 190 C540 150 460 145 410 165 L410 360 C460 340 540 345 600 385 C660 345 740 340 790 360 L790 165 C740 145 660 150 600 190 Z"/><line x1="600" y1="190" x2="600" y2="385"/></g>
-<text x="600" y="500" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="3" fill="#202124">INFORMAÇÕES E CONHECIMENTO</text>
-<text x="600" y="560" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="56" font-weight="800" fill="#202124">Cartilha W3C + COGA</text><text x="600" y="624" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="32" fill="#202124">Acessibilidade web</text><text x="600" y="664" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="32" fill="#202124">e cognitiva</text>
+<text x="600" y="500" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="3" fill="#202124">INFORMAÇÕES E CONHECIMENTO</text>
+<text x="600" y="560" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="50" font-weight="800" fill="#202124">Cartilha W3C + COGA</text><text x="600" y="624" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="30" fill="#202124">Acessibilidade web</text><text x="600" y="664" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="30" fill="#202124">e cognitiva</text>
 </svg>
