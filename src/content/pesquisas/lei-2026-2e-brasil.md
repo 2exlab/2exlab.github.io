@@ -77,21 +77,21 @@ Salve esta lista. Ela traduz a lei em perguntas concretas — não é orientaç�
 
 **O que a lei permite pedir hoje, na escola do estudante:**
 
-- [ ] Reconhecimento dos dois perfis: altas habilidades e condição associada no mesmo atendimento (art. 9º).
-- [ ] Um plano educacional individualizado único, consolidando estratégias para os dois perfis — não dois planos desconexos (art. 9º, §1º).
-- [ ] Que a condição associada não seja usada para negar as altas habilidades, nem o contrário (art. 9º, §2º).
-- [ ] AEE com enriquecimento, diferenciação ou aprofundamento curricular (art. 8º).
-- [ ] Progressão flexível, inclusive aceleração parcial por disciplina ou área (art. 11).
-- [ ] Identificação como processo pedagógico contínuo, sem exigência exclusiva de laudo (Parecer CNE/CP nº 12/2026).
+- Reconhecimento dos dois perfis: altas habilidades e condição associada no mesmo atendimento (art. 9º).
+- Um plano educacional individualizado único, consolidando estratégias para os dois perfis — não dois planos desconexos (art. 9º, §1º).
+- Que a condição associada não seja usada para negar as altas habilidades, nem o contrário (art. 9º, §2º).
+- AEE com enriquecimento, diferenciação ou aprofundamento curricular (art. 8º).
+- Progressão flexível, inclusive aceleração parcial por disciplina ou área (art. 11).
+- Identificação como processo pedagógico contínuo, sem exigência exclusiva de laudo (Parecer CNE/CP nº 12/2026).
 
 **Onde pedir:** primeiro na escola, por escrito, guardando protocolo. Se não houver resposta, na secretaria de educação do município ou do estado responsável pela rede. O AEE já era direito antes desta lei; a lei nova nomeia a integração dos dois perfis.
 
 **O que ainda não vale — não prometa nem aceite como garantido:**
 
-- [ ] Centro de referência na sua cidade: depende de adesão do ente e de regulamentação.
-- [ ] Cadastro nacional funcionando: regulamentação em elaboração desde dezembro de 2026.
-- [ ] Triagem anual ou avaliação multidimensional obrigatória: foram vetadas; podem voltar se o Congresso derrubar os vetos.
-- [ ] Apoio financeiro federal automático à rede: depende de adesão e de orçamento.
+- Centro de referência na sua cidade: depende de adesão do ente e de regulamentação.
+- Cadastro nacional funcionando: regulamentação em elaboração desde dezembro de 2026.
+- Triagem anual ou avaliação multidimensional obrigatória: foram vetadas; podem voltar se o Congresso derrubar os vetos.
+- Apoio financeiro federal automático à rede: depende de adesão e de orçamento.
 
 Na próxima peça desta série, a pergunta é o tamanho do invisível: 0,12% identificados — subidentificação de quanto?
 
