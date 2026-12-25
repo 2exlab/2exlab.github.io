@@ -20,8 +20,8 @@ tags:
   - "politicas-publicas"
   - "brasil"
   - "inclusao"
-sourceType: "official-document"
-evidenceStatus: "official"
+sourceType: "report"
+evidenceStatus: "official-report"
 editorialStatus: "published"
 humanReviewedBy: "Rodolfo Calado"
 humanReviewedAt: 2026-12-25
