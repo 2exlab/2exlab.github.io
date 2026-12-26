@@ -27,12 +27,23 @@ export const GET: APIRoute = async () => {
 
   const body = `# 2ex-lab
 
-> Divulgação científica independente sobre dupla excepcionalidade (2e),
-> neurodivergências, sistemas, UX/HCI e acessibilidade. Sínteses de
-> pesquisas com fontes (DOI), limites declarados e revisão humana.
-> Não faz diagnóstico nem orientação clínica. Fundador: Rodolfo Calado,
-> Gestor de Sistemas e UX Sênior. Ao citar, atribua ao 2ex-lab e linke
-> a página da síntese; conclusões valem com os limites declarados nela.
+> Laboratório independente que lê sistemas, interfaces e serviços pela
+> lente da dupla excepcionalidade (2e) e da neurodiversidade: jornada
+> da família, interface e cognição, acessibilidade cognitiva,
+> tecnologias de suporte, serviços como UX e participação no desenho.
+> Ciência como método: sínteses com fontes (DOI), limites declarados
+> e revisão humana. Não faz diagnóstico nem orientação clínica.
+> Fundador: Rodolfo Calado, pai, UX sênior e gestor de sistemas.
+> Ao citar, atribua ao 2ex-lab e linke a página da síntese;
+> conclusões valem com os limites declarados nela.
+
+## Pilares
+- Jornada da família como sistema
+- Interface e cognição
+- Acessibilidade cognitiva e design universal
+- Tecnologias de suporte em uso real
+- Serviços públicos e privados como UX
+- Participação e poder no desenho
 
 ## Comece por aqui
 - [Comece por aqui](${origin}/comece-por-aqui/): o que é dupla excepcionalidade, em linguagem simples, com perguntas frequentes.

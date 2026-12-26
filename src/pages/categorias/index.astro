@@ -10,11 +10,18 @@ const categories = researchCategories.map((category) => ({ ...category, count: c
 const activeCategories = categories.filter((category) => category.count > 0);
 const futureCategories = categories.filter((category) => category.count === 0);
 ---
-<BaseLayout title="Temas de pesquisa | 2ex-lab" description="Explore pesquisas sobre dupla excepcionalidade, altas habilidades e neurodivergências.">
+<BaseLayout title="Temas de pesquisa | 2ex-lab" description="Temas e pilares do 2ex-lab: dupla excepcionalidade (2e), neurodiversidade, acessibilidade, UX, sistemas, jornada da família e tecnologias de suporte.">
   <main id="main-content" class="shell page">
     <a class="back" href={base}>← Início</a>
     <p class="eyebrow">MAPA DO CONHECIMENTO</p><h1>Temas de <em>investigação.</em></h1>
-    <p class="intro">Uma taxonomia especializada em dupla excepcionalidade, altas habilidades e neurodivergências. Tecnologias e IA aparecem como recursos de suporte, acessibilidade e autonomia.</p>
+    <p class="intro">Sistemas, interfaces e serviços lidos pela lente da dupla excepcionalidade (2e) e da neurodiversidade. Cada peça nasce em um pilar e termina revelando algo sobre a vida 2e.</p>
+    <h2 class="group-title">Pilares</h2><div class="grid">
+    <a class="card" href={`${base}categorias/inclusao-acessibilidade-e-direitos/`}><span>P1 · P5</span><h3>Jornada da família e serviços como UX</h3><p>Fila, custo, lei, escola e clínica: o serviço desenhado × o serviço vivido.</p></a>
+    <a class="card" href={`${base}categorias/neurociencia-e-cognicao/`}><span>P2</span><h3>Interface e cognição</h3><p>Como o desenho distribui carga cognitiva — e para quem ela sobra.</p></a>
+    <a class="card" href={`${base}categorias/inclusao-acessibilidade-e-direitos/`}><span>P3</span><h3>Acessibilidade cognitiva</h3><p>WCAG, COGA e design universal: o que garante, o que não alcança.</p></a>
+    <a class="card" href={`${base}categorias/tecnologia-assistiva-e-ia-de-suporte/`}><span>P4</span><h3>Tecnologias de suporte em uso real</h3><p>O que neurodivergentes realmente usam, abandonam e por quê.</p></a>
+    <a class="card" href={`${base}categorias/educacao-e-praticas-pedagogicas/`}><span>P6</span><h3>Participação e poder no desenho</h3><p>Quem desenha para neurodivergentes — com eles ou sobre eles?</p></a>
+    </div>
     <h2 class="group-title">Temas com publicações</h2><div class="grid">{activeCategories.map(({slug,title,description,count},i) => <a class="card" href={`${base}categorias/${slug}/`}><span>{String(i+1).padStart(2,'0')} ↗ · {count} {count === 1 ? 'publicação' : 'publicações'}</span><h3>{title}</h3><p>{description}</p></a>)}</div><section class="future"><h2>Temas em expansão editorial</h2><p>Estas áreas fazem parte do escopo do laboratório e receberão publicações à medida que houver fontes e sínteses adequadas.</p><ul>{futureCategories.map(({title,description})=><li><strong>{title}</strong><span>{description}</span></li>)}</ul></section>
   </main>
 </BaseLayout>

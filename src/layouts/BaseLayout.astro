@@ -2,7 +2,7 @@
 interface Props { title?: string; description?: string; ogType?: 'website' | 'article'; publishedAt?: string; modifiedAt?: string; robots?: string; }
 const base = import.meta.env.BASE_URL;
 const isPreviewBuild = base !== '/';
-const { title = '2ex-lab — Ciência sobre dupla excepcionalidade e neurodivergências', description = 'Pesquisa científica sobre dupla excepcionalidade (2e), altas habilidades, autismo, TDAH e neurodivergências.', ogType = 'website', publishedAt, modifiedAt, robots = 'index,follow,max-image-preview:large' } = Astro.props;
+const { title = '2ex-lab — Sistemas, UX e dupla excepcionalidade (2e)', description = 'Sistemas, interfaces e serviços lidos pela lente da dupla excepcionalidade (2e) e da neurodiversidade: acessibilidade, UX e evidência com fontes e limites.', ogType = 'website', publishedAt, modifiedAt, robots = 'index,follow,max-image-preview:large' } = Astro.props;
 const robotsMeta = isPreviewBuild ? 'noindex,nofollow' : robots;
 const canonical = new URL(Astro.url.pathname, 'https://2exlab.github.io');
 const ogImage = 'https://2exlab.github.io/og-2exlab.png';
@@ -16,18 +16,18 @@ const entityGraph = {
       name: '2ex-lab', url: 'https://2exlab.github.io/',
       logo: 'https://2exlab.github.io/logo-2ex-lab.svg', image: ogImage,
       email: '2exlab.br@gmail.com',
-      description: 'Laboratório independente de divulgação científica sobre dupla excepcionalidade (2e), neurodivergências, sistemas, UX/HCI e acessibilidade. Não faz diagnóstico nem orientação clínica.',
+      description: 'Laboratório independente que lê sistemas, interfaces e serviços pela lente da dupla excepcionalidade (2e) e da neurodiversidade: jornada da família, interface e cognição, acessibilidade cognitiva, tecnologias de suporte, serviços como UX e participação no desenho. Ciência como método, com fontes e limites declarados. Não faz diagnóstico nem orientação clínica.',
       slogan: 'Conhecimento para compreender. Tecnologia para transformar.',
       founder: { '@id': 'https://2exlab.github.io/sobre/#fundador' },
       sameAs: ['https://www.youtube.com/@2exlab', 'https://x.com/2exlab', 'https://github.com/2exlab/2exlab.github.io'],
-      knowsAbout: ['dupla excepcionalidade', 'altas habilidades/superdotação', 'autismo', 'TDAH', 'neurodiversidade', 'acessibilidade digital', 'UX/HCI', 'tecnologia assistiva']
+      knowsAbout: ['dupla excepcionalidade', '2e', 'altas habilidades/superdotação', 'autismo', 'TDAH', 'neurodiversidade', 'sistemas', 'UX', 'IHC', 'design', 'acessibilidade', 'acessibilidade cognitiva', 'tecnologia assistiva', 'jornada da família', 'serviços públicos']
     },
     {
       '@type': 'Person', '@id': 'https://2exlab.github.io/sobre/#fundador',
-      name: 'Rodolfo Calado', jobTitle: 'Gestor de Sistemas e UX Sênior',
+      name: 'Rodolfo Calado', jobTitle: 'Pai, UX Sênior e Gestor de Sistemas', description: 'Fundador do 2ex-lab. Pai, UX sênior e gestor de sistemas; lê sistemas, interfaces e serviços pela lente da dupla excepcionalidade. Não é profissional de saúde.',
       url: 'https://2exlab.github.io/rodolfocalado/',
       worksFor: { '@id': 'https://2exlab.github.io/#organizacao' },
-      knowsAbout: ['sistemas', 'UX/HCI', 'acessibilidade', 'neurodiversidade']
+      knowsAbout: ['sistemas', 'UX', 'IHC', 'design', 'acessibilidade', 'acessibilidade cognitiva', 'dupla excepcionalidade', 'neurodiversidade']
     },
     {
       '@type': 'WebSite', '@id': 'https://2exlab.github.io/#site',
@@ -57,7 +57,7 @@ const path = Astro.url.pathname;
     {modifiedAt && <meta property="article:modified_time" content={modifiedAt} />}
     {modifiedAt && <meta property="og:updated_time" content={modifiedAt} />}
     <meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:url" content={canonical} />
-    <meta property="og:image" content={ogImage} /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:alt" content="2ex-lab — Ciência, sistemas e neurodiversidade" />
+    <meta property="og:image" content={ogImage} /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:alt" content="2ex-lab — Sistemas, UX e dupla excepcionalidade" />
     <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content={title} /><meta name="twitter:description" content={description} /><meta name="twitter:image" content={ogImage} />
     <meta name="robots" content={robotsMeta} />
     <meta name="theme-color" content="#FFFFFF" /><link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
@@ -101,7 +101,7 @@ const path = Astro.url.pathname;
     <slot />
     <footer class="site-footer"><div class="footer-inner">
       <a class="brand footer-brand" href={base} aria-label="2ex-lab — página inicial"><img class="brand-mark" src={`${base}logo-2ex-lab.svg`} alt="" width="38" height="38" decoding="async" /></a>
-      <p>Pesquisa e divulgação científica independente. Evidências em contexto, conhecimento acessível.</p>
+      <p>Sistemas, UX e dupla excepcionalidade. Onde o desenho exclui, onde a evidência sustenta.</p>
       <nav aria-label="Navegação e contato">
         <a href={`${base}pesquisas/`}>Pesquisas</a><a href={`${base}arquivo/`}>Arquivo</a><a href={`${base}categorias/`}>Temas</a><a href={`${base}tags/`}>Tags</a><a href={`${base}recursos/`}>Recursos</a><a href={`${base}participar/`}>Participar</a><a href={`${base}sobre/`}>Sobre</a><a href={`${base}privacidade/`}>Privacidade</a><a href={`${base}rss.xml`}>RSS</a>
         <a href="mailto:2exlab.br@gmail.com">Contato: 2exlab.br@gmail.com</a>
