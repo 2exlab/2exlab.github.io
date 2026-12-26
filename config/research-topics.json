@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "description": "Research-first discovery profile (D-031): four domains — A science/intelligence/neurodiversity, B UX/HCI, C systems management/engineering/architecture, D accessibility/universal design — plus explicit intersections. OpenAlex is the primary multidisciplinary provider; Crossref enriches by DOI; PubMed and Europe PMC are biomedical complements used only for topics touching domain A. Normative and technical references are registered separately and are never empirical evidence.",
   "architecture": "research-first",
   "lookback_days": 30,
@@ -756,6 +756,115 @@
         "europe_pmc"
       ],
       "query": "human-computer interaction twice exceptional gifted neurodivergent"
+    },
+    {
+      "id": "p1-jornada-familia-sistema",
+      "label": "P1 Jornada da família como sistema",
+      "domain": "C",
+      "secondary_domains": [
+        "D",
+        "A"
+      ],
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "care coordination family caregivers service journey fragmented services disability neurodivergent parents burden administrative"
+    },
+    {
+      "id": "p2-interface-cognicao",
+      "label": "P2 Interface e cognição",
+      "domain": "B",
+      "secondary_domains": [
+        "A"
+      ],
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "cognitive load interface design ADHD autism dyslexia attention memory executive function usability"
+    },
+    {
+      "id": "p3-acessibilidade-cognitiva",
+      "label": "P3 Acessibilidade cognitiva e design universal",
+      "domain": "D",
+      "secondary_domains": [
+        "B"
+      ],
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "cognitive accessibility universal design WCAG COGA plain language neurodiversity inclusive design"
+    },
+    {
+      "id": "p4-tecnologias-suporte-uso-real",
+      "label": "P4 Tecnologias de suporte em uso real",
+      "domain": "D",
+      "secondary_domains": [
+        "B",
+        "A"
+      ],
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "assistive technology adoption abandonment neurodivergent users generative AI executive support masking disclosure"
+    },
+    {
+      "id": "p5-servicos-como-ux",
+      "label": "P5 Serviços públicos e privados como UX",
+      "domain": "C",
+      "secondary_domains": [
+        "D",
+        "B"
+      ],
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "digital government service design accessibility disability public services user experience exclusion bureaucracy"
+    },
+    {
+      "id": "p6-participacao-poder",
+      "label": "P6 Participação e poder no desenho",
+      "domain": "B",
+      "secondary_domains": [
+        "D",
+        "A"
+      ],
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "participatory design co-design power neurodivergent autism ADHD accessibility research participation"
+    },
+    {
+      "id": "bcd-venues-ihc",
+      "label": "Venues IHC — neurodiversidade",
+      "domain": "B",
+      "secondary_domains": [
+        "D"
+      ],
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "CHI ASSETS TOCHI CSCW DIS neurodiversity neurodivergent accessibility human-computer interaction"
+    },
+    {
+      "id": "bcd-brasil",
+      "label": "Brasil — IHC, acessibilidade e serviços",
+      "domain": "D",
+      "secondary_domains": [
+        "B",
+        "C"
+      ],
+      "providers": [
+        "openalex",
+        "crossref"
+      ],
+      "query": "acessibilidade digital neurodiversidade autismo TDAH design inclusivo serviços públicos Brasil interação humano-computador"
     }
   ]
 }
