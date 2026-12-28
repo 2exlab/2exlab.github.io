@@ -1,14 +1,13 @@
 ---
 title: "A terapia foi testada em quem? Só 3 de 51 estudos foram desenhados para 2e"
-description: "Revisão sistemática de 2026: de 51 estudos de intervenção com autistas 2e, só 3 foram desenhados para esse perfil. O que o selo 'baseado em evidências' esconde — e as perguntas para fazer antes de contratar."
+description: "Revisão de 2026: de 51 estudos de intervenção com autistas 2e, só 3 foram desenhados para esse perfil. O que o selo 'baseado em evidências' esconde."
 resumoSimples:
   pontos:
     - "Quando uma clínica ou um programa diz que é 'baseado em evidências', vale perguntar: evidência em quem? Uma revisão sistemática de 2026 reuniu 51 estudos de intervenção com crianças e adolescentes autistas com altas habilidades — o perfil 2e."
     - "Só 3 dos 51 foram desenhados para esse perfil. Os outros 48 eram intervenções para autistas em geral, em que pessoas 2e estavam misturadas na amostra, quase nunca analisadas separadamente."
     - "Nessas amostras, a faixa de QI passava de 50 pontos dentro do mesmo estudo. O resultado médio, portanto, não descreve o que acontece com quem é 2e."
     - "O que os estudos mais medem é habilidade social e emocional. Desenvolvimento acadêmico e força intelectual — justamente o que define o perfil — aparecem em menos de 6% dos estudos."
-    - "Os 3 estudos desenhados para 2e faziam o contrário do treino corretivo: partiam da força e do interesse, com tarefa desafiadora e estrutura clara. Foram associados a mais engajamento, motivação e regulação."
-    - "No Brasil, antes mesmo de saber se a intervenção cabe, a família enfrenta fila e custo: num estudo com 927 famílias de autistas, 59,6% citaram lista de espera e 38,7%, custo. Para 2e, nem esse mapa existe."
+    - "Os 3 estudos desenhados para 2e faziam o contrário do treino corretivo: partiam da força e do interesse, com tarefa desafiadora e estrutura clara. Foram associados a mais engajamento, motivação e regulação. No Brasil, antes mesmo de saber se a intervenção cabe, a família enfrenta fila e custo: num estudo com 927 famílias de autistas, 59,6% citaram lista de espera e 38,7%, custo. Para 2e, nem esse mapa existe."
   limites: "A revisão cobre só autistas 2e de 4 a 18 anos, com QI a partir de 115, em estudos em inglês revisados por pares — não fala de 2e com TDAH sem autismo, nem de adultos. Não houve meta-análise: não existe um número único de 'quanto funciona'. O dado brasileiro é de autismo em geral, de questionário online com famílias mais escolarizadas que a média, sem recorte 2e. Nada aqui recomenda ou contraindica terapia; é uma leitura de desenho de serviço, não orientação clínica."
 pubDate: 2026-12-28
 authors:
