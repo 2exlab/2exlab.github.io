@@ -65,9 +65,8 @@ export const recursosEvergreen: CategoriaRecursos[] = [
         lastChecked: '22/12/2026'
       },
       // Livros aprovados pelo fundador em 22/12/2026 (Livraria Leitura).
-      // Cadastro de afiliado em análise: links ainda não existem.
-      // published: false mantém fora do ar; ao aprovar, gerar o link no
-      // painel, conferir a comissão real, preencher links e remover a flag.
+      // Cadastro aprovado em 31/12/2026, comissão 10%, cookie 7 dias, links gerados.
+      // published: false mantém fora do ar até aprovação na versão exata.
       {
         name: '“Não me faça pensar” — Steve Krug',
         why: 'O clássico mais direto sobre usabilidade: como pessoas de verdade usam interfaces e como testar isso sem complicar. Base prática da conversa IHC × neurodiversidade do 2ex-lab — interface boa é a que exige menos esforço de quem usa.',
@@ -76,8 +75,8 @@ export const recursosEvergreen: CategoriaRecursos[] = [
         relationship: 'affiliate',
         image: 'recursos/livro-nao-me-faca-pensar.svg',
         imageAlt: 'Cartão amarelo com desenho de livro aberto e o texto Não me faça pensar, de Steve Krug',
-        links: [], // TODO: {{LINK_AFILIADO_LEITURA_KRUG}}
-        lastChecked: '22/12/2026',
+        links: [{ label: 'Ver na Livraria Leitura', url: 'https://leitura.com.br/produto/nao-me-faca-pensar-steve-krug-9788576088509?ref=rodolfo11889', external: true }],
+        lastChecked: '31/12/2026',
         published: false
       },
       {
@@ -88,8 +87,8 @@ export const recursosEvergreen: CategoriaRecursos[] = [
         relationship: 'affiliate',
         image: 'recursos/livro-ux-ui-design.svg',
         imageAlt: 'Cartão amarelo com desenho de livro aberto e o texto UX/UI design, de Grace Lis Meireles Barreto Porto',
-        links: [], // TODO: {{LINK_AFILIADO_LEITURA_UXUI}}
-        lastChecked: '22/12/2026',
+        links: [{ label: 'Ver na Livraria Leitura', url: 'https://leitura.com.br/produto/uxui-design-grace-lis-meireles-barreto-porto-9788539660025?ref=rodolfo11889', external: true }],
+        lastChecked: '31/12/2026',
         published: false
       },
       {
@@ -100,8 +99,8 @@ export const recursosEvergreen: CategoriaRecursos[] = [
         relationship: 'affiliate',
         image: 'recursos/livro-poder-neurodiversidade.svg',
         imageAlt: 'Cartão amarelo com desenho de livro aberto e o texto O poder da neurodiversidade, de Thomas Armstrong',
-        links: [], // TODO: {{LINK_AFILIADO_LEITURA_NEURODIVERSIDADE}}
-        lastChecked: '22/12/2026',
+        links: [{ label: 'Ver na Livraria Leitura', url: 'https://leitura.com.br/produto/o-poder-da-neurodiversidade-usando-todo-o-potencial-do-cerebro-neurodivergente-t-9786555118407?ref=rodolfo11889', external: true }],
+        lastChecked: '31/12/2026',
         published: false
       },
       {
@@ -112,8 +111,8 @@ export const recursosEvergreen: CategoriaRecursos[] = [
         relationship: 'affiliate',
         image: 'recursos/livro-tdah-barkley.svg',
         imageAlt: 'Cartão amarelo com desenho de livro aberto e o texto TDAH, de Russell A. Barkley',
-        links: [], // TODO: {{LINK_AFILIADO_LEITURA_TDAH}}
-        lastChecked: '22/12/2026',
+        links: [{ label: 'Ver na Livraria Leitura', url: 'https://leitura.com.br/produto/tdah-transtorno-do-deficit-de-atencao-com-hiperatividade-barkley-russell-a-9788551307090?ref=rodolfo11889', external: true }],
+        lastChecked: '31/12/2026',
         published: false
       },
       {
@@ -124,8 +123,8 @@ export const recursosEvergreen: CategoriaRecursos[] = [
         relationship: 'affiliate',
         image: 'recursos/livro-altas-habilidades.svg',
         imageAlt: 'Cartão amarelo com desenho de livro aberto e o texto Altas habilidades e superdotação, de Daiane Simão e Jefferson Soares da Silva',
-        links: [], // TODO: {{LINK_AFILIADO_LEITURA_AHSD}}
-        lastChecked: '22/12/2026',
+        links: [{ label: 'Ver na Livraria Leitura', url: 'https://leitura.com.br/produto/altas-habilidades-e-superdotacao-daiane-simao-jefferson-soares-da-silva-9788520470244?ref=rodolfo11889', external: true }],
+        lastChecked: '31/12/2026',
         published: false
       },
       {
@@ -136,8 +135,8 @@ export const recursosEvergreen: CategoriaRecursos[] = [
         relationship: 'affiliate',
         image: 'recursos/livro-acessibilize-se.svg',
         imageAlt: 'Cartão amarelo com desenho de livro aberto e o texto Acessibilize-se, de Francisco Varder Braga Junior',
-        links: [], // TODO: {{LINK_AFILIADO_LEITURA_ACESSIBILIZE}}
-        lastChecked: '22/12/2026',
+        links: [{ label: 'Ver na Livraria Leitura', url: 'https://leitura.com.br/produto/acessibilize-se-francisco-varder-braga-junior-9786525053400?ref=rodolfo11889', external: true }],
+        lastChecked: '31/12/2026',
         published: false
       },
     ]
