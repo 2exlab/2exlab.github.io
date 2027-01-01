@@ -41,6 +41,7 @@ export const GET: APIRoute = async () => {
   const urls: { path: string; lastmod?: Date }[] = [
     { path: '', lastmod: latestArticle },
     { path: 'comece-por-aqui/' },
+    { path: 'o-que-e-dupla-excepcionalidade/' },
     { path: 'pesquisas/', lastmod: latestArticle },
     { path: 'categorias/', lastmod: latestArticle },
     { path: 'tags/', lastmod: latestArticle },

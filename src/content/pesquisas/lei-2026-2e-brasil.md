@@ -43,6 +43,8 @@ Durante décadas, o estudante com altas habilidades e outra condição — autis
 
 Nomear importa. O que a lei não nomeia, o sistema não conta, não financia e não atende. Mas nomear não é entregar. Este texto lê a lei inteira — o que ela garante, o que foi vetado e o que depende de adesão — e termina com um checklist do que uma família pode pedir hoje, e do que ainda não vale.
 
+Para o conceito em si, veja [o que é dupla excepcionalidade](/o-que-e-dupla-excepcionalidade/), com exemplos, mascaramento e limites.
+
 ## O que a lei garante ao estudante 2e
 
 O coração da lei para a dupla excepcionalidade é o artigo 9º. Ele manda que o atendimento educacional especializado (AEE) considere, de forma integrada, tanto as altas habilidades quanto as necessidades da condição associada. O planejamento educacional individualizado deve consolidar as estratégias dos dois perfis num plano só, "a fim de evitar planos fragmentados e desconexos". E o parágrafo seguinte fecha a porta mais comum da negação: nenhuma condição associada pode ser usada para negar o reconhecimento das altas habilidades ou a implementação das medidas de atendimento.

@@ -46,7 +46,8 @@ export const GET: APIRoute = async () => {
 - Participação e poder no desenho
 
 ## Comece por aqui
-- [Comece por aqui](${origin}/comece-por-aqui/): o que é dupla excepcionalidade, em linguagem simples, com perguntas frequentes.
+- [O que é dupla excepcionalidade](${origin}/o-que-e-dupla-excepcionalidade/): definição de 2e, exemplos, mascaramento, identificação, lei de 2026, perguntas frequentes e fontes.
+- [Comece por aqui](${origin}/comece-por-aqui/): porta de entrada em linguagem simples, com perguntas frequentes.
 - [Todas as pesquisas](${origin}/pesquisas/)
 - [Arquivo](${origin}/arquivo/)
 - [Temas](${origin}/categorias/)
