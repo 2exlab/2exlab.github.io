@@ -28,12 +28,24 @@ const topics = featuredTopicSlugs.flatMap((slug) => {
     : [];
 });
 
+
+const faqData = {
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: [
+    { '@type': 'Question', name: 'O que é dupla excepcionalidade (2e)?', acceptedAnswer: { '@type': 'Answer', text: 'Algumas pessoas têm altas habilidades ou superdotação e, ao mesmo tempo, uma condição como autismo, TDAH ou dislexia. Isso se chama dupla excepcionalidade, ou 2e. Uma característica pode esconder a outra: o talento compensa a dificuldade, e a dificuldade esconde o talento.' } },
+    { '@type': 'Question', name: 'O que o 2ex-lab faz?', acceptedAnswer: { '@type': 'Answer', text: 'O 2ex-lab lê sistemas, interfaces e serviços pela lente da dupla excepcionalidade (2e) e da neurodiversidade, com ciência como método: fontes verificáveis, limites declarados e sem promessa milagrosa. Fundador: pai, UX sênior e gestor de sistemas.' } },
+    { '@type': 'Question', name: 'Quem tem altas habilidades precisa de apoio?', acceptedAnswer: { '@type': 'Answer', text: 'Pode precisar. Ir muito bem em uma área não elimina dificuldades em outra, e é justamente essa combinação que costuma atrasar a identificação.' } },
+    { '@type': 'Question', name: 'O 2ex-lab faz diagnóstico ou indica tratamento?', acceptedAnswer: { '@type': 'Answer', text: 'Não. O 2ex-lab não faz diagnóstico, não indica tratamento e não substitui avaliação profissional. O conteúdo é informação com fontes e limites declarados.' } }
+  ]
+};
+
 const dateFormat = new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
 <BaseLayout
   title="2ex-lab — Sistemas, UX e dupla excepcionalidade (2e)"
   description="Sistemas, interfaces e serviços lidos pela lente da dupla excepcionalidade (2e) e da neurodiversidade: acessibilidade, UX, jornada da família e evidência com fontes e limites."
 >
+  <script type="application/ld+json" set:html={JSON.stringify(faqData)} />
   <div class="site">
     <main id="main-content">
       <section class="intro">
@@ -89,6 +101,22 @@ const dateFormat = new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: 'lo
         </div>
       </section>
 
+
+      <section class="content-section faq-section" aria-labelledby="faq-heading">
+        <p class="kicker">04 / PERGUNTAS FREQUENTES</p>
+        <h2 id="faq-heading">Resumo em linguagem simples</h2>
+        <div class="faq-copy">
+          <h3>O que é dupla excepcionalidade (2e)?</h3>
+          <p>Algumas pessoas têm altas habilidades ou superdotação e, ao mesmo tempo, uma condição como autismo, TDAH ou dislexia. Isso se chama dupla excepcionalidade, ou 2e. Uma característica pode esconder a outra: o talento compensa a dificuldade, e a dificuldade esconde o talento. <a href={`${base}o-que-e-dupla-excepcionalidade/`}>Entenda com fontes →</a></p>
+          <h3>O que o 2ex-lab faz?</h3>
+          <p>Lê sistemas, interfaces e serviços pela lente da dupla excepcionalidade e da neurodiversidade, com ciência como método: fontes verificáveis, limites declarados e sem promessa milagrosa.</p>
+          <h3>Quem tem altas habilidades precisa de apoio?</h3>
+          <p>Pode precisar. Ir muito bem em uma área não elimina dificuldades em outra, e é justamente essa combinação que costuma atrasar a identificação.</p>
+          <h3>O 2ex-lab faz diagnóstico ou indica tratamento?</h3>
+          <p>Não. Não faz diagnóstico, não indica tratamento e não substitui avaliação profissional. <a href={`${base}comece-por-aqui/`}>Comece por aqui →</a></p>
+        </div>
+      </section>
+
       <section class="content-section principles">
         <p class="kicker">NOSSO COMPROMISSO</p>
         <p>Independência editorial · Transparência · Evidências verificáveis · Acesso aberto</p>
@@ -137,6 +165,9 @@ const dateFormat = new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: 'lo
   .about-section h2 { max-width: 600px; margin-bottom: 24px; }
   .about-copy { max-width: 690px; color: var(--muted); font-size: 15px; line-height: 1.85; }
   .about-copy p { margin: 0 0 15px; }
+  .faq-copy { max-width: 690px; color: var(--muted); font-size: 15px; line-height: 1.85; }
+  .faq-copy h3 { color: var(--text); font-size: 17px; margin: 26px 0 6px; }
+  .faq-copy p { margin: 0 0 15px; }
   .principles p:last-child { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
   .footer { padding: 28px 0 35px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; align-items: center; gap: 13px 25px; }
   .footer p { flex: 1; min-width: 220px; margin: 0; color: var(--muted); font-size: 12px; }
