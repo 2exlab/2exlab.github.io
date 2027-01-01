@@ -63,6 +63,8 @@ A expressão não designa um diagnóstico clínico único nem permite presumir q
 
 Uma avaliação cuidadosa precisa considerar as duas dimensões, sem reduzir a pessoa à sua maior facilidade ou à sua maior dificuldade.
 
+A versão curta do conceito está em [o que é dupla excepcionalidade](/o-que-e-dupla-excepcionalidade/), página de glossário do 2ex-lab.
+
 ## Como o mascaramento pode dificultar a identificação?
 
 O mascaramento, nesse contexto, descreve uma interação possível entre pontos fortes e dificuldades:
